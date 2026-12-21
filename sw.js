@@ -1,6 +1,6 @@
-/* Generated vmxxp1mta */
-const CACHE = 'dv-vmxxp1mta';
-const SHELL = ['/', '/vmxxp1mta/main.js', '/vmxxp1mta/main.css'];
+/* Generated vmxxp5rhk */
+const CACHE = 'dv-vmxxp5rhk';
+const SHELL = ['/', '/vmxxp5rhk/main.js', '/vmxxp5rhk/main.css'];
 const OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مفيش نت — DENTAVERSE LIBRARY</title><body style="font-family:system-ui;text-align:center;padding:48px 22px;color:#0b3b57"><h1 style="font-size:20px">الصفحة دي محتاجة نت</h1><p style="color:#666;font-size:15px">اللي فتحته قبل كده شغال من غير نت. جرّب ترجع للصفحة اللي كنت فيها، أو استنى النت يرجع.</p><p><a href="/" style="color:#0b3b57">الرئيسية</a></p></body></html>';
 const putOne = (cache, url) => fetch(url).then(function (res) { if (res && res.ok) return cache.put(url, res); }).catch(function () {});
 self.addEventListener('install', function (e) {
