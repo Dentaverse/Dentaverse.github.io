@@ -1,0 +1,352 @@
+[
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/0/blocks/2/text",
+    "value": "The subject is not about treating teeth; it is about managing the clinic and the quality of its services."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/1/blocks/0/text",
+    "value": "The lecture has three objectives:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/2/blocks/0/text",
+    "value": "Quality tools are much older than the eighties: **Shewhart** created the Shewhart cycle in **1939**, and **Deming** took it to Japan in **1950**, where it became the Deming wheel. It was later developed into the **PDCA** form in Japan in **1951**, while Deming himself preferred **PDSA** (plan, do, study, act). What spread in the eighties was its widespread application in industry, not its origin."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/2/blocks/2/text",
+    "value": "He was the one who took the cycle to Japan, but the **PDCA** form itself originated there in **1951**, based on the Shewhart cycle that Shewhart published in **1939**. Deming preferred **PDSA** because Study is broader than Check: Study tests expectations and adjusts the theory, whereas Check verifies adherence to the plan."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/3/blocks/0/text",
+    "value": "Quality went through four stages, and each stage broadened its scope:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/3/blocks/2/text",
+    "value": "Inspection focuses on **monitoring only the final products**. Quality control focuses on **the product**. Quality assurance focuses on **the process and the product**. Total quality management focuses on **the institution, the process and the product** together."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/3/blocks/3/text",
+    "value": "The practical difference: inspection discovers a defect after it occurs, whereas total quality management tries to prevent the defect at its source."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/4/blocks/0/text",
+    "value": "Quality has been defined as **excellence in a product or service** that meets or exceeds **the customer's expectations**."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/4/blocks/1/text",
+    "value": "That is, quality is not an absolute property of a product; it is **a comparison between performance and expectations**. If performance meets or exceeds expectations, the service is of high quality."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/5/blocks/3/text",
+    "value": "So there are two problems: insufficient funds, and the same case may be treated to different standards in two similar places."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/6/blocks/3/text",
+    "value": "**The satisfaction of all our customers** (and there are many, not just the patient)."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/7/blocks/4/text",
+    "value": "These numbers are from the slide, and they mean that **the longer you delay correction, the more the cost increases**. This is why it is most economical to focus on quality from the start."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/8/blocks/2/text",
+    "value": "What is in the left column appears in the accounts, while what is on the right is usually not counted—and it is what damages the institution's reputation."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/9/blocks/3/text",
+    "value": "Safe, produces a positive result, and is affordable (he can pay for it)."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/9/blocks/10/text",
+    "value": "Access to information and guidance from senior management."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/9/blocks/13/text",
+    "value": "Achieving the established objectives, with regular support and supervision for the staff."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/0/blocks/4/text",
+    "value": "The lecture returns to the definition of quality and the four stages; this deliberate repetition links the previous lecture to the new one."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/1/blocks/2/text",
+    "value": "The definition ties quality to the customer and to doing things right the first time, not to the effort expended."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/2/blocks/4/text",
+    "value": "Those inside the institution who are affected in one way or another by the results of other people's work. For example, a colleague in the laboratory or at reception is a customer of the dentist, and the dentist is their customer."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/3/blocks/1/rows/1/1",
+    "value": "An available, accessible, comfortable and humane service that relieves symptoms, prevents disease and is provided at a reasonable cost"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/3/blocks/1/rows/2/1",
+    "value": "Technical skills, resources, a work environment and achievement of the objectives"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/3/blocks/3/text",
+    "value": "The triangle explains why the same service may be assessed differently: each party uses different criteria."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/4/blocks/1/rows/3/1",
+    "value": "Delivering the needed care at the most suitable time, or whenever it is needed"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/4/blocks/2/text",
+    "value": "Note the difference between efficacy and effectiveness: the first is what a procedure can achieve under scientific research conditions, while the second is whether it achieves the desired result in practice. Appropriateness asks, \"Is this the right care for this patient?\" Effectiveness asks, \"Does it achieve the desired result in practice?\" Efficiency asks, \"Are we doing it right, with the least waste?\""
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/5/blocks/1/rows/1/1",
+    "value": "The care does not harm the patient and is intended to benefit them."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/5/blocks/1/rows/3/1",
+    "value": "Reducing waiting times and harmful delays for patients and for the staff who provide the care."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/6/blocks/1/rows/1/0",
+    "value": "1. Patient focus"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/6/blocks/1/rows/1/1",
+    "value": "The institution depends on its patients, so it must understand their present and future needs, meet their requirements and strive to exceed their expectations"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/6/blocks/1/rows/2/1",
+    "value": "Leaders establish unity of purpose and the direction of the institution, and create and maintain an internal environment in which people are engaged in achieving the objectives"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/6/blocks/1/rows/3/1",
+    "value": "People at every level are the essence of the institution, and their full involvement puts their abilities at the service of the institution"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/6/blocks/1/rows/4/1",
+    "value": "The required result is achieved more efficiently when related activities and resources are managed as a process"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/6/blocks/1/rows/6/1",
+    "value": "Improving the institution's overall performance must be an ongoing objective"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/7/blocks/1/rows/2/0",
+    "value": "Parking problems because the garage does not clear out"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/7/blocks/1/rows/2/2",
+    "value": "A need for larger waiting rooms and parking areas"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/7/blocks/3/text",
+    "value": "Waiting an hour is not only a time problem: it creates stress for the patient, puts the worker in a defensive position, and requires more space and money."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/1/blocks/3/text",
+    "value": "Note that a stakeholder is not necessarily a patient or a dentist, but their decisions affect your work, such as those of a funding body or a policy-setting body."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/3/blocks/1/text",
+    "value": "A process is **\"a sequence of steps in which inputs from suppliers are transformed into outputs for customers\"**."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/3/blocks/3/rows/4/1",
+    "value": "The processes through which patients move within the facility as they request and receive care"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/3/blocks/5/text",
+    "value": "A process transforms inputs into outputs. The types include clinical decisions, information, materials, patients, and often all of these together."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/4/blocks/5/text",
+    "value": "The Donabedian model runs in one direction: inputs feed into a process, the process produces an output, and the output is assessed by its effect on the patient."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/5/blocks/3/text",
+    "value": "The example is simple, but it shows the idea: **even booking an appointment is a process with inputs and outputs**, and if any input is missing (for example, an absent assistant or an out-of-date diary), the output is affected."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/6/blocks/2/rows/1/1",
+    "value": "the vision, objectives, resources, standards and customer needs"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/6/blocks/12/text",
+    "value": "The measurement tools mentioned in the lecture are **indicators, surveys, data collection sheets, and expert opinion**, which is qualitative."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/0/blocks/4/text",
+    "value": "This lecture is the practical part: how to measure, how to improve, and which tools to use."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/1/blocks/2/text",
+    "value": "It gives **an objective view** of the current level of quality and of the progress made through improvement measures."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/1/blocks/3/text",
+    "value": "It **shows that progress has actually been made**."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/1/blocks/4/text",
+    "value": "It gives **value to the work** that was done and gives participants confidence in their ability to improve continuously."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/4/blocks/1/text",
+    "value": "This point matters: an indicator is **a signal** that a problem exists, not a final judgment of quality."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/5/blocks/4/text",
+    "value": "Developing an improvement strategy and carrying it out."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/8/blocks/4/text",
+    "value": "Its foundations on the slide:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/8/blocks/7/text",
+    "value": "Centre Around Target."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/10/blocks/0/text",
+    "value": "Quality improvement tools are **methods used by individuals, teams, institutions and health systems in total quality management or continuous improvement to improve how work progresses**."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/10/blocks/15/text",
+    "value": "**The run chart**: measurement points plotted in chronological order on one axis, showing patterns, trends and any change after an intervention. It is the cheapest and fastest measurement tool; it requires no calculations, and its purpose is to show whether a change occurred, not to measure its size."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/11/blocks/3/text",
+    "value": "The same assignment was presented in the third lecture without an answer; here the answer is complete, allowing you to link the inputs to their effect on the community."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/5/blocks/0/text",
+    "value": "The hospital is **a place crowded with people (people-intensive)**, and the slide explains why this creates risks:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/5/blocks/2/text",
+    "value": "People have **free access** to any part of the hospital at any time for consultation or treatment."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/5/blocks/3/text",
+    "value": "The atmosphere of the hospital is full of emotion: enthusiasm, birth, happiness, death and grief."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/6/blocks/0/rows/3/1",
+    "value": "Electricity, fires, mechanical hazards and the infrastructure"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/8/blocks/1/text",
+    "value": "These holes **open and close and continually change position**. In one slice, the holes usually cause no harm because the other intact slices stop the danger from reaching the victim."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/8/blocks/2/text",
+    "value": "But **when the holes in several layers line up at the same moment**, the path of the incident reaches the victim and harm occurs."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/9/blocks/0/rows/4/1",
+    "value": "Inadequate teamwork"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/10/blocks/1/rows/2/1",
+    "value": "Errors that occur because of external forces and indirect failures involving management, protocols, processes, the institutional culture, knowledge transfer and external factors"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/11/blocks/1/text",
+    "value": "An adverse event during clinical care that causes physical or psychological injury to the patient. Examples include a patient who acquires a hospital infection because of weak infection control, a patient who falls in the hospital and suffers a fracture, or a patient who develops complications because of an error in delivering care."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/11/blocks/7/text",
+    "value": "**A harmful and unintended reaction to a drug taken at the normal dose** for the prevention, diagnosis or treatment of a disease. Examples include a patient who has a severe allergic reaction after receiving an antibiotic at the correct dose, or a patient who bleeds as a reaction to a drug taken correctly."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/11/blocks/9/text",
+    "value": "**An unexpected event that involves death or serious physical or psychological injury, or the risk of such outcomes**, and serious injury specifically includes the loss of an organ or function. Examples include a haemolytic reaction during a blood transfusion because of incompatibility of major blood groups, surgery on the wrong patient, surgery on the wrong part of the body, or the wrong operation."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/11/blocks/11/text",
+    "value": "**Any preventable event that may cause inappropriate use of a drug or harm to the patient while the drug is under the control of health workers or the patient**. Medication errors may happen during prescribing, dispensing, preparing, administering or monitoring."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/13/blocks/0/text",
+    "value": "The case: **a 28-year-old man** came to the hospital with an itchy red rash and facial swelling that had begun 20 minutes earlier, and he had a history of severe allergic reactions. A nurse drew **10 ml of adrenaline at 1:10,000** into a 10 ml syringe (that is 1 mg in all) and left it beside the bed while awaiting the doctor's order. At the same time, the doctor was inserting an intravenous cannula, saw the transparent syringe and assumed it contained ordinary saline."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/13/blocks/1/text",
+    "value": "There was **no communication** between the doctor and the nurse at that moment, so the doctor injected all 10 ml of adrenaline through the cannula, thinking he was flushing the line with saline. The patient felt unwell and anxious, his heart raced, then he lost consciousness and had no pulse. He was found to be in ventricular tachycardia, was resuscitated and recovered, praise be to God."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/13/blocks/6/text",
+    "value": "Administering a substance without checking or double-checking what it is."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/13/blocks/7/text",
+    "value": "Insufficient care with a potent medication."
+  }
+]
