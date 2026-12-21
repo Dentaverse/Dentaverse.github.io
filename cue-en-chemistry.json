@@ -1,0 +1,107 @@
+[
+  {
+    "op": "replace",
+    "path": "/chemistry-ch01/sections/0/blocks/0/text",
+    "value": "Every number in chemistry has to mean something: a mass, a volume, a concentration, or a count of particles. This chapter is the foundation on which the rest of the book stands, because a slip in a unit or in the number of significant figures stays with you to the end of the problem, and the answer comes out wrong even when every step was right."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch01/sections/1/blocks/3/text",
+    "value": "A solid has a fixed shape and volume, a liquid a fixed volume and a changing shape, and a gas has neither a fixed shape nor a fixed volume. Moving between them is a physical change, because the chemical make-up does not change."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch01/sections/1/blocks/4/text",
+    "value": "Element, compound and mixture: the first cannot be split, the second has a fixed formula, and the third has a variable ratio."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch01/sections/2/blocks/5/text",
+    "value": "Volume is m³, density g/cm³ or kg/m³, concentration mol/dm³, and pressure is measured in pascals. When you calculate, write the unit next to the number before you work it out, because the unit is what exposes the mistake: if the answer comes out in mol/cm³ and you wanted mol/dm³, you have gone wrong."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch01/sections/8/blocks/2/text",
+    "value": "A sample of 20.0 cm³ and a burette reading of 25.0 cm³: the value 25.0 carries three significant figures, so the result should have three. Working with 25 would drop a significant figure for no reason."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch01/sections/14/blocks/2/text",
+    "value": "Convert, then multiply, then write the unit; together, these three steps keep out the big mistake."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch02/sections/2/blocks/2/text",
+    "value": "The lines in the two spectra fall at the same wavelengths, because the gap between the two energy levels is the same in both cases. That equality is proof that the energy in the atom is quantised; that is, it takes only certain values."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch02/sections/8/blocks/5/text",
+    "value": "The outer level determines the properties, and elements in the same column behave alike."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch02/sections/11/blocks/2/text",
+    "value": "The limits of the method matter: the upper range leaves the linear region, compounds that do not absorb in the visible cannot be measured this way, and the colour of other substances in the sample may interfere. That is why a wavelength is chosen at the absorption peak of the substance, and the reading of a blank is subtracted."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch03/sections/2/blocks/2/text",
+    "value": "In the main groups, elements in one column have the same number of outer electrons, which is why they are alike in chemical behaviour: sodium and potassium both lose one electron, and fluorine and chlorine both need one electron."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch03/sections/3/blocks/3/text",
+    "value": "The left side contains metals, the right side non-metals, and the boundary contains metalloids."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch03/sections/4/blocks/1/text",
+    "value": "The radius decreases across a period because the increased number of protons increases the nucleus's attraction for electrons in the same shell, and it increases down a group because the number of shells increases. The rule: the farther down the group, the larger the atom."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch04/sections/2/blocks/0/text",
+    "value": "The covalent bond is the sharing of electrons between two non-metal atoms. It is single, double or triple according to the number of shared electron pairs, and it is represented by one, two or three lines."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch07/sections/1/blocks/2/text",
+    "value": "In hydrogen peroxide, H₂O₂, hydrogen is +1 and each oxygen is −1, because each oxygen here is bonded to another oxygen and not to a less electronegative atom, and the sum is 2(+1) + 2(−1) = 0. That is why the rule that oxygen is −2 does not apply here, and that is where the exception occurs. The practical rule: start with the fixed elements, then work out the unknown from the sum."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch10/sections/1/blocks/0/text",
+    "value": "The Arrhenius definition says that an acid is a substance that gives a hydrogen ion in water, and a base is a substance that gives a hydroxide ion. It is a practical definition, but it is limited to water."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch10/sections/7/blocks/0/text",
+    "value": "A buffer solution resists a change in pH when a little acid or base is added, because it contains a weak acid and its conjugate base. It works by shifting the equilibrium: what is added is consumed in the reaction, so the pH does not change much."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch10/sections/12/blocks/3/text",
+    "value": "pH is a property of a material, and it should be checked before use, not after."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch21/sections/2/blocks/1/text",
+    "value": "In ring compounds a common name is used in many cases, like benzoic acid. The practical rule: read the name from the end to the beginning; that is, start with the functional group and then the chain."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch21/sections/12/blocks/0/text",
+    "value": "Esterification is used in making perfumes, flavours, plasticisers and polymers, and in every case the reaction conditions are set to get a high yield: a catalytic acid, moderate heat and continuous removal of water."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch22/sections/0/blocks/1/text",
+    "value": "There is a practical reason: many topical drugs used in the mouth are amine salts, and their solubility and penetration depend on acidity. Someone who knows that an amine is a base knows why it dissolves in acid and precipitates in a basic medium."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch22/sections/11/blocks/2/text",
+    "value": "As mass increases, volatility and smell decrease, so larger amines are less troublesome to handle. This illustrates how a simple physical property determines safe handling in the lab."
+  }
+]
