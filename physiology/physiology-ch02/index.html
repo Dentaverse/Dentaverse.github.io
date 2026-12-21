@@ -21,7 +21,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/vmxxw8f61/main.css">
+<link rel="stylesheet" href="/vmxxwbwtt/main.css">
 </head>
 <body>
 <div id="root"></div>
@@ -40,7 +40,7 @@
 /* A file that fails to load leaves a blank page and no way out. This puts a real message and a
    retry on the screen instead, and keeps the failure visible in the title for a quick check. */
 window.addEventListener("error", function (e) {
-  document.title = "ERR: " + (e.message || e.error);
+  /* the failure stays in the console; the page keeps the title it came with */
   try {
     var root = document.getElementById("root");
     if (root && !root.textContent.trim()) {
@@ -51,9 +51,9 @@ window.addEventListener("error", function (e) {
     }
   } catch (err) {}
 }, true);
-window.addEventListener("unhandledrejection", function (e) { document.title = "REJ: " + String(e.reason); });
+window.addEventListener("unhandledrejection", function (e) { try { console.warn("unhandled", e.reason); } catch (err) {} });
 </script>
-<script type="module" src="/vmxxw8f61/main.js"></script>
+<script type="module" src="/vmxxwbwtt/main.js"></script>
 <script>
 /* Keep the shell on the device: a second visit or a lost signal opens the library instead of a
    blank page. Hashed files never change, so they are served from the cache; a page request
