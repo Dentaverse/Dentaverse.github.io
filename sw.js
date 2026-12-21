@@ -1,6 +1,6 @@
-/* Generated vmxxr761o */
-const CACHE = 'dv-vmxxr761o';
-const SHELL = ['/', '/vmxxr761o/main.js', '/vmxxr761o/main.css'];
+/* Generated vmxxrac03 */
+const CACHE = 'dv-vmxxrac03';
+const SHELL = ['/', '/vmxxrac03/main.js', '/vmxxrac03/main.css'];
 const NAV_TIMEOUT = 4000;
 const OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مفيش نت — DENTAVERSE LIBRARY</title><body style="font-family:system-ui;text-align:center;padding:48px 22px;background:#05070a;color:#d7ecf7"><h1 style="font-size:20px;color:#65e2ff">الصفحة دي محتاجة نت</h1><p style="font-size:15px;color:#9fc4d8">اللي فتحته قبل كده شغال من غير نت. جرّب ترجع للصفحة اللي كنت فيها، أو استنى النت يرجع.</p><p><a href="/" style="color:#65e2ff">الرئيسية</a></p></body></html>';
 const putOne = (cache, url) => fetch(url).then(function (res) { if (res && res.ok) return cache.put(url, res); }).catch(function () {});
@@ -18,8 +18,32 @@ self.addEventListener('activate', function (e) {
   }).then(function () { return self.clients.claim(); }));
 });
 self.addEventListener('message', function (e) {
-  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
+  if (!e.data) return;
+  if (e.data.type === 'SKIP_WAITING') self.skipWaiting();
+  if (e.data.type === 'PRECACHE_YEAR') e.waitUntil(precacheYear(e.data.year));
 });
+
+/* The year's reading lives on the device before it is needed: chapter bodies, glossaries,
+   question banks and the search index for that year, taken from the list the build wrote.
+   Figures and photographs are left out on purpose; they stay on demand. */
+async function precacheYear(year) {
+  try {
+    const manifest = await (await fetch('/precache.json', { cache: 'no-store' })).json();
+    const urls = (manifest.years && manifest.years[String(year)]) || [];
+    const cache = await caches.open(CACHE);
+    let done = 0;
+    for (const url of urls) {
+      const hit = await cache.match(url);
+      if (hit) { done += 1; continue; }
+      try {
+        const res = await fetch(url, { cache: 'reload' });
+        if (res && res.ok) { await cache.put(url, res.clone()); done += 1; }
+      } catch (err) { /* a file that will not come now is fetched when it is first read */ }
+    }
+    const clients = await self.clients.matchAll();
+    clients.forEach(function (client) { client.postMessage({ type: 'PRECACHE_DONE', year: year, done: done, total: urls.length }); });
+  } catch (err) { /* no manifest, no precache: the site still works chapter by chapter */ }
+}
 self.addEventListener('fetch', function (e) {
   const req = e.request;
   if (req.method !== 'GET') return;
