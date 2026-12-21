@@ -1,0 +1,122 @@
+[
+  {
+    "op": "replace",
+    "path": "/human-rights-ch01/sections/2/blocks/10/text",
+    "value": "Universal, inherent, inalienable, indivisible and binding: five words that capture the characteristics in the exam."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch01/sections/14/blocks/1/text",
+    "value": "Civil and political rights, such as life, liberty, equality before the law, freedom of expression and participation in elections. They are called negative rights because they require the state not to interfere with individual freedom more than necessary. But that is not the whole picture: Article 2 of the International Covenant on Civil and Political Rights requires the state to “respect and ensure” (respect and ensure) these rights for all individuals, meaning legislative steps, practical measures and effective remedies, not mere abstention."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch01/sections/14/blocks/3/text",
+    "value": "Economic, social and cultural rights, such as work, education, health, housing and social security. They are called positive rights because they require the state to provide services and allocate resources, and their implementation is progressive according to available resources (progressive realisation). But some obligations are immediate, most importantly the immediate prohibition of discrimination under Article 2 of the International Covenant on Economic, Social and Cultural Rights."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch01/sections/15/blocks/3/text",
+    "value": "A UN body that reviews every state's record through the Universal Periodic Review, receives complaints and issues recommendations, which is why states now spend several months preparing the national periodic report."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch01/sections/23/blocks/7/text",
+    "value": "The right establishes, freedom enables, and the guarantee protects. Without the guarantee, a right remains words on paper, which is why jurisprudence holds that what counts is not the constitutional text but the existence of an actual route to challenge and complain."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/0/blocks/2/text",
+    "value": "Corruption has a definition, forms, causes and effects, and each of these is examined."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/1/blocks/5/text",
+    "value": "The United Nations Convention against Corruption did not establish one comprehensive definition of corruption, but it listed the acts and required states to criminalise them in their domestic law. There is a difference between what is binding and what is optional: bribery of national public officials is binding (Article 15), as are embezzlement, laundering of proceeds and obstruction of justice. Trading in influence, abuse of functions and illicit enrichment (Articles 18 to 20) are worded “shall consider adopting”, with qualifications, which makes them essentially optional. That choice is deliberate, because a single comprehensive definition is hard to agree internationally."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/2/blocks/3/text",
+    "value": "It occurs in everyday administrative dealings: delaying a service, favouritism and bypassing procedures. Its harm lies not in the size of the amount, but in eroding daily trust between citizens and institutions."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/5/blocks/3/text",
+    "value": "The cost of services rises and their quality falls, and health risks spread because of non-conforming supplies. In the end, citizens pay twice: once for the service and once through lost trust."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/11/blocks/0/text",
+    "value": "At a dental faculty, a tender is held to supply clinic materials. The equipment specifications are written so precisely that they exclude every supplier but one, whose price is above market."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/11/blocks/1/text",
+    "value": "**Analysis:** specifications tailored to one supplier are a form of breach of tender rules because they eliminate competition, and the money here is public. If an agreement with the supplier is proven, the conduct may constitute trading in influence or bribery, depending on the facts."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/12/blocks/2/text",
+    "value": "**The right action:** refuse to participate, inform the academic supervisor, and review the university's cheating regulations. Anyone asking for “the legitimate solution” should be directed to the proper route for submitting a genuine excuse."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/17/blocks/6/text",
+    "value": "A material element, intent and parties: any benefit counts even when it is not money."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch02/sections/21/blocks/6/text",
+    "value": "A serious report must document an incident, while a false report is an accusation."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/3/blocks/10/text",
+    "value": "The Administrative Control Authority investigates, the Central Auditing Organization audits public funds, the Administrative Prosecution investigates, and the Central Agency for Organization and Administration manages the public service."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/5/headingEn",
+    "value": "Crimes investigated by the Administrative Control Authority"
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/5/blocks/6/text",
+    "value": "Four main groups—public money, trafficking in public office, forgery and illicit enrichment—plus five additional crimes."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/9/blocks/8/text",
+    "value": "The Central Agency for Organization and Administration deals with employees and the administrative body; the Administrative Prosecution deals with investigation and with imposing penalties or referring cases."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/11/blocks/7/text",
+    "value": "A state that protects whistleblowers and recovers funds builds trust, making reporting normal rather than heroic. That is the difference between a seasonal campaign and a continuing system."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/12/headingEn",
+    "value": "How to measure the success of an anti-corruption policy"
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/12/blocks/7/text",
+    "value": "A successful policy combines prevention that reduces opportunities, oversight that detects violations, punishment that deters, and media that builds trust. None is sufficient alone."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/23/blocks/1/text",
+    "value": "Article 218 requires the national anti-corruption strategy to be drawn up and its implementation followed up in partnership with the relevant bodies and authorities. That is, the strategy is not a political choice but a constitutional obligation."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/25/blocks/7/text",
+    "value": "Responsible follow-up is not daily insistence; it means requesting periodic updates and recognising that an investigation takes time."
+  },
+  {
+    "op": "replace",
+    "path": "/human-rights-ch03/sections/27/blocks/3/text",
+    "value": "Regular inspection reduces the need for major investigations because it allows violations to be detected early. Its psychological effect is that employees know there is oversight, so they hesitate before committing a breach."
+  }
+]
