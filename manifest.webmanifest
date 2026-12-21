@@ -1,0 +1,10 @@
+{
+  "name": "DENTAVERSE LIBRARY — Dr Abdullah",
+  "short_name": "Dentaverse",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3b57",
+  "lang": "ar",
+  "dir": "rtl"
+}
