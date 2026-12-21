@@ -8,6 +8,31 @@
   var DEVICE_KEY = 'dv-device';
   var SEEN_KEY = 'dv-visit-logged';
 
+  var CSS = [
+    '#dv-visitor-card{position:fixed!important;inset:0!important;z-index:2147483000!important;',
+    'background:rgba(6,32,46,.55)!important;display:flex!important;align-items:center!important;',
+    'justify-content:center!important;padding:18px!important;direction:rtl!important;',
+    'font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif!important}',
+    '#dv-visitor-card .dv-v-box{background:#fff!important;border-radius:20px!important;',
+    'max-width:370px!important;width:100%!important;padding:22px 20px 16px!important;',
+    'box-shadow:0 18px 50px rgba(6,32,46,.35)!important;text-align:right!important;color:#0b0b0b!important}',
+    '#dv-visitor-card .dv-v-title{font-size:20px!important;font-weight:800!important;color:#0b3b57!important;margin:0 0 6px!important}',
+    '#dv-visitor-card .dv-v-sub{font-size:13.5px!important;color:#5b6b78!important;line-height:1.7!important;margin:0 0 14px!important}',
+    '#dv-visitor-card .dv-v-label{display:block!important;font-size:13px!important;color:#0b3b57!important;font-weight:700!important;margin:0 0 6px!important}',
+    '#dv-visitor-card input{width:100%!important;height:auto!important;box-sizing:border-box!important;',
+    'font-family:inherit!important;font-size:16px!important;line-height:1.4!important;padding:12px 14px!important;',
+    'border-radius:12px!important;border:1px solid #cfe0ec!important;background:#f7fbfd!important;',
+    'color:#0b0b0b!important;box-shadow:none!important;outline:none!important;text-align:right!important}',
+    '#dv-visitor-card input::placeholder{color:#93a3af!important;opacity:1!important}',
+    '#dv-visitor-card input:focus{border-color:#2a85d6!important;background:#fff!important}',
+    '#dv-visitor-card .dv-v-err{color:#b3261e!important;font-size:12.5px!important;min-height:16px!important;margin:6px 0 0!important}',
+    '#dv-visitor-card .dv-v-go{display:block!important;width:100%!important;margin:4px 0 0!important;',
+    'font-family:inherit!important;font-size:16px!important;font-weight:700!important;line-height:1.2!important;',
+    'padding:13px!important;border:0!important;border-radius:12px!important;background:#0b3b57!important;',
+    'color:#fff!important;cursor:pointer!important;box-shadow:none!important}',
+    '#dv-visitor-card .dv-v-note{font-size:12px!important;color:#6b7c89!important;line-height:1.75!important;margin:12px 0 0!important}'
+  ].join('');
+
   function get(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
   function put(k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
 
@@ -46,21 +71,25 @@
 
   function showCard(prefill) {
     if (document.getElementById('dv-visitor-card')) return;
+    if (!document.getElementById('dv-visitor-style')) {
+      var st = document.createElement('style');
+      st.id = 'dv-visitor-style';
+      st.textContent = CSS;
+      (document.head || document.documentElement).appendChild(st);
+    }
     var wrap = document.createElement('div');
     wrap.id = 'dv-visitor-card';
     wrap.setAttribute('dir', 'rtl');
-    wrap.style.cssText = 'position:fixed;inset:0;z-index:2147483000;background:rgba(6,32,46,.55);display:flex;align-items:center;justify-content:center;padding:18px;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;direction:rtl';
-    var box = document.createElement('div');
-    box.style.cssText = 'background:#fff;border-radius:20px;max-width:370px;width:100%;padding:22px 20px 16px;box-shadow:0 18px 50px rgba(6,32,46,.35);text-align:right';
-    box.innerHTML =
-      '<div style="font-size:20px;font-weight:800;color:#0b3b57;margin:0 0 6px">اسمك إيه؟</div>' +
-      '<div style="font-size:13.5px;color:#5b6b78;line-height:1.7;margin:0 0 14px">اكتب اسمك مرة واحدة بس، وهيتحفظ على الجهاز ده.</div>' +
-      '<label for="dv-visitor-name" style="display:block;font-size:13px;color:#0b3b57;font-weight:700;margin:0 0 6px">الاسم</label>' +
-      '<input id="dv-visitor-name" type="text" autocomplete="name" enterkeyhint="go" placeholder="اسمك" style="width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid #cfe0ec;background:#f7fbfd;color:#0b0b0b;outline:none">' +
-      '<div id="dv-visitor-err" style="color:#b3261e;font-size:12.5px;min-height:16px;margin:6px 0 0"></div>' +
-      '<button id="dv-visitor-go" type="button" style="width:100%;margin:4px 0 0;font:inherit;font-size:16px;font-weight:700;padding:13px;border:0;border-radius:12px;background:#0b3b57;color:#fff">دخول</button>' +
-      '<p style="font-size:12px;color:#6b7c89;line-height:1.75;margin:12px 0 0">بنسأل على اسمك علشان د. عبدالله يعرف مين دخل المكتبة ويتابع اللي محتاج مساعدة. الاسم بيتحفظ على جهازك، وبيوصل لسجل المكتبة بس.</p>';
-    wrap.appendChild(box);
+    wrap.innerHTML =
+      '<div class="dv-v-box">' +
+        '<div class="dv-v-title">اسمك إيه؟</div>' +
+        '<div class="dv-v-sub">اكتب اسمك مرة واحدة بس، وهيتحفظ على الجهاز ده.</div>' +
+        '<label class="dv-v-label" for="dv-visitor-name">الاسم</label>' +
+        '<input id="dv-visitor-name" type="text" autocomplete="name" enterkeyhint="go" placeholder="اسمك">' +
+        '<div class="dv-v-err" id="dv-visitor-err"></div>' +
+        '<button class="dv-v-go" id="dv-visitor-go" type="button">دخول</button>' +
+        '<p class="dv-v-note">بنسأل على اسمك علشان د. عبدالله يعرف مين دخل المكتبة ويتابع اللي محتاج مساعدة. الاسم بيتحفظ على جهازك، وبيوصل لسجل المكتبة بس.</p>' +
+      '</div>';
     document.body.appendChild(wrap);
 
     var input = document.getElementById('dv-visitor-name');
@@ -70,11 +99,11 @@
 
     function submit() {
       var v = clean(input.value);
-      if (v.length < 2) { err.textContent = 'اكتب اسمك الأول.'; input.focus(); return; }
+      if (v.length < 2) { err.textContent = 'اكتب اسمك الأول.'; try { input.focus(); } catch (e) {} return; }
       put(NAME_KEY, v);
       try { window.sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
       var card = document.getElementById('dv-visitor-card');
-      if (card) card.parentNode.removeChild(card);
+      if (card && card.parentNode) card.parentNode.removeChild(card);
       lastPath = location.pathname + location.hash;
       send('e', v);
     }
