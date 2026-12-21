@@ -1,0 +1,452 @@
+[
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/0/blocks/0/text",
+    "value": "Carbohydrates are the body's first source of energy and, at the same time, the material that feeds oral bacteria and causes caries. That is why they link theoretical biochemistry to a daily clinical problem."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/0/blocks/2/text",
+    "value": "Carbohydrates fuel both the body and oral bacteria, and the difference lies in the type and frequency of exposure."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/headingEn",
+    "value": "The biological importance in the lecture"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/0/text",
+    "value": "Dr Heba Basha's slide gives carbohydrates a chemical rather than a verbal definition: they are **polyhydroxy aldehydes or ketones, or compounds that give these on hydrolysis**. That is the definition being asked about, not simply \"sugars.\""
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/3/text",
+    "value": "**A lubricant** for joints and tendons, a point often asked about and missing from most short books."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/4/text",
+    "value": "**A storage form of energy**: starch in plants and glycogen in animals."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/6/text",
+    "value": "**Structural elements**: chitin in animals and cellulose in plants."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/8/text",
+    "value": "Dr Norhan Sabah's lecture adds information about their sources and functions:"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/11/text",
+    "value": "They are present in plants as **starch and cellulose**, and in animals as **glycogen** in the liver and muscles."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/14/text",
+    "value": "**The takeaway in one line:** the chemical definition (polyhydroxy aldehydes or ketones) and the six importances, especially their role as a lubricant for the joints, are covered in the first question of the lecture."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/3/blocks/9/text",
+    "value": "**Starch**: the energy store in plants, of two kinds: amylose (a straight chain) and amylopectin (branched)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/3/blocks/10/text",
+    "value": "**Glycogen**: the energy store in animals and humans, highly branched and stored in the liver and muscles."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/3/blocks/11/text",
+    "value": "**Cellulose**: the wall of plant cells, with β-1,4 bonds that humans cannot digest (dietary fibre)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/4/headingEn",
+    "value": "Ring forms and isomers"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/4/blocks/3/text",
+    "value": "**Mutarotation**: a change in optical rotation as the ratio of alpha to beta changes in solution."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/6/blocks/0/text",
+    "value": "**Building**: in plants, by photosynthesis; in humans, glycogen is made from glucose (glycogenesis) and new glucose is made from non-sugars (gluconeogenesis)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/6/blocks/1/text",
+    "value": "**Breaking down**: digestion begins in the mouth with **salivary amylase**, which breaks starch into maltose, then continues through the pancreas and intestinal enzymes (maltase, sucrase, lactase), which break disaccharides into monosaccharides. Glucose and galactose are transported actively, whereas fructose is transported by facilitated diffusion."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/7/headingEn",
+    "value": "Functions of carbohydrates"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/7/blocks/3/text",
+    "value": "**Framework**: cellulose in plants and GAGs in connective tissue."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/8/headingEn",
+    "value": "Detailed classification"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/8/blocks/1/text",
+    "value": "Disaccharides\nThey consist of two units linked by a glycosidic bond. Sucrose = glucose + fructose, lactose = glucose + galactose, and maltose = glucose + glucose. The type of bond determines whether the sugar is reducing."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/8/blocks/2/text",
+    "value": "Polysaccharides\nStarch is the energy store in plants, glycogen is the energy store in animals and humans, and cellulose is a component of plant cell walls. All are polymers of glucose, but their bonds differ; therefore, humans can digest starch and glycogen but not cellulose."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/9/headingEn",
+    "value": "Ring forms and properties"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/10/blocks/1/text",
+    "value": "The number determines the name, and the bond determines the behaviour."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/11/blocks/0/rows/3/0",
+    "value": "Digestion in humans"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/11/blocks/1/text",
+    "value": "Whether the bond is alpha or beta determines digestibility."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/12/blocks/1/text",
+    "value": "Storage\nExcess glucose is stored in the liver and muscles as glycogen, and any further excess is converted into fat. That is why excess sugars are linked to weight gain, not only to energy."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/13/headingEn",
+    "value": "Dental importance in detail"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/13/blocks/0/text",
+    "value": "Sucrose and caries\nSucrose is the sugar most strongly associated with caries because oral bacteria convert it into acids and sticky polysaccharides that help form plaque. The decisive factor is the **repetition** of exposure, not quantity alone."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/13/blocks/2/text",
+    "value": "Fibre\nFibre is not digested, but it stimulates saliva flow, helps clean the teeth to some extent, and promotes a feeling of fullness. It is an example of a useful carbohydrate from the same family."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/13/blocks/3/text",
+    "value": "Sugar substitutes\nSubstitutes such as xylitol are not easily fermented by caries-causing bacteria, which is why they are used in chewing gum and protective sweets. This is a direct application of carbohydrate chemistry."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/13/blocks/5/text",
+    "value": "The type of sugar and the frequency of consumption determine the risk to the teeth."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/14/blocks/0/text",
+    "value": "Sucrose in fizzy drinks and sticky sweets poses the greatest danger, and the frequency of exposure matters more than the quantity."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/15/blocks/0/text",
+    "value": "Added sugars\nThey are listed on labels as sugar, syrup, or concentrates, and the same substance may appear under several names. The total is what matters, not the first listed name."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/16/headingEn",
+    "value": "Final summary of the chapter"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/16/blocks/0/text",
+    "value": "Carbohydrates are repeated units, and the bonds between them determine digestion and properties. Sucrose is the most dangerous sugar for the teeth because it is fermentable and helps build plaque; the decisive factor is the frequency of exposure, not quantity alone."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/17/headingEn",
+    "value": "Importance in dentistry"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/17/blocks/4/text",
+    "value": "**Diabetes**: irregular glucose levels affect gum healing and the rate of inflammation."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/19/blocks/3/text",
+    "value": "WHO, Sugars and dental caries: for the relationship between sugar and caries at the population level."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/21/blocks/0/text",
+    "value": "Cellulose and chitin\nCellulose is a polymer of glucose with β-1,4 bonds that human enzymes cannot break. It therefore passes through undigested and functions as dietary fibre that helps intestinal movement. Chitin is a polymer of N-acetylglucosamine; it is the hard component of fungal walls and insect skeletons and has a medical use in surgical threads."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/21/blocks/1/text",
+    "value": "Agar and pectin\nAgar is a polymer of galactose from seaweeds. It dissolves in hot water and sets on cooling, which makes it the basis of culture media in microbiology. Pectin is a polymer of galacturonic acid in fruit peels; it makes jam set and helps lower cholesterol when taken as fibre."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/21/blocks/3/text",
+    "value": "Amylose and amylopectin\nStarch is a mixture of the two: amylose is a straight chain with α-1,4 bonds and makes up about 20 to 30 percent, while amylopectin is a branched chain with α-1,6 bonds about every 24 to 30 units and makes up the rest. Branching increases the number of ends at which the enzyme begins, so amylopectin is digested faster. Iodine enters the amylose helix and produces a blue colour."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/24/blocks/1/text",
+    "value": "**The physiological explanation:** the risk does not depend only on the quantity of sugar consumed in a day, but on the number of times oral acidity falls. Every exposure to sugar gives bacteria a fermentable material, so oral acidity falls and minerals dissolve; the mouth needs time to return to balance."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/24/blocks/2/text",
+    "value": "**The practical step:** explain the idea of frequency of exposure, reduce the number of exposures rather than only the quantity, rely on water between meals, apply fluoride, arrange follow-up visits, and assess plaque with the patient."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/2/blocks/2/text",
+    "value": "**Waxes**: a long-chain alcohol + a fatty acid; their function is protection (ear wax, the cuticle layer in plants)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/3/blocks/3/text",
+    "value": "**The essential fatty acids**: the body cannot make them, so they must come from food: **linoleic (omega 6)** and **alpha-linolenic (omega 3)**."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/4/blocks/0/text",
+    "value": "A steroid with a four-ring structure, and **it is not present in plants** (plants have phytosterols)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/5/blocks/3/text",
+    "value": "The explanation\nA rise in LDL is linked to an increased risk of atherosclerosis, and a rise in HDL is considered relatively protective. That is why measuring total cholesterol alone is not enough."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/5/blocks/4/text",
+    "value": "The protein determines the destination, and density determines the type."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/6/blocks/0/text",
+    "value": "**Building**: the manufacture of fatty acids from acetyl CoA in the liver and adipose tissue, the manufacture of triglycerides, and the manufacture of cholesterol."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/8/headingEn",
+    "value": "Fatty acids in detail"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/8/blocks/2/text",
+    "value": "The essential acids\nSome acids cannot be produced by the body and must be obtained from food, especially linoleic acid from the omega 6 family and linolenic acid from the omega 3 family. Their deficiency affects membranes, skin, and inflammation."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/8/blocks/3/text",
+    "value": "The length and the double bonds determine the shape, and shape determines the function."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/9/headingEn",
+    "value": "Compound and derived lipids"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/9/blocks/0/text",
+    "value": "The triglycerides\nThree fatty acids are bound to glycerol, forming the basic form of energy storage. They are stored in adipose tissue without a limit on accompanying water, which is why they have a higher energy density than carbohydrates."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/12/blocks/0/text",
+    "value": "Digestion\nThe digestion of fats begins partly in the mouth with a salivary fat enzyme, then continues in the intestine with pancreatic enzymes, aided by bile salts that emulsify fats to facilitate digestion."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/12/blocks/1/text",
+    "value": "Transport and storage\nFats are rebuilt in intestinal cells and carried by chylomicrons, then stored in adipose tissue or burned for energy."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/15/blocks/0/text",
+    "value": "The fatty acids and inflammation\nSome fatty acids are used to manufacture substances that regulate inflammation, blood vessels, and blood clotting. Therefore, the type of fat in food affects the tendency toward inflammation."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/15/blocks/1/text",
+    "value": "The trans fats\nIndustrial trans fats are linked to an increased risk of heart disease, and the World Health Organization calls for their removal from the food supply."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/16/headingEn",
+    "value": "Final summary of the chapter"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/17/headingEn",
+    "value": "Importance in dentistry"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/18/blocks/2/text",
+    "value": "**The essential fatty acids**: linoleic and alpha-linolenic; the body cannot make them."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/19/blocks/3/text",
+    "value": "WHO, Healthy diet: for saturated and trans fats in food."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/19/blocks/4/text",
+    "value": "The structure from the book, metabolism from the reference, and food from the World Health Organization."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/21/blocks/1/text",
+    "value": "By the presence of double bonds\nSaturated fats have no double bonds and their chains are straight, so they pack tightly and raise harmful cholesterol when consumed in excess. Unsaturated fats have one or more double bonds, and each double bond acts as a break in the chain, lowering the melting point. Monounsaturated fats include oleic acid, and polyunsaturated fats include linoleic and linolenic acids."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/21/blocks/3/text",
+    "value": "The essential fatty acids\nLinoleic (omega 6) and linolenic (omega 3) are not made by the body and must be obtained from food. They have a role in the manufacture of prostaglandin and in maintaining membrane health."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/24/blocks/1/text",
+    "value": "**The physiological explanation:** a lack of dietary fat reduces absorption of the fat-soluble vitamins, and deficiency of these vitamins affects the health of the mucous membranes and tissue healing."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/25/blocks/0/text",
+    "value": "A patient has high lipid levels and obesity, and the dentist notices gum inflammation that is more severe than expected and asks about the relationship."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/25/blocks/1/text",
+    "value": "**The physiological explanation:** obesity and high lipid levels are linked to a state of chronic low-grade inflammation and may increase the gum's response to bacteria. The relationship is not directly causal, but it is a contributing factor that requires control."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/26/blocks/3/text",
+    "value": "**What is the difference between LDL and HDL?** The first delivers cholesterol to the tissues, and the second returns it to the liver."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/0/blocks/2/text",
+    "value": "Shape determines function, and any change in shape means a change in function."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/1/blocks/1/text",
+    "value": "The essential acids\nSome amino acids cannot be produced by the body in sufficient quantity and must be obtained from food. Their presence together in food matters because a deficiency of one disrupts protein synthesis entirely."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/1/blocks/2/text",
+    "value": "The non-essential acids\nThe body can manufacture them from other sources, so they are not directly required in food."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/3/blocks/1/text",
+    "value": "The peptide bond (-CO-NH-) is formed by a **condensation** reaction between the carboxyl group in one acid and the amino group in the next one, releasing a water molecule. The end of the chain with a free amino group is called the **N-terminal**, and the end with a free carboxyl group is called the **C-terminal**."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/4/blocks/2/text",
+    "value": "The practical importance\nIf a protein in the cell is denatured, it loses its function; therefore, biological samples are kept under controlled conditions, and cooling and freezing are used to preserve proteins and enzymes. In dentistry, acidity from plaque changes the proteins of the tissue attached to the root surface, and high heat in food preparation does not necessarily mean that the protein is broken down into amino acids."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/6/blocks/3/text",
+    "value": "Shape determines solubility, and function determines the second classification."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/13/blocks/0/text",
+    "value": "Their functions\nSaliva contains many proteins that soften food, form a protective layer on the tooth surface, resist microbes, and bind calcium and phosphate ions."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/19/blocks/1/text",
+    "value": "The semi-essential amino acids\nThese are amino acids that the body cannot make in sufficient quantity during growth or illness, so it needs them from food: arginine, histidine, cysteine, tyrosine, glycine, proline, and glutamine. The body makes the non-essential amino acids in sufficient quantity."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch04/sections/23/blocks/4/text",
+    "value": "**What is the relationship of the vitamins to the enzymes?** Many cofactors are derived from them."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/1/blocks/0/text",
+    "value": "The fat-soluble ones\nVitamins A, D, E, and K dissolve in fat and are stored in the liver and adipose tissue, so they are not lost quickly and may reach harmful levels if their supplemental dose is increased. Their absorption depends on the presence of fat in the diet and on the health of the intestine and liver."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/3/blocks/3/text",
+    "value": "Its relation to the mouth\nIts deficiency weakens the health of the oral epithelium and may affect tooth growth, which is why the diet is assessed in cases of dry mouth and recurrent ulceration."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/6/blocks/2/text",
+    "value": "Its deficiency\nIt appears as bleeding in the skin and membranes and prolonged bleeding after wounds, especially in newborns because placental transfer is limited. Therefore, a preventive dose is given after birth in many health systems."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/21/blocks/3/text",
+    "value": "**What is the relationship of vitamin K to clotting?** It takes part in the synthesis of clotting factors."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/7/blocks/0/text",
+    "value": "The polymerase chain reaction\nA technique that amplifies a defined piece of DNA millions of times in a tube. It depends on repeated heating and cooling, a heat-resistant enzyme, and primers that define the required region. It is the basis of many modern tests."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/13/blocks/0/text",
+    "value": "The saliva is not water\nSaliva is a solution containing proteins, enzymes, ions, and cells. It softens food, forms a protective layer on the tooth surface, and resists microbes. Therefore, a change in saliva composition changes the tooth's resistance to caries."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/15/blocks/7/text",
+    "value": "A sample of saliva is used in many tests, so the way it is collected and preserved affects the result, as in any analysis."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch07/sections/2/blocks/2/text",
+    "value": "**Read more:** the order of the steps is what is tested, not the steps themselves. If you begin with the alarm before removing the individuals, the answer loses a mark."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch10/sections/2/blocks/2/text",
+    "value": "**Read more:** the chronological order is what is tested in infarction, so memorise it as a sequence rather than as separate names."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch10/sections/6/blocks/8/text",
+    "value": "**The applications of PCR in dentistry:** detecting oral bacteria, diagnosing viral infections, and screening for oral cancer."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch10/sections/7/blocks/6/text",
+    "value": "**What is PCR used for in dentistry?** Detecting oral bacteria, diagnosing viruses, and screening for oral cancer."
+  }
+]
