@@ -1,0 +1,582 @@
+[
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/4/blocks/0/rows/1/1",
+    "value": "Several specialties"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/7/blocks/0/rows/2/1",
+    "value": "The college participates in them"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/7/blocks/0/rows/3/1",
+    "value": "Trainee doctors"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/7/blocks/0/rows/3/2",
+    "value": "Attending doctors"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/20/blocks/0/lines/2",
+    "value": "│   ├── health service"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/20/blocks/0/lines/3",
+    "value": "│   └── accommodation and organisation"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/20/blocks/0/lines/7",
+    "value": "│   ├── charitable"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/20/blocks/0/lines/17",
+    "value": "│   └── tertiary"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/3/blocks/0/rows/3/2",
+    "value": "Harm to human health"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/9/blocks/0/rows/1/1",
+    "value": "Did we use resources with minimal waste?"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/9/blocks/0/rows/2/1",
+    "value": "Reducing waste of filling materials"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/0",
+    "value": "Healthcare management"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/2",
+    "value": "│   ├── achieving goals through others"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/3",
+    "value": "│   └── health-management functions"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/4",
+    "value": "├── Functions"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/5",
+    "value": "│   ├── planning"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/6",
+    "value": "│   ├── organising"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/7",
+    "value": "│   ├── directing"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/8",
+    "value": "│   └── control"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/9",
+    "value": "├── Levels"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/10",
+    "value": "│   ├── top"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/11",
+    "value": "│   ├── middle"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/12",
+    "value": "│   ├── supervisory"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/13",
+    "value": "│   └── technical, human and conceptual skills"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/14",
+    "value": "├── The system"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/15",
+    "value": "│   ├── inputs"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/16",
+    "value": "│   ├── processes"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/17",
+    "value": "│   ├── outputs"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/18",
+    "value": "│   └── feedback"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/19",
+    "value": "└── Measures"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/20",
+    "value": "    ├── efficiency"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/21",
+    "value": "    ├── effectiveness"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/25/blocks/0/lines/22",
+    "value": "    └── quality"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/4/blocks/0/rows/1/0",
+    "value": "The time span"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/8/blocks/1/rows/1/1",
+    "value": "The objective states exactly what will change and for whom"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/11/blocks/0/rows/1/2",
+    "value": "Reducing the cancellation rate by half"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/2",
+    "value": "│   └── goals, resources and time"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/3",
+    "value": "├── Types"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/7",
+    "value": "├── Steps"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/8",
+    "value": "│   ├── situation analysis"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/9",
+    "value": "│   ├── objectives"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/10",
+    "value": "│   ├── alternatives"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/13",
+    "value": "├── Tools"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/14",
+    "value": "│   ├── strengths and weaknesses"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/15",
+    "value": "│   ├── opportunities and threats"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/16",
+    "value": "│   └── gap"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/17",
+    "value": "├── Resource planning"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/18",
+    "value": "│   ├── staff"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/19",
+    "value": "│   ├── capacity"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/20",
+    "value": "│   ├── emergencies"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/21",
+    "value": "│   └── contingency resources"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/23",
+    "value": "    ├── internal"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/26/blocks/0/lines/24",
+    "value": "    └── external"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/5/blocks/5/rows/1/2",
+    "value": "Medium"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/5/blocks/5/rows/5/1",
+    "value": "Medium"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/0",
+    "value": "Decision-making"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/2",
+    "value": "│   └── alternatives, criteria and validity"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/3",
+    "value": "├── Types"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/6",
+    "value": "│   └── crises"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/7",
+    "value": "├── Steps"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/8",
+    "value": "│   ├── defining the problem"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/9",
+    "value": "│   ├── information"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/10",
+    "value": "│   ├── alternatives"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/11",
+    "value": "│   ├── assessment"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/12",
+    "value": "│   └── follow-up"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/13",
+    "value": "├── Tools"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/14",
+    "value": "│   ├── comparison list"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/15",
+    "value": "│   ├── decision tree"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/21",
+    "value": "│   ├── individual decision"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/22",
+    "value": "│   └── decision pressure"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/22/blocks/0/lines/26",
+    "value": "    └── patient rights"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/4/blocks/0/rows/2/0",
+    "value": "Multiple users"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/8/blocks/0/rows/0/1",
+    "value": "Its example in the clinic"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/8/blocks/0/rows/1/2",
+    "value": "Proper use"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/8/blocks/0/rows/2/2",
+    "value": "Running the system and transferring data"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/1",
+    "value": "├── Components"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/7",
+    "value": "├── Types"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/8",
+    "value": "│   ├── administrative"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/9",
+    "value": "│   ├── clinical"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/10",
+    "value": "│   ├── supporting"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/11",
+    "value": "│   └── integration"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/12",
+    "value": "├── Data life cycle"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/13",
+    "value": "│   ├── collection"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/15",
+    "value": "│   ├── retrieval"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/16",
+    "value": "│   └── destruction"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/17",
+    "value": "├── Quality"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/20",
+    "value": "│   ├── timeliness"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/23",
+    "value": "│   ├── permissions"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/24",
+    "value": "│   ├── encryption"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/25",
+    "value": "│   ├── access log"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/26",
+    "value": "│   └── security controls"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/28",
+    "value": "    ├── needs assessment"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/29",
+    "value": "    ├── training"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/30",
+    "value": "    ├── contingency plan"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/24/blocks/0/lines/31",
+    "value": "    └── backup plan"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/4/blocks/1/rows/1/1",
+    "value": "Using **at least two identifiers** (the full name plus the medical record number) before administering a drug, transfusing blood or performing a procedure."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/4/blocks/1/rows/2/1",
+    "value": "Performing a **read-back** of verbal and telephone orders and critical laboratory results."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/4/blocks/1/rows/3/1",
+    "value": "Standardising labels and storage, and **double-checking** concentrated solutions and high-alert drugs."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/4/blocks/1/rows/5/1",
+    "value": "Following hand hygiene according to the **WHO five moments**."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/1",
+    "value": "├── Dimensions"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/8",
+    "value": "├── Measurement model"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/11",
+    "value": "│   └── outcome"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/13",
+    "value": "│   ├── error"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/14",
+    "value": "│   ├── harm"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/15",
+    "value": "│   └── reporting"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/16",
+    "value": "├── Tools"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/17",
+    "value": "│   ├── improvement cycle"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/18",
+    "value": "│   ├── root cause"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/19",
+    "value": "│   ├── checklist"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/20",
+    "value": "│   └── accreditation"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/21",
+    "value": "├── Infection control"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/23",
+    "value": "│   └── sterilisation"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/24",
+    "value": "└── Measurement"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/25",
+    "value": "    ├── indicators"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/26",
+    "value": "    ├── satisfaction"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/27/blocks/0/lines/27",
+    "value": "    └── accreditation"
+  }
+]
