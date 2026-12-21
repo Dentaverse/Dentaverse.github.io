@@ -21,7 +21,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/vmxxq1wrs/main.css">
+<link rel="stylesheet" href="/vmxxqd4jy/main.css">
 </head>
 <body>
 <div id="root"></div>
@@ -53,14 +53,40 @@ window.addEventListener("error", function (e) {
 }, true);
 window.addEventListener("unhandledrejection", function (e) { document.title = "REJ: " + String(e.reason); });
 </script>
-<script type="module" src="/vmxxq1wrs/main.js"></script>
+<script type="module" src="/vmxxqd4jy/main.js"></script>
 <script>
 /* Keep the shell on the device: a second visit or a lost signal opens the library instead of a
    blank page. Hashed files never change, so they are served from the cache; a page request
    goes to the network first and only falls back to the cache when the network is gone. */
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('/sw.js').catch(function () {});
+    var reloading = false;
+    navigator.serviceWorker.register('/sw.js').then(function (reg) {
+      try { reg.update(); } catch (e) {}
+      if (reg.waiting) reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+      reg.addEventListener('updatefound', function () {
+        var next = reg.installing;
+        if (!next) return;
+        next.addEventListener('statechange', function () {
+          if (next.state === 'installed' && navigator.serviceWorker.controller) {
+            next.postMessage({ type: 'SKIP_WAITING' });
+          }
+        });
+      });
+    }).catch(function () {});
+    /* A new build took over: reload once so the page in front of him is the new one. The
+       counter stops a reload loop if a browser keeps re-registering. */
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (reloading) return;
+      reloading = true;
+      var n = 0;
+      try { n = Number(sessionStorage.getItem('dv-sw-reload') || '0'); } catch (e) {}
+      if (n >= 2) return;
+      try { sessionStorage.setItem('dv-sw-reload', String(n + 1)); } catch (e) {}
+      window.location.reload();
+    });
+    /* Once the page has been open for a while, the counter resets. */
+    setTimeout(function () { try { sessionStorage.removeItem('dv-sw-reload'); } catch (e) {} }, 12000);
   });
 }
 </script>
