@@ -1,0 +1,172 @@
+[
+  {
+    "op": "replace",
+    "path": "/anatomy-ch01/sections/0/blocks/0/text",
+    "value": "Anatomy is a language before it is a list of names. When you say «the lingual root of the molar» or «the nasolabial groove», the other person has to understand exactly the same place. Terms are what prevent misunderstanding between doctors, and they make a case description precise and short. Without them any clinical description is vague."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch01/sections/1/blocks/1/text",
+    "value": "In terms of size, it is divided into two: gross or macroscopic anatomy, which you study on bones and large parts, and microscopic anatomy, which studies tissues under the microscope. The difference is asked as «which kind of anatomy studies such and such»."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch01/sections/4/blocks/0/text",
+    "value": "The lecture asks which other positions we use to study the body. The answer is two basic positions:"
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch01/sections/8/blocks/5/text",
+    "value": "Ipsilateral means the same side, and contralateral means the opposite side."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch01/sections/30/blocks/0/text",
+    "value": "A patient referred by another doctor with a small mass inside the lower lip, and the referral reads «a mass in the mouth»."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch01/sections/33/blocks/13/text",
+    "value": "In the picture, a ground section through a tooth crown. At A a thin dark strip appears at the rim: that is enamel. At B the dentin appears, with its tubules running through it towards the enamel. The picture shows the same order as the text: a thin cover outside, a large body inside, and tubules running outwards."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch02/sections/1/blocks/1/text",
+    "value": "**Supine:** the face upward."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch02/sections/1/blocks/2/text",
+    "value": "**Prone:** the face downward."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch02/sections/2/blocks/2/text",
+    "value": "**Supine:** the body lying on its back with the face upward."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch02/sections/2/blocks/3/text",
+    "value": "**Prone:** the body lying face down."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch02/sections/4/blocks/4/text",
+    "value": "**Oblique:** a plane angled relative to all three, parallel to none of them."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch04/sections/1/blocks/0/text",
+    "value": "The lecture divides muscle into three types, and the difference between them is asked in a table or as «which type has a given feature»:"
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch06/sections/0/blocks/0/text",
+    "value": "A joint is the place where two bones are connected, and in the case of the jaw it is the place that allows speech and chewing. Temporomandibular joint problems are among the best known causes of facial pain that reaches the dental clinic, and they are sometimes wrongly diagnosed as toothache. The anatomical understanding of the joint sets the difference between a muscular and a joint problem, and explains clicking, deviation and limited opening."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch07/sections/2/blocks/1/text",
+    "value": "**The cerebellum:** two hemispheres, located below the cerebrum and behind the brainstem."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch07/sections/40/blocks/0/text",
+    "value": "The corpus callosum is a bundle of white fibres clear in the depth of the brain, joining the two cerebral hemispheres. The cerebellum has a similar arrangement in simpler form, with a small worm between its two hemispheres instead of a corpus callosum."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch08/sections/1/blocks/0/text",
+    "value": "The respiratory system consists of the nose and paranasal sinuses, then the pharynx, then the larynx, then the trachea and the two bronchi, then the lungs."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch08/sections/10/blocks/0/text",
+    "value": "The trachea starts in the neck at the level of the sixth cervical vertebra (C6) as a continuation of the lower part of the larynx, enters the thoracic cavity, and is made of 16 to 20 incomplete cartilaginous rings, open behind."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch09/sections/16/blocks/1/text",
+    "value": "**The facial pulse:** it is felt on the margin of the mandible, and it is the first thing to palpate in facial bleeding."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch09/sections/24/blocks/0/text",
+    "value": "It consists of lymphatic vessels, nodes, lymph and organs such as the spleen, the thymus and the tonsils. Its function is returning excess fluid to the blood and immune defence."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch10/sections/1/blocks/0/text",
+    "value": "The scalp is the hair-covered region above the cranial vault, or in the words of the lecture: the soft tissues that cover the vault. The calvaria is the roof of the skull, that is the vault without the bones of the face, and it is made of the upper parts of the frontal, parietal and occipital bones."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch10/sections/16/blocks/1/text",
+    "value": "**Which layer of the scalp is the most dangerous?** The loose connective tissue, because it provides a pathway for infection to spread inward."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch11/sections/12/blocks/7/text",
+    "value": "The facial nerve exits through the stylomastoid foramen and then gives five branches inside the parotid; Bell's palsy smooths the forehead and drops the angle."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch12/sections/0/blocks/0/text",
+    "value": "The parotid gland is the largest salivary gland. It lies in front of the ear on the side of the face, and its duct opens in the mouth at the upper second molar. That is why it sits at the heart of your work: swelling beside the face, pain on chewing, dry mouth, and infection after surgery. The most dangerous thing about it is that the facial nerve runs through it, so any procedure there has to take it into account."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch12/sections/1/blocks/2/text",
+    "value": "**Small (minor):** inside the oral cavity and has short ductules, numbering in the hundreds, in the mucosa of the tongue, lips, palate and cheek."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch12/sections/35/blocks/0/text",
+    "value": "The parotid gland is the largest salivary gland. It lies in front of the ear and around the angle of the mandible. Its secretion is serous, its duct opens at the upper second molar, and the facial nerve passes inside it. Inflammation, stones and tumours of the gland appear as swelling on the side of the face, and dryness of its secretion affects the health of the mouth. Knowing the duct and the nerve is the key to safe examination."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch16/sections/7/blocks/0/text",
+    "value": "The small intestine consists of the duodenum, then the jejunum, then the ileum."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch16/sections/9/blocks/0/text",
+    "value": "The large intestine consists of the caecum, the ascending, the transverse, the descending, the sigmoid and the rectum."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch16/sections/11/blocks/0/text",
+    "value": "The liver weighs about 1.5 kg, and it consists of four lobes: a right and a left lobe separated by the falciform ligament, and a caudate lobe and a quadrate lobe on the visceral surface, one on either side of the porta hepatis."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch17/sections/0/blocks/0/text",
+    "value": "The urinary system filters the blood and expels waste as urine, and it is made of two kidneys, two ureters, a bladder and a urethra. For you, the kidneys, the ureter and the bladder share with the mouth the same nerves and the same pathological conditions: dehydration, drugs, and repeated infection."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch18/sections/7/blocks/2/text",
+    "value": "The epididymis lies behind the testis and has a head, body and tail; the tail continues as the vas, and the pathway runs from the tubules through the mediastinum to the efferent ductules."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch19/sections/18/blocks/1/text",
+    "value": "Saying the ulna articulates with the carpal bones, when the correct statement is that the radius is the one that articulates."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch20/sections/5/blocks/3/text",
+    "value": "**The talus is the bone that articulates with the tibia and fibula, and the calcaneus receives the Achilles tendon.**"
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch20/sections/15/blocks/1/text",
+    "value": "The bones in two branches and the joints in one, and the special movement of the foot is included in the joints branch."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch21/sections/0/blocks/0/text",
+    "value": "The practical is not about memorising names on paper; the exam puts a specimen, a photograph or a section in front of you and asks you to name the parts. So every session here is built on the same order you follow in the lab: what the specimen is, how to orient it in your hand, and the items asked in Arabic and Latin together."
+  }
+]
