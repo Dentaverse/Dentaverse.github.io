@@ -88,7 +88,7 @@
         '<input id="dv-visitor-name" type="text" autocomplete="name" enterkeyhint="go" placeholder="اسمك">' +
         '<div class="dv-v-err" id="dv-visitor-err"></div>' +
         '<button class="dv-v-go" id="dv-visitor-go" type="button">دخول</button>' +
-        '<p class="dv-v-note">بنسأل على اسمك علشان د. عبدالله يعرف مين دخل المكتبة ويتابع اللي محتاج مساعدة. الاسم بيتحفظ على جهازك، وبيوصل لسجل المكتبة بس.</p>' +
+        '<p class="dv-v-note">بنسأل على اسمك علشان نعرف مين دخل المكتبة. الاسم بيتحفظ على جهازك وبيوصل لسجل المكتبة.</p>' +
       '</div>';
     document.body.appendChild(wrap);
 
