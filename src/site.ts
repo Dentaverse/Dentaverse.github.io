@@ -48,7 +48,9 @@ export const sourcesIndex = (): ChapterSources[] => sourcesIndexData as ChapterS
 export const libraryStats = () => ({
     subjects: libraryCounts.subjects,
     chapters: libraryCounts.chapters,
-    sources: libraryCounts.sources,
+    /* Counted from the list the sources page actually draws, so the footer can never drift from it:
+       a source with no link is a printed reference and is not one of the links on the page. */
+    sources: sourcesIndexData.reduce((total, chapter) => total + chapter.sources.filter((source) => /^https?:/i.test(source.url || '')).length, 0),
     figures: libraryCounts.figures,
     books: curriculumBookCount(),
 });

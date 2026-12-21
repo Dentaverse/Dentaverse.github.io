@@ -5,17 +5,25 @@
    The schedule is the simple kind: a card lives in a box, «حفظت» moves it up and pushes it
    further away, «صعب» brings it back tomorrow, «تاني» puts it back in this same session. The
    boxes are the only thing stored, so the record stays small enough to travel in the code. */
-import histologyGlossary from './content/histology-glossary.json';
-import anatomyGlossary from './content/anatomy-glossary.json';
-import physiologyGlossary from './content/physiology-glossary.json';
-import biologyGlossary from './content/biology-glossary.json';
-import biochemistryGlossary from './content/biochemistry-glossary.json';
-import chemistryGlossary from './content/chemistry-glossary.json';
-import hospitalGlossary from './content/hospital-management-glossary.json';
-import humanRightsGlossary from './content/human-rights-glossary.json';
-import qualityGlossary from './content/quality-in-dentistry-glossary.json';
-import englishGlossary from './content/english-glossary.json';
 import { subjectChapterLists } from './catalog';
+import { CARD_COUNT } from './content/card-count';
+
+/* The ten glossaries used to be imported here, which put 750 KB of them in the first download for
+   every visitor, including the ones who never open a card: the home screen reads the deck only for
+   one number. The decks are built on the cards page now, and the home screen takes its card count
+   from the build (content/card-count.ts, written by the same rule this file uses). */
+const GLOSSARY_LOADERS: Record<string, () => Promise<unknown>> = {
+    histology: () => import('./content/histology-glossary.json'),
+    anatomy: () => import('./content/anatomy-glossary.json'),
+    physiology: () => import('./content/physiology-glossary.json'),
+    biology: () => import('./content/biology-glossary.json'),
+    biochemistry: () => import('./content/biochemistry-glossary.json'),
+    chemistry: () => import('./content/chemistry-glossary.json'),
+    'hospital-management': () => import('./content/hospital-management-glossary.json'),
+    'human-rights': () => import('./content/human-rights-glossary.json'),
+    'quality-in-dentistry': () => import('./content/quality-in-dentistry-glossary.json'),
+    english: () => import('./content/english-glossary.json'),
+};
 
 export type GlossTerm = { ar: string; en: string; definition: string; chapters: number[]; aliases?: string[] };
 
@@ -30,18 +38,6 @@ export type Card = {
 
 export type Deck = { key: string; en: string; ar: string; cards: Card[] };
 
-const SOURCES: { key: string; terms: GlossTerm[] }[] = [
-    { key: 'histology', terms: histologyGlossary as GlossTerm[] },
-    { key: 'anatomy', terms: anatomyGlossary as GlossTerm[] },
-    { key: 'physiology', terms: physiologyGlossary as GlossTerm[] },
-    { key: 'biology', terms: biologyGlossary as GlossTerm[] },
-    { key: 'biochemistry', terms: biochemistryGlossary as GlossTerm[] },
-    { key: 'chemistry', terms: chemistryGlossary as GlossTerm[] },
-    { key: 'hospital-management', terms: hospitalGlossary as GlossTerm[] },
-    { key: 'human-rights', terms: humanRightsGlossary as GlossTerm[] },
-    { key: 'quality-in-dentistry', terms: qualityGlossary as GlossTerm[] },
-    { key: 'english', terms: englishGlossary as GlossTerm[] },
-];
 
 const AR_NAMES: Record<string, string> = {
     histology: 'الهيستولوجي',
@@ -66,7 +62,7 @@ const chapterIdOf = (subject: string, number: number): string | null => {
     return hit ? hit.id : null;
 };
 
-export const decks: Deck[] = SOURCES.map(({ key, terms }) => {
+const buildDeck = (key: string, terms: GlossTerm[]): Deck => {
     const seen = new Set<string>();
     const cards: Card[] = [];
     terms.forEach((term, index) => {
@@ -86,11 +82,37 @@ export const decks: Deck[] = SOURCES.map(({ key, terms }) => {
         });
     });
     return { key, en: key, ar: AR_NAMES[key] ?? key, cards };
-});
+};
 
-export const deckOf = (key: string): Deck | undefined => decks.find((deck) => deck.key === key);
+let decksCache: Deck[] | null = null;
+let decksJob: Promise<Deck[]> | null = null;
 
-export const allCards = (): Card[] => decks.flatMap((deck) => deck.cards);
+/** Every subject's deck, built from its glossary. Called by the cards page and the progress board,
+    which are the only two surfaces that need the cards themselves. */
+export const loadDecks = (): Promise<Deck[]> => {
+    if (decksCache) return Promise.resolve(decksCache);
+    if (decksJob) return decksJob;
+    decksJob = Promise.all(Object.entries(GLOSSARY_LOADERS).map(([key, load]) => load()
+        .then((mod) => [key, ((mod as { default?: unknown }).default ?? mod) as GlossTerm[]] as const)
+        .catch(() => [key, [] as GlossTerm[]] as const)))
+        .then((pairs) => {
+            decksCache = pairs.map(([key, terms]) => buildDeck(key, terms));
+            /* The home screen prints the card count from the build (content/card-count.ts) so it
+               never loads these decks for one number. If the rule here ever changes without the
+               build script changing with it, this is where it shows. */
+            const real = decksCache.reduce((total, deck) => total + deck.cards.length, 0);
+            if (real !== CARD_COUNT) console.warn(`card count drift: build says ${CARD_COUNT}, decks have ${real}`);
+            return decksCache;
+        });
+    return decksJob;
+};
+
+/** The decks that are in memory, for the first render of a page that has them already. */
+export const decksNow = (): Deck[] => decksCache ?? [];
+
+export const deckOf = (key: string): Deck | undefined => decksNow().find((deck) => deck.key === key);
+
+export const allCards = (): Card[] => decksNow().flatMap((deck) => deck.cards);
 
 /* ---- the schedule -------------------------------------------------------- */
 

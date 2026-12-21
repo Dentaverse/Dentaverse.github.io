@@ -48,7 +48,6 @@ export const figureChapterLoaders: Record<string, () => Promise<unknown>> = {
     'biology/ch14': () => import('./fig/biology/ch14.json'),
     'biology/ch15': () => import('./fig/biology/ch15.json'),
     'biology/ch16': () => import('./fig/biology/ch16.json'),
-    'biology/ch17': () => import('./fig/biology/ch17.json'),
     'biology/ch18': () => import('./fig/biology/ch18.json'),
     'chemistry/ch01': () => import('./fig/chemistry/ch01.json'),
     'chemistry/ch02': () => import('./fig/chemistry/ch02.json'),

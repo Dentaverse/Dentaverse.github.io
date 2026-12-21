@@ -58,14 +58,15 @@ const listeners = new Set<() => void>();
 export const dayKey = (date = new Date()): string =>
     `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
 
-const storeKey = () => (scope ? `${KEY}:${scope}` : KEY);
-const legacyKey = () => (scope ? `${LEGACY}:${scope}` : LEGACY);
+const storeKey = () => `${KEY}:${scope && scope !== GUEST_SCOPE ? scope : GUEST_KEY}`;
+const legacyKey = () => `${LEGACY}:${scope && scope !== GUEST_SCOPE ? scope : GUEST_KEY}`;
 
-/* A guest is not a student: nothing a guest does is written to the device. The guest key used to
-   be a full copy of whoever had used the phone before, so the next person who tapped
-   «دخول من غير بيانات» opened the library on someone else's progress. */
+/* A guest keeps a record of their own on the device. Losing what they marked on a reload is the
+   complaint this started from, and the guest record has its own key, so a guest never reads a
+   named student's record and a named student never reads the guest's. */
 const GUEST_SCOPE = '\u0632\u0627\u0626\u0631';
-const persists = () => Boolean(scope) && scope !== GUEST_SCOPE;
+const GUEST_KEY = 'guest-v1';
+const persists = () => true;
 
 const emptyStore = (): Store => ({ v: 3, chapters: {}, days: [] });
 

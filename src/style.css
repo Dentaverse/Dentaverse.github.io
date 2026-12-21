@@ -29,15 +29,15 @@
     --ds-background-2: #fdfcf8;
     --ds-ink: #14130f;
     --ds-ink-2: #476b5a;
-    --ds-ink-3: #6f8b7d;
+    --ds-ink-3: #7ea3b5;
     --ds-hairline: rgba(20, 19, 15, 0.12);
     --ds-foreground-5: rgba(21, 81, 56, 0.05);
     --ds-muted: #f3efe6;
     --ds-raised: #f3efe6;
     --ds-primary: #14130f;
     --ds-on-primary: #fdfcf8;
-    --ds-success: #2f7a5b;
-    --ds-teal: #2f7a5b;
+    --ds-success: #1a6bb8;
+    --ds-teal: #1a6bb8;
     --ds-font-display: "Cairo", "IBM Plex Sans Arabic", sans-serif;
     --ds-font-text: "IBM Plex Sans Arabic", sans-serif;
 }
@@ -212,7 +212,7 @@ body { background: var(--ds-page); font-family: var(--ds-font-text); }
 }
 
 .dv-chip-live {
-    background: #e7f0ea;
+    background: #e7effa;
     border-color: rgba(21, 81, 56, 0.25);
     color: #14130f;
 }
@@ -235,7 +235,7 @@ body { background: var(--ds-page); font-family: var(--ds-font-text); }
     cursor: pointer;
 }
 
-.dv-suggest-chip:active { background: #e7f0ea; }
+.dv-suggest-chip:active { background: #e7effa; }
 
 @media (min-width: 768px) {
     .dv-hook-line { font-size: 34px; }
@@ -284,7 +284,7 @@ body { background: var(--ds-page); font-family: var(--ds-font-text); }
     cursor: pointer;
 }
 
-.dv-option[data-state="correct"] { border-color: #2f7a5b; background: #e7f0ea; font-weight: 600; }
+.dv-option[data-state="correct"] { border-color: #1a6bb8; background: #e7effa; font-weight: 600; }
 .dv-option[data-state="wrong"] { border-color: #ed313e; background: #fdeced; }
 .dv-option[data-state="muted"] { color: var(--ds-ink-3); }
 
@@ -293,7 +293,7 @@ body { background: var(--ds-page); font-family: var(--ds-font-text); }
     flex-direction: column;
     gap: 4px;
     padding: 12px 16px;
-    border-inline-start: 3px solid #2f7a5b;
+    border-inline-start: 3px solid #1a6bb8;
     background: #f3f7f3;
     border-radius: 8px;
 }
@@ -598,10 +598,10 @@ body { background: var(--ds-page); font-family: var(--ds-font-text); }
     --ds-foreground-5: rgba(36, 192, 240, 0.07);
     --ds-muted: #0f1720;
     --ds-raised: #101a24;
-    --ds-primary: #38a9a7;
+    --ds-primary: #2a85d6;
     --ds-on-primary: #04121a;
-    --ds-success: #38a9a7;
-    --ds-teal: #38a9a7;
+    --ds-success: #2a85d6;
+    --ds-teal: #2a85d6;
 }
 body { background: var(--ds-page); color: var(--ds-ink-1); }
 .dv-sheet {
@@ -615,9 +615,9 @@ body { background: var(--ds-page); color: var(--ds-ink-1); }
 .dv-sheet-lead, .dv-p, .dv-p-en, .dv-videos-note, .dv-video-meta { color: var(--ds-ink-2); }
 .dv-video { background: #0b1118; border-color: rgba(36, 192, 240, 0.18); }
 .dv-video:hover { border-color: var(--ds-teal); }
-.dv-video-lang { background: rgba(36, 192, 240, 0.14); color: #38a9a7; }
+.dv-video-lang { background: rgba(36, 192, 240, 0.14); color: #2a85d6; }
 .dv-key li, .dv-points li, .dv-points-en li { border-color: rgba(36, 192, 240, 0.14); }
-.dv-pin, .dv-key-n, .dv-key-n { background: #38a9a7; color: #04121a; }
+.dv-pin, .dv-key-n, .dv-key-n { background: #2a85d6; color: #04121a; }
 .dv-brand { background: #000; border: 1px solid rgba(36, 192, 240, 0.28); }
 
 /* contrast fixes for the dark palette */
@@ -636,7 +636,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
     color: #cfe6f2 !important;
     border-color: rgba(36, 192, 240, 0.30) !important;
 }
-.file-button[data-variant="primary"] { background: #38a9a7 !important; color: #04121a !important; }
+.file-button[data-variant="primary"] { background: #2a85d6 !important; color: #04121a !important; }
 .dv-videos-h { color: #eef6fb !important; }
 
 /* The host grows the iframe to fit content, so vh-based min-heights explode when sheets are stacked. */
@@ -653,7 +653,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-key li { color: #dbeef8 !important; border-bottom-color: rgba(36, 192, 240, 0.16) !important; }
 .dv-key li span { color: inherit; }
 .dv-key .ken { color: #9fc3d4 !important; }
-.dv-key .kn { background: #38a9a7 !important; color: #04121a !important; }
+.dv-key .kn { background: #2a85d6 !important; color: #04121a !important; }
 .dv-sheet-h2-en, .dv-key + * { color: #7ea3b5; }
 .dv-figure-wrap { background: #0b1118 !important; }
 
@@ -663,7 +663,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-video-links { list-style: none; margin: 0; padding: 0; }
 .dv-video-links li { padding: 7px 0; border-bottom: 1px solid rgba(36, 192, 240, 0.14); }
 .dv-video-links li:last-child { border-bottom: 0; }
-.dv-video-link { color: #38a9a7; text-decoration: none; font-size: 15px; }
+.dv-video-link { color: #2a85d6; text-decoration: none; font-size: 15px; }
 .dv-video-link:hover { text-decoration: underline; }
 .dv-video-gap { display: block; font-size: 11.5px; color: #7ea3b5; margin-top: 2px; }
 
@@ -673,7 +673,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-progress-count { font-size: 17px; color: #eef6fb; font-weight: 600; }
 .dv-progress-sub { font-size: 12.5px; color: #7ea3b5; }
 .dv-progress-bar { margin-top: 10px; height: 8px; border-radius: 999px; background: rgba(36, 192, 240, 0.14); overflow: hidden; }
-.dv-progress-bar span { display: block; height: 100%; background: #38a9a7; border-radius: 999px; transition: width 0.2s ease; }
+.dv-progress-bar span { display: block; height: 100%; background: #2a85d6; border-radius: 999px; transition: width 0.2s ease; }
 
 .dv-done-card { margin: 18px 0 6px; padding: 14px 16px; border-radius: 12px; background: rgba(36, 192, 240, 0.06); border: 1px solid rgba(56, 169, 167, 0.22); }
 .dv-done-h { font-size: 16px; margin: 0 0 6px; color: #eef6fb; }
@@ -681,8 +681,8 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-done-note { font-size: 12.5px; color: #7ea3b5; margin: 8px 0 0; }
 .dv-done-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .dv-done-btn { font: inherit; font-size: 14px; padding: 9px 22px; border-radius: 10px; border: 1px solid rgba(36, 192, 240, 0.30); background: #0f1720; color: #cfe6f2; cursor: pointer; }
-.dv-done-btn.is-yes { background: #38a9a7; color: #04121a; border-color: #38a9a7; font-weight: 600; }
-.dv-done-btn.is-no:hover { border-color: #38a9a7; }
+.dv-done-btn.is-yes { background: #2a85d6; color: #04121a; border-color: #2a85d6; font-weight: 600; }
+.dv-done-btn.is-no:hover { border-color: #2a85d6; }
 .dv-done-undo { font: inherit; font-size: 12.5px; background: none; border: 0; color: #7ea3b5; cursor: pointer; text-decoration: underline; padding: 0; }
 
 /* per-chapter self-quiz */
@@ -697,20 +697,20 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
     padding: 10px 12px; border-radius: 10px; cursor: pointer;
     background: #0f1720; color: #cfe6f2; border: 1px solid rgba(36, 192, 240, 0.22);
 }
-.dv-quiz-opt.is-picked { background: rgba(36, 192, 240, 0.16); border-color: #38a9a7; color: #eef6fb; }
+.dv-quiz-opt.is-picked { background: rgba(36, 192, 240, 0.16); border-color: #2a85d6; color: #eef6fb; }
 .dv-done-btn:disabled { opacity: 0.45; cursor: default; }
 .dv-quiz-score { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
-.dv-quiz-score-n { font-size: 22px; font-weight: 700; color: #38a9a7; }
+.dv-quiz-score-n { font-size: 22px; font-weight: 700; color: #2a85d6; }
 .dv-quiz-score-s { font-size: 12.5px; color: #a6c9d9; }
 .dv-quiz-review { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .dv-quiz-review li { padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(36, 192, 240, 0.16); background: rgba(36, 192, 240, 0.04); display: flex; flex-direction: column; gap: 3px; }
 .dv-quiz-review li.is-right { border-color: rgba(36, 192, 240, 0.28); }
-.dv-quiz-mark { font-size: 13px; color: #38a9a7; }
+.dv-quiz-mark { font-size: 13px; color: #2a85d6; }
 .dv-quiz-review li.is-wrong .dv-quiz-mark { color: #ff8a7a; }
 .dv-quiz-review-q { font-size: 13.5px; color: #eef6fb; line-height: 1.7; }
 .dv-quiz-answer { font-size: 12.5px; color: #ff8a7a; }
-.dv-quiz-correct { font-size: 12.5px; color: #8fe0c0; }
-.dv-quiz-why { font-size: 12.5px; color: #a6c9b9; line-height: 1.7; }
+.dv-quiz-correct { font-size: 12.5px; color: #7fdcff; }
+.dv-quiz-why { font-size: 12.5px; color: #a6c2dd; line-height: 1.7; }
 
 /* books shelf */
 .dv-books-cta { background: #0b1118; border: 1px solid rgba(36, 192, 240, 0.28); border-radius: 12px; padding: 14px 16px; }
@@ -721,7 +721,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-hook-line, .dv-item-name, .dv-subject-name, .dv-sheet h1, .dv-sheet h2,
 .dv-sheet-title-ar, .dv-thumb figcaption bdi, .dv-option { color: #eef6fb !important; }
 .dv-chip-live { background: rgba(36, 192, 240, 0.14) !important; border-color: rgba(36, 192, 240, 0.3) !important; color: #eef6fb !important; }
-.file-nav a[aria-current="page"] { color: #38a9a7 !important; box-shadow: inset 0 -2px 0 #38a9a7 !important; }
+.file-nav a[aria-current="page"] { color: #2a85d6 !important; box-shadow: inset 0 -2px 0 #2a85d6 !important; }
 .dv-books-cta .dv-hook-line { color: #eef6fb !important; font-size: 21px; }
 .dv-books-cta .dv-hook-sub { color: #a6c9d9 !important; }
 
@@ -729,10 +729,10 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-opener { padding-top: 26px; }
 .dv-opener-mark { display: flex; align-items: center; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid rgba(36, 192, 240, 0.16); }
 .dv-opener-mark .dv-mark { font-size: 10.5px; letter-spacing: 0.14em; color: #a6c9d9; }
-.dv-opener-logo { border-radius: 3px; }
+.dv-opener-logo { }
 .dv-opener-ar { font-family: var(--ds-font-display); font-size: 34px; line-height: 1.3; margin: 26px 0 6px; color: #eef6fb; }
 .dv-opener-en { font-size: 15px; font-weight: 400; color: #7ea3b5; direction: ltr; text-align: right; display: block; }
-.dv-opener-rule { display: block; width: 64px; height: 2px; background: #38a9a7; margin: 14px 0 10px; }
+.dv-opener-rule { display: block; width: 64px; height: 2px; background: #2a85d6; margin: 14px 0 10px; }
 .dv-opener-count { font-size: 12.5px; color: #a6c9d9; display: block; margin-bottom: 22px; }
 .dv-toc { margin: 0 0 18px; }
 /* the contents list folds: a 36-line list above the first paragraph is a wall, not a welcome */
@@ -756,7 +756,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-cover-kicker { font-size: 11.5px; color: #7ea3b5; display: block; }
 .dv-cover-ar { font-family: var(--ds-font-display); font-size: 38px; line-height: 1.25; margin: 12px 0 4px; color: #eef6fb; }
 .dv-cover-en { font-size: 16px; color: #7ea3b5; direction: ltr; display: block; text-align: right; }
-.dv-cover-rule { display: block; width: 72px; height: 2px; background: #38a9a7; margin: 12px 0 10px; }
+.dv-cover-rule { display: block; width: 72px; height: 2px; background: #2a85d6; margin: 12px 0 10px; }
 .dv-cover-line { font-size: 13px; color: #a6c9d9; margin: 0 0 6px; }
 
 /* terms block */
@@ -764,7 +764,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-terms li { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid rgba(36, 192, 240, 0.14); }
 .dv-term-ar { font-size: 14px; color: #eef6fb; }
 .dv-term-en { font-size: 12.5px; color: #7ea3b5; direction: ltr; }
-.dv-sheet-h3 { font-size: 16px; color: #38a9a7; margin: 16px 0 6px; }
+.dv-sheet-h3 { font-size: 16px; color: #2a85d6; margin: 16px 0 6px; }
 .dv-sources { margin-top: 16px; }
 
 /* markdown tables from the content files */
@@ -836,7 +836,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
     letter-spacing: 0.2px;
     transition: height 0.1s ease-out;
 }
-.dv-ptr.is-busy { color: #38a9a7; font-weight: 700; }
+.dv-ptr.is-busy { color: #2a85d6; font-weight: 700; }
 .dv-update {
     position: fixed;
     inset-inline: 0;
@@ -845,7 +845,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
     width: max-content;
     max-width: calc(100% - 28px);
     z-index: 71;
-    background: #38a9a7;
+    background: #2a85d6;
     color: #04121a;
     border: 0;
     border-radius: 999px;
@@ -893,21 +893,21 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
     gap: 2px;
     padding: 10px 2px 2px;
 }
-.dv-welcome-h { color: #38a9a7; font-size: 15px; font-weight: 700; }
+.dv-welcome-h { color: #2a85d6; font-size: 15px; font-weight: 700; }
 .dv-welcome-sub { color: #9db4c4; font-size: 11.5px; }
 
 .dv-welcome-warn { color: #ffcf8a; font-size: 11px; line-height: 1.7; margin-top: 4px; }
 .dv-signup-prompt { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 12px; border: 1px solid rgba(36,192,240,.2); border-radius: 10px; background: #070b12; }
 .dv-signup-prompt span { color: #9db4c4; font-size: 12px; }
 .dv-signup-prompt button.file-button {
-    background: #38a9a7 !important;
+    background: #2a85d6 !important;
     color: #04121a !important;
     border: 0 !important;
     font-weight: 700;
     cursor: pointer;
 }
 .dv-login-btn.file-button {
-    background: #38a9a7 !important;
+    background: #2a85d6 !important;
     color: #04121a !important;
     border: 0 !important;
     font-weight: 700;
@@ -936,7 +936,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-term-hit-link { display: block; padding: 12px 2px; text-decoration: none; }
 .dv-term-hit-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
 .dv-term-hit-ar { color: #eaf6fc; font-weight: 600; font-size: 15px; }
-.dv-term-hit-en { color: #38a9a7; font-size: 13px; }
+.dv-term-hit-en { color: #2a85d6; font-size: 13px; }
 .dv-term-hit-meta { display: block; margin-top: 4px; color: #9fb4c4; font-size: 11.5px; line-height: 1.5; }
 
 /* The login cover has no line under its rule any more: close the gap it would have left. */
@@ -977,7 +977,7 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
     top: 0;
     bottom: 0;
     width: 6px;
-    background: linear-gradient(180deg, #38a9a7 0%, rgba(36, 192, 240, 0.25) 100%);
+    background: linear-gradient(180deg, #2a85d6 0%, rgba(36, 192, 240, 0.25) 100%);
 }
 .dv-book-kind {
     font-size: 10px;
@@ -1100,9 +1100,9 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 :root {
     --dv-paper: #ffffff;
     --dv-page-bg: #f4f5f1;
-    --dv-ink: #12362b;
-    --dv-green: #14603f;
-    --dv-green-soft: #e8f1ea;
+    --dv-ink: #122a44;
+    --dv-green: #2a85d6;
+    --dv-green-soft: #e3eefb;
     --dv-muted: #6c8177;
     --dv-line: #e2e6df;
 }
@@ -1133,7 +1133,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 }
 .dv-nav a { color: var(--dv-ink) !important; font-weight: 600; }
 .dv-nav a[aria-current="page"] { color: var(--dv-green) !important; box-shadow: inset 0 -2px 0 var(--dv-green) !important; }
-.dv-refresh { background: var(--dv-green-soft) !important; color: var(--dv-green) !important; border: 1px solid #cfe0d4 !important; }
+.dv-refresh { background: var(--dv-green-soft) !important; color: var(--dv-green) !important; border: 1px solid #cfe0f2 !important; }
 
 /* --- hero ---------------------------------------------------------------- */
 .dv-hero { position: relative; margin: 0; isolation: isolate; overflow: hidden; }
@@ -1324,14 +1324,14 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 .dv-p {
     font-size: 15.5px !important;
     line-height: 2.05 !important;
-    color: #22352c !important;
+    color: #22354a !important;
     margin: 0 0 14px !important;
 }
 .dv-points { padding-inline-start: 20px; margin: 0 0 14px; }
-.dv-points li { font-size: 15px; line-height: 2; color: #22352c; margin-bottom: 6px; }
+.dv-points li { font-size: 15px; line-height: 2; color: #22354a; margin-bottom: 6px; }
 .dv-table-wrap { overflow-x: auto; border: 1px solid var(--dv-line); border-radius: 8px; }
 .dv-table th { background: var(--dv-green-soft); color: var(--dv-green); font-weight: 700; }
-.dv-table th, .dv-table td { border-color: var(--dv-line) !important; color: #22352c; }
+.dv-table th, .dv-table td { border-color: var(--dv-line) !important; color: #22354a; }
 
 /* figures: full column, no frame */
 .dv-figure-wrap { margin: 6px 0 8px; }
@@ -1339,7 +1339,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 .dv-key { margin: 10px 0 6px; padding-inline-start: 0; list-style: none; }
 .dv-key li { border-top: 1px solid var(--dv-line); padding: 7px 0; }
 .dv-key-n { background: var(--dv-green-soft) !important; color: var(--dv-green) !important; }
-.dv-key-ar { color: #22352c !important; font-size: 13.5px !important; }
+.dv-key-ar { color: #22354a !important; font-size: 13.5px !important; }
 .dv-key-en { color: var(--dv-muted) !important; }
 .dv-sheet .dv-caption, .dv-sheet figcaption { color: var(--dv-muted) !important; font-size: 11.5px !important; line-height: 1.8 !important; }
 
@@ -1357,7 +1357,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 .dv-opener-count { color: var(--dv-muted) !important; }
 .dv-toc { border-top: 1px solid var(--dv-line); }
 .dv-toc-h { color: var(--dv-green) !important; }
-.dv-toc-ar { color: #22352c !important; }
+.dv-toc-ar { color: #22354a !important; }
 .dv-toc-en { color: var(--dv-muted) !important; }
 .dv-toc-dots { border-bottom: 1px dotted #c8d4cb !important; }
 
@@ -1370,7 +1370,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 
 /* buttons in the light system */
 .file-button[data-variant="primary"] { background: var(--dv-green) !important; color: #fff !important; border-color: var(--dv-green) !important; }
-.file-button[data-variant="secondary"] { background: #fff !important; color: var(--dv-green) !important; border: 1px solid #cfe0d4 !important; }
+.file-button[data-variant="secondary"] { background: #fff !important; color: var(--dv-green) !important; border: 1px solid #cfe0f2 !important; }
 
 /* welcome, progress, lists */
 .dv-welcome { background: #fff !important; border: 1px solid var(--dv-line) !important; border-radius: 12px; margin: 12px 16px !important; padding: 12px 14px !important; }
@@ -1432,22 +1432,22 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 
 .dv-lang-chip[aria-pressed="true"] {
     background: var(--dv-green-soft);
-    border-color: #bfd6c6;
+    border-color: #bfd2e6;
     color: var(--dv-green);
 }
 
-.dv-secbar-chip.is-read { background: var(--dv-green-soft); border-color: #bfd6c6; color: var(--dv-green); font-weight: 700; }
+.dv-secbar-chip.is-read { background: var(--dv-green-soft); border-color: #bfd2e6; color: var(--dv-green); font-weight: 700; }
 
 /* The practice layer on a chapter that reads in English first. One sheet names the layer and says
    why it is Arabic; the quiz, the essays and the terms sheets carry a small kicker so a reader who
    scrolls into them knows which half of the chapter they are in. */
-.dv-sheet-practice { border-top: 3px solid #38a9a7; }
+.dv-sheet-practice { border-top: 3px solid #2a85d6; }
 .dv-practice-note { font-size: 14px; line-height: 1.95; color: var(--dv-ink); margin: 10px 0 8px; }
 .dv-practice-note-en { font-size: 12.5px; line-height: 1.75; color: var(--dv-muted); margin: 0 0 14px; direction: ltr; text-align: left; unicode-bidi: isolate; }
 .dv-practice-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0; }
-.dv-practice-list li { border-bottom: 1px solid var(--dv-line); border-inline-start: 2px solid #38a9a7; }
+.dv-practice-list li { border-bottom: 1px solid var(--dv-line); border-inline-start: 2px solid #2a85d6; }
 .dv-practice-link { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; background: none; border: 0; padding: 9px 10px; font: inherit; font-size: 13.5px; color: var(--dv-ink); text-align: start; cursor: pointer; }
-.dv-practice-arrow { color: #38a9a7; font-size: 13px; }
+.dv-practice-arrow { color: #2a85d6; font-size: 13px; }
 
 .dv-unit { padding-top: 18px !important; }
 .dv-unit-figure { margin: 0 0 16px; }
@@ -1462,7 +1462,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
     border-radius: 0 8px 8px 0;
     font-size: 14px;
     line-height: 1.95;
-    color: #1d3b2e;
+    color: #16324a;
 }
 .dv-summary-label { display: block; font-size: 10.5px; font-weight: 700; color: var(--dv-green); margin-bottom: 4px; letter-spacing: 0.02em; }
 
@@ -1483,7 +1483,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 }
 .dv-check-option.is-right { background: var(--dv-green-soft); border-color: var(--dv-green); color: var(--dv-green); font-weight: 700; }
 .dv-check-option.is-wrong { background: #fdecec; border-color: #e3b4b4; color: #8a2f2f; }
-.dv-check-why { margin: 10px 0 0; font-size: 13px; line-height: 1.9; color: #33503f; background: #f6f8f4; border-radius: 8px; padding: 10px 12px; }
+.dv-check-why { margin: 10px 0 0; font-size: 13px; line-height: 1.9; color: #33506b; background: #f6f8fc; border-radius: 8px; padding: 10px 12px; }
 
 /* The kit's page shell carries its own dark surface: repaint it for the light system. */
 .file-card, .file-page, .files-page, .file-card > * { color: var(--dv-ink) !important; }
@@ -1524,7 +1524,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
     font: inherit;
     color: var(--dv-green);
     font-weight: 700;
-    border-bottom: 1px dotted #9ec4ab;
+    border-bottom: 1px dotted #9ebfe0;
     cursor: pointer;
 }
 .dv-term-pop {
@@ -1570,7 +1570,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
     flex: 0 0 20px;
     cursor: pointer;
 }
-.dv-key li.is-hot { background: #f0f7f1; border-radius: 6px; }
+.dv-key li.is-hot { background: #eef4fb; border-radius: 6px; }
 .dv-key li.is-hot .dv-key-ar { color: var(--dv-green) !important; font-weight: 700; }
 
 /* --- one idea per screen ------------------------------------------------- */
@@ -1609,7 +1609,7 @@ body, .dv-root, #root { background: var(--dv-page-bg) !important; color: var(--d
 
 /* the old dark-theme rule `.dv-sheet h2` is more specific: win it back */
 .dv-sheet h2.dv-sheet-h2, .dv-sheet h1, .dv-sheet h3.dv-sheet-h3 { color: var(--dv-green) !important; }
-.dv-sheet .dv-p, .dv-sheet .dv-points li { color: #22352c !important; }
+.dv-sheet .dv-p, .dv-sheet .dv-points li { color: #22354a !important; }
 .dv-sheet .dv-figure-caption, .dv-sheet .dv-caption { color: var(--dv-muted) !important; }
 
 /* ---- opener and no horizontal overflow ---------------------------------- */
@@ -1648,7 +1648,7 @@ html.dv-reel-mode .dv-secbar { position: sticky; top: 0; }
     padding: 76px 26px 40px;
     text-align: center;
 }
-.dv-gate-logo { border-radius: 18px; background: #000; display: block; }
+.dv-gate-logo { display: block; }
 .dv-gate-mark { font-family: var(--ds-font-display); font-weight: 800; font-size: 13px; letter-spacing: 0.26em; color: #fff; }
 .dv-gate-mark-ar { font-family: var(--ds-font-display); font-size: 15px; color: rgba(255,255,255,0.82); }
 .dv-gate-rule { width: 46px; height: 2px; background: rgba(255,255,255,0.55); margin: 4px 0 2px; }
@@ -1724,10 +1724,10 @@ html.dv-reel-mode .dv-secbar { position: sticky; top: 0; }
 :root {
     --dv-green: #0b0b0b;
     --dv-green-soft: #e9f6f5;
-    --dv-blue-1: #38a9a7;
-    --dv-blue-2: #4fbcb9;
-    --dv-blue-3: #5fc9c6;
-    --dv-grad: linear-gradient(135deg, #38a9a7 0%, #4fbcb9 55%, #5fc9c6 100%);
+    --dv-blue-1: #2a85d6;
+    --dv-blue-2: #28b7f2;
+    --dv-blue-3: #65e2ff;
+    --dv-grad: linear-gradient(135deg, #2a85d6 0%, #28b7f2 55%, #65e2ff 100%);
 }
 .dv-headline, .dv-mark, .dv-mark-ar, .dv-cover-ar, .dv-cover-en, .dv-cover-kicker,
 .dv-group-label, .dv-group-heading, .dv-sheet h2.dv-sheet-h2, .dv-sheet h1,
@@ -1743,13 +1743,13 @@ html.dv-reel-mode .dv-secbar { position: sticky; top: 0; }
 
 /* ---- header: menu on one side, the mark on the other -------------------- */
 .dv-top { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px !important; background: #fff !important; border-bottom: 1px solid var(--dv-line) !important; position: sticky; top: 0; z-index: 40; }
-.dv-top-logo { width: 46px; height: 46px; display: block; border-radius: 10px; }
+.dv-top-logo { width: 46px; height: 46px; display: block; }
 .dv-menu-btn { width: 40px; height: 40px; border: 1px solid var(--dv-line); border-radius: 12px; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; cursor: pointer; }
 .dv-menu-btn span { display: block; width: 16px; height: 2px; background: #0b0b0b; }
 /* A reader who lands mid-chapter should be able to reach the name card at the end of the page
    without scrolling through the whole chapter: a quiet text link in the header, same line. */
 .dv-top-actions { display: flex; align-items: center; gap: 10px; }
-.dv-signup-jump { background: none; border: 0; padding: 4px 2px; font: inherit; font-size: 12.5px; color: #14603f; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; white-space: nowrap; }
+.dv-signup-jump { background: none; border: 0; padding: 4px 2px; font: inherit; font-size: 12.5px; color: #2a85d6; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; white-space: nowrap; }
 .dv-signup-jump:hover { color: #0b0b0b; }
 .dv-menu { position: sticky; top: 0; z-index: 39; background: #fff; border-bottom: 1px solid var(--dv-line); display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 14px; }
 .dv-menu a { font-family: var(--ds-font-text); font-size: 12.5px; color: #0b0b0b; text-decoration: none; border: 1px solid var(--dv-line); border-radius: 999px; padding: 6px 12px; }
@@ -1982,12 +1982,12 @@ html body .dv-more-p + .dv-p, html body .dv-more-p + .dv-points { margin-top: 10
 .dv-en-tr-btn[aria-expanded="true"] { background: #f2f0ea; }
 /* the one-tap address: the link that puts the record in the page he is on */
 .dv-link-code { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--dv-line); border-radius: 10px; background: #faf9f5; }
-.dv-link-code-note { flex: 1 1 220px; font-size: 12.5px; line-height: 1.7; color: var(--dv-muted, #6f8b7d); }
+.dv-link-code-note { flex: 1 1 220px; font-size: 12.5px; line-height: 1.7; color: var(--dv-muted, #7ea3b5); }
 /* the code, shown once at the moment he marks a chapter: it is the only copy he gets */
 .dv-code-once { margin: 14px 0; padding: 12px 14px; border: 1px solid var(--dv-line); border-inline-start: 3px solid var(--dv-green); border-radius: 10px; background: #faf9f5; }
 .dv-code-once-h { display: block; font-size: 12.5px; font-weight: 700; color: var(--dv-green); margin-bottom: 6px; }
-.dv-code-once-v { display: block; font-size: 12px; word-break: break-all; color: #22352c; background: #fff; border: 1px solid var(--dv-line); border-radius: 6px; padding: 6px 8px; margin-bottom: 6px; }
-.dv-code-once-n { display: block; font-size: 12.5px; line-height: 1.7; color: var(--dv-muted, #6f8b7d); }
+.dv-code-once-v { display: block; font-size: 12px; word-break: break-all; color: #22354a; background: #fff; border: 1px solid var(--dv-line); border-radius: 6px; padding: 6px 8px; margin-bottom: 6px; }
+.dv-code-once-n { display: block; font-size: 12.5px; line-height: 1.7; color: var(--dv-muted, #7ea3b5); }
 
 html body .dv-more-label { display: inline-block; margin-inline-end: 8px; padding: 1px 8px; border: 1px solid var(--dv-line); border-radius: 999px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--dv-green); vertical-align: 2px; white-space: nowrap; }
 html body .dv-table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 13px; }
@@ -1999,7 +1999,7 @@ html body .dv-reader .dv-sheet > .dv-more { margin-top: 8px; }
 /* ---- chapter quiz: the dark card needs its own light ink ---------------- */
 html body .dv-quiz, html body .dv-quiz p, html body .dv-quiz span, html body .dv-quiz li { color: #eef6fb !important; }
 html body .dv-quiz .dv-quiz-sub, html body .dv-quiz .dv-quiz-progress, html body .dv-quiz .dv-quiz-why { color: #a6c9d9 !important; }
-html body .dv-quiz .dv-quiz-score-n, html body .dv-quiz .dv-quiz-mark, html body .dv-quiz .dv-quiz-correct { color: #38a9a7 !important; }
+html body .dv-quiz .dv-quiz-score-n, html body .dv-quiz .dv-quiz-mark, html body .dv-quiz .dv-quiz-correct { color: #2a85d6 !important; }
 html body .dv-quiz .dv-quiz-answer { color: #ff8a7a !important; }
 html body .dv-quiz button { color: #eef6fb; }
 /* sources and video lines read as a right-aligned list, not centered text */
@@ -2071,8 +2071,8 @@ html body .dv-search-hit-en { display: block; font-size: 11.5px; color: #6b6b6b;
 html body .dv-search-hit-sub { display: block; margin-top: 2px; font-size: 10.5px; color: #8a8a8a; letter-spacing: 0.02em; }
 /* A glossary hit reads as an entry, not as a chapter: the subject line says where it lives and
    the alternative names are shown, so the reader sees why the old name found it. */
-html body .dv-search-hit.is-term { background: #f7fbf8; border-inline-start: 3px solid #14603f; padding-inline-start: 10px; }
-html body .dv-search-hit-alias { display: block; margin-top: 2px; font-size: 10.5px; color: #14603f; }
+html body .dv-search-hit.is-term { background: #f7fbfd; border-inline-start: 3px solid #2a85d6; padding-inline-start: 10px; }
+html body .dv-search-hit-alias { display: block; margin-top: 2px; font-size: 10.5px; color: #2a85d6; }
 html body .dv-search-empty { margin: 10px 2px 12px; font-size: 12.5px; color: #6b6b6b; }
 
 /* ---- round 10: no banner, no stray square, five years fit, even cards, tables that fit ---- */
@@ -2335,7 +2335,7 @@ html body .dv-opener-updated { display: block; font-size: 11.5px; color: rgba(25
 /* the printable chapter: plain paper, no chrome */
 html body .dv-print { max-width: 760px; margin: 0 auto; padding: var(--dv-s4) var(--dv-s3) var(--dv-s6); background: #fff; }
 html body .dv-print-bar { display: flex; gap: var(--dv-s2); flex-wrap: wrap; margin-bottom: var(--dv-s4); }
-html body .dv-print-hint { flex-basis: 100%; margin: 0; font-size: 12.5px; line-height: 1.7; color: #0b0b0b; background: #fdfcf8; border: 1px solid #38a9a7; border-radius: 8px; padding: 8px 10px; }
+html body .dv-print-hint { flex-basis: 100%; margin: 0; font-size: 12.5px; line-height: 1.7; color: #0b0b0b; background: #fdfcf8; border: 1px solid #2a85d6; border-radius: 8px; padding: 8px 10px; }
 html body .dv-print-head { border-bottom: 2px solid #0b0b0b; padding-bottom: var(--dv-s3); margin-bottom: var(--dv-s4); }
 html body .dv-print-mark { font-size: 10.5px; letter-spacing: 0.18em; color: #6b6b6b; }
 html body .dv-print-head h1 { font-family: var(--ds-font-display); font-size: clamp(24px, 6vw, 32px); line-height: 1.3; margin: var(--dv-s2) 0 4px; color: #0b0b0b; }
@@ -2470,7 +2470,7 @@ html body .dv-map-row.is-root {
     padding: 14px 20px;
     border-radius: 999px;
     background: #fff;
-    border: 3px solid #38a9a7;
+    border: 3px solid #2a85d6;
     box-shadow: 0 0 0 5px #e4f1f0;
 }
 /* first level reads as a card with a coloured edge, deeper levels are bare text on a rail */
@@ -2493,7 +2493,7 @@ html body .dv-map-rail::before {
     top: 0;
     bottom: 0;
     width: 1px;
-    background: #a9cdca;
+    background: #a9cbe0;
 }
 /* one line per group: it runs on while the group has rows left and stops at the last child,
    so a card and its children read as one branch instead of a stack of brackets */
@@ -2506,7 +2506,7 @@ html body .dv-map-rail.is-elbow::after {
     top: 50%;
     width: 11px;
     height: 1px;
-    background: #a9cdca;
+    background: #a9cbe0;
 }
 html body .dv-map-text { min-width: 0; flex: 1 1 auto; padding: 3px 0 3px 8px; font-size: 13.5px; line-height: 1.75; word-break: break-word; }
 html body .dv-map-row.is-root .dv-map-text { padding: 0; }
@@ -2631,8 +2631,8 @@ html body #root:empty::after {
 @media (prefers-reduced-motion: reduce) { html body #root:empty::after { animation: none; opacity: 1; } }
 
 /* exam review: the line back to the chapter a question came from */
-.dv-quiz-review .dv-quiz-back { font-size: 12.5px; color: #38a9a7; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; margin-top: 2px; }
-.dv-quiz-review .dv-quiz-back:hover { color: #4fbcb9; }
+.dv-quiz-review .dv-quiz-back { font-size: 12.5px; color: #2a85d6; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; margin-top: 2px; }
+.dv-quiz-review .dv-quiz-back:hover { color: #28b7f2; }
 
 /* chapter page: the quiet way to the printable version, right under the cover line */
 .dv-opener .dv-pdf-btn {
@@ -2646,8 +2646,8 @@ html body #root:empty::after {
     text-decoration: none;
     background: transparent;
 }
-.dv-opener .dv-pdf-btn::before { content: "↓"; font-size: 12px; color: #4fbcb9; }
-.dv-opener .dv-pdf-btn:hover { border-color: #4fbcb9; color: #fff; }
+.dv-opener .dv-pdf-btn::before { content: "↓"; font-size: 12px; color: #28b7f2; }
+.dv-opener .dv-pdf-btn:hover { border-color: #28b7f2; color: #fff; }
 @media print { .dv-pdf-btn { display: none !important; } }
 
 /* printed chapter: each figure keeps its frame, its caption line, its credit and its numbered key */
@@ -2722,7 +2722,7 @@ html body #root:empty::after {
     padding: 0;
     border: 0;
     background: none;
-    color: #38a9a7;
+    color: #2a85d6;
     font: inherit;
     font-size: 13px;
     text-decoration: underline;
@@ -2786,7 +2786,7 @@ html body #root:empty::after {
 
 /* Book previews: nothing downloads until the details is opened */
 .dv-book-preview { margin-top: 10px; border-top: 1px solid var(--ds-hairline); padding-top: 8px; }
-.dv-book-preview summary { cursor: pointer; font-size: 12.5px; color: #38a9a7; list-style: none; }
+.dv-book-preview summary { cursor: pointer; font-size: 12.5px; color: #2a85d6; list-style: none; }
 .dv-book-preview summary::-webkit-details-marker { display: none; }
 .dv-book-preview summary:before { content: '▸ '; }
 .dv-book-preview[open] summary:before { content: '▾ '; }
@@ -2808,17 +2808,22 @@ html body #root:empty::after {
 .dv-en-h { font-size: 15px; margin: 12px 0 6px; color: var(--dv-ink); direction: ltr; text-align: left; unicode-bidi: isolate; }
 .dv-en-num { unicode-bidi: isolate; display: inline-block; margin-inline-end: 2px; }
 .dv-en-text { font-size: 14px; line-height: 1.65; color: var(--dv-ink); margin: 0 0 6px; text-align: left; overflow-wrap: anywhere; }
-.dv-en-block.is-key_sentence .dv-en-text { background: #eef8fd; border-inline-start: 3px solid #38a9a7; padding: 8px 10px; border-radius: 8px; }
+.dv-en-block.is-key_sentence .dv-en-text { background: #eef8fd; border-inline-start: 3px solid #2a85d6; padding: 8px 10px; border-radius: 8px; }
 .dv-en-ar { font-size: 13px; line-height: 1.8; color: #4a5560; margin: 0 0 8px; border-inline-start: 2px solid #e3e7ea; padding-inline-start: 10px; text-align: right; }
 .dv-en-ar-h { font-size: 13.5px; color: #4a5560; margin: 2px 0 6px; }
 
 /* ---- progress strip, continue card, plan hours, progress page, weekly homework ---- */
+/* The greeting on the home screen: one line, the name in the logo's blue, and an ellipsis
+   instead of a second line when the name is long. */
+.dv-greeting { margin: 0 auto 12px; max-width: 640px; padding: 0 16px; font-size: 16px; line-height: 1.4; font-weight: 600; color: #0b3b57; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dv-greeting b { color: #1b8fd6; font-weight: 700; }
+
 .dv-strip { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 0 auto 14px; padding: 9px 16px; max-width: 640px; border-radius: 999px; background: #000; color: #fff; font-size: 13px; text-decoration: none; }
-.dv-strip b { font-weight: 700; color: #5fc9c6; }
+.dv-strip b { font-weight: 700; color: #65e2ff; }
 .dv-strip-dot { opacity: .5; }
 .dv-strip-main, .dv-strip-streak { white-space: nowrap; }
 
-.dv-continue-card { display: flex; flex-direction: column; gap: 4px; margin: 18px 0 0; padding: 16px 18px; border-radius: 16px; background: linear-gradient(120deg, #38a9a7, #4fbcb9 55%, #5fc9c6); color: #000; text-decoration: none; }
+.dv-continue-card { display: flex; flex-direction: column; gap: 4px; margin: 18px 0 0; padding: 16px 18px; border-radius: 16px; background: linear-gradient(120deg, #2a85d6, #28b7f2 55%, #65e2ff); color: #000; text-decoration: none; }
 .dv-continue-kicker { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; opacity: .75; }
 .dv-continue-h { font-size: 19px; font-weight: 700; }
 .dv-continue-sub { font-size: 13px; opacity: .8; }
@@ -2831,23 +2836,23 @@ html body #root:empty::after {
 .dv-states { display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
 .dv-state-row { display: flex; align-items: center; gap: 10px; font-size: 14px; }
 .dv-state-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #cfd6dc; }
-.dv-state-dot.is-1 { border-color: #38a9a7; background: #e7f6fe; }
-.dv-state-dot.is-2 { border-color: #38a9a7; background: #38a9a7; }
-.dv-state-dot.is-3 { border-color: #000; background: linear-gradient(120deg, #38a9a7, #5fc9c6); }
+.dv-state-dot.is-1 { border-color: #2a85d6; background: #e7f6fe; }
+.dv-state-dot.is-2 { border-color: #2a85d6; background: #2a85d6; }
+.dv-state-dot.is-3 { border-color: #000; background: linear-gradient(120deg, #2a85d6, #65e2ff); }
 
 .dv-prog-row { padding: 10px 0; border-bottom: 1px solid #e8e2d5; }
 .dv-prog-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; margin-bottom: 6px; }
 .dv-prog-name { font-weight: 600; }
 .dv-prog-count { font-size: 13px; color: #6f6a60; }
 .dv-prog-bar { height: 8px; border-radius: 999px; background: #e8e2d5; overflow: hidden; }
-.dv-prog-bar span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #38a9a7, #5fc9c6); }
+.dv-prog-bar span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #2a85d6, #65e2ff); }
 
 .dv-code { width: 100%; box-sizing: border-box; font-family: 'IBM Plex Sans Arabic', ui-monospace, monospace; font-size: 12px; line-height: 1.5; padding: 10px 12px; border: 1px solid #d8dde2; border-radius: 12px; background: #f7f9fa; resize: vertical; word-break: break-all; }
 
 .dv-mcq-src { display: block; margin-top: 4px; font-size: 12px; color: #6f6a60; }
 .dv-mcq-opt.is-picked { border-color: #000; background: #f2f4f6; }
 .dv-continue { margin: 12px 0; display: flex; gap: 8px; flex-wrap: wrap; }
-.dv-list .dv-chip { color: #1b3b38; background: #e7f4f3; border: 1px solid #c2e0de; }
+.dv-list .dv-chip { color: #16324a; background: #e7f4f3; border: 1px solid #c2e0de; }
 
 /* ---- fixes after the live review ---------------------------------------- */
 html body .dv-print { width: 100%; max-width: 760px; box-sizing: border-box; }
@@ -2890,21 +2895,21 @@ html body .dv-intro.is-over .dv-intro-line { color: #fff; text-shadow: 0 1px 12p
 /* a subject with no photograph still gets a cover, not an empty slot */
 .dv-subject-card-img.is-plain {
     display: flex; align-items: flex-end; padding: 14px 16px; min-height: 132px;
-    background: linear-gradient(140deg, #38a9a7, #4fbcb9 55%, #5fc9c6);
+    background: linear-gradient(140deg, #2a85d6, #28b7f2 55%, #65e2ff);
     color: #000; font-weight: 700; font-size: 15px; letter-spacing: .01em;
 }
 
 /* the theme paints callouts dark while the text stays ink-black; make them readable */
 html body .file-callout {
-    background: #f4faf9 !important;
+    background: #f4f9fd !important;
     color: #0b0b0b !important;
     border: 1px solid #c2e0de !important;
     border-radius: 14px;
 }
 html body .file-callout * { color: #0b0b0b !important; }
-html body .file-callout b, html body .file-callout strong { color: #1b3b38 !important; }
+html body .file-callout b, html body .file-callout strong { color: #16324a !important; }
 html body .dv-chip, html body .dv-list .dv-chip, html body .dv-item .dv-chip {
-    color: #1b3b38 !important;
+    color: #16324a !important;
     background: #e7f4f3 !important;
     border: 1px solid #c2e0de !important;
     font-weight: 600;
@@ -2916,14 +2921,14 @@ html body .dv-subject-card-img.is-plain {
     background:
         radial-gradient(circle at 22% 28%, rgba(0,0,0,.18) 0 2px, transparent 2px 12px),
         radial-gradient(circle at 72% 68%, rgba(255,255,255,.55) 0 2px, transparent 2px 14px),
-        linear-gradient(140deg, #38a9a7, #4fbcb9 55%, #5fc9c6);
+        linear-gradient(140deg, #2a85d6, #28b7f2 55%, #65e2ff);
     background-size: 26px 26px, 30px 30px, 100% 100%;
 }
 html body .dv-subject-card-img.is-plain .dv-subject-glyph {
     display: block; width: 100%; height: 100%; min-height: 132px;
 }
 /* the Arabic explanation sits right under the English lecture */
-html body .dv-video-row.is-ar { border-color: #c2e0de; background: #f7fbfa; }
+html body .dv-video-row.is-ar { border-color: #c2e0de; background: #f7fbfd; }
 html body .dv-video-row.is-ar .dv-video-row-t { direction: rtl; text-align: right; font-size: 12px; color: #3d4a52; }
 html body .dv-video-row .dv-video-row-note { font-size: 11.5px; line-height: 1.6; color: #6b6b6b; }
 html body .dv-video-tag {
@@ -2982,7 +2987,7 @@ html body .dv-intro .dv-headline {
 /* English chapter body: sub-headings, bullet lines and the writer's tables. */
 html body .dv-en-sub { font-size: 13.5px; font-weight: 700; margin: 14px 0 6px; color: var(--dv-ink); direction: ltr; text-align: left; unicode-bidi: isolate; }
 html body .dv-en-text.is-bullet { position: relative; padding-inline-start: 14px; }
-html body .dv-en-text.is-bullet::before { content: "•"; position: absolute; inset-inline-start: 2px; color: #38a9a7; }
+html body .dv-en-text.is-bullet::before { content: "•"; position: absolute; inset-inline-start: 2px; color: #2a85d6; }
 html body .dv-en-table { width: 100%; border-collapse: collapse; margin: 6px 0 8px; font-size: 12.5px; direction: ltr; text-align: left; }
 html body .dv-en-table th, html body .dv-en-table td { border: 1px solid #dfe4e8; padding: 6px 8px; vertical-align: top; }
 html body .dv-en-table th { background: #f2f6f8; font-weight: 700; }
@@ -3062,7 +3067,7 @@ html body .dv-owner { color: #fdfcf8 !important; opacity: 0.86 !important; }
    page design (cream paper instead of white, warm near-black text, one accent,
    hairline borders, 12px radii, calm hierarchy) and applied to a dense Arabic
    study library: nothing here adds decoration to the text itself.
-   Palette stays the logo's three: black, teal #38a9a7, cream #fdfcf8.
+   Palette stays the logo's three: black, teal #2a85d6, cream #fdfcf8.
    ========================================================================= */
 html body {
     --ds-page: #fdfcf8;
@@ -3071,7 +3076,7 @@ html body {
     --dv-line: #e8e2d5;
     --dv-ink: #14130f;
     --dv-muted: #6f6a60;
-    --dv-teal: #38a9a7;
+    --dv-teal: #2a85d6;
     --dv-teal-soft: #e7f4f3;
     --dv-soft: #f6f2e8;
     background: #fdfcf8 !important;
@@ -3111,7 +3116,7 @@ html body .dv-sheet h2, html body .dv-section-h, html body .dv-sheet h3 {
     line-height: 1.5 !important;
     margin: 26px 0 12px !important;
     padding-inline-start: 10px;
-    border-inline-start: 3px solid #38a9a7;
+    border-inline-start: 3px solid #2a85d6;
     color: #14130f !important;
 }
 html body .dv-sheet h2:first-child, html body .dv-sheet h3:first-child { margin-top: 0 !important; }
@@ -3135,7 +3140,7 @@ html body .dv-mcq-opt {
 }
 html body .dv-mcq-opt:hover { border-color: rgba(56, 169, 167, 0.5) !important; }
 html body .dv-mcq-opt.is-right {
-    border-color: #38a9a7 !important;
+    border-color: #2a85d6 !important;
     background: #e7f4f3 !important;
     color: #14130f !important;
     font-weight: 700;
@@ -3149,7 +3154,7 @@ html body .dv-mcq-why {
     margin: 8px 0 0 !important;
     padding: 10px 12px !important;
     background: #f6f2e8 !important;
-    border-inline-start: 3px solid #38a9a7;
+    border-inline-start: 3px solid #2a85d6;
     border-radius: 0 10px 10px 0;
     font-size: 13.5px !important;
     line-height: 1.85 !important;
@@ -3159,23 +3164,23 @@ html body .dv-mcq-score strong { color: #1f6f6c !important; }
 
 /* search reads as a field you can trust, with a teal focus ring */
 html body .dv-search { background: #fffefb !important; border: 1px solid #e8e2d5 !important; border-radius: 12px !important; }
-html body .dv-search:focus-within { border-color: #38a9a7 !important; box-shadow: 0 0 0 3px rgba(56, 169, 167, 0.16) !important; }
+html body .dv-search:focus-within { border-color: #2a85d6 !important; box-shadow: 0 0 0 3px rgba(56, 169, 167, 0.16) !important; }
 
 /* progress reads in the accent, not a rainbow */
 html body .dv-progress-bar, html body .dv-prog-bar { background: #e8e2d5 !important; height: 8px !important; border-radius: 999px !important; }
 html body .dv-progress-bar span, html body .dv-prog-bar span {
-    background: linear-gradient(90deg, #38a9a7, #5fc9c6) !important;
+    background: linear-gradient(90deg, #2a85d6, #65e2ff) !important;
     border-radius: 999px !important;
 }
-html body .dv-state-dot.is-2 { border-color: #38a9a7 !important; background: #38a9a7 !important; }
-html body .dv-state-dot.is-3 { border-color: #1f6f6c !important; background: linear-gradient(120deg, #38a9a7, #5fc9c6) !important; }
+html body .dv-state-dot.is-2 { border-color: #2a85d6 !important; background: #2a85d6 !important; }
+html body .dv-state-dot.is-3 { border-color: #1f6f6c !important; background: linear-gradient(120deg, #2a85d6, #65e2ff) !important; }
 
 /* small pill tags, the way the warm-minimal systems use them */
 html body .dv-chip, html body .dv-year-tag, html body .dv-tag {
     border-radius: 999px !important;
     background: #e7f4f3 !important;
     border: 1px solid #c2e0de !important;
-    color: #1b3b38 !important;
+    color: #16324a !important;
 }
 
 /* hero: keep the photograph, deepen the shade so the type holds on a phone */
@@ -3184,7 +3189,7 @@ html body .dv-hero-shade {
 }
 html body .dv-headline { font-size: clamp(24px, 6.4vw, 34px) !important; line-height: 1.35 !important; letter-spacing: -0.01em; }
 html body .dv-intro-line { font-size: 14px !important; line-height: 1.9 !important; color: #4c5a53 !important; }
-html body .dv-hello { color: #5fc9c6 !important; font-weight: 700; }
+html body .dv-hello { color: #65e2ff !important; font-weight: 700; }
 
 /* tables inside a chapter scroll instead of squeezing on a phone */
 html body .dv-sheet table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; }
@@ -3209,7 +3214,7 @@ html body .dv-sheet th, html body .dv-sheet td { font-size: 13.5px !important; l
         border: 1px solid #e8e2d5;
         border-radius: 12px;
     }
-    html body .dv-print-head { border-bottom: 2px solid #38a9a7; padding-bottom: 12px; margin-bottom: 18px; }
+    html body .dv-print-head { border-bottom: 2px solid #2a85d6; padding-bottom: 12px; margin-bottom: 18px; }
     html body .dv-print-owner { display: block; margin-top: 4px; font-size: 12px; letter-spacing: .1em; color: #1f6f6c; }
     html body .dv-print-bar { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 14px; }
 }
@@ -3225,14 +3230,14 @@ html body .dv-sheet th, html body .dv-sheet td { font-size: 13.5px !important; l
 @media print {
     @page { size: A4; margin: 16mm 14mm 18mm; }
     html body .dv-print { max-width: none; padding: 0; border: 0; border-radius: 0; background: #fff !important; }
-    html body .dv-print-head { border-bottom: 1.5pt solid #38a9a7 !important; padding-bottom: 8pt; margin-bottom: 12pt; }
+    html body .dv-print-head { border-bottom: 1.5pt solid #2a85d6 !important; padding-bottom: 8pt; margin-bottom: 12pt; }
     html body .dv-print-head h1 { font-size: 20pt !important; line-height: 1.35 !important; margin: 6pt 0 2pt !important; color: #000 !important; }
     html body .dv-print-head p { font-size: 12pt !important; margin: 0 0 6pt !important; color: #333 !important; direction: ltr; text-align: right; }
     html body .dv-print-mark { font-size: 9pt !important; letter-spacing: .22em; color: #1f6f6c !important; }
     html body .dv-print-meta { font-size: 9pt !important; color: #555 !important; }
     html body .dv-print-owner { font-size: 10pt !important; color: #1f6f6c !important; letter-spacing: .06em; }
     html body .dv-print-sec { margin: 0 0 14pt !important; }
-    html body .dv-print-sec h2 { font-size: 14pt !important; line-height: 1.4 !important; margin: 14pt 0 6pt !important; color: #000 !important; border-inline-start: 2.5pt solid #38a9a7; padding-inline-start: 7pt; }
+    html body .dv-print-sec h2 { font-size: 14pt !important; line-height: 1.4 !important; margin: 14pt 0 6pt !important; color: #000 !important; border-inline-start: 2.5pt solid #2a85d6; padding-inline-start: 7pt; }
     html body .dv-print p, html body .dv-print li { font-size: 11pt !important; line-height: 1.75 !important; orphans: 3; widows: 3; }
     html body .dv-print table { width: 100%; border-collapse: collapse; font-size: 10pt !important; }
     html body .dv-print th, html body .dv-print td { border: 0.5pt solid #bbb !important; padding: 3pt 5pt !important; }
@@ -3250,29 +3255,29 @@ html body .dv-sheet th, html body .dv-sheet td { font-size: 13.5px !important; l
 .dv-extra-nav { display: grid; gap: 8px; padding: 12px 16px 0; }
 .dv-extra-link { display: block; background: #fff; border: 1px solid var(--dv-line, rgba(20,19,15,.12)); border-radius: 10px; padding: 10px 12px; text-decoration: none; }
 .dv-extra-link-ar { display: block; font-size: 15px; font-weight: 700; color: var(--dv-ink, #14130f); }
-.dv-extra-link-note { display: block; font-size: 12.5px; color: var(--dv-muted, #6f8b7d); margin-top: 2px; }
+.dv-extra-link-note { display: block; font-size: 12.5px; color: var(--dv-muted, #7ea3b5); margin-top: 2px; }
 .dv-extra { max-width: 760px; margin: 0 auto; padding: 16px; }
-.dv-extra-h { font-family: var(--ds-font-display); font-size: 26px; margin: 6px 0 6px; color: var(--dv-green, #2f7a5b); }
-.dv-extra-note { font-size: 13.5px; line-height: 1.7; color: var(--dv-muted, #6f8b7d); margin: 0 0 14px; }
+.dv-extra-h { font-family: var(--ds-font-display); font-size: 26px; margin: 6px 0 6px; color: var(--dv-green, #1a6bb8); }
+.dv-extra-note { font-size: 13.5px; line-height: 1.7; color: var(--dv-muted, #7ea3b5); margin: 0 0 14px; }
 /* The bank's own print row: the button first, then the line that says what does not print. */
 .dv-bank-print { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 14px; }
-.dv-bank-print-note { font-size: 12.5px; line-height: 1.7; color: var(--dv-muted, #6f8b7d); }
+.dv-bank-print-note { font-size: 12.5px; line-height: 1.7; color: var(--dv-muted, #7ea3b5); }
 /* the grades page: the English course name beside the Arabic, and the tag for a subject whose
    marks stay out of the GPA */
-.dv-grades-en { font-size: 12.5px; color: var(--dv-muted, #6f8b7d); }
+.dv-grades-en { font-size: 12.5px; color: var(--dv-muted, #7ea3b5); }
 .dv-grades-tag { display: inline-block; margin-inline-start: 6px; padding: 1px 7px; border: 1px solid var(--dv-line); border-radius: 999px; font-size: 10.5px; color: var(--dv-green); }
 .dv-extra-card { background: #fff; border: 1px solid var(--dv-line, rgba(20,19,15,.12)); border-radius: 12px; padding: 12px 14px; margin: 0 0 10px; }
 .dv-extra-card.is-open { padding: 14px; }
 .dv-extra-sum { cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; font-size: 15.5px; font-weight: 700; color: var(--dv-ink, #14130f); }
-.dv-extra-sum::marker { color: var(--dv-green, #2f7a5b); }
+.dv-extra-sum::marker { color: var(--dv-green, #1a6bb8); }
 /* The number in the circle was white here, and the kit's own `.file-card span { color: inherit }`
    outranked it, so the digit took the heading's ink and vanished into the near-black circle:
    thirteen empty dots with no order to them. The selector is raised past the kit's and the
    colour is stated rather than inherited, so nothing in the host can repaint it. */
-html body .dv-extra-n { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; background: var(--dv-green, #2f7a5b); color: #fff !important; font-size: 12px; font-weight: 700; }
+html body .dv-extra-n { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; background: var(--dv-green, #1a6bb8); color: #fff !important; font-size: 12px; font-weight: 700; }
 .dv-extra-t { font-weight: 700; }
-.dv-extra-en { font-size: 12px; color: var(--dv-muted, #6f8b7d); direction: ltr; }
-.dv-extra-sub { font-size: 13px; margin: 14px 0 6px; color: var(--dv-green, #2f7a5b); }
+.dv-extra-en { font-size: 12px; color: var(--dv-muted, #7ea3b5); direction: ltr; }
+.dv-extra-sub { font-size: 13px; margin: 14px 0 6px; color: var(--dv-green, #1a6bb8); }
 .dv-extra-list { margin: 0 0 8px; padding-inline-start: 20px; }
 .dv-extra-list li { font-size: 14.5px; line-height: 1.85; color: var(--dv-ink, #14130f); margin: 0 0 6px; }
 .dv-extra-list.is-trap li::marker { color: #b4552f; }
@@ -3282,16 +3287,16 @@ html body .dv-extra-n { display: inline-block; min-width: 22px; height: 22px; li
 .dv-bank-stem { font-size: 14.5px; line-height: 1.85; margin: 0 0 6px; color: var(--dv-ink, #14130f); }
 .dv-bank-options { margin: 0 0 8px; padding-inline-start: 22px; }
 .dv-bank-options li { font-size: 14px; line-height: 1.8; margin: 0 0 4px; color: var(--dv-ink, #14130f); }
-.dv-bank-answer summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--dv-green, #2f7a5b); padding: 4px 0; }
-.dv-bank-right { font-size: 14px; font-weight: 700; margin: 6px 0 4px; color: var(--dv-green, #2f7a5b); }
+.dv-bank-answer summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--dv-green, #1a6bb8); padding: 4px 0; }
+.dv-bank-right { font-size: 14px; font-weight: 700; margin: 6px 0 4px; color: var(--dv-green, #1a6bb8); }
 .dv-bank-why { font-size: 14px; line-height: 1.85; margin: 0 0 6px; color: var(--dv-ink, #14130f); }
 .dv-gloss-row { background: #fff; border: 1px solid var(--dv-line, rgba(20,19,15,.12)); border-radius: 10px; padding: 10px 12px; margin: 0 0 8px; }
 .dv-gloss-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 0 0 4px; }
 .dv-gloss-ar { font-size: 15px; font-weight: 700; color: var(--dv-ink, #14130f); }
-.dv-gloss-en { font-size: 13px; color: var(--dv-green, #2f7a5b); }
+.dv-gloss-en { font-size: 13px; color: var(--dv-green, #1a6bb8); }
 .dv-gloss-def { font-size: 14px; line-height: 1.8; margin: 0 0 4px; color: var(--dv-ink, #14130f); }
-.dv-gloss-ch { font-size: 12px; color: var(--dv-muted, #6f8b7d); margin: 0; }
-.dv-gloss-count { font-size: 12.5px; color: var(--dv-muted, #6f8b7d); margin: 6px 2px 10px; }
+.dv-gloss-ch { font-size: 12px; color: var(--dv-muted, #7ea3b5); margin: 0; }
+.dv-gloss-count { font-size: 12.5px; color: var(--dv-muted, #7ea3b5); margin: 6px 2px 10px; }
 @media (max-width: 420px) {
     .dv-extra { padding: 12px; }
     .dv-extra-h { font-size: 22px; }
@@ -3454,7 +3459,7 @@ html body.is-quiz .dv-closing-wrap { display: none !important; }
 
 /* The sign-up sheet's opt-in: the name is kept only when this is ticked. */
 .dv-gate-keep { display: flex; align-items: center; gap: 8px; margin: 2px 0 14px; font-size: 14px; color: inherit; }
-.dv-gate-keep input { width: 16px; height: 16px; accent-color: #38a9a7; }
+.dv-gate-keep input { width: 16px; height: 16px; accent-color: #2a85d6; }
 
 /* An English table is wider than an Arabic one because its words are, so on a narrow screen
    it scrolls inside its own box. The Arabic card-per-row rule below 520px was letting it
@@ -3495,15 +3500,15 @@ html body .dv-book-cover .dv-book-kind {
 html body .dv-book-card .dv-book-status,
 html body .dv-book-card .dv-book-note,
 html body .dv-book-card .dv-book-licence { color: #3a3a3a !important; }
-html body .dv-book-spine { background: linear-gradient(180deg, #38a9a7 0%, #a9d9d8 100%) !important; }
+html body .dv-book-spine { background: linear-gradient(180deg, #2a85d6 0%, #a9d9d8 100%) !important; }
 
 /* ---- «تحت الإنشاء»: a subject whose curriculum is still incomplete says so on its card ---- */
-html body .dv-wip-note { display: block; margin-top: 2px; font-size: 10.5px; color: var(--dv-muted, #6f8b7d); }
+html body .dv-wip-note { display: block; margin-top: 2px; font-size: 10.5px; color: var(--dv-muted, #7ea3b5); }
 html body .dv-wip-badge {
     display: inline-block;
     margin-top: 7px;
     padding: 2px 9px;
-    border: 1px solid #38a9a7;
+    border: 1px solid #2a85d6;
     border-radius: 999px;
     background: rgba(56, 169, 167, 0.14);
     color: #146a68 !important;
@@ -3525,7 +3530,7 @@ html body .dv-wip-line {
     line-height: 1.75;
 }
 
-html body .dv-loading-note { margin: 18px 4px; font-size: 13px; color: var(--dv-muted, #6f8b7d); }
+html body .dv-loading-note { margin: 18px 4px; font-size: 13px; color: var(--dv-muted, #7ea3b5); }
 
 /* A chapter the source file skips: shown as a quiet line in the list instead of being closed up. */
 html body .dv-index-gap { margin: 10px 0; padding: 8px 12px; border-right: 3px solid #d9d2c3; background: #faf8f2;
@@ -3545,7 +3550,7 @@ html body .dv-intro {
     z-index: 2 !important;
     background: var(--dv-paper) !important;
 }
-html body .dv-intro .dv-headline { color: #14503c !important; text-shadow: none !important; }
+html body .dv-intro .dv-headline { color: #1a63a8 !important; text-shadow: none !important; }
 /* the search field and its button share one row */
 html body .dv-search-row { display: flex; align-items: center; gap: 8px; }
 html body .dv-search-row .dv-search-input { flex: 1 1 auto; min-width: 0; }
@@ -3571,16 +3576,16 @@ html body .dv-top-mark { display: flex; flex-direction: row; align-items: center
 html body .dv-gate-hero { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 0 6px; }
 html body .dv-gate-hero-logo { width: 64px; height: 64px; border-radius: 14px; display: block; object-fit: contain; }
 html body .dv-gate-hero-name { font-family: var(--ds-font-display); font-size: 15px; font-weight: 700; letter-spacing: 0.04em; color: #0b3b57; }
-html body .dv-top-logo { width: 30px; height: 30px; flex: none; border-radius: 7px; object-fit: contain; display: block; }
+html body .dv-top-logo { width: 30px; height: 30px; flex: none; object-fit: contain; display: block; }
 html body .dv-top-mark-text { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; }
 html body .dv-top-mark-en { font-family: var(--ds-font-display); font-size: 13px; font-weight: 800; letter-spacing: 0.06em; line-height: 1.4; color: #0b3b57; }
 html body .dv-top-mark-ar { font-size: 11px; font-weight: 600; line-height: 1.4; color: #1487be; letter-spacing: 0.02em; }
 /* the small line above the headline, with its red square */
 html body .dv-eyebrow { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--dv-muted); }
-html body .dv-eyebrow-square { width: 8px; height: 8px; background: #b3261e; display: inline-block; border-radius: 1px; }
+html body .dv-eyebrow-square { width: 8px; height: 8px; background: #2a85d6; display: inline-block; border-radius: 1px; }
 /* the year chips: light pills, and the chosen one is the site's green, never black */
 html body .dv-year { background: #fff !important; border: 1px solid var(--dv-line) !important; border-radius: 999px !important; color: var(--dv-ink) !important; }
-html body .dv-year.is-active { background: #14603f !important; border-color: #14603f !important; color: #fff !important; font-weight: 700 !important; }
+html body .dv-year.is-active { background: #2a85d6 !important; border-color: #2a85d6 !important; color: #fff !important; font-weight: 700 !important; }
 html body .dv-year.is-future { color: var(--dv-muted) !important; }
 /* the two dropdowns: light rounded pills, right-aligned above the chips */
 html body .dv-filters { justify-content: flex-start !important; background: transparent !important; }
@@ -3608,7 +3613,7 @@ html body .dv-intro-below .dv-intro-line { max-width: 62ch; }
 html body .dv-hero-img { height: 100% !important; aspect-ratio: auto !important; object-fit: cover !important; }
 
 /* the search button takes the site's green, the same as the chosen year chip, not black */
-html body .dv-search-go { background: #14603f !important; }
+html body .dv-search-go { background: #2a85d6 !important; }
 
 /* ---- the entry gate: a form, not a login -------------------------------------
    Full height on a phone, one column, five fields, and no way past it except filling it.
@@ -3657,12 +3662,12 @@ html body .dv-sim-chip {
     font-family: inherit; font-size: 12.5px; line-height: 1.3;
     cursor: pointer;
 }
-html body .dv-sim-chip.is-on { background: #0f2b2a; border-color: #0f2b2a; color: #fff; }
+html body .dv-sim-chip.is-on { background: #0b2135; border-color: #0b2135; color: #fff; }
 html body .dv-sim-chip:active { transform: scale(0.985); }
 html body .dv-sim-chip-n { font-size: 10.5px; color: #8a8a8a; }
 html body .dv-sim-chip.is-on .dv-sim-chip-n { color: rgba(255,255,255,0.72); }
 html body .dv-sim-check { display: flex; align-items: flex-start; gap: 9px; font-size: 12px; line-height: 1.7; color: #2b2b2b; }
-html body .dv-sim-check input { margin-top: 3px; width: 17px; height: 17px; accent-color: #0f2b2a; }
+html body .dv-sim-check input { margin-top: 3px; width: 17px; height: 17px; accent-color: #0b2135; }
 html body .dv-sim-start {
     position: sticky; bottom: 8px;
     display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -3674,7 +3679,7 @@ html body .dv-sim-start .dv-done-btn { flex: 0 0 auto; min-width: 130px; }
 
 html body .dv-sim-score { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; padding: 4px 16px 14px; }
 html body .dv-sim-score-n { font-family: var(--ds-font-display) !important; font-weight: 800; font-size: 22px; color: #0b0b0b; }
-html body .dv-sim-score-p { font-weight: 800; font-size: 18px; color: #0f2b2a; }
+html body .dv-sim-score-p { font-weight: 800; font-size: 18px; color: #0b2135; }
 html body .dv-sim-score-s { flex-basis: 100%; font-size: 11.5px; line-height: 1.7; color: #6b6b6b; }
 
 html body .dv-sim-rows { display: flex; flex-direction: column; gap: 6px; }
@@ -3694,7 +3699,7 @@ html body .dv-sim-review .dv-quiz-review { margin-top: 8px; }
 html body .dv-exam-kind-line { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 8px; }
 html body .dv-sim-clock {
     font-variant-numeric: tabular-nums;
-    font-size: 13px; font-weight: 800; color: #0f2b2a;
+    font-size: 13px; font-weight: 800; color: #0b2135;
     border: 1px solid var(--dv-line); border-radius: 999px; padding: 3px 11px;
 }
 html body .dv-sim-clock.is-low { color: #b23b2a; border-color: #f0c9c2; background: #fff7f5; }
@@ -3706,8 +3711,8 @@ html body .dv-sim-dot {
     border: 1px solid var(--dv-line); background: #fff; color: #6b6b6b;
     font-family: inherit; font-size: 11.5px; cursor: pointer;
 }
-html body .dv-sim-dot.is-done { background: #eef4f3; border-color: #b9d6d3; color: #0f2b2a; }
-html body .dv-sim-dot.is-here { border-color: #0f2b2a; color: #0b0b0b; font-weight: 800; box-shadow: inset 0 0 0 1px #0f2b2a; }
+html body .dv-sim-dot.is-done { background: #eef4f3; border-color: #b9cfe0; color: #0b2135; }
+html body .dv-sim-dot.is-here { border-color: #0b2135; color: #0b0b0b; font-weight: 800; box-shadow: inset 0 0 0 1px #0b2135; }
 html body .dv-sim-foot { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px 22px; font-size: 11.5px; color: #6b6b6b; }
 html body .dv-sim-quit { border: none; background: none; color: #8a8a8a; font-family: inherit; font-size: 11.5px; text-decoration: underline; cursor: pointer; padding: 6px 0; }
 
@@ -3753,7 +3758,7 @@ html body .dv-card-grade {
 }
 html body .dv-card-grade.is-again { border-color: #f0c9c2; color: #b23b2a; background: #fff7f5; }
 html body .dv-card-grade.is-hard { border-color: #efe2c0; color: #7a5c12; background: #fdf6e3; }
-html body .dv-card-grade.is-know { border-color: #b9d6d3; color: #0f6b66; background: #eef4f3; }
+html body .dv-card-grade.is-know { border-color: #b9cfe0; color: #0f6b66; background: #eef4f3; }
 
 /* ============================================================================
    Direction B — the study app. Same content, same components: bigger cards,
@@ -3915,3 +3920,33 @@ html body .dv-signup-gate .dv-gate-form { gap: 10px !important; padding: 18px 16
 html body .dv-signup-gate .dv-gate-field { gap: 4px !important; }
 html body .dv-signup-gate .dv-gate-field .dv-gate-input { min-height: 44px !important; padding: 10px 12px !important; }
 html body .dv-signup-gate .dv-gate-keep { margin: 4px 0 6px !important; }
+
+/* ---- the subject cards breathe ------------------------------------------------------
+   A slow Ken Burns on the card photograph: a 1.0 → 1.06 scale over 16 seconds with a small
+   drift, alternating direction, each card starting at its own point in the cycle so the grid
+   never pulses in unison. Transforms only, on the existing images: no new files, no layout
+   shift, no extra bytes. A press settles it a little faster so a tap feels answered. */
+@keyframes dv-kenburns-a {
+    0%   { transform: scale(1.00) translate3d(0, 0, 0); }
+    50%  { transform: scale(1.06) translate3d(-1.2%, -1.6%, 0); }
+    100% { transform: scale(1.00) translate3d(0, 0, 0); }
+}
+@keyframes dv-kenburns-b {
+    0%   { transform: scale(1.04) translate3d(1%, 1.2%, 0); }
+    50%  { transform: scale(1.00) translate3d(0, 0, 0); }
+    100% { transform: scale(1.04) translate3d(1%, 1.2%, 0); }
+}
+html body .dv-subject-card { overflow: hidden; }
+html body .dv-subject-card-img {
+    transform-origin: 50% 50%;
+    will-change: transform;
+    animation: dv-kenburns-a 16s ease-in-out infinite;
+}
+html body .dv-subject-card:nth-child(even) .dv-subject-card-img { animation-name: dv-kenburns-b; animation-duration: 19s; }
+html body .dv-subject-card:nth-child(3n) .dv-subject-card-img { animation-delay: -6s; }
+html body .dv-subject-card:nth-child(3n + 1) .dv-subject-card-img { animation-delay: -11s; }
+html body .dv-subject-card:nth-child(4n + 2) .dv-subject-card-img { animation-delay: -3s; }
+html body .dv-subject-card:active .dv-subject-card-img { animation-duration: 3.5s; }
+@media (prefers-reduced-motion: reduce) {
+    html body .dv-subject-card-img { animation: none !important; transform: none !important; }
+}

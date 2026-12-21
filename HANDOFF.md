@@ -236,3 +236,18 @@ Plan:
    "Dr Abdullah" (loading screen) and keep the title as the library name without the Arabic brand.
 
 Nothing published from these changes until main/user approve the previews.
+
+## Rebuilding from this repository alone
+
+```
+npm install
+node build.mjs          # writes ./dist/<stamp>/ plus the pages beside it
+```
+
+`build.mjs` takes two optional paths: `DV_SRC` (defaults to the repo root) and `DV_OUT` (defaults to `dist`).
+Before esbuild runs it does two generated steps, both from `scripts/split-content.mjs`:
+
+- `splitContent()` writes `src/content/split/<subject>/<chapter>.json` for every chapter, Arabic and English, and the loader map `src/content/chapter-loaders.ts`. That is what lets a chapter route import only its own chapter instead of its whole subject.
+- `cardCount()` counts the flashcard decks from the ten glossaries and writes `src/content/card-count.ts`, so the home screen can print the number without loading the glossaries.
+
+Both outputs are generated, so they are not committed. Deleting them and rebuilding reproduces them exactly.

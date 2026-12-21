@@ -1,0 +1,5 @@
+node_modules/
+dist/
+src/content/split/
+src/content/chapter-loaders.ts
+src/content/card-count.ts

@@ -1,6 +1,7 @@
 import type { RichChapter } from './histology';
 import { figureInline, ensureFigureInline } from './figures-inline';
 import { figureChapterLoaders } from './fig-loaders';
+import { chapterTextLoaders } from './chapter-loaders';
 
 /* The library used to ship every subject inside one bundle: 60 MB decoded, 29 MB on the wire,
    with no-store, so a student on mobile data paid the whole library before reading one chapter.
@@ -112,6 +113,30 @@ export const loadSubjectFigures = (subject: string): Promise<void> => {
             if (group && typeof group === 'object') { await ensureFigureInline(); Object.assign(figureInline, group); }
         }
     })();
+    return job;
+};
+
+/* A chapter route asks for its own chapter, not its subject: opening one biology chapter used to
+   download all sixteen, and a subject with eighty chapters would cost ten megabytes to read one.
+   The loader map is generated per chapter at build time (content/chapter-loaders.ts), so the whole
+   subject file stays only for the pages that really read across it: glossary, search, exam, print. */
+const chapterTextPending = new Map<string, Promise<void>>();
+
+export const loadChapterText = (subject: string, chapterId: string): Promise<void> => {
+    if (allChapterMaps[subject]?.[chapterId]) return Promise.resolve();
+    const key = `${subject}/${chapterId}`;
+    const already = chapterTextPending.get(key);
+    if (already) return already;
+    const load = chapterTextLoaders[key];
+    /* An id with no file of its own still has to open: fall back to the subject, which is what the
+       page used before the split and is always complete. */
+    if (!load) return loadSubject(subject);
+    const job = load().then((mod) => {
+        const chapter = (mod as { default?: unknown }).default ?? mod;
+        const map = allChapterMaps[subject] ?? (allChapterMaps[subject] = {});
+        map[chapterId] = latin(chapter) as RichChapter;
+    }).catch((error) => { chapterTextPending.delete(key); throw error; });
+    chapterTextPending.set(key, job);
     return job;
 };
 

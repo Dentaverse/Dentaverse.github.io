@@ -40,6 +40,7 @@ export const catalog: CatalogYear[] = [
             { key: 'chemistry', en: 'Chemistry', ar: 'الكيمياء', route: '/chemistry', chapters: 8, ready: 8, note: 'الشباتر الجاهزة معروضة، والباقي بيتكتب' },
         ],
     },
+
 ];
 
 export const subjectOf = (key: string): { subject: CatalogSubject; year: CatalogYear } | undefined => {

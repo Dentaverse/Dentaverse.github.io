@@ -38,11 +38,19 @@ import { chapterVideos } from './videos';
 import { arabicVideos } from './videos-ar';
 import { chapterQuiz } from './quiz';
 import type { RichChapter, RichBlock } from './content/histology';
-import { loadChapters, loadAll, loadSubject, allLoaded, allChapterMaps, ensureFigureInline, ensureFiguresFor, loadSubjectFigures, type ChapterMap } from './content/lazy';
+import { loadChapters, loadChapterText, loadAll, loadSubject, allLoaded, allChapterMaps, ensureFigureInline, ensureFiguresFor, loadSubjectFigures, type ChapterMap } from './content/lazy';
+import { chapterEnLoaders } from './content/chapter-loaders';
 import { SITE_VERSION, CONTENT_UPDATED, arabicDate, libraryStats, sourcesIndex, OWNER_NAME } from './site';
 import { subjectCovers, coverImage, loadCovers } from './covers';
 import clinicHero from './photos/clinic-hero.webp';
-import { searchChapters, searchGlossary, warmSearchBodies } from './chapterSearch';
+import clinicRamatGan from './photos/clinic-ramat-gan.webp';
+import clinicDubai from './photos/clinic-dubai.webp';
+import clinicFranklin from './photos/clinic-franklin.webp';
+import clinicNcChair from './photos/clinic-nc-chair.webp';
+import clinicWindowChair from './photos/clinic-window-chair.webp';
+import clinicKarelia from './photos/clinic-karelia.webp';
+import clinicAoude from './photos/clinic-aoude.webp';
+import { searchChapters, searchGlossary, warmSearchBodies, loadGlossaries, glossariesLoaded } from './chapterSearch';
 import {
     useProgress,
     setProgressScope,
@@ -101,12 +109,13 @@ import { bookPreviews, previewUrl } from './book-previews';
 import { loadNightRows, loadBankRows, loadGlossTerms } from './content/sheets';
 import { chapterPdf } from './downloads';
 import { buildPaper, chapterPool, examPool, type ExamQuestion } from './exam';
-import { allCards, boxOf, deckOf, decks, dueCount, isDue, nextCard, type Card, type Grade } from './cards';
+import { allCards, boxOf, deckOf, decksNow, loadDecks, dueOf, dueCount, TODAY, isDue, nextCard, type Card, type Grade } from './cards';
+import { CARD_COUNT } from './content/card-count';
 import { figureInline } from './content/figures-inline';
 import enFigureCaptions from './content/figure-captions-en.json';
 import EpitheliumTypes from './figures/EpitheliumTypes';
-import logo from './photos/dv-logo.webp';
-import logoHeader from './photos/dv-logo-header.png';
+import logo from './photos/dv-logo-alpha.webp';
+import logoHeader from './photos/dv-logo-alpha.png';
 
 
 
@@ -411,15 +420,15 @@ function YearPage({ year }: { year: number }) {
         <Header
             title={YEAR_LABEL[year] ?? `سنة ${dvNum(year)}`}
             fact={`${dvNum(entry.subjects.length)} مادة · ${entry.stage === 'clinical' ? 'المرحلة الإكلينيكية' : 'المرحلة الأكاديمية'}`}
-            intro="قايمة المواد دي هي المنهج المصري المعتاد لطب الأسنان، مأخوذة من لائحة كلية طب الأسنان بجامعة الزقازيق الحكومية. مش لائحة جامعتك، لأن جامعتك مش ناشرة لائحتها. الشباتر لسه بتتكتب."
+            intro="قايمة المواد دي هي جدول الترم الأول الرسمي للسنة، زي ما نزل من الكلية. المحتوى لسه بيتكتب، وكل مادة هتلاقي شابتراتها هنا أول ما تنزل."
         />
         {terms.map(({ term, list }) => list.length > 0 && <Group key={term} label={`${dvNum(list.length)} مادة`} heading={`الترم ${dvNum(term)}`}>
             <div className="dv-year-subjects">
                 {list.map((subject) => <div key={subject.en + subject.code} className="dv-year-subject">
                     <div className="dv-year-subject-head">
-                        <span className="dv-year-subject-ar">{subject.en}</span>
+                        <span className="dv-year-subject-ar">{subject.ar || subject.en}</span>
                         <span className={`dv-year-tag is-${subject.type === 'major' ? 'major' : 'minor'}`}>{subject.type === 'major' ? 'تخصصية' : 'عامة'}</span>
-                        <span className="dv-year-wip">قيد الإنشاء</span>
+                        <span className="dv-year-wip">تحت الإنشاء</span>
                     </div>
                     <span className="dv-year-subject-en">{subject.en}{subject.code ? ` · ${subject.code}` : ''}</span>
                     {subject.reference && <span className="dv-year-ref">المرجع: {subject.reference}</span>}
@@ -507,7 +516,8 @@ function ChapterSearch() {
     useEffect(() => {
         if (trimmed.length < 2 || loaded) return;
         let live = true;
-        loadAll().then(() => { if (live) setLoaded(true); });
+        Promise.all([loadAll(), glossariesLoaded() ? Promise.resolve() : loadGlossaries()])
+            .then(() => { if (live) setLoaded(true); });
         return () => { live = false; };
     }, [trimmed, loaded]);
     const hits = trimmed.length > 0 ? (loaded ? searchChapters(trimmed) : []) : [];
@@ -559,24 +569,62 @@ function ChapterSearch() {
     </div>;
 }
 
+/* One number per page load, decided once and kept for the life of the module: the home screen
+   uses it to change the chapter it suggests and the clinic photograph on every visit, instead of
+   rotating on a timer while someone is reading. */
+/* «زائر» is the label the guest record carries, not a name anyone typed. */
+const isGuestName = (name?: string) => {
+    const trimmed = (name ?? '').trim();
+    return !trimmed || trimmed === GUEST_USER.name;
+};
+
+let visitCount = 0;
+function visitIndex(): number {
+    if (visitCount) return visitCount;
+    try {
+        const stored = Number(window.sessionStorage.getItem('dv-visit') || '0');
+        visitCount = (Number.isFinite(stored) ? stored : 0) + 1;
+        window.sessionStorage.setItem('dv-visit', String(visitCount));
+    } catch {
+        visitCount = Math.floor(Math.random() * 997) + 1;
+    }
+    return visitCount;
+}
+
 /* One wide photograph of a dental treatment room, licensed CC BY-SA 3.0 and credited under the
    picture. The reference screen opens on exactly this: one clinic, then the words. */
 const heroSlides = [
     { image: clinicHero, label: 'عيادة أسنان', alt: 'غرفة علاج في عيادة أسنان جامعية: كراسي وأجهزة وحوض', credit: 'Valentin · CC BY-SA 3.0 · Wikimedia Commons' },
+    { image: clinicRamatGan, label: 'عيادة أسنان', alt: 'غرفة علاج في عيادة أسنان: كرسي ووحدة وأجهزة على المنضدة', credit: 'Rakoon · CC0 · Wikimedia Commons' },
+    { image: clinicDubai, label: 'عيادة أسنان', alt: 'غرفة علاج حديثة بكرسيين وأجهزة تعقيم', credit: 'Challiyan · CC BY-SA 4.0 · Wikimedia Commons' },
+    { image: clinicFranklin, label: 'عيادة أسنان', alt: 'مدخل عيادة أسنان وممر السيارات أمامها', credit: 'Harrison Keely · CC BY 4.0 · Wikimedia Commons' },
+    { image: clinicNcChair, label: 'عيادة أسنان', alt: 'غرفة علاج بكرسي مغطى وخزائن خشبية', credit: 'Harrison Keely · CC BY 4.0 · Wikimedia Commons' },
+    { image: clinicWindowChair, label: 'عيادة أسنان', alt: 'كرسي أسنان جانب الشباك وأجهزة على حاملة', credit: 'Shixart1985 · CC BY 2.0 · Wikimedia Commons' },
+    { image: clinicKarelia, label: 'عيادة أسنان', alt: 'غرفة علاج بكرسيين ومصباح وأجهزة على المنضدة', credit: 'Igor Georgievskiy · CC BY-SA 4.0 · Wikimedia Commons' },
+    { image: clinicAoude, label: 'عيادة أسنان', alt: 'غرفة علاج حديثة بكرسي ومصباح وحوض', credit: 'Jeangagnon · CC BY-SA 4.0 · Wikimedia Commons' },
 ];
 
 /* ---- النهاردة: what the student's own record says today holds ---------------------- */
 function DailyCard() {
+    const progress = useChapterProgress();
     const counts = statusCounts(ALL_CHAPTER_IDS);
-    const due = dueCount(allCards(), cardsState());
+    /* Due today, counted from the record instead of from the decks: a card never seen is due, and a
+       seen one is due when its box says so. The ten glossaries stay off the home screen this way. */
+    const state = cardsState();
+    const seen = Object.keys(state).length;
+    const due = Math.max(0, CARD_COUNT - seen) + Object.values(state).filter((value) => dueOf(value) <= TODAY()).length;
     const open = Math.max(0, counts.total - counts.finished);
 
     if (counts.started === 0) {
+        /* The card opens on a different chapter on every visit, walking the ones not finished
+           yet instead of always pointing at the same first chapter. */
+        const fresh = ALL_CHAPTERS.filter((row) => !progress.isDone(row.id));
+        const pick = fresh[visitIndex() % Math.max(1, fresh.length)] ?? ALL_CHAPTERS[0];
         return <section className="dv-day is-new">
             <span className="dv-day-kicker">ابدأ من هنا</span>
-            <h2 className="dv-day-h">أول شابتر في الهيستولوجي</h2>
-            <p className="dv-day-t">{plural(counts.total, 'شابتر واحد', 'شابترين', 'شباتر', 'شابتر')} و{plural(allCards().length, 'كارت مراجعة واحد', 'كارتا مراجعة', 'كروت مراجعة', 'كارت مراجعة')} مستنيينك. الشابتر بياخد ربع ساعة، والكويز في آخره بيقولك فهمت منه قد إيه.</p>
-            <Link className="dv-day-btn" to="/histology/histology-ch01">افتح أول شابتر</Link>
+            <h2 className="dv-day-h">{pick.ar}</h2>
+            <p className="dv-day-t">{plural(counts.total, 'شابتر واحد', 'شابترين', 'شباتر', 'شابتر')} و{plural(CARD_COUNT, 'كارت مراجعة واحد', 'كارتا مراجعة', 'كروت مراجعة', 'كارت مراجعة')} مستنيينك. {pick.subjectEn} · {pick.en} — الشابتر بياخد ربع ساعة، والكويز في آخره بيقولك فهمت منه قد إيه.</p>
+            <Link className="dv-day-btn" to={`/${pick.subjectKey}/${pick.id}`}>افتح الشابتر</Link>
         </section>;
     }
 
@@ -621,15 +669,8 @@ function Home({ user, canStore }: { user: User | null; canStore: boolean }) {
     const [, setCoversIn] = useState(0);
     useEffect(() => { void loadCovers().then(() => setCoversIn((n) => n + 1)); }, []);
     const [year, setYear] = useState(1);
-    const [slide, setSlide] = useState(0);
-    const [heroPaused, setHeroPaused] = useState(false);
-
-    useEffect(() => {
-        if (heroPaused) return;
-        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        const timer = window.setInterval(() => setSlide((value) => (value + 1) % heroSlides.length), 6500);
-        return () => window.clearInterval(timer);
-    }, [heroPaused]);
+    /* One photograph per visit: the pool is fixed, the choice is not. */
+    const hero = heroSlides[visitIndex() % heroSlides.length];
     const [subjectFilter, setSubjectFilter] = useState('all');
     const current = catalog.find((item) => Number(item.id.replace('year-', '')) === year);
     const readySubjects = current ? current.subjects.filter((subject) => subject.ready > 0) : [];
@@ -646,6 +687,12 @@ function Home({ user, canStore }: { user: User | null; canStore: boolean }) {
        under «سنة تانية», which reads as a fake site; it now takes its size from the published
        curriculum plan and says plainly that nothing in it is ready. */
     const yearLabel = YEAR_LABEL[year] ?? `سنة ${dvNum(year)}`;
+    /* Tell the service worker which year is on screen, so it keeps that year's chapters,
+       glossaries and banks on the device for reading with no network. */
+    useEffect(() => {
+        try { window.dispatchEvent(new CustomEvent('dv-year', { detail: year })); } catch (e) {}
+    }, [year]);
+
     const plan = CURRICULUM.find((item) => item.year === year);
     const yearReady = current ? current.subjects.reduce((sum, subject) => sum + (subject.ready ?? 0), 0) : 0;
     const yearPlanned = current
@@ -655,29 +702,17 @@ function Home({ user, canStore }: { user: User | null; canStore: boolean }) {
 
     return <>
         <DailyCard />
-        <div className="dv-hero" onMouseEnter={() => setHeroPaused(true)} onMouseLeave={() => setHeroPaused(false)}>
-            {heroSlides.map((item, position) => <img
-                key={item.label}
-                className={`dv-hero-img${position === slide ? ' is-active' : ''}`}
-                src={item.image}
-                alt={position === slide ? item.alt : ''}
-                aria-hidden={position === slide ? undefined : true}
-                loading={position === 0 ? 'eager' : 'lazy'}
+        <div className="dv-hero">
+            <img
+                key={hero.label}
+                className="dv-hero-img is-active"
+                src={hero.image}
+                alt={hero.alt}
+                loading="lazy"
                 decoding="async"
-            />)}
+            />
             <span className="dv-hero-shade" aria-hidden="true" />
-            <span className="dv-hero-credit">{heroSlides[slide].credit}</span>
-            <div className="dv-hero-dots" role="tablist" aria-label="صور الغلاف">
-                {heroSlides.map((item, position) => <button
-                    key={item.label}
-                    type="button"
-                    role="tab"
-                    aria-selected={position === slide}
-                    aria-label={`صورة ${item.label}`}
-                    className={`dv-hero-dot${position === slide ? ' is-on' : ''}`}
-                    onClick={() => setSlide(position)}
-                />)}
-            </div>
+            <span className="dv-hero-credit">{hero.credit}</span>
         </div>
 
         <div className="dv-intro">
@@ -1501,6 +1536,14 @@ const CARD_SIZES = [10, 20, 40];
 
 function Cards({ preset }: { preset?: string }) {
     useProgress();
+    /* The decks are built from the glossaries when this page opens, not when the app loads. */
+    const [decksReady, setDecksReady] = useState(() => decksNow().length > 0);
+    useEffect(() => {
+        if (decksReady) return undefined;
+        let live = true;
+        void loadDecks().then(() => { if (live) setDecksReady(true); }).catch(() => { if (live) setDecksReady(true); });
+        return () => { live = false; };
+    }, [decksReady]);
     const [subject, setSubject] = useState<string>(preset ?? 'all');
     const [chosen, setChosen] = useState<string[] | null>(null);
     const [size, setSize] = useState(20);
@@ -1525,9 +1568,13 @@ function Cards({ preset }: { preset?: string }) {
         if (!deck) return [];
         if (!chosen || chosen.length === 0) return deck.cards;
         return deck.cards.filter((card) => card.chapters.some((id) => chosen.includes(id)));
-    }, [subject, chosen]);
+    }, [subject, chosen, decksReady]);
 
     const due = dueCount(scoped, state);
+
+    /* A cold load lands here before the decks exist; the page says it is preparing them instead of
+       showing an empty subject list that looks like the library has no cards. */
+    if (!decksReady) return <p className="dv-loading-note">بيجهّز الكروت…</p>;
 
     const startSession = () => {
         const pool = scoped.filter((card) => isDue(state[card.id]));
@@ -1614,7 +1661,7 @@ function Cards({ preset }: { preset?: string }) {
         </>;
     }
 
-    const deckOptions = decks.map((deck) => ({ key: deck.key, label: deck.ar, n: deck.cards.length }));
+    const deckOptions = decksNow().map((deck) => ({ key: deck.key, label: deck.ar, n: deck.cards.length }));
     const chapterOptions = subject === 'all' ? [] : Array.from(new Set((deckOf(subject)?.cards ?? []).flatMap((card) => card.chapters)))
         .map((id) => ({ id, label: (subjectChapterLists[subject] ?? []).find((item) => item.id === id)?.en ?? id, n: (deckOf(subject)?.cards ?? []).filter((card) => card.chapters.includes(id)).length }))
         .sort((a, b) => b.n - a.n);
@@ -1798,28 +1845,21 @@ const PRACTICE_ROWS: [string, string][] = [
    have a mirror at all. */
 const EN_INDEX: string[] = enIndexRaw as string[];
 const EN: Record<string, { titleEn: string; sections: EnSection[] }> = {};
-/* One file per subject. The reader used to fetch all ten the first time anyone opened a chapter in
-   English, 1.63 MB for a subject they were not reading, so now the chapter asks for its own. */
-const EN_LOADERS: Record<string, () => Promise<unknown>> = {
-    histology: () => import('./content/en-histology.json'),
-    'human-rights': () => import('./content/en-human-rights.json'),
-    biochemistry: () => import('./content/en-biochemistry.json'),
-    physiology: () => import('./content/en-physiology.json'),
-    anatomy: () => import('./content/en-anatomy.json'),
-    chemistry: () => import('./content/en-chemistry.json'),
-    'hospital-management': () => import('./content/en-hospital-management.json'),
-    'quality-in-dentistry': () => import('./content/en-quality.json'),
-    biology: () => import('./content/en-biology.json'),
-    english: () => import('./content/en-english.json'),
-};
-const enLoadedSubjects = new Set<string>();
-const loadEnglish = (subjectKey: string): Promise<void> => {
-    const loader = EN_LOADERS[subjectKey];
-    if (!loader || enLoadedSubjects.has(subjectKey)) return Promise.resolve();
-    enLoadedSubjects.add(subjectKey);
+/* One file per chapter, English side. It used to be one file per subject, and before that all ten
+   at once: a student reading biology-ch01 in English downloaded all sixteen biology chapters of it.
+   The map is generated at build time beside the Arabic one, keyed the same way. */
+const enLoadedChapters = new Set<string>();
+const loadEnglishChapter = (subjectKey: string, chapterId: string): Promise<void> => {
+    const key = `${subjectKey}/${chapterId}`;
+    if (EN[chapterId]) return Promise.resolve();
+    const loader = chapterEnLoaders[key];
+    if (!loader) return Promise.resolve();
+    if (enLoadedChapters.has(key)) return Promise.resolve();
+    enLoadedChapters.add(key);
     return loader().then((mod) => {
-        Object.assign(EN, (mod as { default: Record<string, { titleEn: string; sections: EnSection[] }> }).default);
-    }).catch(() => { enLoadedSubjects.delete(subjectKey); });
+        const entry = (mod as { default?: unknown }).default ?? mod;
+        EN[chapterId] = entry as { titleEn: string; sections: EnSection[] };
+    }).catch(() => { enLoadedChapters.delete(key); });
 };
 
 /* The English file keeps the writer's **bold** marks; render them as bold instead of printing them. */
@@ -2322,7 +2362,10 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
     const creditSource = (figure as { source_url?: string }).source_url || '';
     /* the English body asks for the English drawing; a figure with no urlEn keeps the one file */
     const figureUrl = preferEn && figure.urlEn ? figure.urlEn : figure.url;
-    const source = figureInline[figureUrl] ?? figureUrl;
+    /* Only a figure with an image behind it draws one. A key with no file used to fall back to a
+       relative path that 404s on every page, and the browser printed the alt text where the
+       picture should be; the caption and credit still stand on their own. */
+    const source = figureInline[figureUrl] ?? '';
     /* a figure whose key came back as a slug instead of a list renders without numbers, never crashes */
     const keyRows = Array.isArray(figure.key) ? figure.key.filter((item) => item && typeof item === 'object' && 'n' in item) : [];
     /* A drawing whose own labels are English only: the Arabic sits under it as a plain
@@ -2334,7 +2377,7 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
             style={figure.maxWidth ? { maxWidth: `${figure.maxWidth}px`, margin: '0 auto' } : figure.narrow ? { maxWidth: '68%', margin: '0 auto' } : undefined}
             onClick={() => { if (zoomed) setZoomed(false); }}
         >
-            <img
+            {source ? <img
                 className="dv-figure"
                 src={source}
                 /* The alt text speaks the language of the caption on the page: an English reader
@@ -2343,7 +2386,7 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 loading="lazy"
                 decoding="async"
                 onClick={() => setZoomed((value) => !value)}
-            />
+            /> : null}
             {!zoomed && figure.marks?.map((mk) => <span key={mk.n} className="dv-pin" style={{ left: `${mk.x}%`, top: `${mk.y}%` }}>{arDigits(mk.n)}</span>)}
         </div>
         <figcaption className="dv-figure-caption">
@@ -2721,7 +2764,7 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
     /* the chapter's own subject, from the address it belongs to: `/anatomy/...` is anatomy */
     const subjectKey = backTo.replace(/^\//, '').split('/')[0];
     useEffect(() => {
-        if (!arabicChapter && !enLoaded) void loadEnglish(subjectKey).then(() => setEnLoaded(true));
+        if (!arabicChapter && !enLoaded) void loadEnglishChapter(subjectKey, id).then(() => setEnLoaded(true));
     }, [arabicChapter, enLoaded, subjectKey]);
     const everyPage: Page[] = [{ kind: 'title' }];
     if (hasEnglish) everyPage.push({ kind: 'english' });
@@ -2805,7 +2848,7 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 type="button"
                 className="dv-secbar-chip dv-lang-chip"
                 aria-pressed={arabicChapter}
-                onClick={() => { const next = !arabicChapter; writeLangPref(next); if (next) setArabicChapter(true); else void loadEnglish(subjectKey).then(() => setArabicChapter(false)); }}
+                onClick={() => { const next = !arabicChapter; writeLangPref(next); if (next) setArabicChapter(true); else void loadEnglishChapter(subjectKey, id).then(() => setArabicChapter(false)); }}
             >{arabicChapter ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</button>}
             {arabicChapter && <span className="dv-secbar-h">في الشابتر</span>}
             {arabicChapter && <div className="dv-secbar-list">
@@ -3005,6 +3048,7 @@ function MissingState({ title, line, subjectKey }: { title: string; line: string
         </div>
     </section>;
 }
+
 
 function PageMissing() {
     const start = (() => {
@@ -4183,9 +4227,21 @@ function ProgressStrip() {
 /** «كمّل من مكانك»: the chapter that was last open, or the first one when nothing is. */
 function ContinueCard() {
     const progress = useChapterProgress();
-    const row = chapterRow(progress.last) ?? ALL_CHAPTERS[0];
+    /* The suggestion changes on every visit and never points at a chapter that is already
+       finished: the unfinished ones are walked in library order, one per visit, and when there
+       are none left the card closes the library instead of offering a finished chapter. */
+    const open = ALL_CHAPTERS.filter((item) => !progress.isDone(item.id));
+    const visit = visitIndex();
+    if (open.length === 0) {
+        return <Link className="dv-continue-card" to="/progress">
+            <span className="dv-continue-kicker">خلّصت المكتبة</span>
+            <span className="dv-continue-h">كل الشابترات الـ{progress.counts(ALL_CHAPTER_IDS).total} خلصت</span>
+            <span className="dv-continue-sub">افتح صفحة تقدّمك تراجع درجاتك وأيامك</span>
+        </Link>;
+    }
+    const row = open[visit % open.length] ?? ALL_CHAPTERS[0];
     if (!row) return null;
-    const fresh = !progress.last;
+    const fresh = progress.status(row.id) === 0;
     return <Link className="dv-continue-card" to={`/${row.subjectKey}/${row.id}`}>
         <span className="dv-continue-kicker">{fresh ? 'ابدأ من هنا' : 'كمّل من مكانك'}</span>
         <span className="dv-continue-h">{row.ar}</span>
@@ -4202,6 +4258,14 @@ const STATUS_LABEL: Record<ChapterStatus, string> = {
 
 function ProgressPage() {
     const progress = useChapterProgress();
+    /* The weakness board reads the flashcard decks; they load with this page, not with the app. */
+    const [decksReady, setDecksReady] = useState(() => decksNow().length > 0);
+    useEffect(() => {
+        if (decksReady) return undefined;
+        let live = true;
+        void loadDecks().then(() => { if (live) setDecksReady(true); }).catch(() => { if (live) setDecksReady(true); });
+        return () => { live = false; };
+    }, [decksReady]);
     const counts = statusCounts(ALL_CHAPTER_IDS);
     const code = useMemo(() => exportCode(), [counts.finished, counts.started, counts.tested]);
     const olderCopy = cameFromOlderCopy();
@@ -4266,7 +4330,7 @@ function ProgressPage() {
         });
         /* A chapter the student is getting right does not belong on a list of what to revise. */
         return rows.filter((row) => row.pct < 80).sort((a, b) => a.pct - b.pct).slice(0, 12);
-    }, [counts.finished, counts.tested]);
+    }, [counts.finished, counts.tested, decksReady]);
 
     const bySubject = useMemo(() => {
         const map = new Map<string, { subjectEn: string; ids: string[] }>();
@@ -4608,6 +4672,26 @@ function useSubjectContent(subjectKey: string): boolean {
     return ready;
 }
 
+/* A chapter route waits for its own chapter only: its Arabic text and its English mirror, in
+   parallel, plus its figure file (the reader asks for that separately). */
+function useChapterReady(subjectKey: string, chapterId: string): 'ready' | 'loading' | 'failed' {
+    const [state, setState] = useState<'ready' | 'loading' | 'failed'>(() => (allChapterMaps[subjectKey]?.[chapterId] ? 'ready' : 'loading'));
+    const [attempt, setAttempt] = useState(0);
+    useEffect(() => {
+        let live = true;
+        if (allChapterMaps[subjectKey]?.[chapterId]) { setState('ready'); return () => { live = false; }; }
+        setState('loading');
+        /* A chapter that will not come is not a chapter that does not exist: offline, on a flaky
+           connection, or with the host down, the page says so and offers the retry instead of
+           claiming the library never had this chapter. */
+        Promise.all([loadChapterText(subjectKey, chapterId), loadEnglishChapter(subjectKey, chapterId)])
+            .then(() => { if (live) setState('ready'); })
+            .catch(() => { if (live) setState('failed'); });
+        return () => { live = false; };
+    }, [subjectKey, chapterId, attempt]);
+    return state;
+}
+
 function useWholeLibrary(): boolean {
     const [ready, setReady] = useState(() => allLoaded());
     useEffect(() => {
@@ -4629,6 +4713,21 @@ function ContentLoading() {
 function WaitsForSubject({ subjectKey, children }: { subjectKey: string; children: React.ReactNode }) {
     const ready = useSubjectContent(subjectKey);
     return <>{ready ? children : <ContentLoading />}</>;
+}
+
+function WaitsForChapter({ subjectKey, chapterId, children }: { subjectKey: string; chapterId: string; children: React.ReactNode }) {
+    const state = useChapterReady(subjectKey, chapterId);
+    if (state === 'ready') return <>{children}</>;
+    if (state === 'loading') return <ContentLoading />;
+    return <section className="dv-day" dir="rtl">
+        <span className="dv-day-kicker">مش محمّل على الجهاز</span>
+        <h2 className="dv-day-h">الشابتر ده مش موجود على الجهاز</h2>
+        <p className="dv-day-t">النت واقف، والشابتر ده ما نزّلتهوش قبل كده. الشباتر اللي فتحتها قبل كده شغالة من غير نت — جرّب ترجع للنت وتفتحه تاني.</p>
+        <div className="dv-day-actions">
+            <button type="button" className="dv-day-btn" onClick={() => window.location.reload()}>جرّب تاني</button>
+            <Link className="dv-day-btn is-ghost" to="/">الرئيسية</Link>
+        </div>
+    </section>;
 }
 
 function WaitsForLibrary({ children }: { children: React.ReactNode }) {
@@ -4814,6 +4913,9 @@ export function App() {
                 if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }}
         />
+        {/* The greeting stands at the top of the home screen only, above the cards and the hero:
+            one line, the name as it was typed, and nothing at all for a guest. */}
+        {baseRoute === '/' && !isGuestName(entry?.name) && <p className="dv-greeting">مرحبا <b>{(entry?.name ?? '').trim()}</b></p>}
         {/* The strip sits under the subject cards on the home page, where the reference puts it,
             and stays at the top everywhere else. */}
         {baseRoute !== '/' && !baseRoute.startsWith('/c/') && <ProgressStrip />}
@@ -4828,7 +4930,9 @@ export function App() {
             <Route path="/exam/*" element={<WaitsForLibrary><Exam /></WaitsForLibrary>} />
             <Route path="/exam/all/*" element={<WaitsForLibrary><Exam preset="all" /></WaitsForLibrary>} />
             {Object.keys(subjectChapterLists).map((key) => <Route key={`exam-${key}`} path={`/exam/${key}/*`} element={<WaitsForSubject subjectKey={key}><Exam preset={key} /></WaitsForSubject>} />)}
-            <Route path="/cards/*" element={<WaitsForLibrary><Cards /></WaitsForLibrary>} />
+            {/* The cards page reads the glossaries, not the chapter text: waiting for the whole
+                library here made it download every subject before showing a single card. */}
+            <Route path="/cards/*" element={<Cards />} />
             {Object.keys(subjectChapterLists).map((key) => <Route key={`cards-${key}`} path={`/cards/${key}/*`} element={<Cards preset={key} />} />)}
             <Route path="/today/*" element={<WaitsForLibrary><Plan /></WaitsForLibrary>} />
             <Route path="/grades/*" element={<Grades />} />
@@ -4877,27 +4981,27 @@ export function App() {
             {(subjectChapterLists['quality-in-dentistry'] ?? []).map((item) => <Route
                 key={`quality-alias-${item.id}`}
                 path={`/quality/${item.id}/*`}
-                element={<WaitsForSubject subjectKey="quality-in-dentistry"><SubjectChapter subjectKey="quality-in-dentistry" id={item.id} list={subjectChapterLists['quality-in-dentistry']} label="Quality in Dentistry" /></WaitsForSubject>}
+                element={<WaitsForChapter subjectKey="quality-in-dentistry" chapterId={item.id}><SubjectChapter subjectKey="quality-in-dentistry" id={item.id} list={subjectChapterLists['quality-in-dentistry']} label="Quality in Dentistry" /></WaitsForChapter>}
             />)}
             <Route path="/english/*" element={<English />} />
             <Route path="/chemistry/*" element={<Chemistry />} />
             {/* two duplicate biology chapters were folded into their parents; the old addresses open the parent */}
-            <Route path="/biology/biology-ch17/*" element={<WaitsForSubject subjectKey="biology"><SubjectChapter subjectKey="biology" id="biology-ch15" list={biologyList} label="Biology" /></WaitsForSubject>} />
-            <Route path="/biology/biology-ch18/*" element={<WaitsForSubject subjectKey="biology"><SubjectChapter subjectKey="biology" id="biology-ch13" list={biologyList} label="Biology" /></WaitsForSubject>} />
+            <Route path="/biology/biology-ch17/*" element={<WaitsForChapter subjectKey="biology" chapterId="biology-ch15"><SubjectChapter subjectKey="biology" id="biology-ch15" list={biologyList} label="Biology" /></WaitsForChapter>} />
+            <Route path="/biology/biology-ch18/*" element={<WaitsForChapter subjectKey="biology" chapterId="biology-ch13"><SubjectChapter subjectKey="biology" id="biology-ch13" list={biologyList} label="Biology" /></WaitsForChapter>} />
             {Object.entries(subjectChapterLists).map(([key, list]) => list.map((item) => <Route
                 key={`${key}-${item.id}`}
                 path={`/${key}/${item.id}/*`}
-                element={<WaitsForSubject subjectKey={key}><SubjectChapter subjectKey={key} id={item.id} list={list} label={subjectOf(key)?.subject.en ?? ''} /></WaitsForSubject>}
+                element={<WaitsForChapter subjectKey={key} chapterId={item.id}><SubjectChapter subjectKey={key} id={item.id} list={list} label={subjectOf(key)?.subject.en ?? ''} /></WaitsForChapter>}
             />))}
             {/* The chapter route waits for its subject's content; the print route did not, so
                 PrintRich ran before the data arrived and every chapter printed as «مش موجود». */}
             {Object.entries(subjectChapterLists).map(([key, list]) => list.map((item) => <Route
                 key={`print-${key}-${item.id}`}
                 path={`/print/${key}/${item.id}/*`}
-                element={<WaitsForSubject subjectKey={key}><PrintRich subjectKey={key} id={item.id} /></WaitsForSubject>}
+                element={<WaitsForChapter subjectKey={key} chapterId={item.id}><PrintRich subjectKey={key} id={item.id} /></WaitsForChapter>}
             />))}
-            <Route path="/print/biology/biology-ch17/*" element={<WaitsForSubject subjectKey="biology"><PrintRich subjectKey="biology" id="biology-ch15" /></WaitsForSubject>} />
-            <Route path="/print/biology/biology-ch18/*" element={<WaitsForSubject subjectKey="biology"><PrintRich subjectKey="biology" id="biology-ch13" /></WaitsForSubject>} />
+            <Route path="/print/biology/biology-ch17/*" element={<WaitsForChapter subjectKey="biology" chapterId="biology-ch15"><PrintRich subjectKey="biology" id="biology-ch15" /></WaitsForChapter>} />
+            <Route path="/print/biology/biology-ch18/*" element={<WaitsForChapter subjectKey="biology" chapterId="biology-ch13"><PrintRich subjectKey="biology" id="biology-ch13" /></WaitsForChapter>} />
             <Route path="/print/*" element={<PrintMissing />} />
             {/* A subject that has no night sheet, bank or glossary yet used to open on a blank
                 page: a header, a footer and nothing between them. An address that leads nowhere

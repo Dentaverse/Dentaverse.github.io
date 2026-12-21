@@ -5,30 +5,41 @@
 import { normalise } from './data';
 import { catalog, subjectChapterLists } from './catalog';
 import { allChapterMaps } from './content/lazy';
-import anatomyGlossary from './content/anatomy-glossary.json';
-import biochemistryGlossary from './content/biochemistry-glossary.json';
-import biologyGlossary from './content/biology-glossary.json';
-import chemistryGlossary from './content/chemistry-glossary.json';
-import englishGlossary from './content/english-glossary.json';
-import histologyGlossary from './content/histology-glossary.json';
-import hospitalGlossary from './content/hospital-management-glossary.json';
-import humanRightsGlossary from './content/human-rights-glossary.json';
-import physiologyGlossary from './content/physiology-glossary.json';
-import qualityGlossary from './content/quality-in-dentistry-glossary.json';
 
-/* The same files the glossary pages render, so the index can never drift from them. */
-const GLOSSARIES: Record<string, unknown> = {
-    anatomy: anatomyGlossary,
-    biochemistry: biochemistryGlossary,
-    biology: biologyGlossary,
-    chemistry: chemistryGlossary,
-    english: englishGlossary,
-    histology: histologyGlossary,
-    'hospital-management': hospitalGlossary,
-    'human-rights': humanRightsGlossary,
-    physiology: physiologyGlossary,
-    'quality-in-dentistry': qualityGlossary,
+
+/* The same files the glossary pages render, so the index can never drift from them. They used to be
+   imported at the top of this module, which put all ten glossaries in the first download for a
+   search box most visitors never type in; they arrive with the first search instead. */
+type GlossTerm = { ar?: string; en?: string; aliases?: string[]; chapters?: number[] };
+const GLOSSARY_LOADERS: Record<string, () => Promise<unknown>> = {
+    anatomy: () => import('./content/anatomy-glossary.json'),
+    biochemistry: () => import('./content/biochemistry-glossary.json'),
+    biology: () => import('./content/biology-glossary.json'),
+    chemistry: () => import('./content/chemistry-glossary.json'),
+    english: () => import('./content/english-glossary.json'),
+    histology: () => import('./content/histology-glossary.json'),
+    'hospital-management': () => import('./content/hospital-management-glossary.json'),
+    'human-rights': () => import('./content/human-rights-glossary.json'),
+    physiology: () => import('./content/physiology-glossary.json'),
+    'quality-in-dentistry': () => import('./content/quality-in-dentistry-glossary.json'),
 };
+const glossaries: Record<string, GlossTerm[]> = {};
+let glossariesJob: Promise<void> | null = null;
+
+/** Fetches every subject's glossary once, before the first search answers. */
+export const loadGlossaries = (): Promise<void> => {
+    if (glossariesJob) return glossariesJob;
+    glossariesJob = Promise.all(Object.entries(GLOSSARY_LOADERS).map(([key, load]) => load()
+        .then((mod) => {
+            const inner = (mod as { default?: unknown }).default ?? mod;
+            glossaries[key] = (Array.isArray(inner) ? inner : []) as GlossTerm[];
+        })
+        .catch(() => undefined)))
+        .then(() => { glossRows = null; });
+    return glossariesJob;
+};
+
+export const glossariesLoaded = (): boolean => Object.keys(glossaries).length === Object.keys(GLOSSARY_LOADERS).length;
 
 export type ChapterHit = {
     subjectKey: string;
@@ -222,7 +233,7 @@ const buildGlossRows = (): GlossRow[] => {
     if (glossRows) return glossRows;
     glossRows = [];
     catalog.forEach((year) => year.subjects.forEach((subject) => {
-        const rows = GLOSSARIES[subject.key] as { ar?: string; en?: string; aliases?: string[]; chapters?: number[] }[] | undefined;
+        const rows = glossaries[subject.key];
         if (!rows) return;
         rows.forEach((term) => {
             const aliases = term.aliases ?? [];
