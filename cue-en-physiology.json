@@ -1,0 +1,1747 @@
+[
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/0/blocks/1/text",
+    "value": "This lecture underlies everything after it. When you come to the lecture on the nerve, ask yourself \"what does this membrane let through and what does it not?\" and when you come to the lecture on the muscle ask \"where is calcium stored?\" and when you come to the lecture on the blood ask \"what is in the plasma?\" Every one of these answers hangs on this chapter."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/0/blocks/2/text",
+    "value": "The cell is the unit of building and function, and the tissue and the organ and the system are a repetition of the same idea at larger scales, and the plasma membrane is its gate."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/3/blocks/3/text",
+    "value": "Note the order in the slide of the lecture: **water 70%, protein 20%, salts 2%, lipids 1%, carbohydrates 1%**. That is, the two lowest values are **the lipids and the carbohydrates**, and each of them is **1%** equally, not the carbohydrates alone. **Note:** Guyton gives the lipids at about 2% and the salts at about 1%; this chapter follows the lecture's numbers as they stand on the slide."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/4/blocks/1/text",
+    "value": "This structure repeats in every cell of the body, and the difference between one cell and another is not in the type of the components but in **their proportions** and **the types of their proteins**, which makes a nerve cell conduct electricity and a stomach cell secrete acid. The full details of every component are in the chapter titled \"the basics of cell physiology\", and here we fix the big picture."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/5/blocks/3/text",
+    "value": "The heads face the water (whether the water outside the cell or the cytoplasm), and the tails hide inside the two layers. This shape makes the membrane a **selective barrier**: small uncharged molecules such as O₂ and CO₂ pass quickly, water does pass but slowly (about a billion times faster than a sodium or potassium ion), charged ions hardly pass at all however small they are unless there is a channel, and the fatty materials pass easily."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/6/blocks/0/text",
+    "value": "The lecture counts three functions for the membrane lipids in order, and they are asked as the question, \"state the functions of the membrane lipids\":"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/7/blocks/2/text",
+    "value": "**Peripheral protein**: it is attached to the outer or the inner surface alone, and it does not cross the membrane. Its function is to act as an **enzyme** or a **receptor**. Note that some receptors are not peripheral: the insulin receptor itself is an integral transmembrane receptor, and what sits on the surface is the sugar chains attached to it."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/7/blocks/4/rows/1/2",
+    "value": "On the inner or the outer surface alone"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/8/blocks/1/text",
+    "value": "**Cement**: it glues the cell to the adjacent cell, so it fixes the tissues."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/8/blocks/4/text",
+    "value": "The third function helps explain the rejection of organs and of blood transfusion: the body rejects any cell that does not carry its mark. And it is also what lets the bacteria know how to stick to a certain tissue."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/9/blocks/4/text",
+    "value": "The essential difference: the active goes **against** the concentration gradient, and the passive goes **with** it. The details of every type and its examples are in the next chapter, but the lecture introduces them at the outset so that you are not confused when you see \"pump\" in the middle of the lecture."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/10/blocks/1/text",
+    "value": "If you want to go further: the body keeps these numbers by three control loops: a receptor that senses the change, a control centre (usually in the brain), and an effector that corrects. The correction of the wrong direction is \"negative feedback\", and it is the rule in the body; and positive feedback is rare and limited (like the contractions in labour and the clotting of blood). In this chapter nothing more is required of you than the idea: the body corrects deviations, and disease begins when the correction fails."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/10/blocks/2/text",
+    "value": "Homeostasis is not in the lecture, but it is the reason why all the physiology to come exists."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/11/blocks/5/text",
+    "value": "Multiple choice: the least abundant materials in the protoplasm are... (lipids and carbohydrates, 1% each)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/12/blocks/0/text",
+    "value": "Mixing up **the tissue** and **the organ**: the cells in a tissue are alike, the tissues in an organ are different."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/13/blocks/1/text",
+    "value": "The glycocalyx determines the blood group and the matching of a transfusion, which is what you ask about before any operation that bleeds. When you see a patient with swelling in the face after an extraction, you are seeing fluid that has gathered outside the cells because the membrane and the balance of fluids have been disturbed."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/3/blocks/1/text",
+    "value": "**Peripheral**: on the inner or the outer surface alone, and it acts as an **enzyme** or a **receptor**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/5/blocks/3/text",
+    "value": "Note that the lecture says the simple may also pass through a protein channel, so the real difference is the presence of **the carrier**, not the presence of channel."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/8/blocks/1/text",
+    "value": "**Osmotic pressure** is **the pressure that must be applied in order to stop the diffusion of the solvent**. The more the concentration of the solute rises the more the osmotic pressure rises."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/8/blocks/2/text",
+    "value": "These two definitions are asked literally. Their link to the clinic: if you put a solution whose concentration is lower than the blood (hypotonic) on a tissue, the water will enter the cells and they will swell; and if it is higher (hypertonic), the water will leave the cells and they will shrink. This is why the intravenous solutions have their concentration calculated precisely."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/9/blocks/5/text",
+    "value": "Its direct result: sodium is more **outside**, and potassium more **inside**. Its electrical result is that the inside becomes negative, and that underlies the resting potential that you will see in the chapter on the nerve. The pump also consumes a large part of the energy of the cell, because it works all the time."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/10/blocks/2/text",
+    "value": "That is, in short: the primary builds the gradient with a pump, and the secondary spends this gradient in transporting something else. If the pump stops, all the secondary transport stops after a while."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/14/blocks/1/text",
+    "value": "The Na⁺/K⁺ pump works in every cell, so any drug that stops it affects the heart and the nerve and the muscle together (like some heart drugs). Any intravenous solution in the clinic has its osmotic pressure calculated before it goes in, so that we do not cause haemolysis of the blood or swelling in the tissue."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/3/blocks/0/text",
+    "value": "The cervical part supplies the structures of the head and the neck. Its effect on the eye is four points:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/4/blocks/4/text",
+    "value": "The comparison of the saliva matters: **the sympathetic** gives little viscous concentrated saliva (you are afraid, so you feel dryness in your mouth), and **the parasympathetic** gives much watery dilute saliva (which is what increases before eating)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/5/blocks/0/text",
+    "value": "It happens because of **damage to the sympathetic supplying the head and the neck**, either experimentally or by disease. Its symptoms are five, and every symptom has its explanation:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/5/blocks/5/text",
+    "value": "**Vasodilatation**: the affected side looks redder than the normal, because of the loss of sympathetic constricting tone of the vessels of the skin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/5/blocks/6/text",
+    "value": "These five are asked as the question, \"state the symptoms of Horner with the explanation of each symptom\". The logical order: every symptom is **the opposite** of the function of the sympathetic in the same organ, so as soon as you know the function of the sympathetic you know the symptom."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/7/blocks/6/text",
+    "value": "Its secretion: **adrenaline 80%** and noradrenaline 20%. The adrenaline activates lipolysis and heat production, and increases the clotting of the blood by releasing the clotting factors from the liver, and stimulates **the reticular formation** in the brainstem so it increases the wakefulness and reduces sleep (insomnia)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/8/blocks/3/text",
+    "value": "The conclusion that is asked: the sympathetic **retains** the urine and the stool and **prepares** for ejaculation. The parasympathetic makes urination and defaecation happen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/9/blocks/1/text",
+    "value": "**The vessels of the skeletal muscle**: **dilatation** by a **cholinergic** effect, which makes the **Orbeli phenomenon** which increases the blood flow to the muscle, so it leads to: a better contraction, and **a delay in the onset of fatigue**, and **a quicker recovery from fatigue**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/11/blocks/4/text",
+    "value": "Note the difference that is asked: **the sympathetic** gives a **little viscous** salivary secretion, and **the parasympathetic** gives a **true, much, dilute** secretion. The parotid gland is on the ninth nerve, and the submandibular and sublingual on the seventh."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/12/blocks/1/text",
+    "value": "It inhibits **all the properties of the heart muscle**, so it lowers the heart rate and the force of contraction, and has a **constricting** effect on the coronary vessels (a predominant indirect one). The two ventricles receive **very few vagal fibres**, which makes **the ventricular escape phenomenon**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/12/blocks/5/text",
+    "value": "Contraction of the wall and relaxation of the sphincters in the oesophagus and the stomach and the small intestine and the proximal part of the colon."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/12/blocks/8/text",
+    "value": "Note that the vagus dilates the vessels of the bronchi and constricts the bronchial muscle, the exact opposite of the sympathetic. The asthmatic patient who takes a drug that stops the parasympathetic (an anticholinergic) improves because the bronchi dilate."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/15/blocks/2/text",
+    "value": "They are named so because **a small dose of nicotine** makes the same effect as acetylcholine in these places: inside **the CNS**, and **all the autonomic ganglia**, and **the end plate**, and **the adrenal medulla**. Their actions are **fast but short-lived**, and large doses of nicotine **stop them**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/15/blocks/5/text",
+    "value": "They are named so because the drug **muscarine** makes all the actions of acetylcholine in these places, and their actions are **slow but long-lasting**. They are present in **all the postganglionic parasympathetic fibres**, and in **some postganglionic sympathetic fibres** (the sweat glands and the vessels of the skeletal muscle)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/15/blocks/6/text",
+    "value": "**atropine and hyoscine** stop the muscarinic actions, and that underlies the use of the anticholinergics in the clinic."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/16/blocks/2/text",
+    "value": "**The places of release**: in **all the adrenergic fibres** (and they secrete mainly **80% noradrenaline**), and in **the chromaffin cells of the adrenal medulla** (the modified sympathetic ganglion) which secrete **80% adrenaline** and 20% noradrenaline. The release of the catecholamines from the adrenal medulla happens by **acetylcholine** secreted by the preganglionic splanchnic nerve."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/16/blocks/10/text",
+    "value": "Two kinds, **alpha** and **beta**, and each has subtypes, which is what explains why the sympathetic makes opposite effects in different organs:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/16/blocks/13/text",
+    "value": "The catecholamines from tyrosine, 85% re-uptake, and disabled by COMT and MAO. Alpha-1 vessels, alpha-2 feedback, beta-1 heart, beta-2 bronchi and uterus."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/20/blocks/0/text",
+    "value": "The autonomic system governs almost everything in the clinic. The anxiety before the injection raises the sympathetic: a faster pulse, a higher pressure, a dry mouth (little viscous sympathetic saliva), and hands that tremble. This is also the cause of the vasovagal fainting: the stimulation of the vagus lowers the pulse and the pressure suddenly."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/20/blocks/1/text",
+    "value": "The adrenaline in the anaesthetic solution affects the heart and the vessels directly, and the patient of blood pressure who takes beta blockers may show a slowness in the pulse. Any anticholinergic drug the patient takes (for the stomach or for asthma) will dry his mouth and make swallowing hard in the session."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/0/blocks/0/text",
+    "value": "The chapter of the blood is built on **four lectures** by Dr Sherin El-Arabi: the blood and its functions and the plasma proteins, then red blood cells and haemoglobin, then anaemia and polycythaemia, then haemorrhage and coagulation and the disorders of bleeding. And this order is exactly the order of the lectures."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/1/blocks/8/text",
+    "value": "**Against the bacteria** by white blood cells through phagocytosis and the production of antibodies."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/2/blocks/2/text",
+    "value": "**The cellular part, 45%**: red blood cells (RBCs), and white blood cells (WBCs), and the platelets."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/2/blocks/3/text",
+    "value": "The two numbers 55 and 45 are asked directly. If you want to remember: the plasma is a little more than half of the blood, and the cells less than half."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/4/blocks/4/text",
+    "value": "**Fibrinogen**: **the main one responsible for blood viscosity**, and clotting factor **I**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/5/blocks/0/text",
+    "value": "The lecture counts the functions of the plasma proteins, and this is a list that is asked as the question, \"state\":"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/6/blocks/0/text",
+    "value": "**The definition**: a clear deficiency in the plasma proteins. Its causes are five:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/6/blocks/7/text",
+    "value": "**Oedema and ascites**: because of the lack of osmotic pressure of the plasma proteins as a result of the lack of albumin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/6/blocks/8/text",
+    "value": "**A tendency to bleed**: because of the lack of clotting factors."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/6/blocks/9/text",
+    "value": "**A tendency to infection**: because of the lack of γ globulins."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/6/blocks/10/text",
+    "value": "The clinical link: a patient with liver cirrhosis has swelling in the feet and ascites in the abdomen and bleeding from the gum. The oedema is from the lack of albumin and the bleeding from the lack of clotting factors, and both because the liver does not make them. As for the gamma globulins, they are not from the liver, and they usually rise in liver cirrhosis, so the tendency to infection here is caused by the weakness of the immunity and the complications, not by a lack of gamma globulin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/7/blocks/0/text",
+    "value": "**The numbers** (asked in the practical course as well):"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/7/blocks/9/text",
+    "value": "Its being **without a nucleus and most of the organelles** increases **its capacity to carry the gases**, because the site that the nucleus would have occupied is now haemoglobin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/8/blocks/5/text",
+    "value": "The functions of red blood cells themselves: the transport of the respiratory gases, and a regulatory function (buffer). An important number: **every gram of haemoglobin carries 1.33 ml of oxygen**, and the iron must be in the **ferrous** state in order to bind the oxygen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/8/blocks/6/text",
+    "value": "**The normal concentration of haemoglobin** according to the practical sheet: **14 to 16 g/dL in the male**, and **12 to 14 g/dL in the female**, and **18 to 20 in the newborn** (and the reference table in the chapter on the laboratory rules is the one that is marked against). The theory lecture of the blood gives 13 to 17 for the male and 12 to 15 for the female. The haemoglobin is what gives the blood its red colour."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/9/headingEn",
+    "value": "The formation of red blood cells (erythropoiesis)"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/9/blocks/15/text",
+    "value": "**The vitamins**: B12 and folic acid are necessary for the division of red blood cells in the early stages of differentiation and maturation, and a lack of any of them makes **a megaloblastic anaemia**. And B6 and vitamin C are important as well."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/10/blocks/0/text",
+    "value": "**EPO** is a glycoprotein secreted from **the liver and the kidney**, and it increases with: **oxygen deficiency**, and **cobalt**, and **the androgen**, and **the prostaglandins**, and **the sympathetic stimulation**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/10/blocks/2/text",
+    "value": "Some athletes take EPO to improve the performance: it stimulates the formation of the cells so **a polycythaemia** happens. The athletes at risk: **the marathon runners** and **the cyclists**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/10/blocks/3/text",
+    "value": "**The risks**: the polycythaemia increases **blood viscosity**, and therefore:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/10/blocks/8/text",
+    "value": "EPO increases with oxygen deficiency and cobalt and the androgen, and its misuse causes increased viscosity and heart failure."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/11/blocks/0/text",
+    "value": "**The definition**: a deficiency in **the total number of red blood cells and/or the haemoglobin** below the normal for the age and the sex. And functionally: **a weakness of the delivery of oxygen to the tissues**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/11/blocks/2/text",
+    "value": "These five you will find in the practical course as well, and they are what determine the type of the anaemia."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/12/blocks/2/text",
+    "value": "Two kinds: **reduced formation**, and **increased breakdown**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/12/blocks/3/text",
+    "value": "**A lack of formation**: either **a lack of elements** (B12, folic acid, iron), or **a failure of the bone marrow** (aplastic anaemia) because of drugs or toxins or infection or radiation, and the disease affects all blood-cell lines of the blood so it makes **an anaemia and a lack of white cells and a lack of platelets**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/13/blocks/2/text",
+    "value": "**A defect in the cell membrane**: a hereditary defect in the membrane (**spherocytosis**) leads to a loss of the selective permeability, so the permeability to sodium increases and the water enters by osmosis and the cell bursts. The disease is hereditary, and the cells break down easily in the spleen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/13/blocks/3/text",
+    "value": "**An enzyme defect**: a lack of **glucose 6 phosphate dehydrogenase (G6PD)** reduces the reduced glutathione, so its oxidation leads to the oxidation of the fats of the cell membrane by oxidising substances (**fava beans, sulpha, the drugs of malaria, snake venom**) and its breakdown. The disease is **hereditary and X-linked recessive**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/13/blocks/5/text",
+    "value": "**The sickle**: a mutation in the gene of Hb makes an abnormal haemoglobin which is **HbS**, and under the conditions of oxygen deficiency the beta chains link and turn into a rigid insoluble rod (needle-shaped crystals), so the cell takes the shape of a sickle. The sickle cells block the small vessels so they make **a sickle crisis** on exposure to oxygen deficiency."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/13/blocks/12/text",
+    "value": "**Splenomegaly**: the site where the cells break down."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/14/blocks/1/text",
+    "value": "**The complications**: an abnormal increase in the cells, so **blood viscosity** increases, and therefore:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/14/blocks/4/text",
+    "value": "**A stagnant hypoxia, so cyanosis**, because a fall in blood flow increases the proportion of the reduced haemoglobin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/15/blocks/0/text",
+    "value": "**The definition**: preventing the loss of blood, that is **stopping the bleeding**. The stages are four in order:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/15/blocks/8/text",
+    "value": "**The platelets (thrombocytes)**: oval flat discs, their diameter **2 to 4 microns**, their number **150,000 to 350,000 per mm³**, and are formed in the bone marrow from large cells called **megakaryocytes** which release fragments into the circulation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/15/blocks/9/text",
+    "value": "**The functions of the platelets**: the support of the endothelium, and a weak phagocytosis, and **adherence** to the injured vessel wall, and **aggregation**, and the formation of **the plug**, and the formation of the clot by releasing stored clotting factors, and **the retraction of the clot**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/15/blocks/13/text",
+    "value": "The clotting factors are present in the blood in an **inactive (procoagulant)** form, and when they are activated they form **a stable fibrin network** that nets blood cells and forms **the clot** that closes the injured vessel."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/15/blocks/15/text",
+    "value": "**The mechanism**: **intrinsic** which depends on the components of the blood only, and **extrinsic** which needs **the tissue factor** from tissues outside the blood. The route: the intrinsic **12, 11, 9, 8** (measured by aPTT), and the extrinsic **7** (measured by PT), then a common pathway **X, then Xa**, then prothrombin, then thrombin, then fibrinogen, then fibrin (measured by TT)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/16/blocks/10/text",
+    "value": "These five are asked as the question, \"state the ways of preventing clotting in the laboratory\", and each has a different explanation: the calcium (because it is a cofactor), and the silicon (it prevents the activation of XII), and the rods (they remove the fibrinogen), and the cooling (it reduces the reactions), and the heparin (a direct anticoagulant)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/17/blocks/4/text",
+    "value": "**A defect in the vessel wall**: an increase of the fragility of the capillaries, and a lack of **vitamin C**, and the atrophy of the wall (like the elderly), and infection."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/17/blocks/12/text",
+    "value": "An important note: in **the practical sheet** it is written that the normal clotting time is **3 to 8 minutes**, and in the lecture on haemorrhage it is written **4 to 8 minutes**. The difference is in the lower limit only, and both are counted a normal clotting time, and the most famous reference in the lecture is **4 to 8**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/18/blocks/0/text",
+    "value": "The third lecture of the blood by Dr Sherin El-Arabi is devoted entirely to white blood cells: their number, and their types and proportions, and their functions (chemotaxis and migration and phagocytosis), and their disorders (the increase and the decrease and leukaemia). The handout of the blood has the same details."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/18/blocks/1/text",
+    "value": "This is why this chapter does not repeat them: the details of white blood cells are all in an independent chapter called **white blood cells**, and it is built on the same lecture, which is what you memorise from for the exam."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/18/blocks/2/text",
+    "value": "What concerns the blood chapter here is two things only: that white blood cells are the tool of **the defensive function** of the blood (the phagocytosis of the bacteria and the production of antibodies), and that **the aplastic anaemia**, when it hits the bone marrow, hits all blood cells so it causes with the anaemia **a lack of white cells (leucopenia)** and **a lack of platelets (thrombocytopenia)**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/18/blocks/3/text",
+    "value": "The details of white blood cells are in their independent chapter, and their role in the blood chapter is the defence, and their lack is accompanied by the aplastic anaemia."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/19/blocks/3/text",
+    "value": "State the causes and the manifestations of a deficiency of blood proteins."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/19/blocks/6/text",
+    "value": "State the factors affecting the formation of red blood cells."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/20/blocks/1/text",
+    "value": "Saying that prothrombin does not need vitamin K, or that it is **the only one** that needs it. The clotting factors that depend on vitamin K are **II, VII, IX and X**, together with **protein C and protein S**; prothrombin is one of them, not the only one, which is why **warfarin** affects more than one factor at the same time."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/21/blocks/1/text",
+    "value": "The sickle cell anaemia is very important in the clinic: oxygen deficiency and dehydration and infection and cold make a sickle crisis, so oxygen and warming and good hydration are needed in the session. The patient of chronic thalassaemia has problems in the bones and the face, and that changes the plan of orthodontic treatment."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/22/blocks/0/text",
+    "value": "The blood: 55% plasma + 45% cells. Its functions: transport, defence, regulation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/22/blocks/4/text",
+    "value": "The formation: oxygen deficiency, then EPO from the kidney and the liver, then the bone marrow. And iron and B12 and folic."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/22/blocks/5/text",
+    "value": "Anaemia: reduced formation or increased breakdown; and morphologically small or normal or large."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/1/headingEn",
+    "value": "The neuron: the parts and their functions"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/1/blocks/0/text",
+    "value": "**The neuron** is a cell that conducts and processes the signals in the nervous system, and consists of **a cell body (soma)** and **cell processes**: the dendrites and the axon."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/1/blocks/3/text",
+    "value": "A point in the lecture that is frequently asked: **the nerve cell is postmitotic after it matures, so it does not divide and does not regenerate through cell division**. The lecture ties that to the absence of a centrosome, but the more accurate account is that **many adult neurons keep a centriole** that builds a **primary cilium**; what stops the division is that the neuron has left the cell cycle, not the absence of centriole. But **the axon** can regenerate if the cell body is sound, and you will see that at the end of the chapter."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/2/blocks/0/text",
+    "value": "It begins from a conical part called **the axon hillock**, and it is **highly excitable and rich in sodium channels**, which makes it the site where the action potential starts."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/2/blocks/4/text",
+    "value": "The axon is covered by two sheaths: **the neurilemmal sheath** and **the myelin sheath**. The difference between them is a basic comparison question."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/3/blocks/2/text",
+    "value": "Note that **the neurilemmal sheath is responsible for the regeneration**, and the myelin is **the insulator**. This is why the peripheral nerves regenerate and the central ones do not, because the central myelin is from oligodendrocytes and does not make a regeneration tube."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/4/blocks/4/text",
+    "value": "When the nerve is stimulated four changes happen in order: **electrical**, and **excitability**, and **thermal**, and **metabolic**. (In the muscle a **mechanical** change is added to them, and that is in the muscle chapter.)"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/4/blocks/6/text",
+    "value": "A threshold = the least effective stimulus, and below it there is no action potential, and the single fibre follows the all-or-none law."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/5/blocks/0/text",
+    "value": "**The resting potential** is the difference between the electric potential between the inner and the outer surface of the cell membrane at rest. **The inside is negative with respect to the outside**, and the value differs from one cell to another from **-9 to -100 mV**, and in the neuron about **-70 mV**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/5/blocks/4/text",
+    "value": "**The cations (K⁺ and Na⁺)**: they leak at rest through the leakage channels. The membrane is **50 times more permeable to potassium** than to sodium, because the hydrated sodium ion is large."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/6/blocks/0/text",
+    "value": "**The action potential** is the changes in the potential of the membrane of the nerve when a threshold stimulus is applied. The stages in order:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/7/blocks/4/text",
+    "value": "**Repolarization**: the closing of fast sodium channels + the opening of voltage-gated potassium channels, so K⁺ goes out."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/7/blocks/6/text",
+    "value": "**Hyperpolarization**: a delay in the closing of potassium channels, so potassium goes out in excess for several milliseconds, and after that the pump returns the rest."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/8/blocks/5/text",
+    "value": "The absolute period is what sets the maximum frequency of the nerve: the nerve cannot send two action potentials simultaneously. If a stimulus arrives during the absolute period, it is lost."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/10/blocks/2/text",
+    "value": "**Retrograde degeneration**: in **the proximal part** of the axon and in **the cell body**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/10/blocks/10/text",
+    "value": "In the retrograde degeneration: the cell body **swells and becomes spherical**, and the short dendrites **disappear**, and the nucleus **moves to the side (eccentric)**, and the Golgi apparatus **fragments**. After that the regeneration begins."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/10/blocks/11/text",
+    "value": "The far part degenerates and the tube remains, and the proximal part and the cell body change and begin to regenerate."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/11/blocks/0/text",
+    "value": "The regeneration of **the cell body** begins after **20 days** from the cut of the nerve: the nucleus returns to the centre, and the cell returns to its size and its shape, and the Nissl granules and the Golgi return. The regeneration of the cell body is complete in about **80 days**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/11/blocks/2/text",
+    "value": "**The proximal stump** grows inside the proximal neurilemmal tube up to its cut end."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/11/blocks/3/text",
+    "value": "Then **from 20 to 100 branches** come out and search in all directions for the distal tube."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/11/blocks/7/text",
+    "value": "This is why the surgery brings the two ends together and sutures them, to reduce the distance that the branches must cross."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/12/blocks/0/text",
+    "value": "**The end plate (the neuromuscular junction)** is a specialised system of nervous transmission between the motor nerve and the muscle, and its role is **the translation of the motor nerve action potential into a muscle action potential one to one** reliably."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/12/blocks/6/text",
+    "value": "The arrival of the action potential at the nerve ending, then the opening of voltage-gated **calcium** channels."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/12/blocks/9/text",
+    "value": "It binds to the **nicotinic** receptors, then the opening of **ligand** sodium channels, then the depolarisation of the muscle membrane, then **the end plate potential (EPP)**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/14/blocks/0/text",
+    "value": "Saying that the neuron regenerates through cell division. The neuron is **postmitotic after it matures, so it does not divide**, and many neurons keep a centriole that builds a primary cilium; what regenerates is **the axon** if the cell body is sound."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/15/blocks/0/text",
+    "value": "The local anaesthetic closes the voltage-gated sodium channel in the axon of the nerve, so it prevents the depolarisation, so there is no action potential, so there is no sensation. The order of the loss of sensation in anaesthesia follows **the diameter of the fibre**: the thin unmyelinated fibres are affected first, so pain and temperature are lost before touch and movement."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/15/blocks/1/text",
+    "value": "The numbness that lasts for weeks after the extraction of an impacted tooth or after an injection near the nerve is explained by **an injury of the axon**: a Wallerian degeneration in the distal part, and a regeneration at 1 to 4 mm per day. If the distance is large, a neuroma may form and it is the cause of the continuous numbness or of the pain on touch."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/1/blocks/2/text",
+    "value": "What matters to you in this lecture specifically: **the skeletal muscle** is the one whose structure is explained in detail, because it is the model that has the fibre and the motor unit and the voluntary contraction."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/2/blocks/9/text",
+    "value": "**Two lateral cisterns + one transverse tubule between them = the triad**. The triad is what ties the electrical signal to the exit of calcium."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/3/blocks/4/text",
+    "value": "**The sarcomere** is **the functional (contractile) unit of the skeletal muscle**, and consists of: contractile proteins (myosin) arranged in the dark band A, and (actin and troponin and tropomyosin) in the light band I."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/4/blocks/6/text",
+    "value": "These five are asked as the question, \"state the changes that happen in the muscle fibre after an effective stimulus\", and the difference from the nerve is that the muscle has **the mechanical** added to it."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/4/blocks/7/text",
+    "value": "Electrical, excitability, metabolic, thermal, mechanical: five, and the fifth distinguishes the muscle."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/6/blocks/4/text",
+    "value": "A very important result in the lecture: **the breakdown of ATP is required for contraction and relaxation together**. If the ATP runs out (a lack of ATP), the muscle **cannot relax** and stays contracted, and this state is called **muscle rigor**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/7/blocks/4/text",
+    "value": "An example that fixes the difference: when you lift a cup and move it upwards, the muscle of the arm shortens and the tension is constant, this is **isotonic** and has done work. But when you hold the cup still in the air, the muscle pulls without shortening, this is **isometric** and there is no mechanical work."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/11/blocks/0/text",
+    "value": "The muscles of mastication are among the strongest muscles in the body for their size, and all of them are voluntary skeletal muscles, so they work by this same mechanism. Any defect in the calcium or the ATP shows in them quickly."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/11/blocks/1/text",
+    "value": "In the clinic, the muscle relaxants used in the cases of spasm of the muscles of the jaw work on the end plate (which we explained in the chapter on the nerve). The trismus after surgery of the jaw or in inflammation is a continuous contraction of the muscles of mastication, and its cause is nervous and reflex, not a change in the structure of the muscle."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/13/blocks/3/text",
+    "value": "When repeated stimuli arrive before the muscle relaxes, **summation** happens, and if the repetition increases we enter **tetanus**. The skeletal muscle makes tetanus, but **the cardiac muscle can never make tetanus** because its refractory period is long, and you will find that in the chapter on the heart."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/1/blocks/3/text",
+    "value": "The order from the inside to the outside: endocardium, then myocardium, then epicardium. The thickest layer is **the muscle**, and that is logical because it is the one that generates the force."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/2/blocks/3/text",
+    "value": "The intercalated discs are what turn millions of cells into one muscle that works as a unit. The gap junctions are **highly permeable to the ions** and **of low resistance** to the spread of the action potential, so the signal spreads between the cells quickly."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/4/blocks/0/text",
+    "value": "Because of the gap junctions, the tissue of the heart behaves as if it were **one mass (a syncytium)**. The lecture says that the heart is made of **two functional networks**:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/4/blocks/3/text",
+    "value": "The meaning of that is that **the heart physiologically behaves as if it were two chambers and not four**. This is asked in this wording literally."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/4/blocks/4/text",
+    "value": "The reason for the functional syncytium: the gap junctions are highly permeable to the ions and of low resistance to the spread of the action potential, so the impulse spreads to all the cells of the network quickly. This is also the explanation of **the all or none law** in the heart: the whole atrium contracts or none, and the whole ventricle contracts or none."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/5/blocks/2/text",
+    "value": "This 1% are the ones that make the beat, and the 99% are the ones that pump the blood. If the 1% stop, the heart stops even if the muscle is sound. If the muscle weakens (like heart failure), the beat is there but the pumping is weak."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/7/blocks/2/text",
+    "value": "Note that the number of the SAN in the lecture is **105 to 110**, and that is higher than the normal rate of the pulse (about 60 to 70) because the beat is generated quickly but the parasympathetic nerve (the vagus) holds it back all the time in the healthy person, so the actual rate falls. The summary of the difference: the standard references give the SAN about **70 to 80** and the AVN about **40 to 60**, because their numbers are resting rates under the brake, and the numbers of the lecture are the rates of spontaneous firing, and the rate at rest is always lower because of **the vagal tone**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/9/blocks/3/text",
+    "value": "**Chemical**: the catecholamines and thyroxine increase, and acetylcholine decreases. The ions: an increase of K⁺ stops the heart in diastole, and an increase of Ca²⁺ stops the heart in systole. And oxygen deficiency and an increase of H⁺ and CO₂ reduce the rhythm."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/10/blocks/0/text",
+    "value": "**The definition**: the ability of the heart muscle to contract to pump the blood into the circulation **against the peripheral resistance**. The contraction is called **systole**, and the relaxation is called **diastole**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/10/blocks/6/text",
+    "value": "The heart muscle **contracts completely or does not contract at all**, on condition that the conditions in which the contraction happens **stay constant**. The explanation is that the heart muscle is a functional syncytium, so it comes under this law in contraction."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/10/blocks/8/text",
+    "value": "If you stimulate the heart muscle with repeated stimuli at the end of every diastole, **every contraction becomes stronger than the one before it**, and after a number of contractions the force settles. The explanation is that the first stimulus makes thermal and chemical changes that **improve** the state of the muscle, so the second finds it in a better condition. The lecture warns: this phenomenon **does not contradict** the all or none law, because the all or none requires constant conditions, and here the conditions change."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/10/blocks/10/text",
+    "value": "**Within certain limits, the force of contraction of the heart muscle is directly proportional to the initial length of the muscle at the end of diastole** (that is, the volume at the end of diastole). Its importance is that it enables the heart to pump **an increase of the venous return** that reaches it. The law is **myogenic, not nervous**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/11/blocks/4/text",
+    "value": "This is why the lecture warns: **the intravenous injection of calcium must be very slow**, because the excess calcium stops the heart in systole."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/12/blocks/1/text",
+    "value": "A point in the lecture that is asked on its own: **the heart muscle does not make tetanus (never tetany)**. The reason is that the refractory period is long (it covers the whole contraction), so any new stimulus comes while the muscle is still in a refractory state, so there is no summation. This is a protective mechanism: if the heart made tetanus, it would not be able to fill with blood and would not pump."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/13/blocks/0/text",
+    "value": "**The definition**: the ability of the heart muscle to conduct the action potential from one part to another. The conduction system is made of **four specialised structures**:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/13/blocks/6/text",
+    "value": "The speeds of conduction in the different regions of the heart (asked as the question, \"state the speed of conduction\"):"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/14/blocks/1/text",
+    "value": "The cardiac cycle = a systole and a diastole following each other. The diastole begins with the filling of the ventricles, then the atrial contraction completes the filling, then the contraction of the ventricles closes and opens the valves and pushes the blood. The cardiac output = the stroke volume multiplied by the heart rate, and the heart adjusts it by Starling's law (an increase of the venous return = a stronger stroke) and by the sympathetic nerve. The blood pressure = the cardiac output multiplied by the total peripheral resistance. The numbers that are asked: the stroke volume about 70 ml, and the cardiac output about 5 litres per minute, and the normal pressure 120/80 mmHg."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/17/blocks/0/text",
+    "value": "The anxiety before an extraction raises the sympathetic nerve, so the pulse increases and the pressure rises and the contractility increases, which makes some patients lose consciousness or have an angina attack. The cardiac patients who take digitalis show a slowing of the pulse, so you must count the pulse before you begin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/17/blocks/1/text",
+    "value": "The adrenaline in the local anaesthetic solution affects the four properties of the heart: it increases the rhythm and the contractility and the excitability. If the patient has an arrhythmia or angina, we may use a solution without adrenaline."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/0/blocks/0/text",
+    "value": "The rules of the laboratory are not routine procedures memorised for the exam, they are what prevents the transmission of infection from a sample of blood to a student or a technician or a patient. The blood is the biological fluid we touch most in the laboratory, which is why the rules are built around it."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/4/blocks/0/rows/3/0",
+    "value": "The number of red blood cells"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/4/blocks/0/rows/6/2",
+    "value": "3 to 8 (Lee-White in the practical handout), and the lecture of haemorrhage gives 4 to 8"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/4/blocks/1/text",
+    "value": "These values are **the values of the practical sheet**, and they are the reference that is marked against in the course, and all the chapters are read from them. If a number in a theory lecture differs, like the clotting time 4 to 8 in the lecture on haemorrhage, and the haemoglobin 13 to 17 for the male and 12 to 15 for the female, then quote the number of the lecture in the theory and go by the number of the sheet in the practical."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/7/blocks/3/text",
+    "value": "Before touching the patient, and before a clean procedure, and after exposure to the body fluids, and after touching the patient, and after touching his surroundings. These moments are what decide when the hand is washed or disinfected."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/8/blocks/5/text",
+    "value": "It happens before touching the patient, and before a clean procedure, and after exposure to the body fluids, and after touching the patient, and after touching his surroundings. These five moments are asked in the exam in the form of \"state the occasions of the hygiene of the hands\"."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/9/blocks/3/text",
+    "value": "The coat protects the clothes and the arms, and the mask protects the nose and the mouth from the spray, and the eye protection protects the conjunctiva. The choice of the equipment depends on the possibility of exposure, not on the type of the sample only."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/9/blocks/5/text",
+    "value": "The glove is taken off first, then the coat, then the eye protection, then the mask, and the hygiene of the hands after that. The order matters because taking off the glove last contaminates the hands with everything the glove touched."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/10/blocks/1/text",
+    "value": "The laboratory is a place with rules that are not discussed: a clean coat, and gloves when dealing with the blood, and no eating of food, and the disposal of the sharp instruments in their containers. These rules are not formalities, they are what prevents the injury."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/10/blocks/3/text",
+    "value": "The skin is disinfected and left to dry, and a suitable tube is used, and the barrier is released gently, then the sample is mixed by inversion and not by shaking. The sample that is shaken violently has its cells break down and gives false results."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/10/blocks/7/text",
+    "value": "The sample is kept at a suitable temperature and analysed in a short time, and the data of the patient are written on it immediately. A sample without a name has no value and is not analysed."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/11/blocks/1/text",
+    "value": "The result is recorded in the notebook at the moment of reading it and not after the end of the session, because relying on the memory opens the door to error. The notebook is the evidence that you measured in fact."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/11/blocks/3/text",
+    "value": "The number and the unit and the method of measurement and the date of the session and any note on the sample. The unit is part of the result, so a number without a unit has no meaning."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/15/blocks/5/text",
+    "value": "The accident is recorded in detail: the time, and the tool, and the procedure, and what was done. The documentation protects the person and allows the follow-up."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/24/blocks/1/text",
+    "value": "**The physiological explanation:** the blood may carry viruses that are transmitted through the wound, and the risk of transmission depends on the type of the virus and the quantity of the blood and the state of the source. The time is an important factor because some prophylaxis must begin quickly."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/25/blocks/3/text",
+    "value": "A sample with no identity is destroyed and not analysed, and the error in the identity is more dangerous than the loss of sample."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/0/blocks/0/text",
+    "value": "The haematocrit is the simplest number that tells you the proportion of the cells in the blood. If the proportion is low, there is anaemia, and if it is high, the blood is concentrated usually because of a lack of fluids. And this number is measured in minutes with simple tools, which is why it is the first test in any doubt of anaemia or dehydration."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/1/blocks/0/text",
+    "value": "The haematocrit or **the packed cell volume (PCV)** is **the proportion of the volume of red blood cells to the total volume of the blood** after centrifugation, and it is expressed as a percentage (or L/L)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/1/blocks/5/text",
+    "value": "**The idea of the measurement**: we separate the blood into two layers by centrifugation; red blood cells settle below (their density is higher), and the plasma stays above. The proportion of the height of the column of the cells to the total volume = the haematocrit."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/3/blocks/5/text",
+    "value": "Read the result: the column of red blood cells divided by the total volume multiplied by 100, or use the reader card."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/4/blocks/1/text",
+    "value": "**A useful relation**: the haemoglobin (g/dL) is about the haematocrit divided by 3. If the two numbers are not proportionate, there is a reason that must be explained (or an error in the measurement)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/7/blocks/1/text",
+    "value": "When the blood is subjected to a rapid centrifugation, the heavier cells settle at the bottom, and the lighter plasma rises to the top. The layer between them is the white layer (the buffy coat) which contains white blood cells and the platelets, and its volume is small."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/7/blocks/3/text",
+    "value": "The haematocrit is the volume of red blood cells divided by the total volume of the blood multiplied by a hundred. And that is why it is a percentage and not an absolute number, and any change in the volume of the plasma changes the proportion even if the number of the cells has not changed."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/7/blocks/5/text",
+    "value": "The modern apparatuses calculate the haematocrit from the number of red blood cells and the mean corpuscular volume, and that means that an error in either of them shows in the result. And that is why understanding the manual method first is preferable, because it shows the physiological meaning."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/8/blocks/1/text",
+    "value": "In the normal cases, the haematocrit is about three times the concentration of the haemoglobin in grams per decilitre. This is a useful approximation in a quick review, but it is not valid as a substitute for the measurement, because it differs in the macrocytic anaemia and the microcytic anaemia."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/8/blocks/3/text",
+    "value": "If the cells are small (iron deficiency), the proportion falls more than the haemoglobin. If they are large (a lack of B12), the proportion is relatively higher. And that is why reading the two together with the mean corpuscular volume gives a more accurate picture."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/9/blocks/3/text",
+    "value": "An anaemia of iron deficiency gives small cells and a low haematocrit. An anaemia of a lack of a certain vitamin gives large cells and a low haematocrit as well. The number is one but the cause is different."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/10/blocks/3/text",
+    "value": "That a low haematocrit is always interpreted as an iron deficiency. In reality the causes are many, and the distinction needs the mean corpuscular volume and the iron stores."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/12/blocks/1/text",
+    "value": "In adult men from 44 to 48 percent, and in women from 40 to 44 percent, and in the newborn from 52 to 56 percent, and it is the same range of the practical sheet that is fixed in the table of the normal values. The values in the children and the infants differ, which is why they are not compared with the range of the adults."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/14/headingEn",
+    "value": "The relation between the haematocrit and blood viscosity"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/14/blocks/1/text",
+    "value": "The more the proportion of the cells rises, the more blood viscosity rises, and the more the effort the heart makes to push it. And that is why a very high haematocrit is not just a number, it is a risk factor for the heart and the vessels."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/14/blocks/3/text",
+    "value": "In severe dehydration, the haematocrit rises and the viscosity rises with it, so the speed of the flow in the capillaries falls, and that explains the dizziness and the tiredness and the dryness of the mouth in the same patient. In severe anaemia the opposite happens: a lower viscosity and a faster flow but a lower capacity to carry oxygen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/15/blocks/6/text",
+    "value": "A number with no context has no meaning, and the documentation makes the context."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/19/blocks/1/text",
+    "value": "**Its definition**: the percentage of the volume of red blood cells to the total volume of the blood."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/19/blocks/3/text",
+    "value": "**The factors that determine its value**: the volume of red blood cells, and the volume of the plasma."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/21/blocks/2/text",
+    "value": "**The practical step:** postponing the elective procedure, and referring the patient to a physician to complete the picture (the haemoglobin, the size of the cell, the iron stores), and explaining the result in clear language, and reassessing after the correction. In the case of acute pain, the case is managed in coordination with the physician and not by an absolute postponement."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch09/sections/23/blocks/0/text",
+    "value": "**What is measured in the haematocrit?** The proportion of the volume of red blood cells to the total volume of the blood."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/0/blocks/0/text",
+    "value": "The haemoglobin is the number that measures the ability of the blood to carry oxygen directly. The Sahli method is a simple old method, but it teaches you an important principle: turning the measured material into a colour and then comparing the colour with a known scale."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/1/blocks/0/text",
+    "value": "We measure **the concentration of the haemoglobin in the blood** in grams per decilitre (g/dL). The haemoglobin is the protein that carries the oxygen inside red blood cells, so its value reflects **the ability of the blood to transport oxygen**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/9/blocks/5/text",
+    "value": "It is not valid for measuring the abnormal types of haemoglobin, and it may be affected by an increase of white blood cells or the fats in the sample. And that is why the modern methods are the reference when they are available."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/10/blocks/1/text",
+    "value": "**The theoretical range** in the adult man is about 13 to 17 grams per decilitre, and in the woman about 12 to 15. The natural difference between them is because of the hormones and the muscle mass and not because of a disease."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/10/blocks/3/text",
+    "value": "Drawing the blood with a delay in the analysis, or placing the sample in a hot place, or using a wrong anticoagulant, or the breakdown of the sample. All of them change the result before the measurement even begins."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/11/blocks/1/text",
+    "value": "A low haemoglobin with a normal number of cells means a lack in the content, and with a low number it means a lack in the production. The reading is with the smear and not alone."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/11/blocks/3/text",
+    "value": "Pallor, and quick tiredness, and shortness of breath with effort, and a fast pulse. These are general symptoms but they direct the examination and make it faster."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/11/blocks/5/text",
+    "value": "The patient with severe anaemia may faint in the chair or bleed more than expected, which is why he is asked about tiredness and pallor before the procedure. A very low number means a referral before the treatment."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/14/blocks/3/text",
+    "value": "A low haemoglobin with a small mean volume suggests an iron deficiency. A low haemoglobin with a large mean volume suggests a lack of a vitamin. A low haemoglobin with a normal volume in a patient with chronic inflammation suggests the anaemia of chronic disease."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch10/sections/17/blocks/0/text",
+    "value": "The haemoglobin is measured by turning it into a stable colour compound and comparing it with a scale, and the manual method teaches the principle and the automated methods give a higher accuracy. The result is read with the number of the cells and the mean volume, and it affects directly the tolerance of the patient and the decision of the procedure."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/0/blocks/0/text",
+    "value": "The counting of red blood cells is the test that tells you how many cells the patient actually has, and not a proportion only. The difference between the count and the proportion matters: the proportion may be normal and the number low if the size of the cell is large, or the opposite."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/1/blocks/0/text",
+    "value": "We count **the number of red blood cells in one microlitre of blood** (×10⁶/µL). The direct count measures **the mass of the cells** and not the concentration of the haemoglobin, so it measures something different from the Hb and the Hct."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/5/blocks/0/rows/0/1",
+    "value": "The number of red blood cells"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/8/blocks/3/text",
+    "value": "The blood is diluted with a fluid that prevents the clotting and preserves the shape of the cells, because a direct count of whole blood is impossible with this large number. The factor of the dilution enters the final calculation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/8/blocks/5/text",
+    "value": "The final number = the counted number × the factor of the dilution × the factor of the volume. Because every one of these factors has conditions, any error in one of them shows directly in the result."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/10/blocks/5/text",
+    "value": "The first mistake: considering the automated count a complete substitute for the microscopic examination. The second mistake: reading the number with no smear. The third: forgetting that the clumping in the smear may be false."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/11/blocks/3/text",
+    "value": "A lack of plasma makes the concentration higher than it really is, so the number appears high. The correction needs knowledge of the state of the patient and not the number alone."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/14/blocks/3/text",
+    "value": "A low number with a low haemoglobin and a small mean volume suggests an iron deficiency. A low number with a large mean volume suggests a lack of B12 or folate. A normal number with a low haemoglobin suggests a defect in the formation of the haemoglobin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/18/blocks/4/text",
+    "value": "**Chronic inflammation**: it affects cell production through hepcidin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/21/headingEn",
+    "value": "The numbers of red blood cells that are asked in the practical"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/21/blocks/0/rows/0/1",
+    "value": "The number of red blood cells"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/21/blocks/5/text",
+    "value": "The practical sheet asks this question in the form of \"complete: the normal number in the female... and in the male... and in the newborn...\", and it asks as well \"why are the numbers of the males higher than the females?\" and \"why is the newborn higher than the adult?\". The answers are above."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/23/blocks/0/text",
+    "value": "A patient has severe inflammation of the gum and bleeding on cleaning, and his count of red blood cells is slightly low with pallor."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/23/blocks/1/text",
+    "value": "**The physiological explanation:** the chronic bleeding from the gum may lead to a gradual loss of iron, so the formation of the haemoglobin falls and the cells become small, and the number falls with time. The picture is not explained by the infection alone."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch11/sections/25/blocks/0/text",
+    "value": "**What underlies the manual count?** A known volume above squares of a known grid."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/0/blocks/0/text",
+    "value": "The blood group is the first thing that is asked about before any transfusion, and any error in it may cause a dangerous haemolytic reaction. In dentistry, knowing the group is part of the file, and if a large bleeding happens in the surgery of the mouth or in an accident, the group is known and ready."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/0/blocks/1/text",
+    "value": "The subject explains an important idea as well: the body knows \"itself\" from \"the other\" at the level of the cell, and that underlies the immunity against foreign blood."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/1/blocks/0/text",
+    "value": "We determine **the type of the antigens on the surface of red blood cells** of the ABO system and the Rh system, which is what determines the blood group."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/1/blocks/5/text",
+    "value": "**The principle**: we put drops of blood with **antisera** (anti-A, anti-B, anti-D). If the cells carry the suitable antigen, the antibodies bind the cells to each other so **agglutination** appears. The presence of the agglutination = the presence of antigen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/6/blocks/1/text",
+    "value": "On the surface of the red cell there are sugar antigens, the most important of which are A and B. The presence or the absence of antigen is what determines the group: A or B or AB or O."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/6/blocks/5/text",
+    "value": "The antibodies are present beforehand with no previous exposure in the ABO system, which is why an incompatible transfusion causes an immediate breakdown of the cells of the donor, and it is the most dangerous type of the reactions."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/7/blocks/1/text",
+    "value": "It is the strongest antigen in the Rh system, and the one who carries it is called positive and the one who does not carry it negative. Its importance is that it stimulates strong antibodies on exposure."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/7/blocks/3/text",
+    "value": "On the transfusion of positive blood to one who is negative, or in pregnancy when a negative mother carries a positive fetus. The danger appears on the second exposure and not the first, because the body needs time to make the antibodies."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/8/blocks/1/text",
+    "value": "The forward test looks for the antigen on the cells with known antibodies, and the back test looks for the antibodies in the serum with cells of a known group. The two together protect from the error in the determination of the group."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/9/blocks/3/text",
+    "value": "The cells compatible with the group of the patient are transfused, and the matching is examined before the transfusion, and every unit is recorded by its number. The error in the labelling is the most dangerous cause of a haemolytic reaction."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/11/blocks/0/text",
+    "value": "**The indications of the transfusion**: the replacement of the volume of the blood or the replacement of a missing element. In detail as in the handout:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/12/blocks/2/text",
+    "value": "**The number of red blood cells falls** because of the haemolysis."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/12/blocks/15/text",
+    "value": "**Allergic reactions** because of white blood cells and the platelets, and **pyrogenic reactions**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/12/blocks/16/text",
+    "value": "The stored blood loses pH and cells and platelets and factor VIII. The incompatibility makes chest pain and jaundice and kidney failure, and the rest an overload and infection and potassium and calcium and allergy."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/13/blocks/4/text",
+    "value": "**And how does the mother become sensitised?** By two things: **a previous positive transfusion**, or **a previous birth of a positive child** to a negative mother. The danger appears on **the second exposure**, because the body needs time to make the antibodies."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/15/blocks/5/text",
+    "value": "A dose of the anti-D globulin is given to the negative mother in the situations in which the blood of the fetus mixes with hers, to prevent the formation of the antibodies. This is a clear example that prevention is built on understanding the immunity and not on treating the disease after it happens."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/16/blocks/1/text",
+    "value": "The agglutination means the presence of antigen, and its absence means its absence."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/17/blocks/3/text",
+    "value": "For this reason the rule is not memorised as one sentence, but it is separated: cells or plasma. The exam depends on this detail specifically."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/18/blocks/5/text",
+    "value": "Is the result consistent with the history? Was it recorded in the correct unit? Did it need a confirmation? The complete documentation is what protects the patient and protects the team."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/19/blocks/0/text",
+    "value": "The blood group is determined by antigens on the cell and antibodies in the plasma, and the Rh system adds the antigen D with a special importance in pregnancy. The test is simple in its form and precise in its conditions, and the error in it begins from the sample and ends at the patient."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/21/blocks/2/text",
+    "value": "**The agglutination = the presence of antigen**, and the absence = the absence of antigen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch12/sections/24/blocks/0/rows/3/1",
+    "value": "Reagents against A and B and D, an agglutination means the presence of antigen, a reading after a fixed time"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/1/blocks/0/text",
+    "value": "We measure **the rate of sedimentation of red blood cells** in a column of blood within an hour, and it is expressed in millimetres per hour (mm/hr). The measurement is not a specific diagnosis, but it is **a non-specific indicator of the presence of inflammation or an active disease**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/1/blocks/5/text",
+    "value": "**The physical principle**: red blood cells are heavier than the plasma so they settle downwards. Their sedimentation speeds up if **the acute phase proteins** increase (especially fibrinogen and the globulins) because they reduce the surface charge of the cells so their repulsion is prevented so they clump (rouleaux) and fall faster. If **the albumin** falls, the sedimentation increases as well. And **anaemia** raises the ESR, and **polycythaemia** or **sickle cells** lower it."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/6/blocks/1/text",
+    "value": "In the normal state, the surface of red blood cells is negative so they repel and stay suspended. When certain proteins in the plasma increase, especially fibrinogen and the globulins, the repulsion falls so the cells clump in the form of columns (rouleaux) and fall faster."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/6/blocks/3/text",
+    "value": "The number expresses the distance to which the cells have fallen in a fixed time. The more the clumping rises the more the distance rises, so the number is higher. And that is why the sedimentation measures the properties of the plasma and the cells together, and not one thing."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/7/blocks/3/text",
+    "value": "A polycythaemia or a small size of the cells, and an abnormal shape of the cell, and a delay of the analysis. All of them make the reading less than the truth."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/7/blocks/5/text",
+    "value": "A graduated tube is filled up to a certain mark and left an hour, then the distance to which the cells have descended is read. The first reading is in the first hour, and it is extended to two hours in some methods."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/7/blocks/7/text",
+    "value": "Because the common question: a patient with inflammation and a normal sedimentation rate, so what is the explanation? The answer is that the rate may be normal at the beginning or with factors that lower it, and that it does not exclude the inflammation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/8/blocks/5/text",
+    "value": "The first mistake: using it as a diagnostic test for a particular disease. The second: ignoring the anaemia and the pregnancy in the interpretation. The third: reading one hour instead of the two hours in the methods that require that."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/10/blocks/3/text",
+    "value": "Acute and chronic infection, and the diseases of autoimmunity, and the inflammation of the bone, and some tumours, and pregnancy, and anaemia. A severe rise calls for a wider assessment."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/12/blocks/1/text",
+    "value": "The sedimentation is usually requested with a complete blood picture and with the C-reactive protein. The comparison between the three gives a clearer picture than any single number: the sedimentation reflects the cumulative change in the proteins, and the C-reactive protein reflects the present inflammation quickly, and the complete picture shows the state of the cells."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch13/sections/21/blocks/0/text",
+    "value": "**What does the sedimentation measure?** The extent of the speed of the falling of red blood cells in a vertical tube."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/0/blocks/0/text",
+    "value": "The bleeding time and the clotting time are two simple tests that measure two different sides of haemostasis: the ability of the vessels and the platelets to form a temporary plug, and the ability of the clotting factors to form fibrin. The two are not substitutes for each other, and not substitutes for the modern tests."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/8/blocks/1/text",
+    "value": "Haemostasis has three stages: the constriction of the vessel, then the formation of the platelet plug, then the cascade of coagulation that produces fibrin. The bleeding time reflects the first two stages, and the clotting time reflects the third stage."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/8/blocks/3/text",
+    "value": "A small uniform wound is made in the skin and the time is measured until the bleeding stops. If the time is long, the problem is usually in the platelets or the vessel wall."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/8/blocks/5/text",
+    "value": "The blood is placed in a glass tube and the time is measured until it clots. If the time is long, the problem is usually in the clotting factors."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/9/blocks/1/text",
+    "value": "The acute lack causes a bleeding of the skin and the mucous membranes like the bruises and the bleeding from the gum, and it is the first thing that comes to your mind in a patient who bleeds with no local cause. The examination begins from the number of the platelets."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/11/blocks/3/text",
+    "value": "A lack of the platelets or a functional defect in them, or a disease in the vessel wall, or some drugs like aspirin. And that is why a repeated bleeding of the gum with a normal platelet count may suggest a functional defect."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/13/blocks/1/text",
+    "value": "The old tests like the bleeding time and the clotting time have been replaced in many laboratories by more accurate tests like the prothrombin time, and the partial thromboplastin time, and the platelet count, and the specialised functions of the platelets. In spite of that their educational value remains great because they show the difference between the stages of haemostasis."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/19/blocks/1/text",
+    "value": "**The clotting time (CT)**: the time needed for the blood to clot, and it **measures the efficiency of the intrinsic pathway of coagulation**. Its normal in the practical handout is **3 to 8 minutes**. It is prolonged in: **haemophilia**, and **a lack of vitamin K**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch14/sections/22/blocks/1/text",
+    "value": "**The physiological explanation:** a long bleeding time with a normal platelet count suggests a functional defect of the platelets or a problem in the vessel wall, and not a lack of the number."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/0/blocks/0/text",
+    "value": "The pulse is the simplest vital sign that can be measured with no instrument, and it gives you in seconds information about the rate of the heart and its regularity and the force of the push. In any emergency in the clinic, the first thing you touch is the pulse."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/7/blocks/1/text",
+    "value": "The patient in a comfortable position, and the arm supported at the level of the heart, and the hand relaxed. The pulse is not measured directly after effort unless the measurement is for the purposes of a comparison."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/7/blocks/5/text",
+    "value": "The rate and the regularity and the force of the pulse and the symmetry between the two sides are recorded. These details are what make the value of the measurement, and not the number alone."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/8/blocks/5/text",
+    "value": "Because a strong pressure on the carotid may slow the heart itself, which is why it is never pressed on the two sides together. The correct place is part of the safety of the examination and not of its perfection."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/9/blocks/1/text",
+    "value": "It indicates that the heart works fast but does not pump enough, as in a lack of the volume of the fluids. The response is by improving the position of the patient and calling for help and not by waiting."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/9/blocks/3/text",
+    "value": "It may indicate a rise inside the skull, and it may be caused by a drug. The distinction needs the history and not the pulse alone."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/11/blocks/3/text",
+    "value": "A regular pulse has equal intervals. An irregularity may be regular in its irregularity (a repeated pattern) or random, and the distinction between them needs a longer measurement."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/11/blocks/5/text",
+    "value": "A strong pulse indicates a good push, and a weak one a lower push or a fall of the pressure. The thready (very weak) is a sign of danger."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/13/blocks/3/text",
+    "value": "The heart is listened to and the pulse is felt at the same time for a full minute, then the two numbers are compared. This is a simple skill but it reveals states in which the pulse alone does not show."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/15/blocks/4/text",
+    "value": "**The bleeding**: **a fast pulse** is the first sign of the haemorrhagic shock, and it is faster than the fall of the pressure and than the fall of the haemoglobin; and the fall of the pressure is a relatively late sign as the chapter on the pressure says."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/18/blocks/0/text",
+    "value": "The practical sheet asks about every pulse with the same four points: **define or locate**, then **how to examine**, then **the importance**, then **the precautions**. These are the answers:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch15/sections/20/blocks/1/text",
+    "value": "**The physiological explanation:** the speed is consistent with an increase of the sympathetic activity because of the anxiety or the pain or the effect of a vasoconstrictor. The quick improvement with rest supports that the cause is temporary and not a real arrhythmia."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/4/blocks/0/rows/0/2",
+    "value": "The diastolic"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/7/blocks/3/text",
+    "value": "The pressure = the cardiac output × the peripheral resistance. The cardiac output depends on the heart rate and the stroke volume, and the resistance depends on the diameter of the small arteries. And that is why any change in one of the two sides changes the pressure."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/7/blocks/5/text",
+    "value": "In the short term the baroreceptors in the carotid sinus and the aorta work to modify the sympathetic and the parasympathetic. In the long term the kidney regulates the volume of the fluids and the hormones."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/8/blocks/1/text",
+    "value": "When the cuff is inflated blood flow in the artery stops. When it is emptied gradually the blood begins to pass in the form of disturbed pulses that make audible sounds, and they are the Korotkoff sounds."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/9/blocks/1/text",
+    "value": "The cuff is wrapped around the arm and inflated until it closes the artery, then the air is emptied gradually. The first sound heard with the exit of the air is the systolic pressure, and the last sound before its disappearance is the diastolic pressure."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/9/blocks/5/text",
+    "value": "The sitting of the patient for minutes, and the arm at the level of the heart, and no talking, and no coffee or smoking before the measurement. These conditions are not details, they are what gives the number a meaning."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/11/blocks/3/text",
+    "value": "A very high measurement with symptoms means postponing the procedure and referring. A high measurement with no symptoms means repeating the measurement and reassuring and then following up with caution."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/13/blocks/1/text",
+    "value": "A chronic high pressure is common, and it is usually with no symptoms, and it is a risk factor for the heart and the kidney and the vessels. The physician diagnoses after repeated readings, not after one reading."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/15/blocks/1/text",
+    "value": "The blood pressure in the adults is classified according to the thresholds of the World Health Organization: it is counted high on reaching 140 over 90 or more in the repeated measurements in the clinic, and there are intermediate categories that need a follow-up. The thresholds are reviewed periodically, which is why the present source is referred to at the decision."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/20/blocks/2/text",
+    "value": "**When you read**: at **the reappearance of the pulse** and feeling it during **the slow emptying** of the pressure of the cuff."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch16/sections/22/blocks/2/text",
+    "value": "**The practical step:** postponing the elective procedure, and documenting the readings, and referring the patient to the physician, and explaining the reason frankly, and reassessing after the beginning of the treatment. In the case of severe pain the case is managed in coordination with the physician."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/0/blocks/2/text",
+    "value": "> **A note:** in the college book, the ECG is part of the chapter on the heart and the circulation, and we put it here as an independent chapter because it needs a special detail in the measurement and the interpretation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/1/blocks/4/text",
+    "value": "**Why do we measure it?** The assessment of palpitations and irregularity, chest pain, fainting, and the follow-up of the cardiac patients. In dentistry: before general anaesthesia or in a patient with a known cardiac disease, and for the detection of an undiagnosed irregularity."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/2/blocks/0/text",
+    "value": "The action potential in the heart muscle is recorded from electrodes on the skin. **The positive electrode reads negative if the wave goes away from it**, and that underlies the shape of the waves."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/9/blocks/5/text",
+    "value": "A different speed changes the shape of the tracing and does not change the heart, which is why the speed must be read before any temporal interpretation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/10/blocks/1/text",
+    "value": "Chest pain, or shortness of breath, or palpitations with dizziness, or fainting with no clear cause. Any one of them means stopping the procedure and assessing the state."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/10/blocks/5/text",
+    "value": "The first mistake: postponing the referral until the diagnosis is confirmed. The second: interpreting a normal tracing as a complete safety. The third: neglecting the family history of the diseases of the heart."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/18/blocks/0/text",
+    "value": "The practical sheet gives a tracing in **the lead V6** and asks about the wave and the segment, which is what is marked against:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/18/blocks/7/text",
+    "value": "The sheet asks in the same form: \"write a comment on the T wave\", then \"a comment on the ST segment\", then \"a probable diagnosis\". The order of the answer: the description of the shape, then the meaning of the normal or the abnormal shape, then the diagnosis."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/20/blocks/1/text",
+    "value": "**The physiological explanation:** the pacemaker regulates the beat electrically, and some electrical apparatuses used in the mouth may affect its work, which is why the type of the device is known first."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch17/sections/22/blocks/3/text",
+    "value": "**What is the benefit of its calibration?** Determining the value of the height of the wave in volts."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/0/blocks/1/text",
+    "value": "In the practical the exam gives two or three cases on a sheet of tests and says to you: calculate the indices and determine the type of the anaemia. If you know the indices, you will answer in a minute."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/1/blocks/0/rows/4/1",
+    "value": "The extent of the difference between cell sizes"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/1/blocks/6/text",
+    "value": "MCV a volume, MCH a quantity, MCHC a concentration, RDW the difference between the sizes."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/2/blocks/5/text",
+    "value": "**the MCHC** distinguishes: it falls in the iron deficiency and the thalassaemia, and **it stays normal in a lack of B12**, and **it rises above 35% in the haemolytic anaemia** like spherocytosis and the sickle and the G6PD deficiency."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/2/blocks/6/text",
+    "value": "**An important precision:** a rise of the MCHC above 35% is mainly a sign of **spherocytosis** (and of some cases of the immune haemolysis); as for the sickle and the G6PD deficiency, the MCHC is usually **normal**, and what distinguishes them is **the smear** and not the number. In the exam: the question 'the MCHC rises above 35%' has the answer **the haemolytic anaemia** with spherocytosis as the example."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/3/blocks/5/text",
+    "value": "**The aplastic**: the MCV and the MCH and the MCHC are normal, with **a lack of white blood cells and the platelets** as well (because the disease affects all blood-cell lines of the marrow)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/3/blocks/6/text",
+    "value": "**The haemolytic**: the MCHC **high**, and the smear shows the cause: **the loss of central pigment** in spherocytosis, and **sickle cells** in the sickle, and **Heinz bodies** in the G6PD deficiency."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/4/blocks/6/text",
+    "value": "The result: **a microcytic hypochromic anaemia**, and the most famous of its causes is **the iron deficiency**. If the RDW is high, that supports the iron deficiency; and if it is normal, we think of thalassaemia."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/6/blocks/3/text",
+    "value": "In which types of anaemia is the MCV normal? In which is it low? In which is it high?"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/6/blocks/4/text",
+    "value": "In which type is the MCHC normal? In which is it low? In which is it high?"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/6/blocks/5/text",
+    "value": "The RDW is normal in... and high in..."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/6/blocks/6/text",
+    "value": "In the aplastic anaemia, what does the CBC show a lack of? (The red cells and white blood cells and the platelets)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/6/blocks/7/text",
+    "value": "The target cells are a sign of... and..., and the cells with the lost central pigment a sign of..., and the Heinz bodies a sign of..."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/6/blocks/8/text",
+    "value": "Multiple choice: the MCV rises in all of the following except... (the iron deficiency)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch18/sections/7/blocks/1/text",
+    "value": "If the MCHC is high with sickle cells, then this is a patient of the sickle, and that changes the plan of the anaesthesia and the timing and the oxygen. If the MCV is high, then this is a lack of B12, and note that it may be because of **a lack of the intrinsic factor** (pernicious anaemia) or a nutritional problem or a drug."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/0/blocks/0/text",
+    "value": "This chapter is built on **the third lecture of the blood** by Dr Sherin El-Arabi, and it is devoted entirely to white blood cells, and the same details are in the handout of the blood."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/0/blocks/1/text",
+    "value": "The white cells are the tool of **the defensive function** of the blood that you read about in the blood chapter. And understanding them makes you read the complete blood picture correctly: the neutrophils tell you a bacterial infection, and the lymphocytes tell you a viral infection, and the eosinophils tell you an allergy or worms, and a severe deficiency means the patient is exposed to infection."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/1/blocks/0/text",
+    "value": "**The white cells (leucocytes)** are cells **with a nucleus**, unlike red blood cells which have no nucleus."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/1/blocks/3/text",
+    "value": "Note the numerical difference: red blood cells in millions (5.5 to 6.5 million per mm³), and white blood cells in thousands (4000 to 11000 per mm³). That is, red blood cells are about a thousand times more numerous."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/1/blocks/4/text",
+    "value": "From 4000 to 11000 per mm³, with a nucleus, and are formed in the bone marrow and the lymph nodes."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/2/blocks/3/rows/0/2",
+    "value": "The proportion of white blood cells"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/2/blocks/4/text",
+    "value": "These proportions are asked directly, and their order from the most to the least: **neutrophils, then lymphocytes, then monocytes, then eosinophils, then basophils**. The neutrophils are the most numerous type, and the basophils the least."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/2/blocks/5/text",
+    "value": "Granular: neutrophils and eosinophils and basophils. Agranular: lymphocytes and monocytes. The neutrophils 60 to 70% and the lymphocytes 20 to 30%."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/3/headingEn",
+    "value": "The functions of white blood cells: chemotaxis and migration and phagocytosis"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/3/blocks/0/text",
+    "value": "The lecture counts the functions of white blood cells in order, and every one has a definition that is asked:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/3/blocks/1/text",
+    "value": "**Chemotaxis**: the response of white blood cells to a directing chemical effect. The chemical substances (the toxins of the bacteria or the products of the breakdown of the tissues) are released at the place of the infection so they attract the cells from the nearby capillaries and make them migrate towards the infected area."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/3/blocks/2/text",
+    "value": "**Diapedesis**: the ability of white blood cells to migrate through **an intact wall of a capillary that is not perforated**, by squeezing themselves through the pores of the capillaries to reach the place of the infection. In the infected area the pores enlarge so they ease the migration."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/3/blocks/6/text",
+    "value": "The difference between the chemotaxis and the migration is often confused: **the chemotaxis** is that the chemical substance calls the cell, and **the migration** is that the cell crosses the capillary wall itself in order to arrive. The first is a signal, and the second is a movement."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/4/blocks/0/text",
+    "value": "**The proportion**: **60 to 70%** of white blood cells, so they are the most numerous of them."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/4/blocks/1/text",
+    "value": "**The shape**: the granules of the cytoplasm are stained by **the acidic and the basic dyes** together. The nucleus is made of **2 to 5 lobes** connected by thin threads of chromatin, which is why it is called **polymorphonuclear**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/4/blocks/2/text",
+    "value": "**The function**: **phagocytosis**. And it is **very fast in movement and the first type to arrive at the site of the injury**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/5/blocks/0/text",
+    "value": "**The proportion**: **0 to 1%**, so they are **the least numerous type**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/5/blocks/4/text",
+    "value": "**Histamine**: a vasodilator, and it widens the pores of the capillaries so it eases the migration (diapedesis) of white blood cells."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/5/blocks/5/text",
+    "value": "The link that is asked: heparin **prevents the clotting**, and histamine widens **the pores**. Both serve the same goal: the delivery of the cells to the place of inflammation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/6/blocks/0/text",
+    "value": "**The proportion**: **1 to 4%** of white blood cells, and their other name is **acidophils**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/6/blocks/6/text",
+    "value": "This is why an increase of the eosinophils points to two states: **allergy** and **parasitic infestation**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/7/blocks/9/text",
+    "value": "A question that is asked in the form of the difference: **T for the cells, and B for the antibodies**. An increase of the lymphocytes points to **an acute viral infection** or **a chronic infection**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/8/blocks/0/text",
+    "value": "**The proportion**: **2 to 8%** of white blood cells, and they are of the **agranular** group like the lymphocytes."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/8/blocks/1/text",
+    "value": "The lecture and the handout mention them in the division of the types by their proportion, so what the lecture requires from them is **their name and their proportion and their group**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/9/blocks/2/text",
+    "value": "Note that the dye distinguishes the granular: the neutrophil is stained by both, and the eosinophil by the acidic, and the basophil by the basic. This is asked in the form of \"the granules that are stained by the basic dye are present in...\"."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/10/headingEn",
+    "value": "An increase of the number of white blood cells (leucocytosis)"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/10/blocks/0/text",
+    "value": "**The definition**: an increase of the number of white blood cells above **11000 per mm³**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/10/blocks/2/text",
+    "value": "It happens with **muscular exercise**, and **the emotions**, and **a cold bath**. That is, an increase with no disease, and that distinguishes it from the pathological."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/11/blocks/2/text",
+    "value": "b) A decrease of white blood cells (leucopenia)"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/11/blocks/3/text",
+    "value": "**The definition**: a decrease of the total number of white blood cells below **4000 per mm³**. In this state the body **is not protected from infection**, and death is possible."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/11/blocks/8/text",
+    "value": "Note the paradox: the infection mostly raises white blood cells, but **typhoid and some viruses lower them**, so a deficiency does not mean that there is no infection."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/11/blocks/9/text",
+    "value": "The eosinophils increase in allergy and the parasites. The deficiency below 4000: radiation and chemotherapy and typhoid and viruses like AIDS and hepatitis."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/12/blocks/0/text",
+    "value": "**The definition**: a **malignant disease of the bone marrow** that makes a very large increase in white blood cells, which may reach more than **100,000 per mm³**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/12/blocks/2/text",
+    "value": "**And why does leukaemia come with an anaemia and a bleeding?** Because the space of the bone marrow has been occupied by the cancerous cells, so the space responsible for the formation of **red blood cells** and **the platelets** has fallen, so **an anaemia** and **a tendency to bleed** happen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/12/blocks/4/text",
+    "value": "Leukaemia = a malignancy of the marrow with an increase above 100,000 and useless cells, and it is accompanied by anaemia and bleeding because of the lack of space of the marrow."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/13/headingEn",
+    "value": "The difference between red blood cells and white blood cells"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/13/blocks/0/text",
+    "value": "The lecture begins with the title \"the difference between red blood cells and white blood cells\", and this table is the comparison:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/13/blocks/2/text",
+    "value": "The two most asked differences: **the nucleus** (the white have one and the red have none), and **the movement** (the white move and the red are fixed). The nucleus is present in the white because they need to manufacture enzymes and antibodies, and absent from the red because its place has become haemoglobin that carries more oxygen."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/14/blocks/0/text",
+    "value": "State the total number of white blood cells and the places of their formation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/14/blocks/1/text",
+    "value": "Divide white blood cells into granular and agranular with the proportions."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/14/blocks/8/text",
+    "value": "Define leukaemia and explain why it is accompanied by anaemia and bleeding."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/14/blocks/9/text",
+    "value": "Compare red blood cells with white blood cells in four points."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/15/blocks/1/text",
+    "value": "Mixing up the chemotaxis and the migration: the chemotaxis is **a chemical signal**, and the migration is **the crossing of the capillary wall**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/15/blocks/2/text",
+    "value": "Saying that an increase of white blood cells is always an infection. It may be **physiological** by exercise or emotion or a cold bath."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/15/blocks/3/text",
+    "value": "Saying that typhoid raises white blood cells. Typhoid is one of the causes that **lower them (leucopenia)**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/16/blocks/1/text",
+    "value": "In the mouth itself, **the inflammation of the gum** is a bacterial infection, so you find neutrophils in it, and the pus that comes out of it is dead neutrophils and bacteria. As for the viral inflammation of the mouth like herpes, it raises the lymphocytes. Any mouth ulcer that lasts more than two weeks must be referred to a physician, because the blood picture may be the key."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/16/blocks/3/text",
+    "value": "A lack of white blood cells stops the elective surgery, and the type of the inflammation in the mouth is read from the type of the cells."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch19/sections/17/blocks/5/text",
+    "value": "Leukaemia above 100,000, a malignancy of the marrow, and it is accompanied by anaemia and bleeding."
+  }
+]
