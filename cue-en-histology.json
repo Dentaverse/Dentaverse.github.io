@@ -1,0 +1,52 @@
+[
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/0/blocks/2/text",
+    "value": "**Identify types of microscopes** — you know the types of microscopes."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/0/blocks/3/text",
+    "value": "**Compare light and electron microscopes** — you compare light and electron microscopes."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/22/blocks/2/text",
+    "value": "Compare the light and electron microscopes in four points."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch02/sections/1/blocks/0/text",
+    "value": "The cell is the structural unit of all living organisms. Organisation runs like this: **cells, then tissues, then organs, then systems**."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch02/sections/9/blocks/1/text",
+    "value": "**RER is abundant in cells that make proteins**, such as pancreatic cells."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch04/sections/5/blocks/4/text",
+    "value": "**The lecture's note on the suffix -blast:** it means a protein-producing cell that secretes all types of fibres and the ground substance in the tissue, so it is called a building or forming cell. From it: **fibroblast** in connective tissue, **chondroblast** in cartilage and **osteoblast** in bone."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch04/sections/10/blocks/3/text",
+    "value": "A pigment cell is characterised by melanin in the dermis, phagocytosis, and melanin storage. A mast cell is characterised by toluidine blue, heparin and histamine, and allergy."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch05/sections/5/blocks/2/text",
+    "value": "If you know the collagen type, the perichondrium, and the colour row, you can answer any comparison question about the three."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch07/sections/12/blocks/2/text",
+    "value": "**Shape in LM:** oval and biconvex, consisting of **fragments of cells without nuclei**, not true cells."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch10/sections/8/blocks/1/text",
+    "value": "The last column determines the type in an image: gaps and no pericytes indicate a sinusoid."
+  }
+]
