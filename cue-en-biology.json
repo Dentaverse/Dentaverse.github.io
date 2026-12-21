@@ -1,0 +1,57 @@
+[
+  {
+    "op": "replace",
+    "path": "/biology-ch01/sections/1/blocks/3/text",
+    "value": "**Explain cell theory**: its principles, and who developed it (Hooke, Leeuwenhoek and Virchow)."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch01/sections/5/blocks/0/text",
+    "value": "Cell theory did not emerge until after the microscope was invented, around 1590, following Hooke's (1665) and Leeuwenhoek's observations, and it was built on three milestones:"
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch02/sections/2/blocks/4/text",
+    "value": "**Small carbohydrates** attached to proteins on the outer surface help with cell-to-cell recognition."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch02/sections/8/blocks/0/text",
+    "value": "It runs against the concentration gradient. Primary active transport uses ATP directly in the pump, whereas secondary active transport uses a concentration gradient created by a primary pump that breaks down ATP."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch02/sections/24/blocks/1/text",
+    "value": "Cell division is held in check: signals that allow it, signals that stop it, and checkpoints that halt it when the DNA is damaged."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch02/sections/24/blocks/7/text",
+    "value": "Growth is an increase in the size of the cell mass; reproduction is producing new cells. Both need orderly division, but reproduction needs a reduction division in some cells to make gametes, and that is the subject of later chapters."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch08/sections/4/blocks/6/text",
+    "value": "**Read more:** at metaphase each chromosome is attached to spindle fibres at its centromere, and equal pull from the two sides is what holds it in the middle. If the spindle is damaged, as by anti-microtubule drugs such as the vinca alkaloids, division stops at metaphase and the cell dies, which is how some cancer drugs work."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch08/sections/5/blocks/1/rows/2/3",
+    "value": "Begins in females in the fetus and in males at puberty"
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch08/sections/12/blocks/0/text",
+    "value": "Meiosis occurs in germ cells, not mature gametes. In males, it begins at puberty and continues. In females, it begins in the fetus before birth, stops in prophase I, and resumes at ovulation; meiosis II is completed at fertilization. This explains why delayed childbearing is associated with more errors in chromosome separation."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch12/sections/27/blocks/3/text",
+    "value": "Fast-renewing tissues are more exposed to this build-up, which is why changes in the oral mucosa are monitored as people get older."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch14/sections/3/blocks/2/text",
+    "value": "Induced fit is the more accurate account, because the enzyme shapes itself around the substrate."
+  }
+]
