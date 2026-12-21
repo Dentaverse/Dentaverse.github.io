@@ -416,7 +416,7 @@
       var parent = document.querySelector('a[href="/' + parts[0] + '"]');
       if (parent) { clickedParent = true; parent.click(); }
     }
-    if (tries < 60) setTimeout(step, 400);
+    if (tries < 400) setTimeout(step, 400);
   }
   setTimeout(step, 700);
 })();
