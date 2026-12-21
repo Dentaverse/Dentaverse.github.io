@@ -1,8 +1,8 @@
-/* Generated vmxxs7lcr */
-const CACHE = 'dv-vmxxs7lcr';
-const SHELL = ['/', '/vmxxs7lcr/main.js', '/vmxxs7lcr/main.css'];
+/* Generated vmxxsad9g */
+const CACHE = 'dv-vmxxsad9g';
+const SHELL = ['/', '/vmxxsad9g/main.js', '/vmxxsad9g/main.css'];
 const NAV_TIMEOUT = 4000;
-const OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مفيش نت — DENTAVERSE LIBRARY</title><body style="font-family:system-ui;text-align:center;padding:48px 22px;background:#05070a;color:#d7ecf7"><h1 style="font-size:20px;color:#65e2ff">الصفحة دي محتاجة نت</h1><p style="font-size:15px;color:#9fc4d8">اللي فتحته قبل كده شغال من غير نت. جرّب ترجع للصفحة اللي كنت فيها، أو استنى النت يرجع.</p><p><a href="/" style="color:#65e2ff">الرئيسية</a></p></body></html>';
+const OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الصفحة مش على الجهاز — DENTAVERSE LIBRARY</title><body style="font-family:system-ui;text-align:center;padding:44px 22px;background:#f7f9fb;color:#16212b"><h1 style="font-size:20px;color:#2a85d6;margin:0 0 14px">الصفحة دي مش محمّلة على الجهاز</h1><p style="font-size:15px;line-height:1.9;color:#41505f;margin:0 auto 10px;max-width:34em">النت واقف، والصفحة اللي طلبتها ما نزّلتهاش قبل كده. الشباتر اللي فتحتها قبل كده شغالة من غير نت، لأن المكتبة بتحتفظ بمادة سنتك على الجهاز.</p><p style="font-size:15px;line-height:1.9;color:#41505f;margin:0 auto 18px;max-width:34em">رجّع النت وافتحها تاني، أو ارجع للرئيسية وتابع من اللي نزّلته.</p><p style="margin:0"><a href="/" style="display:inline-block;padding:12px 22px;border-radius:12px;background:#2a85d6;color:#fff;text-decoration:none;font-size:15px">الرئيسية</a></p></body></html>';
 const putOne = (cache, url) => fetch(url).then(function (res) { if (res && res.ok) return cache.put(url, res); }).catch(function () {});
 /* A new build takes over at once: nothing waits for every tab to close. */
 self.addEventListener('install', function (e) {
