@@ -1,6 +1,6 @@
-/* Generated vmxxnw30f */
-const CACHE = 'dv-vmxxnw30f';
-const SHELL = ['/', '/vmxxnw30f/main.js', '/vmxxnw30f/main.css'];
+/* Generated vmxxnz77m */
+const CACHE = 'dv-vmxxnz77m';
+const SHELL = ['/', '/vmxxnz77m/main.js', '/vmxxnz77m/main.css'];
 self.addEventListener('install', function (e) {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL).catch(function () {}); }));
