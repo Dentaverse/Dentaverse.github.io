@@ -1,6 +1,6 @@
-/* Generated vmxxs4tpq */
-const CACHE = 'dv-vmxxs4tpq';
-const SHELL = ['/', '/vmxxs4tpq/main.js', '/vmxxs4tpq/main.css'];
+/* Generated vmxxs7lcr */
+const CACHE = 'dv-vmxxs7lcr';
+const SHELL = ['/', '/vmxxs7lcr/main.js', '/vmxxs7lcr/main.css'];
 const NAV_TIMEOUT = 4000;
 const OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مفيش نت — DENTAVERSE LIBRARY</title><body style="font-family:system-ui;text-align:center;padding:48px 22px;background:#05070a;color:#d7ecf7"><h1 style="font-size:20px;color:#65e2ff">الصفحة دي محتاجة نت</h1><p style="font-size:15px;color:#9fc4d8">اللي فتحته قبل كده شغال من غير نت. جرّب ترجع للصفحة اللي كنت فيها، أو استنى النت يرجع.</p><p><a href="/" style="color:#65e2ff">الرئيسية</a></p></body></html>';
 const putOne = (cache, url) => fetch(url).then(function (res) { if (res && res.ok) return cache.put(url, res); }).catch(function () {});
