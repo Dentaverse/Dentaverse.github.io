@@ -1,0 +1,96 @@
+{
+ "english-ch01": {
+  "title_ar": "أقسام الكلام في اللغة الإنجليزية",
+  "title_en": "Parts of Speech",
+  "subject": "الإنجليزية: قواعد 1",
+  "chapter_number": 1,
+  "mcq": [
+   {
+    "stem": "حسب المحاضرة، الـpart of speech هو:",
+    "options": [
+     "شكل الكلمة في الكتابة",
+     "واحد من تسع فئات رئيسية بتتصنف فيها الكلمات حسب وظيفتها في الجملة",
+     "عدد حروف الكلمة",
+     "نوع الجملة"
+    ],
+    "answer_index": 1,
+    "answer_text": "واحد من تسع فئات رئيسية بتتصنف فيها الكلمات حسب وظيفتها في الجملة",
+    "explanation": "التعريف في السلايد إنه مصطلح للفئة الرئيسية من تسع فئات بتتصنف فيها الكلمات حسب وظيفتها في الجملة، وبتتسمى كذلك word classes."
+   },
+   {
+    "stem": "أي مجموعة كلها من الفئات المفتوحة (open classes)؟",
+    "options": [
+     "Nouns, Verbs, Adjectives, Adverbs",
+     "Pronouns, Prepositions, Conjunctions",
+     "Articles, Determiners, Interjections",
+     "Nouns, Pronouns, Articles"
+    ],
+    "answer_index": 0,
+    "answer_text": "Nouns, Verbs, Adjectives, Adverbs",
+    "explanation": "الفئات المفتوحة حسب السلايد هي Nouns وVerbs وAdjectives وAdverbs، أما الضمائر وحروف الجر والربط والأدوات والـinterjections فكلها من الفئات المقفولة."
+   },
+   {
+    "stem": "في جملة «Get the facts first, then distort them»، كلمة them ضمير مفعول لأن:",
+    "options": [
+     "هي فاعل الفعل distort",
+     "هي antecedent للفعل",
+     "هي مش فاعل الفعل distort فبتاخد صيغة المفعول",
+     "هي صفة للاسم facts"
+    ],
+    "answer_index": 2,
+    "answer_text": "هي مش فاعل الفعل distort فبتاخد صيغة المفعول",
+    "explanation": "السلايد بتقول إن them مش فاعل الفعل distort، فلهذا بنستخدم صيغة المفعول، وهي بتستبدل العبارة الاسمية the facts اللي هي الـantecedent."
+   },
+   {
+    "stem": "الـAdverbs بتوصف:",
+    "options": [
+     "الأسماء والضمائر فقط",
+     "الأفعال والصفات وحتى ظروف تانية",
+     "أدوات التعريف فقط",
+     "حروف الجر فقط"
+    ],
+    "answer_index": 1,
+    "answer_text": "الأفعال والصفات وحتى ظروف تانية",
+    "explanation": "الظروف بتوصف الأفعال والصفات وحتى ظروف تانية، وبتحدد إمتى وفين وإزاي وليه وكام مرة، أما الأسماء والضمائر فبتوصفها الصفات."
+   },
+   {
+    "stem": "الفرق اللي السلايد بتذكره بين الأدوات/الـdeterminers والصفات إن الأدوات:",
+    "options": [
+     "أطول من الصفات",
+     "ضرورية عشان الجملة يكون ليها تركيب صحيح",
+     "بتيجي بعد الاسم دائمًا",
+     "مش بتعدّل الأسماء"
+    ],
+    "answer_index": 1,
+    "answer_text": "ضرورية عشان الجملة يكون ليها تركيب صحيح",
+    "explanation": "السلايد بتقول إن الأدوات والـdeterminers بتشتغل زي الصفات في تعديل الأسماء، لكنها مختلفة عنها في إنها ضرورية عشان الجملة يكون ليها تركيب صحيح."
+   },
+   {
+    "stem": "من أمثلة الـinterjections في المحاضرة:",
+    "options": [
+     "and, but, or",
+     "up, over, against",
+     "oh!, ouch!, hi!, well",
+     "a, an, the"
+    ],
+    "answer_index": 2,
+    "answer_text": "oh!, ouch!, hi!, well",
+    "explanation": "أمثلة الـinterjections هي oh! وouch! وhi! وwell، أما and وbut وor فحروف ربط، وup وover وagainst حروف جر، وa وan وthe أدوات."
+   }
+  ],
+  "essays": [
+   {
+    "q": "اذكر أقسام الكلام التسعة وقسّمها إلى فئات مفتوحة ومقفولة.",
+    "a": "الأقسام التسعة هي Nouns وPronouns وVerbs وAdjectives وAdverbs وPrepositions وConjunctions وArticles/determiners وInterjections. والفئات المفتوحة بتشمل Nouns وVerbs وAdjectives وAdverbs، والفئات المقفولة بتشمل Pronouns وPrepositions وConjunctions وArticles/determiners وInterjections."
+   },
+   {
+    "q": "اشرح أنواع الضمائر واذكر أمثلة ضمائر الفاعل والمفعول.",
+    "a": "الضمائر تسعة أنواع: الشخصية والملكية والوصل والإشارة والمتبادلة والتوكيد والانعكاسية وغير المحددة والاستفهام. وضمائر الفاعل: I وWe للمتكلم، وYou للمخاطب، وHe وShe وit للمفرد الغائب وthey للجمع. وضمائر المفعول: me وyou وhim وher وit وus وyou وthem، والخمسة الأولى مفرد والتلاتة الأخيرة جمع."
+   },
+   {
+    "q": "فرّق بين الصفة والظرف وحرف الجر باستخدام أمثلة من المحاضرة.",
+    "a": "الصفة بتوصف الأسماء والضمائر وبتحدد أي واحد وقد إيه وأي نوع، زي hot وlazy وfunny. والظرف بيوصف الأفعال والصفات والظروف التانية وبيحدد إمتى وفين وإزاي وليه وكام مرة، زي softly وoften وsometimes. وحرف الجر بيوضح علاقة مكانية أو زمنية أو علاقة دور بين اسم أو ضمير وباقي الجملة، وبيبدأ العبارة الجرية، زي up وover وagainst."
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+/* Flashcards built from the library's own glossaries: the term on the front, the definition the
+   glossary already carries on the back. Nothing is written for a card — every card is one entry
+   that is already on a subject's glossary page.
+
+   The schedule is the simple kind: a card lives in a box, «حفظت» moves it up and pushes it
+   further away, «صعب» brings it back tomorrow, «تاني» puts it back in this same session. The
+   boxes are the only thing stored, so the record stays small enough to travel in the code. */
+import histologyGlossary from './content/histology-glossary.json';
+import anatomyGlossary from './content/anatomy-glossary.json';
+import physiologyGlossary from './content/physiology-glossary.json';
+import biologyGlossary from './content/biology-glossary.json';
+import biochemistryGlossary from './content/biochemistry-glossary.json';
+import chemistryGlossary from './content/chemistry-glossary.json';
+import hospitalGlossary from './content/hospital-management-glossary.json';
+import humanRightsGlossary from './content/human-rights-glossary.json';
+import qualityGlossary from './content/quality-in-dentistry-glossary.json';
+import englishGlossary from './content/english-glossary.json';
+import { subjectChapterLists } from './catalog';
+
+export type GlossTerm = { ar: string; en: string; definition: string; chapters: number[]; aliases?: string[] };
+
+export type Card = {
+    id: string;
+    subject: string;
+    chapters: string[];
+    ar: string;
+    en: string;
+    definition: string;
+};
+
+export type Deck = { key: string; en: string; ar: string; cards: Card[] };
+
+const SOURCES: { key: string; terms: GlossTerm[] }[] = [
+    { key: 'histology', terms: histologyGlossary as GlossTerm[] },
+    { key: 'anatomy', terms: anatomyGlossary as GlossTerm[] },
+    { key: 'physiology', terms: physiologyGlossary as GlossTerm[] },
+    { key: 'biology', terms: biologyGlossary as GlossTerm[] },
+    { key: 'biochemistry', terms: biochemistryGlossary as GlossTerm[] },
+    { key: 'chemistry', terms: chemistryGlossary as GlossTerm[] },
+    { key: 'hospital-management', terms: hospitalGlossary as GlossTerm[] },
+    { key: 'human-rights', terms: humanRightsGlossary as GlossTerm[] },
+    { key: 'quality-in-dentistry', terms: qualityGlossary as GlossTerm[] },
+    { key: 'english', terms: englishGlossary as GlossTerm[] },
+];
+
+const AR_NAMES: Record<string, string> = {
+    histology: 'الهيستولوجي',
+    anatomy: 'التشريح',
+    physiology: 'الفسيولوجيا',
+    biology: 'الأحياء',
+    biochemistry: 'الكيمياء الحيوية',
+    chemistry: 'الكيمياء',
+    'hospital-management': 'إدارة المستشفيات',
+    'human-rights': 'حقوق الإنسان',
+    'quality-in-dentistry': 'الجودة في طب الأسنان',
+    english: 'المصطلحات الطبية السنية',
+};
+
+/** A glossary entry names its chapter by the chapter's own number, and Chemistry's ids are the
+    lecture numbers (ch01, ch02, ch03, ch04, ch07, ch10, ch21, ch22) rather than a run of 1..n, so
+    the number is matched against the id instead of being used as a position. */
+const chapterIdOf = (subject: string, number: number): string | null => {
+    const list = subjectChapterLists[subject] ?? [];
+    const wanted = `ch${String(Math.round(number)).padStart(2, '0')}`;
+    const hit = list.find((entry) => entry.id.endsWith(wanted)) ?? list[Math.round(number) - 1];
+    return hit ? hit.id : null;
+};
+
+export const decks: Deck[] = SOURCES.map(({ key, terms }) => {
+    const seen = new Set<string>();
+    const cards: Card[] = [];
+    terms.forEach((term, index) => {
+        if (!term || (!term.ar && !term.en)) return;
+        /* The entry's own position is the id: two entries can carry the same term, and both are
+           still cards. It also matches the row the definitions were filled against. */
+        const id = `${key}:${index}`;
+        if (seen.has(id)) return;
+        seen.add(id);
+        cards.push({
+            id,
+            subject: key,
+            chapters: (term.chapters ?? []).map((position) => chapterIdOf(key, position)).filter((value): value is string => Boolean(value)),
+            ar: term.ar ?? '',
+            en: term.en ?? '',
+            definition: term.definition,
+        });
+    });
+    return { key, en: key, ar: AR_NAMES[key] ?? key, cards };
+});
+
+export const deckOf = (key: string): Deck | undefined => decks.find((deck) => deck.key === key);
+
+export const allCards = (): Card[] => decks.flatMap((deck) => deck.cards);
+
+/* ---- the schedule -------------------------------------------------------- */
+
+export const TODAY = (): number => Math.floor(Date.now() / 86400000);
+
+/** box * 10000 + the day the card comes back. One integer per card keeps the record small. */
+export const encodeCard = (box: number, due: number): number => Math.max(0, Math.min(5, box)) * 10000 + Math.max(0, due);
+export const boxOf = (value: number | undefined): number => (value === undefined ? 0 : Math.floor(value / 10000));
+export const dueOf = (value: number | undefined): number => (value === undefined ? 0 : value % 10000);
+
+const STEPS = [1, 3, 7, 16, 35, 60];
+
+export type Grade = 'again' | 'hard' | 'know';
+
+/** What the next visit to this card looks like after one of the three buttons. */
+export const nextCard = (value: number | undefined, grade: Grade, today = TODAY()): number => {
+    const box = boxOf(value);
+    if (grade === 'again') return encodeCard(0, today);
+    if (grade === 'hard') return encodeCard(Math.min(box, 1), today + 1);
+    const next = Math.min(box + 1, STEPS.length);
+    return encodeCard(next, today + STEPS[Math.min(next, STEPS.length) - 1]);
+};
+
+/** Due today, or never seen. A card answered «تاني» is due the same day, so it comes back. */
+export const isDue = (value: number | undefined, today = TODAY()): boolean => {
+    if (value === undefined) return true;
+    return dueOf(value) <= today;
+};
+
+export const dueCount = (cards: Card[], state: Record<string, number>): number =>
+    cards.reduce((total, card) => total + (isDue(state[card.id]) ? 1 : 0), 0);

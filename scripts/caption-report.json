@@ -1,0 +1,330 @@
+{
+ "counts": {
+  "pass": 106,
+  "warn": 31,
+  "fail": 0,
+  "unknown": 188
+ },
+ "ocr_cached": 0,
+ "failures": [],
+ "warnings": [
+  {
+   "url": "images/anatomy/ch01-fig1.webp",
+   "chapter": "anatomy-ch01",
+   "subject": "anatomy",
+   "caption": "سطح إطباقي لضرس علوي مع اتجاهات السن: ميزيالي وديستالي ودهليزي ولساني، وأسماء الحدبات.",
+   "shared": [
+    "ميزيالي"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch01-fig2.webp",
+   "chapter": "anatomy-ch01",
+   "subject": "anatomy",
+   "caption": "مخطط السن: التاج والعنق والجذر، وهي المستويات التي تستخدمها المصطلحات التشريحية.",
+   "shared": [
+    "تاج"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch01-fig3.webp",
+   "chapter": "anatomy-ch01",
+   "subject": "anatomy",
+   "caption": "أنسجة السن وعلاقتها بالعظم واللثة: المينا والعاج واللب والملاط.",
+   "shared": [
+    "مينا"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch02-fig3.webp",
+   "chapter": "anatomy-ch02",
+   "subject": "anatomy",
+   "caption": "صورة ذروية داخل الفم: سن لبني مع تيجان الأسنان الدائمة المتطورة تحته.",
+   "shared": [
+    "لبني"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch06-fig1.webp",
+   "chapter": "anatomy-ch06",
+   "subject": "anatomy",
+   "caption": "مفصل الركبة من الأمام بعد إزالة المحفظة: الرباطان الصليبان الأمامي والخلفي متقاطعان بين لقمتَي الفخذ، والهلالان الوحشي والإنسي على سطح الظنبوب، والفخذ فوق والظن",
+   "shared": [
+    "أمامي"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch06-fig3.webp",
+   "chapter": "anatomy-ch06",
+   "subject": "anatomy",
+   "caption": "محفظة المفصل وأربطته: تركيب يوضح كيف تحدد الأربطة حدود الحركة.",
+   "shared": [
+    "محفظة"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch07-fig2.webp",
+   "chapter": "anatomy-ch07",
+   "subject": "anatomy",
+   "caption": "فصوص المخ: الجبهي والجداري والصدغي والقفوي، ولكل فص وظيفة غالبة.",
+   "shared": [
+    "جبهي"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch09-fig1.webp",
+   "chapter": "anatomy-ch09",
+   "subject": "anatomy",
+   "caption": "مخطط القلب: الغرف الأربع والصمامات والأوعية الكبرى، مع تمييز الدم المؤكسج وغير المؤكسج.",
+   "shared": [
+    "أربع",
+    "قلب"
+   ],
+   "count": 2
+  },
+  {
+   "url": "images/anatomy/ch10-fig1.webp",
+   "chapter": "anatomy-ch10",
+   "subject": "anatomy",
+   "caption": "مقطع تخطيطي يوضح طبقات فروة الرأس والجمجمة والسحايا: من الجلد والشعر حتى الأم الجافية والدماغ.",
+   "shared": [
+    "جلد"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch10-fig3.webp",
+   "chapter": "anatomy-ch10",
+   "subject": "anatomy",
+   "caption": "تكبير أعلى لفروة الرأس: غدد دهنية وبصيلات داخل النسيج الضام.",
+   "shared": [
+    "دهنية"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch11-fig2.webp",
+   "chapter": "anatomy-ch11",
+   "subject": "anatomy",
+   "caption": "صورة شعاعية جانبية للرأس والوجه: توضح علاقة عظام الوجه بالأنسجة الرخوة.",
+   "shared": [
+    "رخوة"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch13-fig3.webp",
+   "chapter": "anatomy-ch13",
+   "subject": "anatomy",
+   "caption": "مقطع نسيجي للغدة تحت الفك السفلي: حويصلات مختلطة بين مائية ومخاطية.",
+   "shared": [
+    "مائية"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/anatomy/ch14-fig2.webp",
+   "chapter": "anatomy-ch14",
+   "subject": "anatomy",
+   "caption": "قاعدة الجمجمة من الأسفل ومن الأعلى: الثقوب والحدود العظمية.",
+   "shared": [
+    "جمجمة",
+    "قاعدة"
+   ],
+   "count": 2
+  },
+  {
+   "url": "images/biochemistry/ch01-fig1.webp",
+   "chapter": "biochemistry-ch01",
+   "subject": "biochemistry",
+   "caption": "مقطع في غدة بصبغة أرجوانية: الصورة مليانة عنبات مدوّرة، كل عنبة حلقة خلايا حوالين تجويف صغير، وبين المجموعات حواجز رقيقة من النسيج الضام.",
+   "shared": [
+    "خلايا"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/biochemistry/ch05-fig1.webp",
+   "chapter": "biochemistry-ch05",
+   "subject": "biochemistry",
+   "caption": "ثمار اليوسفي بالكامل مع أوراقها، وهي من الفواكه الحمضية التي تُعد مصدرًا معروفًا لفيتامين C في الغذاء اليومي.",
+   "shared": [
+    "يوسفي"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/biology/ch01-fig1.webp",
+   "chapter": "biology-ch01",
+   "subject": "biology",
+   "caption": "خلايا بصل تحت الميكروسكوب: كل خلية محاطة بجدار واضح — دليل بصري على أن الخلية وحدة التركيب في الكائن الحي.",
+   "shared": [
+    "خلية"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/biology/ch13-fig1.webp",
+   "chapter": "biology-ch13",
+   "subject": "biology",
+   "caption": "خلايا خميرة تحت الميكروسكوب: خلايا بيضاوية صغيرة تنقسم بالتبرعم، وهي الكائن اللي بيحوّل السكر لطاقة وكحول. الصورة تُظهر كائنًا حيًا بيقوم بالأيض، مش رسم توضيحي ",
+   "shared": [
+    "خميرة"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/histology/ch02-fig1.webp",
+   "chapter": "histology-ch02",
+   "subject": "histology",
+   "caption": "تركيب الخلية الحيوانية: الغشاء، السيتوبلازم، والعضيات الرئيسية. الرسم ملكية عامة (LadyofHats).",
+   "shared": [
+    "غشاء"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/histology/ch04-fig1.webp",
+   "chapter": "histology-ch04",
+   "subject": "histology",
+   "caption": "النسيج الدهني: خلايا دهنية كبيرة والدهون جواها اتشالت في التحضير فبقت فراغات. الرسم من OpenStax (CC BY 3.0) — المكتوب على الصورة إنجليزي والمفتاح تحت بيترجمه.",
+   "shared": [
+    "دهنية"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/histology/ch07-fig2.webp",
+   "chapter": "histology-ch07",
+   "subject": "histology",
+   "caption": "مسحة دم بتكبير متوسط: كرات حمرا مالية المجال، وبينها عدد من الخلايا العدلة بنوى مقسّمة لعدة فصوص. صورة: Berkshire Community College Bioscience Image Library، رخ",
+   "shared": [
+    "حمرا"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/histology/ch10-fig1.webp",
+   "chapter": "histology-ch10",
+   "subject": "histology",
+   "caption": "مقارنة بين الشريان والوريد والشعيرات في مقطع طولي. الصورة الأصلية إنجليزية (CC BY-SA 3.0) والمفتاح تحت بيترجم عناصرها.",
+   "shared": [
+    "شريان"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/histology/ch12-fig1.webp",
+   "chapter": "histology-ch12",
+   "subject": "histology",
+   "caption": "توزيع الجهاز اللمفاوي في الجسم: الأعضاء والأوعية والعقد. الصورة أصلها إنجليزي (CC BY-SA 4.0) والمفتاح تحت بيترجم عناصرها.",
+   "shared": [
+    "تحت",
+    "جسم"
+   ],
+   "count": 2
+  },
+  {
+   "url": "images/hospital-management/ch07-fig1.webp",
+   "chapter": "hospital-management-ch07",
+   "subject": "hospital-management",
+   "caption": "أدوات زجاجية مغطاة بورق ألومنيوم قبل دخولها دورة التعقيم. التغطية تحفظ التعقيم بعد خروج الأدوات من الجهاز حتى لحظة الاستخدام، وهي خطوة من خطوات ضبط الجودة في ال",
+   "shared": [
+    "زجاجية"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/human-rights/ch01-fig1.webp",
+   "chapter": "human-rights-ch01",
+   "subject": "human-rights",
+   "caption": "صورة الوثيقة المطبوعة للإعلان العالمي لحقوق الإنسان كما نُشرت في 10 ديسمبر 1948: الديباجة والمواد الثلاثون.",
+   "shared": [
+    "ديباجة"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/human-rights/ch01-fig2.webp",
+   "chapter": "human-rights-ch01",
+   "subject": "human-rights",
+   "caption": "قاعة الجمعية العامة للأمم المتحدة في نيويورك: المكان الذي اعتمدت فيه قرارات حقوق الإنسان.",
+   "shared": [
+    "متحدة"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/human-rights/ch03-fig1.webp",
+   "chapter": "human-rights-ch03",
+   "subject": "human-rights",
+   "caption": "مقر جامعة الدول العربية في القاهرة، المكان الذي وُقعت فيه الاتفاقية العربية لمكافحة الفساد في 21 ديسمبر 2010.",
+   "shared": [
+    "جامعة"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/human-rights/ch03-fig2.webp",
+   "chapter": "human-rights-ch03",
+   "subject": "human-rights",
+   "caption": "مقر الاتحاد الأفريقي في أديس أبابا: اتفاقية الاتحاد الأفريقي لمكافحة الفساد اعتُمدت في مابوتو 2003 ودخلت النفاذ 2006.",
+   "shared": [
+    "2003",
+    "2006",
+    "أفريقي",
+    "اتحاد",
+    "اتفاقية",
+    "اعتمدت"
+   ],
+   "count": 11
+  },
+  {
+   "url": "images/physiology/ch01-fig3.webp",
+   "chapter": "physiology-ch01",
+   "subject": "physiology",
+   "caption": "مقطع نسيجي في قشرة الكلية: كبة وعاء دموي وأنابيب، وهي وحدة تنظيم السوائل والضغط. وطول الشريط أسفل الصورة 0.1 مم.",
+   "shared": [
+    "كبة"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/physiology/ch01-fig4.webp",
+   "chapter": "physiology-ch01",
+   "subject": "physiology",
+   "caption": "نسيج دهني بصبغة H&E: خلايا تخزن الطاقة وتشارك في تنظيم الحرارة.",
+   "shared": [
+    "نسيج"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/physiology/ch04-fig3.webp",
+   "chapter": "physiology-ch04",
+   "subject": "physiology",
+   "caption": "مسحة دم في الأنيميا المنجلية: خلايا تأخذ شكل المنجل بدل القرص المستدير.",
+   "shared": [
+    "منجلية"
+   ],
+   "count": 1
+  },
+  {
+   "url": "images/physiology/ch12-fig1.webp",
+   "chapter": "physiology-ch12",
+   "subject": "physiology",
+   "caption": "اختبار فصيلة الدم بالطريقة اليدوية: اختلاف واضح في التراكم بين الأنابيب.",
+   "shared": [
+    "تراكم"
+   ],
+   "count": 1
+  }
+ ]
+}

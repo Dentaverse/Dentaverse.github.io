@@ -1,0 +1,68 @@
+[
+ {
+  "chapter": "biology-ch02",
+  "file": "biology-ch02-membrane-ff6039a6.jpg",
+  "key": "images/biology/ch02-fig2.jpg",
+  "mime": "image/jpeg",
+  "license": "CC BY 4.0",
+  "credit": "OpenStax / CFCF، تعريب Elbasyouny — CC BY 4.0",
+  "caption": "غشاء الخلية (plasma membrane): طبقة ثنائية من الفوسفوليبيد (phospholipid bilayer) فيها بروتينات مدمجة وقنوات بروتينية، وكوليسترول، وسلاسل كربوهيدراتية مرتبطة بالبروتين وبالدهن.",
+  "section": 2,
+  "sectionAr": "الغشاء البلازمي: التركيب"
+ },
+ {
+  "chapter": "biology-ch07",
+  "file": "biology-ch07-karyotype-32120372.png",
+  "key": "images/biology/ch07-fig2.png",
+  "mime": "image/png",
+  "license": "Public domain",
+  "credit": "NIH — ملك عام (public domain)",
+  "caption": "الكروموسومات في الخلية البشرية (karyotype): 46 كروموسومًا في 23 زوجًا، والزوج الأخير هو الزوج الجنسي.",
+  "section": 5,
+  "sectionAr": "الكروموسومات والكاريوتيب"
+ },
+ {
+  "chapter": "biology-ch10",
+  "file": "biology-ch10-replication-222f0465.png",
+  "key": "images/biology/ch10-fig2.png",
+  "mime": "image/png",
+  "license": "Public domain",
+  "credit": "LadyofHats (Mariana Ruiz) — ملك عام (public domain)",
+  "caption": "شوكة التضاعف (replication fork): السلسلة القائدة (leading strand) تُبنى متصلة، والسلسلة المتأخرة (lagging strand) تُبنى في قطع قصيرة (Okazaki)، وكل سلسلة قديمة تبقى قالبًا للسلسلة الجديدة (semiconservative).",
+  "section": 3,
+  "sectionAr": "المبدأ: التضاعف نصف المحافظ"
+ },
+ {
+  "chapter": "biology-ch11",
+  "file": "biology-ch11-transcription-4b5e3138.png",
+  "key": "images/biology/ch11-fig2.png",
+  "mime": "image/png",
+  "license": "CC BY-SA 4.0",
+  "credit": "Sulai — CC BY-SA 4.0",
+  "caption": "النسخ (transcription): إنزيم بوليميراز الـRNA (RNA polymerase) يفتح شريط الـDNA ويبني نسخة RNA رسول (mRNA) داخل النواة.",
+  "section": 6,
+  "sectionAr": "النسخ: بداية واستطالة وإنهاء"
+ },
+ {
+  "chapter": "biology-ch11",
+  "file": "biology-ch11-translation-13f98113.png",
+  "key": "images/biology/ch11-fig3.png",
+  "mime": "image/png",
+  "license": "CC BY-SA 4.0",
+  "credit": "LadyofHats — CC BY-SA 4.0",
+  "caption": "الترجمة (translation): الرايبوسوم (ribosome) يقرأ الكودونات (codons) على الـmRNA، والـtRNA الناقل يجيب الأحماض الأمينية (amino acids) ويوصلها في سلسلة بروتين جديدة.",
+  "section": 9,
+  "sectionAr": "الترجمة: بداية واستطالة وإنهاء"
+ },
+ {
+  "chapter": "biology-ch14",
+  "file": "biology-ch14-induced-fit-ff552b17.png",
+  "key": "images/biology/ch14-fig2.png",
+  "mime": "image/png",
+  "license": "Public domain",
+  "credit": "TimVickers — ملك عام (public domain)",
+  "caption": "الملاءمة المستحثة (induced fit): الإنزيم (enzyme) يغيّر شكل موقعه النشط (active site) قليلًا عند ارتباط الركيزة (substrate)، فيقربها ويبدأ التفاعل.",
+  "section": 2,
+  "sectionAr": "إيه هو الإنزيم؟"
+ }
+]

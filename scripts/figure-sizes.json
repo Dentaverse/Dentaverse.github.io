@@ -1,0 +1,2862 @@
+{
+ "figures": {
+  "images/anatomy/anatomy-ch16-fig1.jpg": {
+   "accepted_height": 592,
+   "accepted_width": 800,
+   "height": 1050,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_fundic_mucosa.png",
+   "title": "File:Histology of normal fundic mucosa.png",
+   "width": 1418
+  },
+  "images/anatomy/anatomy-ch16-fig2.jpg": {
+   "accepted_height": 533,
+   "accepted_width": 800,
+   "height": 2848,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colon,_low_mag.jpg",
+   "title": "File:Colon, low mag.jpg",
+   "width": 4272
+  },
+  "images/anatomy/anatomy-ch16-fig3.jpg": {
+   "accepted_height": 598,
+   "accepted_width": 800,
+   "height": 1532,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Histology_of_liver_tissue_from_a_gallbladder_resection.jpg",
+   "title": "File:Histology of liver tissue from a gallbladder resection.jpg",
+   "width": 2048
+  },
+  "images/anatomy/anatomy-ch16-fig4.jpg": {
+   "accepted_height": 824,
+   "accepted_width": 800,
+   "height": 943,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gallenblase_-_Schnitt.jpg",
+   "title": "File:Gallenblase - Schnitt.jpg",
+   "width": 916
+  },
+  "images/anatomy/anatomy-ch17-fig1.jpg": {
+   "accepted_height": 512,
+   "accepted_width": 800,
+   "height": 2401,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kidney_(254_16)_Human.jpg",
+   "title": "File:Kidney (254 16) Human.jpg",
+   "width": 3751
+  },
+  "images/anatomy/anatomy-ch17-fig2.jpg": {
+   "accepted_height": 533,
+   "accepted_width": 800,
+   "height": 2848,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Benign_kidney_--_low_mag.jpg",
+   "title": "File:Benign kidney -- low mag.jpg",
+   "width": 4272
+  },
+  "images/anatomy/anatomy-ch17-fig3.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2112,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ureter.JPG",
+   "title": "File:Ureter.JPG",
+   "width": 2816
+  },
+  "images/anatomy/anatomy-ch17-fig4.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2112,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adrenal_cortex_labelled-ar.jpg",
+   "title": "File:Adrenal cortex labelled-ar.jpg",
+   "width": 2816
+  },
+  "images/anatomy/anatomy-ch18-fig1.jpg": {
+   "accepted_height": 665,
+   "accepted_width": 800,
+   "height": 1293,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Graafian_Follicle,_Human_Ovary_(3595010317).jpg",
+   "title": "File:Graafian Follicle, Human Ovary (3595010317).jpg",
+   "width": 1555
+  },
+  "images/anatomy/anatomy-ch18-fig2.jpg": {
+   "accepted_height": 952,
+   "accepted_width": 800,
+   "height": 2512,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Seminiferous_tubule_and_sperm_low_mag.jpg",
+   "title": "File:Seminiferous tubule and sperm low mag.jpg",
+   "width": 2112
+  },
+  "images/anatomy/anatomy-ch19-fig1.webp": {
+   "accepted_height": 800,
+   "accepted_width": 683,
+   "height": 3576,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skeleton_of_a_hand_Wellcome_M0006913.jpg",
+   "title": "File:Skeleton of a hand Wellcome M0006913.jpg",
+   "width": 3053
+  },
+  "images/anatomy/anatomy-ch19-fig2.webp": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 2048,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Radius_and_Ulna_-_Forearm_Bones.jpg",
+   "title": "File:Radius and Ulna - Forearm Bones.jpg",
+   "width": 2048
+  },
+  "images/anatomy/anatomy-ch20-fig1.webp": {
+   "accepted_height": 617,
+   "accepted_width": 800,
+   "height": 3272,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Femur_-_anterior,_posterior.jpg",
+   "title": "File:Femur - anterior, posterior.jpg",
+   "width": 4240
+  },
+  "images/anatomy/anatomy-ch20-fig2.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3456,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ossa_pedis_(sin)_-_superior_view.jpg",
+   "title": "File:Ossa pedis (sin) - superior view.jpg",
+   "width": 4608
+  },
+  "images/anatomy/ch01-fig1.webp": {
+   "accepted_height": 458,
+   "accepted_width": 737,
+   "height": 458,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tooth_Picturewlabels.jpg",
+   "title": "File:Tooth Picturewlabels.jpg",
+   "width": 737
+  },
+  "images/anatomy/ch01-fig2.webp": {
+   "accepted_height": 639,
+   "accepted_width": 800,
+   "height": 408,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_tooth_diagram-en.svg",
+   "title": "File:Human tooth diagram-en.svg",
+   "width": 512
+  },
+  "images/anatomy/ch01-fig3.webp": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 1500,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blausen_0863_ToothAnatomy_02.png",
+   "title": "File:Blausen 0863 ToothAnatomy 02.png",
+   "width": 1500
+  },
+  "images/anatomy/ch01-fig4.jpg": {
+   "accepted_height": 976,
+   "accepted_width": 1000,
+   "height": 1170,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Crosssectiontooth11-24-05.jpg",
+   "title": "File:Crosssectiontooth11-24-05.jpg",
+   "width": 1199
+  },
+  "images/anatomy/ch02-fig1.webp": {
+   "accepted_height": 389,
+   "accepted_width": 800,
+   "height": 1384,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Basic_panoramic_radiograph.jpg",
+   "title": "File:Basic panoramic radiograph.jpg",
+   "width": 2843
+  },
+  "images/anatomy/ch02-fig2.webp": {
+   "accepted_height": 536,
+   "accepted_width": 800,
+   "height": 904,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_radiograph_of_historic_dental_implants.jpg",
+   "title": "File:Panoramic radiograph of historic dental implants.jpg",
+   "width": 1350
+  },
+  "images/anatomy/ch02-fig3.webp": {
+   "accepted_height": 598,
+   "accepted_width": 800,
+   "height": 1168,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Intraoral_Periapical_Radiograph_(IOPA)_showing_Deciduous(Milky_or_Primary)_Tooth_75_and_developing_crown_of_Permanent_or_Secondary_Teeth_35,_36_and_37.jpg",
+   "title": "File:Intraoral Periapical Radiograph (IOPA) showing Deciduous(Milky or Primary) Tooth 75 and developing crown of Permanent or Secondary Teeth 35, 36 and 37.jpg",
+   "width": 1562
+  },
+  "images/anatomy/ch02-fig4.jpg": {
+   "accepted_height": 590,
+   "accepted_width": 468,
+   "height": 590,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Visible_Human_head_slice.jpg",
+   "title": "File:Visible Human head slice.jpg",
+   "width": 468
+  },
+  "images/anatomy/ch02-fig5.jpg": {
+   "accepted_height": 700,
+   "accepted_width": 545,
+   "height": 700,
+   "source_url": "https://commons.wikimedia.org/wiki/File:NLM_Visible_Human_Project_-_Section_through_the_head_of_a_human_male.jpg",
+   "title": "File:NLM Visible Human Project - Section through the head of a human male.jpg",
+   "width": 545
+  },
+  "images/anatomy/ch03-fig1.webp": {
+   "accepted_height": 672,
+   "accepted_width": 800,
+   "height": 405,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Temporomandibular_joint_number.svg",
+   "title": "File:Temporomandibular joint number.svg",
+   "width": 482
+  },
+  "images/anatomy/ch03-fig2.webp": {
+   "accepted_height": 443,
+   "accepted_width": 600,
+   "height": 443,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_digastricus.png",
+   "title": "File:Gray — musculus digastricus.png",
+   "width": 600
+  },
+  "images/anatomy/ch03-fig3.webp": {
+   "accepted_height": 501,
+   "accepted_width": 500,
+   "height": 501,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_pterygoideus_lateralis.png",
+   "title": "File:Gray — musculus pterygoideus lateralis.png",
+   "width": 500
+  },
+  "images/anatomy/ch04-fig1.webp": {
+   "accepted_height": 481,
+   "accepted_width": 640,
+   "height": 723,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muscles_of_Mastication.jpg",
+   "title": "File:Muscles of Mastication.jpg",
+   "width": 961
+  },
+  "images/anatomy/ch04-fig2.webp": {
+   "accepted_height": 392,
+   "accepted_width": 800,
+   "height": 1067,
+   "source_url": "https://commons.wikimedia.org/wiki/File:1108_Muscle_that_Move_the_Lower_Jaw.jpg",
+   "title": "File:1108 Muscle that Move the Lower Jaw.jpg",
+   "width": 2175
+  },
+  "images/anatomy/ch04-fig3.webp": {
+   "accepted_height": 434,
+   "accepted_width": 434,
+   "height": 434,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_masseter.png",
+   "title": "File:Gray — musculus masseter.png",
+   "width": 434
+  },
+  "images/anatomy/ch04-fig4.jpg": {
+   "accepted_height": 522,
+   "accepted_width": 696,
+   "height": 522,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skeletal_muscle_-_longitudinal_section.jpg",
+   "title": "File:Skeletal muscle - longitudinal section.jpg",
+   "width": 696
+  },
+  "images/anatomy/ch04-fig5.jpg": {
+   "accepted_height": 532,
+   "accepted_width": 709,
+   "height": 532,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skeletal_muscle_-_cross_section,_nerve_bundle.jpg",
+   "title": "File:Skeletal muscle - cross section, nerve bundle.jpg",
+   "width": 709
+  },
+  "images/anatomy/ch04-fig6.jpg": {
+   "accepted_height": 564,
+   "accepted_width": 1000,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Cardiac_Muscle_(27187637567).jpg",
+   "title": "File:Muscle Tissue Cardiac Muscle (27187637567).jpg",
+   "width": 3264
+  },
+  "images/anatomy/ch05-fig1.webp": {
+   "accepted_height": 450,
+   "accepted_width": 800,
+   "height": 5760,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bone_degrading_cells_-_Osteoclasts_--_Smart-Servier.jpg",
+   "title": "File:Bone degrading cells - Osteoclasts -- Smart-Servier.jpg",
+   "width": 10240
+  },
+  "images/anatomy/ch05-fig2.webp": {
+   "accepted_height": 300,
+   "accepted_width": 520,
+   "height": 300,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Illu_compact_spongy_bone.jpg",
+   "title": "File:Illu compact spongy bone.jpg",
+   "width": 520
+  },
+  "images/anatomy/ch05-fig3.webp": {
+   "accepted_height": 506,
+   "accepted_width": 800,
+   "height": 1060,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morris%27_human_anatomy_(1898)_-_Fig_074.png",
+   "title": "File:Morris' human anatomy (1898) - Fig 074.png",
+   "width": 1675
+  },
+  "images/anatomy/ch05-fig4.jpg": {
+   "accepted_height": 640,
+   "accepted_width": 1000,
+   "height": 1777,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bone_(26_2_20)_Human_bone_cross-section.jpg",
+   "title": "File:Bone (26 2 20) Human bone cross-section.jpg",
+   "width": 2776
+  },
+  "images/anatomy/ch06-fig1.webp": {
+   "accepted_height": 1560,
+   "accepted_width": 854,
+   "height": 550,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray347.png",
+   "title": "File:Gray347.png",
+   "width": 301
+  },
+  "images/anatomy/ch06-fig2.webp": {
+   "accepted_height": 954,
+   "accepted_width": 800,
+   "height": 2806,
+   "source_url": "https://commons.wikimedia.org/wiki/File:909_Types_of_Synovial_Joints.jpg",
+   "title": "File:909 Types of Synovial Joints.jpg",
+   "width": 2354
+  },
+  "images/anatomy/ch06-fig3.webp": {
+   "accepted_height": 500,
+   "accepted_width": 452,
+   "height": 500,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray326.png",
+   "title": "File:Gray326.png",
+   "width": 452
+  },
+  "images/anatomy/ch06-fig4.jpg": {
+   "accepted_height": 640,
+   "accepted_width": 1000,
+   "height": 2400,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Articular_head_(254_03)_Section.jpg",
+   "title": "File:Articular head (254 03) Section.jpg",
+   "width": 3749
+  },
+  "images/anatomy/ch07-fig1.webp": {
+   "accepted_height": 359,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mandibular_Nerve.jpg",
+   "title": "File:Mandibular Nerve.jpg",
+   "width": 4096
+  },
+  "images/anatomy/ch07-fig2.webp": {
+   "accepted_height": 571,
+   "accepted_width": 800,
+   "height": 3046,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lobes_of_the_brain_INV.jpg",
+   "title": "File:Lobes of the brain INV.jpg",
+   "width": 4267
+  },
+  "images/anatomy/ch07-fig3.webp": {
+   "accepted_height": 326,
+   "accepted_width": 800,
+   "height": 209,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Autonomic_Innervation_to_the_Lacrimal_Gland_(and_other_glands_of_the_deep_face).svg",
+   "title": "File:Autonomic Innervation to the Lacrimal Gland (and other glands of the deep face).svg",
+   "width": 512
+  },
+  "images/anatomy/ch07-fig4.jpg": {
+   "accepted_height": 695,
+   "accepted_width": 1000,
+   "height": 2892,
+   "source_url": "https://commons.wikimedia.org/wiki/File:How_does_a_nerve_look_like_under_a_microscope.png",
+   "title": "File:How does a nerve look like under a microscope.png",
+   "width": 4160
+  },
+  "images/anatomy/ch08-fig1.webp": {
+   "accepted_height": 767,
+   "accepted_width": 720,
+   "height": 545,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_en.svg",
+   "title": "File:Respiratory system complete en.svg",
+   "width": 512
+  },
+  "images/anatomy/ch08-fig2.webp": {
+   "accepted_height": 1000,
+   "accepted_width": 721,
+   "height": 2453,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+   "title": "File:Normal lateral chest radiograph (X-ray).jpg",
+   "width": 1769
+  },
+  "images/anatomy/ch08-fig3.webp": {
+   "accepted_height": 640,
+   "accepted_width": 640,
+   "height": 640,
+   "source_url": "https://commons.wikimedia.org/wiki/File:CT_scan_of_the_paranasal_sinuses_007.jpg",
+   "title": "File:CT scan of the paranasal sinuses 007.jpg",
+   "width": 640
+  },
+  "images/anatomy/ch08-fig4.jpg": {
+   "accepted_height": 484,
+   "accepted_width": 1086,
+   "height": 642,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lung_histology_200x_unlabelled.png",
+   "title": "File:Lung histology 200x unlabelled.png",
+   "width": 1440,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/anatomy/ch09-fig1.webp": {
+   "accepted_height": 629,
+   "accepted_width": 800,
+   "height": 1183,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_Human_Heart.jpg",
+   "title": "File:Diagram of the Human Heart.jpg",
+   "width": 1503
+  },
+  "images/anatomy/ch09-fig2.webp": {
+   "accepted_height": 814,
+   "accepted_width": 1086,
+   "height": 1928,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_peripheral_blood_smear,_May-Gr%C3%BCnwald_stain.jpg",
+   "title": "File:Human peripheral blood smear, May-Grünwald stain.jpg",
+   "width": 2570,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/anatomy/ch09-fig3.webp": {
+   "accepted_height": 959,
+   "accepted_width": 720,
+   "height": 4624,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lymph_node_3.jpg",
+   "title": "File:Lymph node 3.jpg",
+   "width": 3472
+  },
+  "images/anatomy/ch10-fig1.webp": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 1600,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Layers_of_the_scalp_and_meninges.png",
+   "title": "File:Layers of the scalp and meninges.png",
+   "width": 1600
+  },
+  "images/anatomy/ch10-fig2.webp": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 3740,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scalp_cross_section_(negro).jpg",
+   "title": "File:Scalp cross section (negro).jpg",
+   "width": 3740
+  },
+  "images/anatomy/ch10-fig3.webp": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 3557,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scalp_cross_section_(negro)2.jpg",
+   "title": "File:Scalp cross section (negro)2.jpg",
+   "width": 3557
+  },
+  "images/anatomy/ch10-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 4032,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Histology_of_collagen_of_skin_-_low_magnification.jpg",
+   "title": "File:Histology of collagen of skin - low magnification.jpg",
+   "width": 3024
+  },
+  "images/anatomy/ch11-fig1.webp": {
+   "accepted_height": 945,
+   "accepted_width": 800,
+   "height": 1424,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lateral_head_skull.jpg",
+   "title": "File:Lateral head skull.jpg",
+   "width": 1205
+  },
+  "images/anatomy/ch11-fig2.webp": {
+   "accepted_height": 640,
+   "accepted_width": 800,
+   "height": 1818,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cephalometric_radiograph.JPG",
+   "title": "File:Cephalometric radiograph.JPG",
+   "width": 2272
+  },
+  "images/anatomy/ch11-fig3.webp": {
+   "accepted_height": 644,
+   "accepted_width": 800,
+   "height": 1016,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Micrograph_of_rosacea.jpg",
+   "title": "File:Micrograph of rosacea.jpg",
+   "width": 1263
+  },
+  "images/anatomy/ch12-fig1.webp": {
+   "accepted_height": 683,
+   "accepted_width": 800,
+   "height": 700,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Salivary_glands_numbered.svg",
+   "title": "File:Salivary glands numbered.svg",
+   "width": 820
+  },
+  "images/anatomy/ch12-fig2.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2112,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Parotid-striated_duct.JPG",
+   "title": "File:Parotid-striated duct.JPG",
+   "width": 2816
+  },
+  "images/anatomy/ch13-fig1.webp": {
+   "accepted_height": 904,
+   "accepted_width": 640,
+   "height": 1436,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Head_ap_anatomy.jpg",
+   "title": "File:Head ap anatomy.jpg",
+   "width": 1017
+  },
+  "images/anatomy/ch13-fig2.webp": {
+   "accepted_height": 373,
+   "accepted_width": 560,
+   "height": 2848,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thyroid_gland_-_high_mag.jpg",
+   "title": "File:Thyroid gland - high mag.jpg",
+   "width": 4272
+  },
+  "images/anatomy/ch13-fig3.webp": {
+   "accepted_height": 629,
+   "accepted_width": 800,
+   "height": 2088,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gl.submandibularis.JPG",
+   "title": "File:Gl.submandibularis.JPG",
+   "width": 2653
+  },
+  "images/anatomy/ch14-fig1.webp": {
+   "accepted_height": 681,
+   "accepted_width": 560,
+   "height": 1410,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray193_-_Cranial_fossae.png",
+   "title": "File:Gray193 - Cranial fossae.png",
+   "width": 1159
+  },
+  "images/anatomy/ch14-fig2.webp": {
+   "accepted_height": 976,
+   "accepted_width": 720,
+   "height": 3096,
+   "source_url": "https://commons.wikimedia.org/wiki/File:707_Superior-Inferior_View_of_Skull_Base-01.jpg",
+   "title": "File:707 Superior-Inferior View of Skull Base-01.jpg",
+   "width": 2283
+  },
+  "images/anatomy/ch14-fig3.webp": {
+   "accepted_height": 582,
+   "accepted_width": 800,
+   "height": 1245,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Histology_of_anterior_pituitary_eosinophilic_follicles.jpg",
+   "title": "File:Histology of anterior pituitary eosinophilic follicles.jpg",
+   "width": 1709
+  },
+  "images/anatomy/ch14-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 769,
+   "height": 3134,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skull_inner_surface.jpg",
+   "title": "File:Skull inner surface.jpg",
+   "width": 2409
+  },
+  "images/anatomy/ch15-fig1.webp": {
+   "accepted_height": 927,
+   "accepted_width": 647,
+   "height": 927,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cross-sectional_views_of_the_developing_embryo_demonstrating_the_stomodeum_and_the_pharynx.png",
+   "title": "File:Cross-sectional views of the developing embryo demonstrating the stomodeum and the pharynx.png",
+   "width": 647
+  },
+  "images/anatomy/ch15-fig2.webp": {
+   "accepted_height": 358,
+   "accepted_width": 560,
+   "height": 2400,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_tongue_(251_09)_Section.jpg",
+   "title": "File:Human tongue (251 09) Section.jpg",
+   "width": 3750
+  },
+  "images/anatomy/ch15-fig3.webp": {
+   "accepted_height": 461,
+   "accepted_width": 720,
+   "height": 2400,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_tongue_(254_12)_Section.jpg",
+   "title": "File:Human tongue (254 12) Section.jpg",
+   "width": 3750
+  },
+  "images/anatomy/ch15-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 700,
+   "height": 1260,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Earlybellstage11-18-05.jpg",
+   "title": "File:Earlybellstage11-18-05.jpg",
+   "width": 882
+  },
+  "images/anatomy/ch21-fig1.png": {
+   "accepted_height": 600,
+   "accepted_width": 582,
+   "height": 600,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray190.png",
+   "title": "File:Gray190.png",
+   "width": 582
+  },
+  "images/anatomy/ch21-fig2.png": {
+   "accepted_height": 1057,
+   "accepted_width": 719,
+   "height": 1057,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray193.png",
+   "title": "File:Gray193.png",
+   "width": 719
+  },
+  "images/anatomy/ch21-fig3.png": {
+   "accepted_height": 287,
+   "accepted_width": 450,
+   "height": 287,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray82.png",
+   "title": "File:Gray82.png",
+   "width": 450
+  },
+  "images/anatomy/ch21-fig4a.png": {
+   "accepted_height": 850,
+   "accepted_width": 591,
+   "height": 850,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray203.png",
+   "title": "File:Gray203.png",
+   "width": 591
+  },
+  "images/anatomy/ch21-fig4b.png": {
+   "accepted_height": 1253,
+   "accepted_width": 467,
+   "height": 1253,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray244.png",
+   "title": "File:Gray244.png",
+   "width": 467
+  },
+  "images/anatomy/ch21-fig4c.png": {
+   "accepted_height": 1235,
+   "accepted_width": 653,
+   "height": 1235,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray207.png",
+   "title": "File:Gray207.png",
+   "width": 653
+  },
+  "images/anatomy/ch21-fig5.png": {
+   "accepted_height": 468,
+   "accepted_width": 500,
+   "height": 468,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray855.png",
+   "title": "File:Gray855.png",
+   "width": 500
+  },
+  "images/anatomy/ch21-fig7a.png": {
+   "accepted_height": 290,
+   "accepted_width": 375,
+   "height": 290,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray1046.png",
+   "title": "File:Gray1046.png",
+   "width": 375
+  },
+  "images/anatomy/ch21-fig7b.png": {
+   "accepted_height": 490,
+   "accepted_width": 700,
+   "height": 490,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray1056.png",
+   "title": "File:Gray1056.png",
+   "width": 700
+  },
+  "images/anatomy/ch21-fig8.png": {
+   "accepted_height": 700,
+   "accepted_width": 417,
+   "height": 700,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray1127.png",
+   "title": "File:Gray1127.png",
+   "width": 417
+  },
+  "images/anatomy/ch21-fig9.png": {
+   "accepted_height": 405,
+   "accepted_width": 700,
+   "height": 405,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray726.png",
+   "title": "File:Gray726.png",
+   "width": 700
+  },
+  "images/anatomy/ch21-fig9b.png": {
+   "accepted_height": 291,
+   "accepted_width": 500,
+   "height": 291,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray727.png",
+   "title": "File:Gray727.png",
+   "width": 500
+  },
+  "images/anatomy/ch21-g506.png": {
+   "accepted_height": 464,
+   "accepted_width": 375,
+   "height": 464,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray506.png",
+   "title": "File:Gray506.png",
+   "width": 375
+  },
+  "images/biochemistry/biochemistry-ch03-fig1.png": {
+   "accepted_height": 656,
+   "accepted_width": 800,
+   "height": 820,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Peptidformationball_ar.svg",
+   "title": "File:Peptidformationball ar.svg",
+   "width": 1000
+  },
+  "images/biochemistry/biochemistry-ch03-fig2.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Boiled_Egg_-_Crossection.jpg",
+   "title": "File:Boiled Egg - Crossection.jpg",
+   "width": 2048
+  },
+  "images/biochemistry/biochemistry-ch03-fig3.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Polyacrylamide_gel_electrophoresis_of_Proteins.jpg",
+   "title": "File:Polyacrylamide gel electrophoresis of Proteins.jpg",
+   "width": 2048
+  },
+  "images/biochemistry/biochemistry-ch03-fig4.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Tendon_(41812677652).jpg",
+   "title": "File:Connective Tissue Tendon (41812677652).jpg",
+   "width": 3264
+  },
+  "images/biochemistry/biochemistry-ch03-fig5.png": {
+   "accepted_height": 558,
+   "accepted_width": 800,
+   "height": 1673,
+   "source_url": "https://commons.wikimedia.org/wiki/File:1bkv_collagen_01.png",
+   "title": "File:1bkv collagen 01.png",
+   "width": 2400
+  },
+  "images/biochemistry/biochemistry-ch03-fig6.jpg": {
+   "accepted_height": 809,
+   "accepted_width": 800,
+   "height": 995,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Histological_section_of_salivary_gland.jpg",
+   "title": "File:Histological section of salivary gland.jpg",
+   "width": 984
+  },
+  "images/biochemistry/biochemistry-ch04-fig1.png": {
+   "accepted_height": 253,
+   "accepted_width": 648,
+   "height": 253,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Induced_fit_diagram.png",
+   "title": "File:Induced fit diagram.png",
+   "width": 648
+  },
+  "images/biochemistry/biochemistry-ch04-fig2.png": {
+   "accepted_height": 341,
+   "accepted_width": 800,
+   "height": 512,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Michaelis_Menten_curve_2.svg",
+   "title": "File:Michaelis Menten curve 2.svg",
+   "width": 1200
+  },
+  "images/biochemistry/biochemistry-ch04-fig3.png": {
+   "accepted_height": 441,
+   "accepted_width": 800,
+   "height": 283,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Michaelis-Menten_plot_competitive_inhibition.svg",
+   "title": "File:Michaelis-Menten plot competitive inhibition.svg",
+   "width": 514
+  },
+  "images/biochemistry/biochemistry-ch04-fig4.jpg": {
+   "accepted_height": 725,
+   "accepted_width": 800,
+   "height": 2097,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus_drug_sensitivity.jpg",
+   "title": "File:Staphylococcus aureus drug sensitivity.jpg",
+   "width": 2315
+  },
+  "images/biochemistry/biochemistry-ch07-fig1.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 768,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fume_hood.jpg",
+   "title": "File:Fume hood.jpg",
+   "width": 1024
+  },
+  "images/biochemistry/biochemistry-ch07-fig2.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 4096,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_(70241).jpg",
+   "title": "File:Fire extinguisher (70241).jpg",
+   "width": 3072
+  },
+  "images/biochemistry/biochemistry-ch07-fig3.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 657,
+   "height": 2373,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Volumetric_flask_hg.jpg",
+   "title": "File:Volumetric flask hg.jpg",
+   "width": 1560
+  },
+  "images/biochemistry/biochemistry-ch07-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 749,
+   "height": 3662,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Micropipette_Rack.jpg",
+   "title": "File:Micropipette Rack.jpg",
+   "width": 2744
+  },
+  "images/biochemistry/biochemistry-ch07-fig5.jpg": {
+   "accepted_height": 696,
+   "accepted_width": 800,
+   "height": 2404,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sterilisator_offen.jpg",
+   "title": "File:Sterilisator offen.jpg",
+   "width": 2764
+  },
+  "images/biochemistry/biochemistry-ch07-fig6.jpg": {
+   "accepted_height": 613,
+   "accepted_width": 800,
+   "height": 1685,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Balance_Kern.jpg",
+   "title": "File:Balance Kern.jpg",
+   "width": 2200
+  },
+  "images/biochemistry/biochemistry-ch07-fig7.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 4032,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Centrifuge_in_Laboratory_1.jpg",
+   "title": "File:Centrifuge in Laboratory 1.jpg",
+   "width": 3024
+  },
+  "images/biochemistry/biochemistry-ch07-fig8.jpg": {
+   "accepted_height": 461,
+   "accepted_width": 800,
+   "height": 2298,
+   "source_url": "https://commons.wikimedia.org/wiki/File:DU640_spectrophotometer.jpg",
+   "title": "File:DU640 spectrophotometer.jpg",
+   "width": 3984
+  },
+  "images/biochemistry/biochemistry-ch08-fig1.jpg": {
+   "accepted_height": 604,
+   "accepted_width": 800,
+   "height": 685,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Urine_samples_of_varying_colour_and_clarity.jpg",
+   "title": "File:Urine samples of varying colour and clarity.jpg",
+   "width": 907
+  },
+  "images/biochemistry/biochemistry-ch08-fig2.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2448,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Packed_pus_cells_and_bacteria_in_urine_sediment_microscopy.jpg",
+   "title": "File:Packed pus cells and bacteria in urine sediment microscopy.jpg",
+   "width": 3264
+  },
+  "images/biochemistry/biochemistry-ch08-fig3.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 258,
+   "height": 3591,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dipstick_urinalysis.jpg",
+   "title": "File:Dipstick urinalysis.jpg",
+   "width": 928
+  },
+  "images/biochemistry/biochemistry-ch08-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 2048,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Comp.Urine.Test.Strip.jpg",
+   "title": "File:Comp.Urine.Test.Strip.jpg",
+   "width": 1536
+  },
+  "images/biochemistry/biochemistry-ch08-fig5.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2448,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hyaline_Cast_in_Urine_Microscopy.jpg",
+   "title": "File:Hyaline Cast in Urine Microscopy.jpg",
+   "width": 3264
+  },
+  "images/biochemistry/biochemistry-ch09-fig1.jpg": {
+   "accepted_height": 533,
+   "accepted_width": 800,
+   "height": 3168,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stevia_rebaudiana_leaves_dry.JPG",
+   "title": "File:Stevia rebaudiana leaves dry.JPG",
+   "width": 4752
+  },
+  "images/biochemistry/biochemistry-ch09-fig2.jpg": {
+   "accepted_height": 438,
+   "accepted_width": 612,
+   "height": 438,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Xylitol_crystals.jpg",
+   "title": "File:Xylitol crystals.jpg",
+   "width": 612
+  },
+  "images/biochemistry/biochemistry-ch09-fig3.jpg": {
+   "accepted_height": 450,
+   "accepted_width": 800,
+   "height": 2896,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dental_impression_upper_teeth.jpg",
+   "title": "File:Dental impression upper teeth.jpg",
+   "width": 5152
+  },
+  "images/biochemistry/biochemistry-ch09-fig4.jpg": {
+   "accepted_height": 485,
+   "accepted_width": 800,
+   "height": 2903,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bladder_wrack_in_S%C3%A4mstad_harbor_1.jpg",
+   "title": "File:Bladder wrack in Sämstad harbor 1.jpg",
+   "width": 4791
+  },
+  "images/biochemistry/biochemistry-ch09-fig5.jpg": {
+   "accepted_height": 533,
+   "accepted_width": 800,
+   "height": 3461,
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg",
+   "title": "File:A heap of shrimp shells on a plate in Tuntorp 1.jpg",
+   "width": 5192
+  },
+  "images/biochemistry/biochemistry-ch09-fig6.jpg": {
+   "accepted_height": 712,
+   "accepted_width": 720,
+   "height": 712,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chitosan.jpg",
+   "title": "File:Chitosan.jpg",
+   "width": 720
+  },
+  "images/biochemistry/biochemistry-ch10-fig1.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 4032,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Agarose_gel_electrophoresis_in_UV_light.jpg",
+   "title": "File:Agarose gel electrophoresis in UV light.jpg",
+   "width": 3024
+  },
+  "images/biochemistry/biochemistry-ch10-fig2.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 204,
+   "height": 3522,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chromatography.jpg",
+   "title": "File:Chromatography.jpg",
+   "width": 717
+  },
+  "images/biochemistry/biochemistry-ch10-fig3.jpg": {
+   "accepted_height": 549,
+   "accepted_width": 800,
+   "height": 998,
+   "source_url": "https://commons.wikimedia.org/wiki/File:ELISA_TMB.jpg",
+   "title": "File:ELISA TMB.jpg",
+   "width": 1454
+  },
+  "images/biochemistry/biochemistry-ch10-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 4000,
+   "source_url": "https://commons.wikimedia.org/wiki/File:ELISA_reader_with_microtiter_plate.jpg",
+   "title": "File:ELISA reader with microtiter plate.jpg",
+   "width": 3000
+  },
+  "images/biochemistry/biochemistry-ch10-fig5.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1920,
+   "source_url": "https://commons.wikimedia.org/wiki/File:PH_meter_2014.jpg",
+   "title": "File:PH meter 2014.jpg",
+   "width": 2560
+  },
+  "images/biochemistry/biochemistry-ch10-fig6.jpg": {
+   "accepted_height": 586,
+   "accepted_width": 800,
+   "height": 1312,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spektrofotometri.jpg",
+   "title": "File:Spektrofotometri.jpg",
+   "width": 1792
+  },
+  "images/biochemistry/biochemistry-ch10-fig7.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 729,
+   "height": 1462,
+   "source_url": "https://commons.wikimedia.org/wiki/File:PCR_machine.jpg",
+   "title": "File:PCR machine.jpg",
+   "width": 1066
+  },
+  "images/biochemistry/ch01-fig1.webp": {
+   "accepted_height": 492,
+   "accepted_width": 654,
+   "height": 492,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Liver_biopsy_of_glycogen_storage_disorder_PAS_positive.jpg",
+   "title": "File:Liver biopsy of glycogen storage disorder PAS positive.jpg",
+   "width": 654
+  },
+  "images/biochemistry/ch02-fig1.webp": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066512834).jpg",
+   "title": "File:Connective Tissue Adipose (41066512834).jpg",
+   "width": 3264
+  },
+  "images/biochemistry/ch05-fig1.webp": {
+   "accepted_height": 533,
+   "accepted_width": 800,
+   "height": 1991,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mandarin_Oranges_(Citrus_Reticulata).jpg",
+   "title": "File:Mandarin Oranges (Citrus Reticulata).jpg",
+   "width": 2986
+  },
+  "images/biochemistry/ch06-fig1.webp": {
+   "accepted_height": 954,
+   "accepted_width": 800,
+   "height": 3608,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Agarose_gel_electrophoresis_of_DNA.png",
+   "title": "File:Agarose gel electrophoresis of DNA.png",
+   "width": 3024
+  },
+  "images/biology/ch01-fig1.webp": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 3264,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Onion_epidermal_cells.jpg",
+   "title": "File:Onion epidermal cells.jpg",
+   "width": 2448
+  },
+  "images/biology/ch02-fig1.webp": {
+   "accepted_height": 447,
+   "accepted_width": 1086,
+   "height": 361,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cell_membrane_detailed_diagram_en.svg",
+   "title": "File:Cell membrane detailed diagram en.svg",
+   "width": 877,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/biology/ch02-fig2.jpg": {
+   "accepted_height": 447,
+   "accepted_width": 1086,
+   "height": 361,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cell_membrane_detailed_diagram_ar.svg",
+   "title": "File:Cell membrane detailed diagram ar.svg",
+   "width": 877,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/biology/ch03-fig1.webp": {
+   "accepted_height": 450,
+   "accepted_width": 800,
+   "height": 2250,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gram_Negative_Rods_in_Sputum_Gram_Staining.jpg",
+   "title": "File:Gram Negative Rods in Sputum Gram Staining.jpg",
+   "width": 4000
+  },
+  "images/biology/ch04-fig1.webp": {
+   "accepted_height": 507,
+   "accepted_width": 800,
+   "height": 2626,
+   "source_url": "https://commons.wikimedia.org/wiki/File:GC_Culture.jpg",
+   "title": "File:GC Culture.jpg",
+   "width": 4145
+  },
+  "images/biology/ch05-fig1.webp": {
+   "accepted_height": 533,
+   "accepted_width": 800,
+   "height": 2362,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paramecium_bursaria.jpg",
+   "title": "File:Paramecium bursaria.jpg",
+   "width": 3543
+  },
+  "images/biology/ch06-fig1.webp": {
+   "accepted_height": 400,
+   "accepted_width": 800,
+   "height": 482,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Onion_root_cells.png",
+   "title": "File:Onion root cells.png",
+   "width": 965
+  },
+  "images/biology/ch07-fig1.webp": {
+   "accepted_height": 1267,
+   "accepted_width": 1086,
+   "height": 1750,
+   "source_url": "https://commons.wikimedia.org/wiki/File:DNA_chemical_structure.svg",
+   "title": "File:DNA chemical structure.svg",
+   "width": 1500,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/biology/ch07-fig2.png": {
+   "accepted_height": 490,
+   "accepted_width": 1000,
+   "height": 849,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Karyotype_color_chromosomes_white_background.png",
+   "title": "File:Karyotype color chromosomes white background.png",
+   "width": 1732
+  },
+  "images/biology/ch08-fig1.webp": {
+   "accepted_height": 227,
+   "accepted_width": 800,
+   "height": 549,
+   "source_url": "https://commons.wikimedia.org/wiki/File:CONDENSING_CHROMOSOMES_2.jpg",
+   "title": "File:CONDENSING CHROMOSOMES 2.jpg",
+   "width": 1935
+  },
+  "images/biology/ch08-fig2.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 900,
+   "height": 4124,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mitosis_in_a_longitudinal_section_of_an_onion_root_tip_(Allium_cepa).jpg",
+   "title": "File:Mitosis in a longitudinal section of an onion root tip (Allium cepa).jpg",
+   "width": 6188
+  },
+  "images/biology/ch09-fig1.webp": {
+   "accepted_height": 627,
+   "accepted_width": 800,
+   "height": 2417,
+   "source_url": "https://commons.wikimedia.org/wiki/File:NHGRI_human_male_karyotype.png",
+   "title": "File:NHGRI human male karyotype.png",
+   "width": 3084
+  },
+  "images/biology/ch09-fig2.jpg": {
+   "accepted_height": 444,
+   "accepted_width": 718,
+   "height": 444,
+   "source_url": "https://commons.wikimedia.org/wiki/File:21_trisomy_-_Down_syndrome.png",
+   "title": "File:21 trisomy - Down syndrome.png",
+   "width": 718
+  },
+  "images/biology/ch10-fig1.webp": {
+   "accepted_height": 528,
+   "accepted_width": 1086,
+   "height": 336,
+   "source_url": "https://commons.wikimedia.org/wiki/File:DNA_replication_en.svg",
+   "title": "File:DNA replication en.svg",
+   "width": 691,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/biology/ch10-fig2.png": {
+   "accepted_height": 486,
+   "accepted_width": 1000,
+   "height": 973,
+   "source_url": "https://commons.wikimedia.org/wiki/File:DNA_replication_ar.png",
+   "title": "File:DNA replication ar.png",
+   "width": 2000
+  },
+  "images/biology/ch11-fig1.webp": {
+   "accepted_height": 1229,
+   "accepted_width": 1086,
+   "height": 2906,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Protein_synthesis.svg",
+   "title": "File:Protein synthesis.svg",
+   "width": 2569,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/biology/ch11-fig2.png": {
+   "accepted_height": 606,
+   "accepted_width": 1000,
+   "height": 536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:DNA_transcription.svg",
+   "title": "File:DNA transcription.svg",
+   "width": 884
+  },
+  "images/biology/ch11-fig3.png": {
+   "accepted_height": 705,
+   "accepted_width": 1000,
+   "height": 361,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ribosome_mRNA_translation_en.svg",
+   "title": "File:Ribosome mRNA translation en.svg",
+   "width": 512
+  },
+  "images/biology/ch11-fig4.jpg": {
+   "accepted_height": 480,
+   "accepted_width": 640,
+   "height": 480,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clara_cell_lung_-_TEM.jpg",
+   "title": "File:Clara cell lung - TEM.jpg",
+   "width": 640
+  },
+  "images/biology/ch12-fig1.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 960,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sickle_Cell_Blood_Smear.JPG",
+   "title": "File:Sickle Cell Blood Smear.JPG",
+   "width": 1280
+  },
+  "images/biology/ch13-fig1.webp": {
+   "accepted_height": 450,
+   "accepted_width": 800,
+   "height": 2250,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yeast_Cells_in_LPCB_Tease_Mount.jpg",
+   "title": "File:Yeast Cells in LPCB Tease Mount.jpg",
+   "width": 4000
+  },
+  "images/biology/ch13-fig2.jpg": {
+   "accepted_height": 734,
+   "accepted_width": 800,
+   "height": 390,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Catabolism_schematic.svg",
+   "title": "File:Catabolism schematic.svg",
+   "width": 425
+  },
+  "images/biology/ch14-fig1.webp": {
+   "accepted_height": 424,
+   "accepted_width": 1086,
+   "height": 253,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Induced_fit_diagram.svg",
+   "title": "File:Induced fit diagram.svg",
+   "width": 648,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/biology/ch14-fig2.png": {
+   "accepted_height": 391,
+   "accepted_width": 1000,
+   "height": 253,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Induced_fit_diagram.svg",
+   "title": "File:Induced fit diagram.svg",
+   "width": 648
+  },
+  "images/biology/ch14-fig3.jpg": {
+   "accepted_height": 492,
+   "accepted_width": 800,
+   "height": 1107,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Enzyme_structure.svg",
+   "title": "File:Enzyme structure.svg",
+   "width": 1800
+  },
+  "images/biology/ch14-fig4.jpg": {
+   "accepted_height": 326,
+   "accepted_width": 800,
+   "height": 489,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Enzyme_catalysis_energy_levels_2.svg",
+   "title": "File:Enzyme catalysis energy levels 2.svg",
+   "width": 1200
+  },
+  "images/biology/ch15-fig1.webp": {
+   "accepted_height": 368,
+   "accepted_width": 480,
+   "height": 1096,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sea_urchin_embryo.jpg",
+   "title": "File:Sea urchin embryo.jpg",
+   "width": 1430
+  },
+  "images/biology/ch15-fig8.jpg": {
+   "accepted_height": 371,
+   "accepted_width": 707,
+   "height": 371,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blastula.png",
+   "title": "File:Blastula.png",
+   "width": 707
+  },
+  "images/biology/ch16-fig1.webp": {
+   "accepted_height": 563,
+   "accepted_width": 1000,
+   "height": 1081,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_karyotype_diagram_showing_autosomes_and_sex_chromosomes_-_NHGRI.jpg",
+   "title": "File:Human karyotype diagram showing autosomes and sex chromosomes - NHGRI.jpg",
+   "width": 1920
+  },
+  "images/biology/ch17-fig1.jpg": {
+   "accepted_height": 265,
+   "accepted_width": 391,
+   "height": 265,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sperm-egg.jpg",
+   "title": "File:Sperm-egg.jpg",
+   "width": 391
+  },
+  "images/biology/ch17-fig2.jpg": {
+   "accepted_height": 792,
+   "accepted_width": 1000,
+   "height": 1030,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Early_human_embryos_(27872285595).jpg",
+   "title": "File:Early human embryos (27872285595).jpg",
+   "width": 1300
+  },
+  "images/biology/ch17-fig3.jpg": {
+   "accepted_height": 480,
+   "accepted_width": 640,
+   "height": 480,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blastocyst,_day_5.JPG",
+   "title": "File:Blastocyst, day 5.JPG",
+   "width": 640
+  },
+  "images/biology/ch17-fig5.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 667,
+   "height": 3081,
+   "source_url": "https://commons.wikimedia.org/wiki/File:9-Week_Human_Embryo_from_Ectopic_Pregnancy.jpg",
+   "title": "File:9-Week Human Embryo from Ectopic Pregnancy.jpg",
+   "width": 2054
+  },
+  "images/biology/ch17-fig6.jpg": {
+   "accepted_height": 640,
+   "accepted_width": 1000,
+   "height": 2401,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Placenta_(254_17)_Section_of_human_placenta.jpg",
+   "title": "File:Placenta (254 17) Section of human placenta.jpg",
+   "width": 3751
+  },
+  "images/biology/ch17-fig7.jpg": {
+   "accepted_height": 768,
+   "accepted_width": 1024,
+   "height": 768,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Umbilical_cord_histology.jpg",
+   "title": "File:Umbilical cord histology.jpg",
+   "width": 1024
+  },
+  "images/biology/ch18-fig1.jpg": {
+   "accepted_height": 480,
+   "accepted_width": 640,
+   "height": 480,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg",
+   "title": "File:Mitochondria, mammalian lung - TEM.jpg",
+   "width": 640
+  },
+  "images/chemistry/chemistry-ch01-fig1.webp": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 2048,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Titration-setup-eng.png",
+   "title": "File:Titration-setup-eng.png",
+   "width": 2048
+  },
+  "images/chemistry/chemistry-ch01-fig2.webp": {
+   "accepted_height": 604,
+   "accepted_width": 500,
+   "height": 616,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amadeo_Avogadro.png",
+   "title": "File:Amadeo Avogadro.png",
+   "width": 510
+  },
+  "images/chemistry/chemistry-ch01-fig3.jpg": {
+   "accepted_height": 714,
+   "accepted_width": 1000,
+   "height": 1977,
+   "source_url": "https://commons.wikimedia.org/wiki/File:LTQ_OrbiTrap_XL-Thermo_Scientific_1.jpg",
+   "title": "File:LTQ OrbiTrap XL-Thermo Scientific 1.jpg",
+   "width": 2768
+  },
+  "images/chemistry/chemistry-ch01-fig4.jpg": {
+   "accepted_height": 562,
+   "accepted_width": 1000,
+   "height": 1836,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Copper_Sulfate_Crystals.jpg",
+   "title": "File:Copper Sulfate Crystals.jpg",
+   "width": 3264
+  },
+  "images/chemistry/chemistry-ch02-fig1.webp": {
+   "accepted_height": 457,
+   "accepted_width": 800,
+   "height": 1600,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atomic_orbitals_spdf_m-eigenstates.png",
+   "title": "File:Atomic orbitals spdf m-eigenstates.png",
+   "width": 2800
+  },
+  "images/chemistry/chemistry-ch02-fig2.webp": {
+   "accepted_height": 82,
+   "accepted_width": 800,
+   "height": 240,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Visible_spectrum_of_hydrogen.jpg",
+   "title": "File:Visible spectrum of hydrogen.jpg",
+   "width": 2337
+  },
+  "images/chemistry/chemistry-ch02-fig3.jpg": {
+   "accepted_height": 912,
+   "accepted_width": 1000,
+   "height": 2056,
+   "source_url": "https://commons.wikimedia.org/wiki/File:MRI-Philips.JPG",
+   "title": "File:MRI-Philips.JPG",
+   "width": 2254
+  },
+  "images/chemistry/chemistry-ch02-fig4.jpg": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 1216,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neon-glow.jpg",
+   "title": "File:Neon-glow.jpg",
+   "width": 1216
+  },
+  "images/chemistry/chemistry-ch03-fig1.webp": {
+   "accepted_height": 472,
+   "accepted_width": 800,
+   "height": 644,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Periodic_table_large.svg",
+   "title": "File:Periodic table large.svg",
+   "width": 1090
+  },
+  "images/chemistry/chemistry-ch03-fig2.webp": {
+   "accepted_height": 320,
+   "accepted_width": 800,
+   "height": 385,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atomic_radius_as_a_function_of_atomic_number.jpg",
+   "title": "File:Atomic radius as a function of atomic number.jpg",
+   "width": 961
+  },
+  "images/chemistry/chemistry-ch03-fig3.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 2976,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg",
+   "title": "File:Coloured flames of methanol solutions of metal salts and compounds.jpg",
+   "width": 3968
+  },
+  "images/chemistry/chemistry-ch03-fig4.jpg": {
+   "accepted_height": 800,
+   "accepted_width": 800,
+   "height": 2912,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sodium_sample.jpg",
+   "title": "File:Sodium sample.jpg",
+   "width": 2912
+  },
+  "images/chemistry/chemistry-ch03-fig5.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 1000,
+   "height": 2000,
+   "source_url": "https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg",
+   "title": "File:12-inch silicon wafer.jpg",
+   "width": 2000
+  },
+  "images/chemistry/chemistry-ch03-fig6.jpg": {
+   "accepted_height": 667,
+   "accepted_width": 1000,
+   "height": 3697,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Horseshoe_magnet_metal_shavings.jpg",
+   "title": "File:Horseshoe magnet metal shavings.jpg",
+   "width": 5546
+  },
+  "images/chemistry/chemistry-ch04-fig1.webp": {
+   "accepted_height": 372,
+   "accepted_width": 410,
+   "height": 372,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sodium_chloride_crystal.png",
+   "title": "File:Sodium chloride crystal.png",
+   "width": 410
+  },
+  "images/chemistry/chemistry-ch04-fig2.webp": {
+   "accepted_height": 343,
+   "accepted_width": 800,
+   "height": 300,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Covalent_bond_hydrogen.svg",
+   "title": "File:Covalent bond hydrogen.svg",
+   "width": 700
+  },
+  "images/chemistry/chemistry-ch04-fig3.jpg": {
+   "accepted_height": 901,
+   "accepted_width": 1000,
+   "height": 1262,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Halite-Egypt.jpg",
+   "title": "File:Halite-Egypt.jpg",
+   "width": 1400
+  },
+  "images/chemistry/chemistry-ch04-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 4608,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oil_and_water_in_a_glass.jpg",
+   "title": "File:Oil and water in a glass.jpg",
+   "width": 3456
+  },
+  "images/chemistry/chemistry-ch04-fig5.jpg": {
+   "accepted_height": 768,
+   "accepted_width": 1000,
+   "height": 3312,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Water_droplet_lying_on_a_damask.jpg",
+   "title": "File:Water droplet lying on a damask.jpg",
+   "width": 4310
+  },
+  "images/chemistry/chemistry-ch04-fig6.jpg": {
+   "accepted_height": 791,
+   "accepted_width": 1000,
+   "height": 1461,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Steel-wool.jpg",
+   "title": "File:Steel-wool.jpg",
+   "width": 1847
+  },
+  "images/chemistry/chemistry-ch04-fig7.jpg": {
+   "accepted_height": 562,
+   "accepted_width": 961,
+   "height": 562,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Graphite-and-diamond-with-scale.jpg",
+   "title": "File:Graphite-and-diamond-with-scale.jpg",
+   "width": 961
+  },
+  "images/chemistry/chemistry-ch07-fig1.webp": {
+   "accepted_height": 721,
+   "accepted_width": 800,
+   "height": 491,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Galvanic_cell_labeled.svg",
+   "title": "File:Galvanic cell labeled.svg",
+   "width": 545
+  },
+  "images/chemistry/chemistry-ch07-fig2.webp": {
+   "accepted_height": 280,
+   "accepted_width": 420,
+   "height": 3744,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rust_on_iron.jpg",
+   "title": "File:Rust on iron.jpg",
+   "width": 5616
+  },
+  "images/chemistry/chemistry-ch07-fig3.jpg": {
+   "accepted_height": 877,
+   "accepted_width": 1000,
+   "height": 2479,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wasserzersetzer_(Firma_LCEM).jpg",
+   "title": "File:Wasserzersetzer (Firma LCEM).jpg",
+   "width": 2828
+  },
+  "images/chemistry/chemistry-ch07-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 907,
+   "height": 2517,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Starterbatterie_Blei-Calcium.jpg",
+   "title": "File:Starterbatterie Blei-Calcium.jpg",
+   "width": 2283
+  },
+  "images/chemistry/chemistry-ch07-fig5.png": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sun_bleaching.png",
+   "title": "File:Sun bleaching.png",
+   "width": 2048
+  },
+  "images/chemistry/chemistry-ch07-fig6.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 736,
+   "height": 3138,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hydrogen_peroxyde_uk.jpg",
+   "title": "File:Hydrogen peroxyde uk.jpg",
+   "width": 2310
+  },
+  "images/chemistry/chemistry-ch10-fig1.webp": {
+   "accepted_height": 696,
+   "accepted_width": 729,
+   "height": 696,
+   "source_url": "https://commons.wikimedia.org/wiki/File:PH_scale.png",
+   "title": "File:PH scale.png",
+   "width": 729
+  },
+  "images/chemistry/chemistry-ch10-fig2.webp": {
+   "accepted_height": 654,
+   "accepted_width": 900,
+   "height": 663,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Titration_of_weak_acid_with_strong_base.PNG",
+   "title": "File:Titration of weak acid with strong base.PNG",
+   "width": 913
+  },
+  "images/chemistry/chemistry-ch10-fig3.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 562,
+   "height": 1334,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg",
+   "title": "File:Acid and Base Titration.jpg",
+   "width": 750
+  },
+  "images/chemistry/chemistry-ch10-fig4.png": {
+   "accepted_height": 458,
+   "accepted_width": 508,
+   "height": 458,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colored_pH_indicator_(circle).png",
+   "title": "File:Colored pH indicator (circle).png",
+   "width": 508
+  },
+  "images/chemistry/chemistry-ch10-fig5.jpg": {
+   "accepted_height": 705,
+   "accepted_width": 1000,
+   "height": 3692,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Charcoal_Toothpaste.jpg",
+   "title": "File:Charcoal Toothpaste.jpg",
+   "width": 5240
+  },
+  "images/chemistry/chemistry-ch10-fig6.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 1280,
+   "source_url": "https://commons.wikimedia.org/wiki/File:PH_Buffer_Solutions_and_Electrolyte_Reagents_in_Laboratory_Setup.jpg",
+   "title": "File:PH Buffer Solutions and Electrolyte Reagents in Laboratory Setup.jpg",
+   "width": 960
+  },
+  "images/chemistry/chemistry-ch21-fig1.webp": {
+   "accepted_height": 167,
+   "accepted_width": 222,
+   "height": 167,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Triglyceride.png",
+   "title": "File:Triglyceride.png",
+   "width": 222
+  },
+  "images/chemistry/chemistry-ch21-fig2.webp": {
+   "accepted_height": 490,
+   "accepted_width": 800,
+   "height": 800,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aleppo-soap.JPG",
+   "title": "File:Aleppo-soap.JPG",
+   "width": 1307
+  },
+  "images/chemistry/chemistry-ch21-fig3.jpg": {
+   "accepted_height": 667,
+   "accepted_width": 1000,
+   "height": 1432,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Regular_strength_enteric_coated_aspirin_tablets.jpg",
+   "title": "File:Regular strength enteric coated aspirin tablets.jpg",
+   "width": 2148
+  },
+  "images/chemistry/chemistry-ch22-fig1.webp": {
+   "accepted_height": 695,
+   "accepted_width": 800,
+   "height": 921,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Methylamine.png",
+   "title": "File:Methylamine.png",
+   "width": 1060
+  },
+  "images/chemistry/chemistry-ch22-fig2.webp": {
+   "accepted_height": 243,
+   "accepted_width": 184,
+   "height": 243,
+   "source_url": "https://commons.wikimedia.org/wiki/File:N-Metilanilina.png",
+   "title": "File:N-Metilanilina.png",
+   "width": 184
+  },
+  "images/histology/ch01-fig1.webp": {
+   "accepted_height": 544,
+   "accepted_width": 800,
+   "height": 2038,
+   "source_url": "https://commons.wikimedia.org/wiki/File:EPA_GULF_BREEZE_LABORATORY,_PATHOBIOLOGY_LAB._LAB_ASSISTANT_CUTS_HISTOLOGIC_SECTION_-_NARA_-_546327.jpg",
+   "title": "File:EPA GULF BREEZE LABORATORY, PATHOBIOLOGY LAB. LAB ASSISTANT CUTS HISTOLOGIC SECTION - NARA - 546327.jpg",
+   "width": 3000
+  },
+  "images/histology/ch01-fig3.webp": {
+   "accepted_height": 856,
+   "accepted_width": 800,
+   "height": 1644,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thick_Skin_Histological_Section_(epidermis,_dermis_and_hypodermis).jpg",
+   "title": "File:Thick Skin Histological Section (epidermis, dermis and hypodermis).jpg",
+   "width": 1536
+  },
+  "images/histology/ch01-fig4.jpg": {
+   "accepted_height": 666,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tissue_processor.jpg",
+   "title": "File:Tissue processor.jpg",
+   "width": 2304
+  },
+  "images/histology/ch01-fig6.jpg": {
+   "accepted_height": 509,
+   "accepted_width": 1000,
+   "height": 765,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Objective_Zeiss_CP-Achromat_10x.jpg",
+   "title": "File:Objective Zeiss CP-Achromat 10x.jpg",
+   "width": 1502
+  },
+  "images/histology/ch02-fig1.webp": {
+   "accepted_height": 535,
+   "accepted_width": 800,
+   "height": 342,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg",
+   "title": "File:Animal cell structure en.svg",
+   "width": 512
+  },
+  "images/histology/ch02-fig3.jpg": {
+   "accepted_height": 480,
+   "accepted_width": 640,
+   "height": 480,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg",
+   "title": "File:Mitochondria, mammalian lung - TEM.jpg",
+   "width": 640
+  },
+  "images/histology/ch03-fig1.webp": {
+   "accepted_height": 320,
+   "accepted_width": 800,
+   "height": 208,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Illu_epithelium.jpg",
+   "title": "File:Illu epithelium.jpg",
+   "width": 520
+  },
+  "images/histology/ch03-fig2.webp": {
+   "accepted_height": 1005,
+   "accepted_width": 1086,
+   "height": 1295,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_pseudostratified_ciliated_columnar_epithelium_13.png",
+   "title": "File:Human pseudostratified ciliated columnar epithelium 13.png",
+   "width": 1400,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/histology/ch03-fig3.webp": {
+   "accepted_height": 406,
+   "accepted_width": 720,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230837610).jpg",
+   "title": "File:Epithelial Tissues Stratified Squamous Epithelium (40230837610).jpg",
+   "width": 3264
+  },
+  "images/histology/ch03-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 798,
+   "height": 2306,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Histological_section_of_small_intestine_epithelial_tissue,_under_optical_microscope,_stained_with_HE.jpg",
+   "title": "File:Histological section of small intestine epithelial tissue, under optical microscope, stained with HE.jpg",
+   "width": 1840
+  },
+  "images/histology/ch03-fig5.jpg": {
+   "accepted_height": 564,
+   "accepted_width": 1000,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(27854452128).jpg",
+   "title": "File:Epithelial Tissues Simple Columnar Epithelium (27854452128).jpg",
+   "width": 3264
+  },
+  "images/histology/ch04-fig1.webp": {
+   "accepted_height": 321,
+   "accepted_width": 800,
+   "height": 875,
+   "source_url": "https://commons.wikimedia.org/wiki/File:409_Adipose_Tissue.jpg",
+   "title": "File:409 Adipose Tissue.jpg",
+   "width": 2180
+  },
+  "images/histology/ch04-fig2.webp": {
+   "accepted_height": 399,
+   "accepted_width": 800,
+   "height": 1021,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dense_regular1.jpg",
+   "title": "File:Dense regular1.jpg",
+   "width": 2048
+  },
+  "images/histology/ch04-fig5.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dense_connective_tissue-400x.jpg",
+   "title": "File:Dense connective tissue-400x.jpg",
+   "width": 2048
+  },
+  "images/histology/ch04-fig6.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dense_irregular.jpg",
+   "title": "File:Dense irregular.jpg",
+   "width": 2048
+  },
+  "images/histology/ch05-fig1.webp": {
+   "accepted_height": 512,
+   "accepted_width": 800,
+   "height": 2400,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hyaline_cartilage_(254_01)_Mammal;_section.jpg",
+   "title": "File:Hyaline cartilage (254 01) Mammal; section.jpg",
+   "width": 3750
+  },
+  "images/histology/ch05-fig2.webp": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(41140134634).jpg",
+   "title": "File:Connective Tissue Fibrocartilage (41140134634).jpg",
+   "width": 3264
+  },
+  "images/histology/ch05-fig6.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989335717).jpg",
+   "title": "File:Connective Tissue Hyaline Cartilage (26989335717).jpg",
+   "width": 3264
+  },
+  "images/histology/ch05-fig7.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336477).jpg",
+   "title": "File:Connective Tissue Hyaline Cartilage (26989336477).jpg",
+   "width": 3264
+  },
+  "images/histology/ch06-fig1.webp": {
+   "accepted_height": 942,
+   "accepted_width": 800,
+   "height": 1664,
+   "source_url": "https://commons.wikimedia.org/wiki/File:624_Diagram_of_Compact_Bone-new.jpg",
+   "title": "File:624 Diagram of Compact Bone-new.jpg",
+   "width": 1413
+  },
+  "images/histology/ch06-fig4.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Decalcified_Compact_Bone_slide.jpg",
+   "title": "File:Decalcified Compact Bone slide.jpg",
+   "width": 2048
+  },
+  "images/histology/ch07-fig1.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 960,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG",
+   "title": "File:Normal Adult Blood Smear.JPG",
+   "width": 1280
+  },
+  "images/histology/ch07-fig2.webp": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Human_Blood_Leukocyte_Survey_(26921278147).jpg",
+   "title": "File:Connective Tissue Human Blood Leukocyte Survey (26921278147).jpg",
+   "width": 3264
+  },
+  "images/histology/ch07-fig8.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2448,
+   "source_url": "https://commons.wikimedia.org/wiki/File:WBC_(neutrophil)_at_centre,_numerous_erythrocytes_and_platelets_(dot_like_bodies)_in_Wright%27s_stained_peripheral_blood_smear_(PBS)_microscopy.jpg",
+   "title": "File:WBC (neutrophil) at centre, numerous erythrocytes and platelets (dot like bodies) in Wright's stained peripheral blood smear (PBS) microscopy.jpg",
+   "width": 3264
+  },
+  "images/histology/ch07-fig9.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blood-eosinophil2.jpg",
+   "title": "File:Blood-eosinophil2.jpg",
+   "width": 2048
+  },
+  "images/histology/ch08-fig1.webp": {
+   "accepted_height": 420,
+   "accepted_width": 560,
+   "height": 522,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skeletal_muscle_-_longitudinal_section.jpg",
+   "title": "File:Skeletal muscle - longitudinal section.jpg",
+   "width": 696
+  },
+  "images/histology/ch08-fig2.webp": {
+   "accepted_height": 640,
+   "accepted_width": 480,
+   "height": 4096,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_histology_400x.jpg",
+   "title": "File:Cardiac muscle histology 400x.jpg",
+   "width": 3072
+  },
+  "images/histology/ch08-fig3.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1944,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Smooth_muscle_-_histology.jpg",
+   "title": "File:Smooth muscle - histology.jpg",
+   "width": 2592
+  },
+  "images/histology/ch08-fig7.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Cardiac_Muscle_(27187637567).jpg",
+   "title": "File:Muscle Tissue Cardiac Muscle (27187637567).jpg",
+   "width": 3264
+  },
+  "images/histology/ch08-fig8.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Cardiac_Muscle_(28184529378).jpg",
+   "title": "File:Muscle Tissue Cardiac Muscle (28184529378).jpg",
+   "width": 3264
+  },
+  "images/histology/ch08-fig9.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Intercalated_Discs_in_Cardiac_Muscle_(27061943807).jpg",
+   "title": "File:Muscle Tissue Intercalated Discs in Cardiac Muscle (27061943807).jpg",
+   "width": 3264
+  },
+  "images/histology/ch09-fig1.webp": {
+   "accepted_height": 953,
+   "accepted_width": 800,
+   "height": 596,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neuron_with_oligodendrocyte_and_myelin_sheath-2.svg",
+   "title": "File:Neuron with oligodendrocyte and myelin sheath-2.svg",
+   "width": 500
+  },
+  "images/histology/ch09-fig2.webp": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850342).jpg",
+   "title": "File:Nervous Tissue Spinal Cord Motor Neuron (41850850342).jpg",
+   "width": 3264
+  },
+  "images/histology/ch09-fig4.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nerve_Trunk-_Osmic.jpg",
+   "title": "File:Nerve Trunk- Osmic.jpg",
+   "width": 2048
+  },
+  "images/histology/ch10-fig1.webp": {
+   "accepted_height": 551,
+   "accepted_width": 800,
+   "height": 496,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blood_vessels_(retouched)_-en.svg",
+   "title": "File:Blood vessels (retouched) -en.svg",
+   "width": 720
+  },
+  "images/histology/ch10-fig2.webp": {
+   "accepted_height": 556,
+   "accepted_width": 800,
+   "height": 1350,
+   "source_url": "https://commons.wikimedia.org/wiki/File:2004_Heart_Wall.jpg",
+   "title": "File:2004 Heart Wall.jpg",
+   "width": 1942
+  },
+  "images/histology/ch10-fig4.jpg": {
+   "accepted_height": 873,
+   "accepted_width": 1086,
+   "height": 1254,
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_red_blood_cell_in_a_capillary,_pancreatic_tissue_-_TEM.jpg",
+   "title": "File:A red blood cell in a capillary, pancreatic tissue - TEM.jpg",
+   "width": 1560,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/histology/ch10-fig5.jpg": {
+   "accepted_height": 906,
+   "accepted_width": 1086,
+   "height": 2056,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arteriole_elastic_membrane.jpg",
+   "title": "File:Arteriole elastic membrane.jpg",
+   "width": 2464,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/histology/ch11-fig1.webp": {
+   "accepted_height": 625,
+   "accepted_width": 800,
+   "height": 900,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Labeled_layers_of_the_skin.jpg",
+   "title": "File:Labeled layers of the skin.jpg",
+   "width": 1152
+  },
+  "images/histology/ch11-fig2.webp": {
+   "accepted_height": 579,
+   "accepted_width": 720,
+   "height": 1800,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skin-_epidermis_and_dermis.jpg",
+   "title": "File:Skin- epidermis and dermis.jpg",
+   "width": 2236
+  },
+  "images/histology/ch11-fig5.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 1000,
+   "height": 3740,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scalp_cross_section_(negro).jpg",
+   "title": "File:Scalp cross section (negro).jpg",
+   "width": 3740
+  },
+  "images/histology/ch11-fig6.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 1000,
+   "height": 3557,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scalp_cross_section_(negro)2.jpg",
+   "title": "File:Scalp cross section (negro)2.jpg",
+   "width": 3557
+  },
+  "images/histology/ch12-fig1.webp": {
+   "accepted_height": 1000,
+   "accepted_width": 692,
+   "height": 3250,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_lymphatic_system.jpg",
+   "title": "File:Anatomy of the lymphatic system.jpg",
+   "width": 2250
+  },
+  "images/histology/ch12-fig5.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Normal_Lymph_Node_(5610754370).jpg",
+   "title": "File:Normal Lymph Node (5610754370).jpg",
+   "width": 2048
+  },
+  "images/histology/histology-ch02-fig2.jpg": {
+   "accepted_height": 480,
+   "accepted_width": 640,
+   "height": 480,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pancreatic_acinar_cells_-_TEM.jpg",
+   "title": "File:Pancreatic acinar cells - TEM.jpg",
+   "width": 640
+  },
+  "images/histology/histology-ch04-fig3.jpg": {
+   "accepted_height": 612,
+   "accepted_width": 1086,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066513704).jpg",
+   "title": "File:Connective Tissue Adipose (41066513704).jpg",
+   "width": 3264,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/histology/histology-ch04-fig4.jpg": {
+   "accepted_height": 724,
+   "accepted_width": 1086,
+   "height": 2848,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Plasma_cell_neoplasm_--_very_high_mag.jpg",
+   "title": "File:Plasma cell neoplasm -- very high mag.jpg",
+   "width": 4272,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/histology/histology-ch05-fig3.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Developing_Hyaline_Cartilage_(41815119752).jpg",
+   "title": "File:Connective Tissue Developing Hyaline Cartilage (41815119752).jpg",
+   "width": 3264
+  },
+  "images/histology/histology-ch05-fig4.jpg": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(27988651538).jpg",
+   "title": "File:Connective Tissue Fibrocartilage (27988651538).jpg",
+   "width": 3264
+  },
+  "images/histology/histology-ch05-fig5.jpg": {
+   "accepted_height": 564,
+   "accepted_width": 1000,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41855667361).jpg",
+   "title": "File:Connective Tissue Elastic Cartilage (41855667361).jpg",
+   "width": 3264
+  },
+  "images/histology/histology-ch06-fig2.jpg": {
+   "accepted_height": 572,
+   "accepted_width": 1000,
+   "height": 1419,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spongy_bone_in_polarized_light.jpg",
+   "title": "File:Spongy bone in polarized light.jpg",
+   "width": 2480
+  },
+  "images/histology/histology-ch06-fig3.jpg": {
+   "accepted_height": 537,
+   "accepted_width": 649,
+   "height": 537,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Compact_bone_-_ground_cross_section.jpg",
+   "title": "File:Compact bone - ground cross section.jpg",
+   "width": 649
+  },
+  "images/histology/histology-ch07-fig3.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 2448,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nucleated_red_blood_cell_(RBC)_in_a_Wright%27s_stained_peripheral_blood_smear_(PBS)_microscopy_of_an_aplastic_anemia_patient.jpg",
+   "title": "File:Nucleated red blood cell (RBC) in a Wright's stained peripheral blood smear (PBS) microscopy of an aplastic anemia patient.jpg",
+   "width": 3264
+  },
+  "images/histology/histology-ch07-fig4.jpg": {
+   "accepted_height": 751,
+   "accepted_width": 900,
+   "height": 2056,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Basophil_in_blood.jpg",
+   "title": "File:Basophil in blood.jpg",
+   "width": 2464
+  },
+  "images/histology/histology-ch07-fig5.jpg": {
+   "accepted_height": 747,
+   "accepted_width": 747,
+   "height": 747,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neutrophil_%2B_monocyte_(16076054013).jpg",
+   "title": "File:Neutrophil + monocyte (16076054013).jpg",
+   "width": 747
+  },
+  "images/histology/histology-ch07-fig6.jpg": {
+   "accepted_height": 892,
+   "accepted_width": 892,
+   "height": 892,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lymph.jpg",
+   "title": "File:Lymph.jpg",
+   "width": 892
+  },
+  "images/histology/histology-ch07-fig7.jpg": {
+   "accepted_height": 675,
+   "accepted_width": 900,
+   "height": 720,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Platelet_structure.png",
+   "title": "File:Platelet structure.png",
+   "width": 960
+  },
+  "images/histology/histology-ch08-fig4.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 750,
+   "height": 4096,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_histology_400x.jpg",
+   "title": "File:Cardiac muscle histology 400x.jpg",
+   "width": 3072
+  },
+  "images/histology/histology-ch08-fig5.jpg": {
+   "accepted_height": 663,
+   "accepted_width": 1000,
+   "height": 2578,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muskel_(_1).jpg",
+   "title": "File:Muskel ( 1).jpg",
+   "width": 3886
+  },
+  "images/histology/histology-ch08-fig6.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 3000,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Musc_liso_400.JPG",
+   "title": "File:Musc liso 400.JPG",
+   "width": 4000
+  },
+  "images/histology/histology-ch09-fig3.jpg": {
+   "accepted_height": 1032,
+   "accepted_width": 900,
+   "height": 1883,
+   "source_url": "https://commons.wikimedia.org/wiki/File:1313_Spinal_Cord_Cross_Section.jpg",
+   "title": "File:1313 Spinal Cord Cross Section.jpg",
+   "width": 1642
+  },
+  "images/histology/histology-ch10-fig3.jpg": {
+   "accepted_height": 919,
+   "accepted_width": 1086,
+   "height": 2404,
+   "source_url": "https://commons.wikimedia.org/wiki/File:RCA_atherosclerosis.jpg",
+   "title": "File:RCA atherosclerosis.jpg",
+   "width": 2840,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/histology/histology-ch11-fig3.jpg": {
+   "accepted_height": 906,
+   "accepted_width": 1000,
+   "height": 1505,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tree_of_Life_in_sebaceous_gland.jpg",
+   "title": "File:Tree of Life in sebaceous gland.jpg",
+   "width": 1660
+  },
+  "images/histology/histology-ch11-fig4.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Insertion_of_sebaceous_glands_into_hair_shaft_x10.jpg",
+   "title": "File:Insertion of sebaceous glands into hair shaft x10.jpg",
+   "width": 2048
+  },
+  "images/histology/histology-ch12-fig2.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 751,
+   "height": 4624,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lymph_node_3.jpg",
+   "title": "File:Lymph node 3.jpg",
+   "width": 3472
+  },
+  "images/histology/histology-ch12-fig3.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 751,
+   "height": 4624,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lymph_node_follicle.jpg",
+   "title": "File:Lymph node follicle.jpg",
+   "width": 3472
+  },
+  "images/histology/histology-ch12-fig4.jpg": {
+   "accepted_height": 640,
+   "accepted_width": 1000,
+   "height": 2399,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Spleen_(265_19)_Section;_mammal.jpg",
+   "title": "File:Spleen (265 19) Section; mammal.jpg",
+   "width": 3749
+  },
+  "images/hospital-management/ch01-fig1.webp": {
+   "accepted_height": 571,
+   "accepted_width": 800,
+   "height": 816,
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_hospital_ward_in_Assam_in_response_to_the_2020_COVID-19_pandemic.jpg",
+   "title": "File:A hospital ward in Assam in response to the 2020 COVID-19 pandemic.jpg",
+   "width": 1143
+  },
+  "images/hospital-management/ch03-fig1.webp": {
+   "accepted_height": 649,
+   "accepted_width": 800,
+   "height": 4809,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Empty_Beds_in_Ward_of_Hospital,_Minneapolis_Health_Department.jpg",
+   "title": "File:Empty Beds in Ward of Hospital, Minneapolis Health Department.jpg",
+   "width": 5928
+  },
+  "images/hospital-management/ch04-fig1.svg": {
+   "generated": true,
+   "generated_by": "scripts/build_drawings.py",
+   "rights": "made in this project, no third-party rights"
+  },
+  "images/hospital-management/ch05-fig1.svg": {
+   "generated": true,
+   "generated_by": "scripts/build_drawings.py",
+   "rights": "made in this project, no third-party rights"
+  },
+  "images/hospital-management/ch07-fig1.webp": {
+   "accepted_height": 450,
+   "accepted_width": 800,
+   "height": 2304,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Autoclave_sterilization.jpg",
+   "title": "File:Autoclave sterilization.jpg",
+   "width": 4096
+  },
+  "images/hospital-management/hospital-management-ch02-fig1.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3283,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Reception_desk_for_Clinical_Physiology_-_N%C3%84L_hospital_1.jpg",
+   "title": "File:Reception desk for Clinical Physiology - NÄL hospital 1.jpg",
+   "width": 4378
+  },
+  "images/hospital-management/hospital-management-ch02-fig2.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3024,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sanfine_International_Hospital_Ward_01.jpg",
+   "title": "File:Sanfine International Hospital Ward 01.jpg",
+   "width": 4032
+  },
+  "images/hospital-management/hospital-management-ch06-fig1.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 784,
+   "height": 2948,
+   "source_url": "https://commons.wikimedia.org/wiki/File:FP111_A4_medical_record_file_(UK).jpg",
+   "title": "File:FP111 A4 medical record file (UK).jpg",
+   "width": 2309
+  },
+  "images/hospital-management/hospital-management-ch06-fig2.jpg": {
+   "accepted_height": 467,
+   "accepted_width": 800,
+   "height": 2100,
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg",
+   "title": "File:A view of the server room at The National Archives.jpg",
+   "width": 3600
+  },
+  "images/human-rights/ch01-fig1.webp": {
+   "accepted_height": 648,
+   "accepted_width": 480,
+   "height": 2698,
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_universal_declaration_of_human_rights_10_December_1948.jpg",
+   "title": "File:The universal declaration of human rights 10 December 1948.jpg",
+   "width": 2000
+  },
+  "images/human-rights/ch01-fig2.webp": {
+   "accepted_height": 480,
+   "accepted_width": 720,
+   "height": 3456,
+   "source_url": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(2).jpg",
+   "title": "File:United Nations General Assembly Hall (2).jpg",
+   "width": 5184
+  },
+  "images/human-rights/ch03-fig1.webp": {
+   "accepted_height": 627,
+   "accepted_width": 800,
+   "height": 2592,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arab_League_building_Cairo_DSCF1978.jpg",
+   "title": "File:Arab League building Cairo DSCF1978.jpg",
+   "width": 3308
+  },
+  "images/human-rights/ch03-fig2.webp": {
+   "accepted_height": 510,
+   "accepted_width": 800,
+   "height": 574,
+   "source_url": "https://commons.wikimedia.org/wiki/File:African_Union_Headquarters_Addis_Ababa.jpg",
+   "title": "File:African Union Headquarters Addis Ababa.jpg",
+   "width": 900
+  },
+  "images/human-rights/human-rights-ch02-fig1.png": {
+   "accepted_height": 557,
+   "accepted_width": 1086,
+   "height": 263,
+   "source_url": "https://commons.wikimedia.org/wiki/File:UNCACmap.svg",
+   "title": "File:UNCACmap.svg",
+   "width": 512,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/human-rights/human-rights-ch02-fig2.jpg": {
+   "accepted_height": 562,
+   "accepted_width": 1000,
+   "height": 2088,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_High_Court_of_Justice.jpg",
+   "title": "File:Egyptian High Court of Justice.jpg",
+   "width": 3712
+  },
+  "images/physiology/ch01-fig2.webp": {
+   "accepted_height": 667,
+   "accepted_width": 800,
+   "height": 2000,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_blood_cells_(2).jpg",
+   "title": "File:Red blood cells (2).jpg",
+   "width": 2400
+  },
+  "images/physiology/ch01-fig3.webp": {
+   "accepted_height": 307,
+   "accepted_width": 480,
+   "height": 2399,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kidney_cortex_(947_21)_Human.jpg",
+   "title": "File:Kidney cortex (947 21) Human.jpg",
+   "width": 3750
+  },
+  "images/physiology/ch01-fig4.webp": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066512834).jpg",
+   "title": "File:Connective Tissue Adipose (41066512834).jpg",
+   "width": 3264
+  },
+  "images/physiology/ch02-fig1.webp": {
+   "accepted_height": 199,
+   "accepted_width": 200,
+   "height": 199,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Micrograph_of_a_cell_nucleus.png",
+   "title": "File:Micrograph of a cell nucleus.png",
+   "width": 200
+  },
+  "images/physiology/ch02-fig2.webp": {
+   "accepted_height": 768,
+   "accepted_width": 1024,
+   "height": 768,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nucleus_of_a_chloride_cell.jpg",
+   "title": "File:Nucleus of a chloride cell.jpg",
+   "width": 1024
+  },
+  "images/physiology/ch02-fig3.webp": {
+   "accepted_height": 612,
+   "accepted_width": 1086,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Squamous_Epithelium_(41722161301).jpg",
+   "title": "File:Epithelial Tissues Simple Squamous Epithelium (41722161301).jpg",
+   "width": 3264,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/physiology/ch03-fig1.webp": {
+   "accepted_height": 540,
+   "accepted_width": 720,
+   "height": 2112,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Adrenal_gland_(medulla).JPG",
+   "title": "File:Adrenal gland (medulla).JPG",
+   "width": 2816
+  },
+  "images/physiology/ch03-fig2.webp": {
+   "accepted_height": 720,
+   "accepted_width": 480,
+   "height": 4272,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ganglion_high_mag.jpg",
+   "title": "File:Ganglion high mag.jpg",
+   "width": 2848
+  },
+  "images/physiology/ch03-fig3.webp": {
+   "accepted_height": 642,
+   "accepted_width": 800,
+   "height": 2490,
+   "source_url": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-DOG-SPINAL_GANGLION-H%26E007.JPG",
+   "title": "File:SFEC-2012-EXP-DOG-SPINAL GANGLION-H&E007.JPG",
+   "width": 3101
+  },
+  "images/physiology/ch04-fig1.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 960,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG",
+   "title": "File:Normal Adult Blood Smear.JPG",
+   "width": 1280
+  },
+  "images/physiology/ch04-fig2.webp": {
+   "accepted_height": 326,
+   "accepted_width": 500,
+   "height": 326,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg",
+   "title": "File:Red White Blood cells.jpg",
+   "width": 500
+  },
+  "images/physiology/ch04-fig3.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 960,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sickle_Cell_Blood_Smear.JPG",
+   "title": "File:Sickle Cell Blood Smear.JPG",
+   "width": 1280
+  },
+  "images/physiology/ch05-fig1.webp": {
+   "accepted_height": 532,
+   "accepted_width": 709,
+   "height": 532,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Peripheral_nerve,_cross_section.jpg",
+   "title": "File:Peripheral nerve, cross section.jpg",
+   "width": 709
+  },
+  "images/physiology/ch05-fig2.webp": {
+   "accepted_height": 600,
+   "accepted_width": 600,
+   "height": 600,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Myelinated_neuron.jpg",
+   "title": "File:Myelinated neuron.jpg",
+   "width": 600
+  },
+  "images/physiology/ch05-fig3.webp": {
+   "accepted_height": 533,
+   "accepted_width": 664,
+   "height": 533,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Myelinated_nerve_fibers,_Ranvier_nodes.jpg",
+   "title": "File:Myelinated nerve fibers, Ranvier nodes.jpg",
+   "width": 664
+  },
+  "images/physiology/ch06-fig1.webp": {
+   "accepted_height": 420,
+   "accepted_width": 560,
+   "height": 522,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skeletal_muscle_-_longitudinal_section.jpg",
+   "title": "File:Skeletal muscle - longitudinal section.jpg",
+   "width": 696
+  },
+  "images/physiology/ch06-fig2.webp": {
+   "accepted_height": 795,
+   "accepted_width": 1086,
+   "height": 1611,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg",
+   "title": "File:Human skeletal muscle tissue 1 - TEM.jpg",
+   "width": 2200,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/physiology/ch06-fig3.webp": {
+   "accepted_height": 271,
+   "accepted_width": 480,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Smooth_(40087098730).jpg",
+   "title": "File:Muscle Tissue Smooth (40087098730).jpg",
+   "width": 3264
+  },
+  "images/physiology/ch07-fig1.webp": {
+   "accepted_height": 640,
+   "accepted_width": 480,
+   "height": 4096,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_histology_400x.jpg",
+   "title": "File:Cardiac muscle histology 400x.jpg",
+   "width": 3072
+  },
+  "images/physiology/ch07-fig2.webp": {
+   "accepted_height": 544,
+   "accepted_width": 725,
+   "height": 544,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aorta_histo.jpg",
+   "title": "File:Aorta histo.jpg",
+   "width": 725
+  },
+  "images/physiology/ch07-fig3.webp": {
+   "accepted_height": 240,
+   "accepted_width": 320,
+   "height": 240,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Purkinje_fibers.jpg",
+   "title": "File:Purkinje fibers.jpg",
+   "width": 320
+  },
+  "images/physiology/ch09-fig1.webp": {
+   "accepted_height": 1000,
+   "accepted_width": 721,
+   "height": 1176,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blut-EDTA.jpg",
+   "title": "File:Blut-EDTA.jpg",
+   "width": 848
+  },
+  "images/physiology/ch09-fig4.jpg": {
+   "accepted_height": 675,
+   "accepted_width": 900,
+   "height": 1704,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hematocrit.JPG",
+   "title": "File:Hematocrit.JPG",
+   "width": 2272
+  },
+  "images/physiology/ch11-fig1.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2448,
+   "source_url": "https://commons.wikimedia.org/wiki/File:WBC_(neutrophil)_at_centre,_numerous_erythrocytes_and_platelets_(dot_like_bodies)_in_Wright's_stained_peripheral_blood_smear_(PBS)_microscopy.jpg",
+   "title": "File:WBC (neutrophil) at centre, numerous erythrocytes and platelets (dot like bodies) in Wright's stained peripheral blood smear (PBS) microscopy.jpg",
+   "width": 3264
+  },
+  "images/physiology/ch12-fig1.webp": {
+   "accepted_height": 829,
+   "accepted_width": 800,
+   "height": 2725,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blood_typing_by_manual_tube_method_-_type_O_positive.jpg",
+   "title": "File:Blood typing by manual tube method - type O positive.jpg",
+   "width": 2629
+  },
+  "images/physiology/ch13-fig2.jpg": {
+   "accepted_height": 920,
+   "accepted_width": 1000,
+   "height": 2488,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Erythrocyte_sedimentation_rate_(ESR).jpg",
+   "title": "File:Erythrocyte sedimentation rate (ESR).jpg",
+   "width": 2704
+  },
+  "images/physiology/ch16-fig1.webp": {
+   "accepted_height": 558,
+   "accepted_width": 500,
+   "height": 558,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mercury_manometer.jpg",
+   "title": "File:Mercury manometer.jpg",
+   "width": 500
+  },
+  "images/physiology/ch19-fig1.jpg": {
+   "accepted_height": 791,
+   "accepted_width": 1086,
+   "height": 1060,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neutrophils.jpg",
+   "title": "File:Neutrophils.jpg",
+   "width": 1455,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/physiology/physiology-ch08-fig1.jpg": {
+   "accepted_height": 750,
+   "accepted_width": 1000,
+   "height": 960,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sharps_Container.jpg",
+   "title": "File:Sharps Container.jpg",
+   "width": 1280
+  },
+  "images/physiology/physiology-ch09-fig2.jpg": {
+   "accepted_height": 675,
+   "accepted_width": 900,
+   "height": 2304,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Separator_for_hematocrit_0005.JPG",
+   "title": "File:Separator for hematocrit 0005.JPG",
+   "width": 3072
+  },
+  "images/physiology/physiology-ch09-fig3.jpg": {
+   "accepted_height": 605,
+   "accepted_width": 900,
+   "height": 1742,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Separator_for_hematocrit_0006_reading.JPG",
+   "title": "File:Separator for hematocrit 0006 reading.JPG",
+   "width": 2593
+  },
+  "images/physiology/physiology-ch10-fig1.jpg": {
+   "accepted_height": 809,
+   "accepted_width": 1000,
+   "height": 1181,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sahli-H%C3%A4mometer.JPG",
+   "title": "File:Sahli-Hämometer.JPG",
+   "width": 1459
+  },
+  "images/physiology/physiology-ch11-fig2.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3000,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neubauer_Haemocytomer.jpg",
+   "title": "File:Neubauer Haemocytomer.jpg",
+   "width": 4000
+  },
+  "images/physiology/physiology-ch11-fig3.jpg": {
+   "accepted_height": 675,
+   "accepted_width": 900,
+   "height": 960,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neubauer_improved_with_cells.jpg",
+   "title": "File:Neubauer improved with cells.jpg",
+   "width": 1280
+  },
+  "images/physiology/physiology-ch14-fig1.jpg": {
+   "accepted_height": 1200,
+   "accepted_width": 900,
+   "height": 4160,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blood_Lancet.jpg",
+   "title": "File:Blood Lancet.jpg",
+   "width": 3120
+  },
+  "images/physiology/physiology-ch15-fig1.jpg": {
+   "accepted_height": 1200,
+   "accepted_width": 900,
+   "height": 3648,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Measurement_of_radial_pulse.jpg",
+   "title": "File:Measurement of radial pulse.jpg",
+   "width": 2736
+  },
+  "images/physiology/physiology-ch16-fig2.jpg": {
+   "accepted_height": 590,
+   "accepted_width": 900,
+   "height": 1574,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sphygmomanometer%26Cuff.JPG",
+   "title": "File:Sphygmomanometer&Cuff.JPG",
+   "width": 2400
+  },
+  "images/physiology/physiology-ch17-fig1.jpg": {
+   "accepted_height": 333,
+   "accepted_width": 1086,
+   "height": 1077,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Electrocardiogram_of_a_healthy_man,_21_years_old.jpg",
+   "title": "File:Electrocardiogram of a healthy man, 21 years old.jpg",
+   "width": 3509,
+   "rightsized": "downscaled to 1086 px wide (3x the 362 px render width) on purpose; source shape kept"
+  },
+  "images/physiology/physiology-ch18-fig1.jpg": {
+   "accepted_height": 1000,
+   "accepted_width": 725,
+   "height": 3664,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Automated_hematology_analyzer.jpg",
+   "title": "File:Automated hematology analyzer.jpg",
+   "width": 2656
+  },
+  "images/quality/ch01-fig1.svg": {
+   "generated": true,
+   "generated_by": "scripts/build_drawings.py",
+   "rights": "made in this project, no third-party rights"
+  },
+  "images/quality/ch02-fig1.svg": {
+   "generated": true,
+   "generated_by": "scripts/build_drawings.py",
+   "rights": "made in this project, no third-party rights"
+  },
+  "images/quality/quality-ch03-fig1.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3024,
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg",
+   "title": "File:A dental chair in a dentist clinic in North Carolina, United States.jpg",
+   "width": 4032
+  },
+  "images/quality/quality-ch04-fig1.jpg": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 4284,
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_dental_chart_and_teeth_x-rays_on_a_computer_screen_in_a_modern_dental_clinic.jpg",
+   "title": "File:A dental chart and teeth x-rays on a computer screen in a modern dental clinic.jpg",
+   "width": 5712
+  },
+  "images/quality/quality-ch04-fig2.png": {
+   "accepted_height": 545,
+   "accepted_width": 800,
+   "height": 826,
+   "source_url": "https://commons.wikimedia.org/wiki/File:PDCA_Cycle.svg",
+   "title": "File:PDCA Cycle.svg",
+   "width": 1213
+  },
+  "images/quality/quality-ch05-fig1.png": {
+   "accepted_height": 293,
+   "accepted_width": 800,
+   "height": 270,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_model_textless.svg",
+   "title": "File:Swiss cheese model textless.svg",
+   "width": 739
+  },
+  "images/histology/ch13-fig1.webp": {
+   "accepted_height": 739,
+   "accepted_width": 1086,
+   "height": 1460,
+   "width": 2146,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Normal_lung_(5414785258).jpg",
+   "title": "File:Normal lung (5414785258).jpg"
+  },
+  "images/histology/ch13-fig2.webp": {
+   "width": 1280,
+   "height": 853,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thyroid_follicle_--_high_mag.jpg"
+  },
+  "images/histology/ch13-fig4.webp": {
+   "accepted_height": 612,
+   "accepted_width": 1086,
+   "height": 1840,
+   "width": 3264,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(41783111911).jpg",
+   "title": "File:Epithelial Tissues Pseudostratified Columnar Epithelium (41783111911).jpg"
+  },
+  "images/histology/ch13-fig7.webp": {
+   "accepted_height": 612,
+   "accepted_width": 1086,
+   "height": 1840,
+   "width": 3264,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Transitional_(41850592732).jpg",
+   "title": "File:Epithelial Tissues Transitional (41850592732).jpg"
+  },
+  "images/histology/ch13-fig15.webp": {
+   "accepted_height": 612,
+   "accepted_width": 1086,
+   "height": 1840,
+   "width": 3264,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41855666011).jpg",
+   "title": "File:Connective Tissue Elastic Cartilage (41855666011).jpg"
+  },
+  "images/histology/ch13-fig3.webp": {
+   "accepted_height": 564,
+   "accepted_width": 1000,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(27854452128).jpg",
+   "title": "File:Epithelial Tissues Simple Columnar Epithelium (27854452128).jpg",
+   "width": 3264
+  },
+  "images/histology/ch13-fig5.webp": {
+   "accepted_height": 406,
+   "accepted_width": 720,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230837610).jpg",
+   "title": "File:Epithelial Tissues Stratified Squamous Epithelium (40230837610).jpg",
+   "width": 3264
+  },
+  "images/histology/ch13-fig6.webp": {
+   "accepted_height": 856,
+   "accepted_width": 800,
+   "height": 1644,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thick_Skin_Histological_Section_(epidermis,_dermis_and_hypodermis).jpg",
+   "title": "File:Thick Skin Histological Section (epidermis, dermis and hypodermis).jpg",
+   "width": 1536
+  },
+  "images/histology/ch13-fig8.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 960,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG",
+   "title": "File:Normal Adult Blood Smear.JPG",
+   "width": 1280
+  },
+  "images/histology/ch13-fig9.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2448,
+   "source_url": "https://commons.wikimedia.org/wiki/File:WBC_(neutrophil)_at_centre,_numerous_erythrocytes_and_platelets_(dot_like_bodies)_in_Wright%27s_stained_peripheral_blood_smear_(PBS)_microscopy.jpg",
+   "title": "File:WBC (neutrophil) at centre, numerous erythrocytes and platelets (dot like bodies) in Wright's stained peripheral blood smear (PBS) microscopy.jpg",
+   "width": 3264
+  },
+  "images/histology/ch13-fig10.webp": {
+   "accepted_height": 892,
+   "accepted_width": 892,
+   "height": 892,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lymph.jpg",
+   "title": "File:Lymph.jpg",
+   "width": 892
+  },
+  "images/histology/ch13-fig11.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1536,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blood-eosinophil2.jpg",
+   "title": "File:Blood-eosinophil2.jpg",
+   "width": 2048
+  },
+  "images/histology/ch13-fig12.webp": {
+   "accepted_height": 751,
+   "accepted_width": 900,
+   "height": 2056,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Basophil_in_blood.jpg",
+   "title": "File:Basophil in blood.jpg",
+   "width": 2464
+  },
+  "images/histology/ch13-fig13.webp": {
+   "accepted_height": 747,
+   "accepted_width": 747,
+   "height": 747,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Neutrophil_%2B_monocyte_(16076054013).jpg",
+   "title": "File:Neutrophil + monocyte (16076054013).jpg",
+   "width": 747
+  },
+  "images/histology/ch13-fig14.webp": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 1840,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336477).jpg",
+   "title": "File:Connective Tissue Hyaline Cartilage (26989336477).jpg",
+   "width": 3264
+  },
+  "images/anatomy/ch21-skull-ant.webp": {
+   "accepted_height": 1067,
+   "accepted_width": 800,
+   "height": 4608,
+   "width": 3456,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cranium_-_splanchnocranium_(anterior_view).jpg",
+   "title": "File:Cranium - splanchnocranium (anterior view).jpg"
+  },
+  "images/anatomy/ch21-skull-base.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3456,
+   "width": 4608,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cranium_-_basis_cranii_interna.jpg",
+   "title": "File:Cranium - basis cranii interna.jpg"
+  },
+  "images/anatomy/ch21-vert-axis.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3456,
+   "width": 4608,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vertebra_-_axis.jpg",
+   "title": "File:Vertebra - axis.jpg"
+  },
+  "images/anatomy/ch21-vert-thor.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1824,
+   "width": 2432,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vertebra_toracica.JPG",
+   "title": "File:Vertebra toracica.JPG"
+  },
+  "images/anatomy/ch21-vert-lumb.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 3456,
+   "width": 4608,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vertebrae_-_lumbales_(lateral_view).jpg",
+   "title": "File:Vertebrae - lumbales (lateral view).jpg"
+  },
+  "images/anatomy/ch21-scapula.webp": {
+   "accepted_height": 1067,
+   "accepted_width": 800,
+   "height": 4608,
+   "width": 3456,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Scapula_-_posterior_view.jpg",
+   "title": "File:Scapula - posterior view.jpg"
+  },
+  "images/anatomy/ch21-humerus.webp": {
+   "accepted_height": 350,
+   "accepted_width": 800,
+   "height": 1944,
+   "width": 4448,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Humerus_-_anterior.jpg",
+   "title": "File:Humerus - anterior.jpg"
+  },
+  "images/anatomy/ch21-femur.webp": {
+   "accepted_height": 451,
+   "accepted_width": 800,
+   "height": 2384,
+   "width": 4232,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Femur_-_anterior_view_(sin,_dex).jpg",
+   "title": "File:Femur - anterior view (sin, dex).jpg"
+  },
+  "images/anatomy/ch21-nasal.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 2376,
+   "width": 3168,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nasenmuscheln1.JPG",
+   "title": "File:Nasenmuscheln1.JPG"
+  },
+  "images/anatomy/ch21-brain.webp": {
+   "accepted_height": 600,
+   "accepted_width": 800,
+   "height": 1704,
+   "width": 2272,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg",
+   "title": "File:Brain autopsy lateral view.jpg"
+  }
+ },
+ "images/anatomy/ch21-fig1.png": [
+  582,
+  600
+ ],
+ "images/anatomy/ch21-fig2.png": [
+  719,
+  1057
+ ],
+ "images/anatomy/ch21-fig3.png": [
+  450,
+  287
+ ],
+ "images/anatomy/ch21-fig4a.png": [
+  591,
+  850
+ ],
+ "images/anatomy/ch21-fig4b.png": [
+  467,
+  1253
+ ],
+ "images/anatomy/ch21-fig4c.png": [
+  653,
+  1235
+ ],
+ "images/anatomy/ch21-fig5.png": [
+  500,
+  468
+ ],
+ "images/anatomy/ch21-fig7a.png": [
+  375,
+  290
+ ],
+ "images/anatomy/ch21-fig7b.png": [
+  700,
+  490
+ ],
+ "images/anatomy/ch21-fig8.png": [
+  417,
+  700
+ ],
+ "images/anatomy/ch21-fig9.png": [
+  700,
+  405
+ ],
+ "images/anatomy/ch21-fig9b.png": [
+  500,
+  291
+ ],
+ "images/anatomy/ch21-g506.png": [
+  375,
+  464
+ ],
+ "note": "Source pixel size of every inlined figure, recorded from its Commons file page.",
+ "updated": "2026-12-17"
+}

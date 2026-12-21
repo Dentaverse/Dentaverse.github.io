@@ -1,0 +1,746 @@
+{
+ "generated": "2026-12-16",
+ "topic": "Dentistry years 2-5, Zagazig National University (ZNU) — subject lists, weight, chapter estimates, references",
+ "college_publishes_curriculum": false,
+ "evidence_no_college_curriculum": [
+  {
+   "what": "ZNU program page for طب وجراحة الفم والأسنان: tabs وصف البرنامج / اللائحة / الملفات are empty, description field empty",
+   "url": "https://www.znu.edu.eg/programs/2"
+  },
+  {
+   "what": "ZNU backend program record has no description or attached bylaw; no program documents exposed",
+   "url": "https://api.znu.edu.eg/api/Program/2"
+  },
+  {
+   "what": "Ministry of Higher Education national-universities portal page for ZNU lists faculties only, no curriculum",
+   "url": "https://cnu.mohesr.gov.eg/zagazig"
+  },
+  {
+   "what": "No ZNU bylaw/curriculum PDF indexed anywhere (site: and Arabic searches)",
+   "url": "—"
+  }
+ ],
+ "standard_curriculum_source": {
+  "name": "Zagazig University Faculty of Dentistry (public university, same city) — internal bylaw, bachelor, credit hours",
+  "url": "http://www.fadmin.zu.edu.eg/UpFiles/Articles/756_85_154_EN_20170704100811_317.pdf",
+  "why": "closest official Egyptian dental curriculum: same city, complete year-by-year plan with codes, credit hours and exam weights",
+  "cross_check": {
+   "name": "South Valley University Faculty of Dentistry bylaw (Egyptian, credit hours, NARS-based)",
+   "url": "http://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/%D9%83%D9%84%D9%8A%D8%A9-%D8%B7%D8%A8-%D8%A7%D9%84%D9%81%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86.pdf"
+  }
+ },
+ "why_year1_hint_matches": {
+  "what": "Hospital Management appears as a university requirement in Egyptian dental bylaws (Sohag: ELC 111 Hospital Management), matching the year-1 subject Abdullah listed",
+  "url": "https://dent.sohag-univ.edu.eg/%d8%aa%d9%88%d8%b5%d9%8a%d9%81-%d8%a7%d9%84%d9%85%d9%82%d8%b1%d8%b1%d8%a7%d8%aa/"
+ },
+ "label": "STANDARD EGYPTIAN CURRICULUM — not ZNU's own published list",
+ "chapter_rule": "chapter counts are estimates: no published course specification exists for ZNU; basis is the standard scope of each course and the standard reference textbook",
+ "years": [
+  {
+   "year": 2,
+   "stage": "preclinical (المرحلة الأكاديمية)",
+   "subjects": [
+    {
+     "ar": "التشريح الوصفي للأسنان 1",
+     "en": "Human Dentition 1",
+     "code": "DENT",
+     "term": 1,
+     "type": "major",
+     "chapters": 12,
+     "chapters_basis": "estimate",
+     "reference": "Wheeler's Dental Anatomy, Physiology and Occlusion",
+     "note": ""
+    },
+    {
+     "ar": "الباثولوجيا العامة 1",
+     "en": "General Pathology 1",
+     "code": "GPAT",
+     "term": 1,
+     "type": "major",
+     "chapters": 12,
+     "chapters_basis": "estimate",
+     "reference": "Robbins Basic Pathology",
+     "note": ""
+    },
+    {
+     "ar": "خواص مواد طب الأسنان 1",
+     "en": "Dental Biomaterials 1",
+     "code": "DMAT",
+     "term": 1,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Phillips' Science of Dental Materials",
+     "note": ""
+    },
+    {
+     "ar": "الميكروبيولوجي 1",
+     "en": "Microbiology 1",
+     "code": "MICR",
+     "term": 1,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology",
+     "note": ""
+    },
+    {
+     "ar": "الفارماكولوجي 1",
+     "en": "Pharmacology 1",
+     "code": "PHAR",
+     "term": 1,
+     "type": "major",
+     "chapters": 12,
+     "chapters_basis": "estimate",
+     "reference": "Katzung's Basic and Clinical Pharmacology / Lippincott Illustrated Reviews: Pharmacology",
+     "note": ""
+    },
+    {
+     "ar": "مكافحة العدوى",
+     "en": "Infection Control",
+     "code": "IC",
+     "term": 1,
+     "type": "minor",
+     "chapters": 6,
+     "chapters_basis": "estimate",
+     "reference": "CDC Guidelines for Infection Control in Dental Health-Care Settings",
+     "note": ""
+    },
+    {
+     "ar": "التشريح الوصفي للأسنان 2",
+     "en": "Human Dentition 2",
+     "code": "DENT",
+     "term": 2,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Wheeler's Dental Anatomy, Physiology and Occlusion",
+     "note": ""
+    },
+    {
+     "ar": "الباثولوجيا العامة 2",
+     "en": "General Pathology 2",
+     "code": "GPAT",
+     "term": 2,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Robbins Basic Pathology",
+     "note": ""
+    },
+    {
+     "ar": "خواص مواد طب الأسنان 2",
+     "en": "Dental Biomaterials 2",
+     "code": "DMAT",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Phillips' Science of Dental Materials",
+     "note": ""
+    },
+    {
+     "ar": "الميكروبيولوجي 2",
+     "en": "Microbiology 2",
+     "code": "MICR",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Jawetz, Melnick & Adelberg's Medical Microbiology",
+     "note": ""
+    },
+    {
+     "ar": "الفارماكولوجي 2",
+     "en": "Pharmacology 2",
+     "code": "PHAR",
+     "term": 2,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Katzung's Basic and Clinical Pharmacology / Lippincott Illustrated Reviews: Pharmacology",
+     "note": ""
+    },
+    {
+     "ar": "مقرر اختياري",
+     "en": "Elective course",
+     "code": "—",
+     "term": 2,
+     "type": "minor",
+     "chapters": null,
+     "chapters_basis": "estimate",
+     "reference": "—",
+     "note": "المقرر الاختياري يحدده القسم؛ لا يوجد محتوى منشور"
+    }
+   ]
+  },
+  {
+   "year": 3,
+   "stage": "preclinical (المرحلة الأكاديمية)",
+   "subjects": [
+    {
+     "ar": "هستولوجيا الفم وعلم الأجنة 1",
+     "en": "Oral Histology and Embryology 1",
+     "code": "OHIS",
+     "term": 1,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Ten Cate's Oral Histology",
+     "note": ""
+    },
+    {
+     "ar": "باثولوجيا الفم والأسنان 1",
+     "en": "Oral Pathology 1",
+     "code": "OPAT",
+     "term": 1,
+     "type": "major",
+     "chapters": 12,
+     "chapters_basis": "estimate",
+     "reference": "Shafer's Textbook of Oral Pathology",
+     "note": ""
+    },
+    {
+     "ar": "أساسيات علم التقويم",
+     "en": "Basics of Orthodontics",
+     "code": "BORT",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Proffit, Contemporary Orthodontics",
+     "note": ""
+    },
+    {
+     "ar": "تكنولوجيا التركيبات الثابتة 1",
+     "en": "Technology of Fixed Prosthodontics 1",
+     "code": "TFIX",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Shillingburg, Fundamentals of Fixed Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "تكنولوجيا التركيبات المتحركة 1",
+     "en": "Technology of Removable Prosthodontics 1",
+     "code": "TREM",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "McCracken's Removable Partial Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "تكنولوجيا العلاج التحفظي 1",
+     "en": "Technology of Operative Dentistry 1",
+     "code": "TCON",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Sturdevant's Art and Science of Operative Dentistry",
+     "note": ""
+    },
+    {
+     "ar": "هستولوجيا الفم وعلم الأجنة 2",
+     "en": "Oral Histology 2",
+     "code": "OHIS",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Ten Cate's Oral Histology",
+     "note": ""
+    },
+    {
+     "ar": "باثولوجيا الفم والأسنان 2",
+     "en": "Oral Pathology 2",
+     "code": "OPAT",
+     "term": 2,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Shafer's Textbook of Oral Pathology",
+     "note": ""
+    },
+    {
+     "ar": "تكنولوجيا العلاج التحفظي 2",
+     "en": "Operative Dentistry Technology 2",
+     "code": "TCON",
+     "term": 2,
+     "type": "major",
+     "chapters": 6,
+     "chapters_basis": "estimate",
+     "reference": "Sturdevant's Art and Science of Operative Dentistry",
+     "note": ""
+    },
+    {
+     "ar": "تكنولوجيا علاج الجذور",
+     "en": "Technology of Endodontics",
+     "code": "TEND",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Cohen's Pathways of the Pulp",
+     "note": ""
+    },
+    {
+     "ar": "تكنولوجيا التركيبات المتحركة 2",
+     "en": "Technology of Removable Prosthodontics 2",
+     "code": "TREM",
+     "term": 2,
+     "type": "major",
+     "chapters": 6,
+     "chapters_basis": "estimate",
+     "reference": "McCracken's Removable Partial Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "تكنولوجيا التركيبات الثابتة 2",
+     "en": "Fixed Prosthodontics Technology 2",
+     "code": "TFIX",
+     "term": 2,
+     "type": "major",
+     "chapters": 6,
+     "chapters_basis": "estimate",
+     "reference": "Shillingburg, Fundamentals of Fixed Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "مقرر اختياري (الترم الأول)",
+     "en": "Elective course (term 1)",
+     "code": "—",
+     "term": 1,
+     "type": "minor",
+     "chapters": null,
+     "chapters_basis": "estimate",
+     "reference": "—",
+     "note": "المقرر الاختياري يحدده القسم"
+    },
+    {
+     "ar": "مقرر اختياري (الترم الثاني)",
+     "en": "Elective course (term 2)",
+     "code": "—",
+     "term": 2,
+     "type": "minor",
+     "chapters": null,
+     "chapters_basis": "estimate",
+     "reference": "—",
+     "note": "المقرر الاختياري يحدده القسم"
+    }
+   ]
+  },
+  {
+   "year": 4,
+   "stage": "clinical (المرحلة الإكلينيكية)",
+   "subjects": [
+    {
+     "ar": "العلاج التحفظي 1",
+     "en": "Operative (Conservative) Dentistry 1",
+     "code": "CONS",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Sturdevant's Art and Science of Operative Dentistry",
+     "note": ""
+    },
+    {
+     "ar": "تركيبات متحركة للأسنان 1",
+     "en": "Removable Prosthodontics 1",
+     "code": "REMO",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "McCracken's Removable Partial Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "جراحة الفم والتخدير 1",
+     "en": "Oral Surgery and Anesthesia 1",
+     "code": "OSUR",
+     "term": 1,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Hupp, Contemporary Oral and Maxillofacial Surgery",
+     "note": ""
+    },
+    {
+     "ar": "صحة الفم وطب أسنان وقائي 1",
+     "en": "Oral Health and Preventive Dentistry 1",
+     "code": "PEDO",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Burt and Eklund, Dentistry, Dental Practice, and the Community (community and preventive dentistry)",
+     "note": ""
+    },
+    {
+     "ar": "أشعة الفم",
+     "en": "Oral Radiology",
+     "code": "DIAX",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "White and Pharoah, Oral Radiology: Principles and Interpretation",
+     "note": ""
+    },
+    {
+     "ar": "تقويم الأسنان 1",
+     "en": "Orthodontics 1",
+     "code": "ORTH",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Proffit, Contemporary Orthodontics",
+     "note": ""
+    },
+    {
+     "ar": "أمراض الباطنة والجلدية 1",
+     "en": "General Medicine and Dermatology 1",
+     "code": "GMED",
+     "term": 1,
+     "type": "minor",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Davidson's Principles and Practice of Medicine",
+     "note": ""
+    },
+    {
+     "ar": "الجراحة العامة 1",
+     "en": "General Surgery 1",
+     "code": "GCUR",
+     "term": 1,
+     "type": "minor",
+     "chapters": 6,
+     "chapters_basis": "estimate",
+     "reference": "Bailey & Love's Short Practice of Surgery",
+     "note": ""
+    },
+    {
+     "ar": "أنف وأذن وحنجرة 1",
+     "en": "Ear, Nose and Throat 1",
+     "code": "ENT",
+     "term": 1,
+     "type": "minor",
+     "chapters": 4,
+     "chapters_basis": "estimate",
+     "reference": "Dhingra's Diseases of Ear, Nose and Throat",
+     "note": ""
+    },
+    {
+     "ar": "رمد 1",
+     "en": "Ophthalmology 1",
+     "code": "OPH",
+     "term": 1,
+     "type": "minor",
+     "chapters": 4,
+     "chapters_basis": "estimate",
+     "reference": "Khurana's Comprehensive Ophthalmology",
+     "note": ""
+    },
+    {
+     "ar": "العلاج التحفظي 2",
+     "en": "Operative (Conservative) Dentistry 2",
+     "code": "CONS",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Sturdevant's Art and Science of Operative Dentistry",
+     "note": ""
+    },
+    {
+     "ar": "تركيبات متحركة للأسنان 2",
+     "en": "Removable Prosthodontics 2",
+     "code": "REMO",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "McCracken's Removable Partial Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "جراحة الفم والتخدير 2",
+     "en": "Oral Surgery and Anesthesia 2",
+     "code": "OSUR",
+     "term": 2,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Hupp, Contemporary Oral and Maxillofacial Surgery",
+     "note": ""
+    },
+    {
+     "ar": "صحة الفم وطب أسنان وقائي 2",
+     "en": "Oral Health and Preventive Dentistry 2",
+     "code": "PEDO",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Burt and Eklund, Dentistry, Dental Practice, and the Community (community and preventive dentistry)",
+     "note": ""
+    },
+    {
+     "ar": "التشخيص",
+     "en": "Oral Diagnosis",
+     "code": "DIAX",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "White and Pharoah, Oral Radiology: Principles and Interpretation",
+     "note": ""
+    },
+    {
+     "ar": "تقويم الأسنان 2",
+     "en": "Orthodontics 2",
+     "code": "ORTH",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Proffit, Contemporary Orthodontics",
+     "note": ""
+    },
+    {
+     "ar": "أمراض الباطنة والجلدية 2",
+     "en": "General Medicine and Dermatology 2",
+     "code": "GMED",
+     "term": 2,
+     "type": "minor",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Davidson's Principles and Practice of Medicine",
+     "note": ""
+    },
+    {
+     "ar": "الجراحة العامة 2",
+     "en": "General Surgery 2",
+     "code": "GCUR",
+     "term": 2,
+     "type": "minor",
+     "chapters": 6,
+     "chapters_basis": "estimate",
+     "reference": "Bailey & Love's Short Practice of Surgery",
+     "note": ""
+    },
+    {
+     "ar": "أنف وأذن وحنجرة 2",
+     "en": "Ear, Nose and Throat 2",
+     "code": "ENT",
+     "term": 2,
+     "type": "minor",
+     "chapters": 4,
+     "chapters_basis": "estimate",
+     "reference": "Dhingra's Diseases of Ear, Nose and Throat",
+     "note": ""
+    },
+    {
+     "ar": "رمد 2",
+     "en": "Ophthalmology 2",
+     "code": "OPH",
+     "term": 2,
+     "type": "minor",
+     "chapters": 4,
+     "chapters_basis": "estimate",
+     "reference": "Khurana's Comprehensive Ophthalmology",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "year": 5,
+   "stage": "clinical (المرحلة الإكلينيكية)",
+   "subjects": [
+    {
+     "ar": "العلاج التحفظي 3",
+     "en": "Operative (Conservative) Dentistry 3",
+     "code": "CONS",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Sturdevant's Art and Science of Operative Dentistry",
+     "note": ""
+    },
+    {
+     "ar": "تركيبات متحركة للأسنان 3",
+     "en": "Removable Prosthodontics 3",
+     "code": "REMO",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "McCracken's Removable Partial Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "تركيبات مثبتة للأسنان 1",
+     "en": "Fixed Prosthodontics 1",
+     "code": "FIXE",
+     "term": 1,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Shillingburg, Fundamentals of Fixed Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "جراحة الفم والتخدير 3",
+     "en": "Oral Surgery and Anesthesia 3",
+     "code": "OSUR",
+     "term": 1,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Hupp, Contemporary Oral and Maxillofacial Surgery",
+     "note": ""
+    },
+    {
+     "ar": "علاج جذور الأسنان 1",
+     "en": "Endodontics 1",
+     "code": "ENDO",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Cohen's Pathways of the Pulp",
+     "note": ""
+    },
+    {
+     "ar": "طب أسنان أطفال 3",
+     "en": "Pediatric Dentistry 3",
+     "code": "PEDO",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "McDonald and Avery's Dentistry for the Child and Adolescent",
+     "note": ""
+    },
+    {
+     "ar": "طب الفم 1",
+     "en": "Oral Medicine 1",
+     "code": "OMED",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Burket's Oral Medicine",
+     "note": ""
+    },
+    {
+     "ar": "علاج أمراض اللثة 1",
+     "en": "Periodontology 1",
+     "code": "PERI",
+     "term": 1,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Carranza's Clinical Periodontology",
+     "note": ""
+    },
+    {
+     "ar": "العلاج التحفظي 4",
+     "en": "Operative (Conservative) Dentistry 4",
+     "code": "CONS",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Sturdevant's Art and Science of Operative Dentistry",
+     "note": ""
+    },
+    {
+     "ar": "تركيبات متحركة للأسنان 4",
+     "en": "Removable Prosthodontics 4",
+     "code": "REMO",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "McCracken's Removable Partial Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "تركيبات مثبتة للأسنان 2",
+     "en": "Fixed Prosthodontics 2",
+     "code": "FIXE",
+     "term": 2,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Shillingburg, Fundamentals of Fixed Prosthodontics",
+     "note": ""
+    },
+    {
+     "ar": "جراحة الفم والتخدير 4",
+     "en": "Oral Surgery and Anesthesia 4",
+     "code": "OSUR",
+     "term": 2,
+     "type": "major",
+     "chapters": 10,
+     "chapters_basis": "estimate",
+     "reference": "Hupp, Contemporary Oral and Maxillofacial Surgery",
+     "note": "مكتوبة في اللائحة «OSUR 3» مرتين، والمرجح أنها 4"
+    },
+    {
+     "ar": "علاج جذور الأسنان 2",
+     "en": "Endodontics 2",
+     "code": "ENDO",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Cohen's Pathways of the Pulp",
+     "note": ""
+    },
+    {
+     "ar": "طب أسنان أطفال 4",
+     "en": "Pediatric Dentistry 4",
+     "code": "PEDO",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "McDonald and Avery's Dentistry for the Child and Adolescent",
+     "note": ""
+    },
+    {
+     "ar": "طب الفم 2",
+     "en": "Oral Medicine 2",
+     "code": "OMED",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Burket's Oral Medicine",
+     "note": ""
+    },
+    {
+     "ar": "علاج أمراض اللثة 2",
+     "en": "Periodontology 2",
+     "code": "PERI",
+     "term": 2,
+     "type": "major",
+     "chapters": 8,
+     "chapters_basis": "estimate",
+     "reference": "Carranza's Clinical Periodontology",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

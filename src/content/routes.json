@@ -1,0 +1,1342 @@
+[
+{
+"path": "/",
+"title": "DENTAVERSE LIBRARY — Dr Abdullah",
+"description": "مكتبة تعليمية لسنة أولى طب أسنان: شباتر مشروحة بالإنجليزي مع ترجمة عربية، مصطلحات، صور بمفاتيح مرقّمة، أسئلة وامتحانات."
+},
+{
+"path": "/books",
+"title": "الكتب — DENTAVERSE LIBRARY",
+"description": "الكتب والمراجع المعتمدة في المكتبة، لكل مادة."
+},
+{
+"path": "/about",
+"title": "عن المشروع — DENTAVERSE LIBRARY",
+"description": "عن مكتبة دنتافيرس: المحتوى، المصادر، والتراخيص."
+},
+{
+"path": "/sources",
+"title": "المصادر — DENTAVERSE LIBRARY",
+"description": "كل مصدر استُخدم في أي شابتر، مرتب بالمادة والشابتر."
+},
+{
+"path": "/exam",
+"title": "محاكي الامتحان — DENTAVERSE LIBRARY",
+"description": "اختار المادة والشباتر وعدد الأسئلة والوقت، وامتحن نفسك."
+},
+{
+"path": "/exam/all",
+"title": "امتحان شامل — DENTAVERSE LIBRARY",
+"description": "امتحان من كل المواد مع بعض."
+},
+{
+"path": "/cards",
+"title": "كروت المراجعة — DENTAVERSE LIBRARY",
+"description": "كروت مراجعة بالمصطلحات والتعريفات، بجدول تكرار."
+},
+{
+"path": "/today",
+"title": "خطة المذاكرة — DENTAVERSE LIBRARY",
+"description": "حدّد يوم الامتحان والساعات، والخطة تقولك شباتر النهاردة."
+},
+{
+"path": "/grades",
+"title": "الدرجات — DENTAVERSE LIBRARY",
+"description": "توزيع درجات كل مادة وسلم التقديرات."
+},
+{
+"path": "/progress",
+"title": "تقدّمي — DENTAVERSE LIBRARY",
+"description": "كل اللي خلصته وكل اللي فاضل، على جهازك."
+},
+{
+"path": "/histology",
+"title": "الهيستولوجي — DENTAVERSE LIBRARY",
+"description": "شباتر الهيستولوجي (Histology) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/histology/night",
+"title": "ليلة الامتحان · الهيستولوجي — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة الهيستولوجي."
+},
+{
+"path": "/histology/bank",
+"title": "بنك الأسئلة · الهيستولوجي — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة الهيستولوجي."
+},
+{
+"path": "/histology/glossary",
+"title": "المسرد · الهيستولوجي — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة الهيستولوجي."
+},
+{
+"path": "/anatomy",
+"title": "التشريح — DENTAVERSE LIBRARY",
+"description": "شباتر التشريح (Anatomy) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/anatomy/night",
+"title": "ليلة الامتحان · التشريح — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة التشريح."
+},
+{
+"path": "/anatomy/bank",
+"title": "بنك الأسئلة · التشريح — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة التشريح."
+},
+{
+"path": "/anatomy/glossary",
+"title": "المسرد · التشريح — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة التشريح."
+},
+{
+"path": "/physiology",
+"title": "الفسيولوجيا — DENTAVERSE LIBRARY",
+"description": "شباتر الفسيولوجيا (Physiology) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/physiology/night",
+"title": "ليلة الامتحان · الفسيولوجيا — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة الفسيولوجيا."
+},
+{
+"path": "/physiology/bank",
+"title": "بنك الأسئلة · الفسيولوجيا — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة الفسيولوجيا."
+},
+{
+"path": "/physiology/glossary",
+"title": "المسرد · الفسيولوجيا — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة الفسيولوجيا."
+},
+{
+"path": "/biology",
+"title": "الأحياء — DENTAVERSE LIBRARY",
+"description": "شباتر الأحياء (Biology) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/biology/night",
+"title": "ليلة الامتحان · الأحياء — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة الأحياء."
+},
+{
+"path": "/biology/bank",
+"title": "بنك الأسئلة · الأحياء — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة الأحياء."
+},
+{
+"path": "/biology/glossary",
+"title": "المسرد · الأحياء — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة الأحياء."
+},
+{
+"path": "/biochemistry",
+"title": "الكيمياء الحيوية — DENTAVERSE LIBRARY",
+"description": "شباتر الكيمياء الحيوية (Biochemistry) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/biochemistry/night",
+"title": "ليلة الامتحان · الكيمياء الحيوية — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة الكيمياء الحيوية."
+},
+{
+"path": "/biochemistry/bank",
+"title": "بنك الأسئلة · الكيمياء الحيوية — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة الكيمياء الحيوية."
+},
+{
+"path": "/biochemistry/glossary",
+"title": "المسرد · الكيمياء الحيوية — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة الكيمياء الحيوية."
+},
+{
+"path": "/hospital-management",
+"title": "إدارة المستشفيات — DENTAVERSE LIBRARY",
+"description": "شباتر إدارة المستشفيات (Hospital Management) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/hospital-management/night",
+"title": "ليلة الامتحان · إدارة المستشفيات — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة إدارة المستشفيات."
+},
+{
+"path": "/hospital-management/bank",
+"title": "بنك الأسئلة · إدارة المستشفيات — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة إدارة المستشفيات."
+},
+{
+"path": "/hospital-management/glossary",
+"title": "المسرد · إدارة المستشفيات — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة إدارة المستشفيات."
+},
+{
+"path": "/human-rights",
+"title": "حقوق الإنسان — DENTAVERSE LIBRARY",
+"description": "شباتر حقوق الإنسان (Human Rights) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/human-rights/night",
+"title": "ليلة الامتحان · حقوق الإنسان — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة حقوق الإنسان."
+},
+{
+"path": "/human-rights/bank",
+"title": "بنك الأسئلة · حقوق الإنسان — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة حقوق الإنسان."
+},
+{
+"path": "/human-rights/glossary",
+"title": "المسرد · حقوق الإنسان — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة حقوق الإنسان."
+},
+{
+"path": "/quality-in-dentistry",
+"title": "الجودة في طب الأسنان — DENTAVERSE LIBRARY",
+"description": "شباتر الجودة في طب الأسنان (Quality in Dentistry) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/quality-in-dentistry/night",
+"title": "ليلة الامتحان · الجودة في طب الأسنان — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة الجودة في طب الأسنان."
+},
+{
+"path": "/quality-in-dentistry/bank",
+"title": "بنك الأسئلة · الجودة في طب الأسنان — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة الجودة في طب الأسنان."
+},
+{
+"path": "/quality-in-dentistry/glossary",
+"title": "المسرد · الجودة في طب الأسنان — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة الجودة في طب الأسنان."
+},
+{
+"path": "/english",
+"title": "المصطلحات الطبية السنية — DENTAVERSE LIBRARY",
+"description": "شباتر المصطلحات الطبية السنية (Medico-Dental Terminology / English for Dentistry (1)) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/english/night",
+"title": "ليلة الامتحان · المصطلحات الطبية السنية — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة المصطلحات الطبية السنية."
+},
+{
+"path": "/english/bank",
+"title": "بنك الأسئلة · المصطلحات الطبية السنية — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة المصطلحات الطبية السنية."
+},
+{
+"path": "/english/glossary",
+"title": "المسرد · المصطلحات الطبية السنية — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة المصطلحات الطبية السنية."
+},
+{
+"path": "/chemistry",
+"title": "الكيمياء — DENTAVERSE LIBRARY",
+"description": "شباتر الكيمياء (Chemistry) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+},
+{
+"path": "/chemistry/night",
+"title": "ليلة الامتحان · الكيمياء — DENTAVERSE LIBRARY",
+"description": "ليلة الامتحان لمادة الكيمياء."
+},
+{
+"path": "/chemistry/bank",
+"title": "بنك الأسئلة · الكيمياء — DENTAVERSE LIBRARY",
+"description": "بنك الأسئلة لمادة الكيمياء."
+},
+{
+"path": "/chemistry/glossary",
+"title": "المسرد · الكيمياء — DENTAVERSE LIBRARY",
+"description": "المسرد لمادة الكيمياء."
+},
+{
+"path": "/histology/histology-ch01",
+"title": "الفحص المجهري وتحضير الأنسجة (Microscopy and Tissue Preparation) — DENTAVERSE LIBRARY",
+"description": "الفحص المجهري وتحضير الأنسجة (Microscopy and Tissue Preparation) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch01",
+"title": "الفحص المجهري وتحضير الأنسجة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الفحص المجهري وتحضير الأنسجة."
+},
+{
+"path": "/histology/histology-ch02",
+"title": "الخلية (The Cell) — DENTAVERSE LIBRARY",
+"description": "الخلية (The Cell) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch02",
+"title": "الخلية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الخلية."
+},
+{
+"path": "/histology/histology-ch03",
+"title": "النسيج الطلائي (Epithelial Tissue) — DENTAVERSE LIBRARY",
+"description": "النسيج الطلائي (Epithelial Tissue) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch03",
+"title": "النسيج الطلائي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر النسيج الطلائي."
+},
+{
+"path": "/histology/histology-ch04",
+"title": "النسيج الضام (Connective Tissue) — DENTAVERSE LIBRARY",
+"description": "النسيج الضام (Connective Tissue) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch04",
+"title": "النسيج الضام — نسخة للطباعة",
+"description": "نسخة PDF من شابتر النسيج الضام."
+},
+{
+"path": "/histology/histology-ch05",
+"title": "الغضروف (Cartilage) — DENTAVERSE LIBRARY",
+"description": "الغضروف (Cartilage) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch05",
+"title": "الغضروف — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الغضروف."
+},
+{
+"path": "/histology/histology-ch06",
+"title": "العظم (Bone Tissue) — DENTAVERSE LIBRARY",
+"description": "العظم (Bone Tissue) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch06",
+"title": "العظم — نسخة للطباعة",
+"description": "نسخة PDF من شابتر العظم."
+},
+{
+"path": "/histology/histology-ch07",
+"title": "الدم (Blood) — DENTAVERSE LIBRARY",
+"description": "الدم (Blood) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch07",
+"title": "الدم — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الدم."
+},
+{
+"path": "/histology/histology-ch08",
+"title": "النسيج العضلي (Muscle Tissue) — DENTAVERSE LIBRARY",
+"description": "النسيج العضلي (Muscle Tissue) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch08",
+"title": "النسيج العضلي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر النسيج العضلي."
+},
+{
+"path": "/histology/histology-ch09",
+"title": "النسيج العصبي (Nervous Tissue) — DENTAVERSE LIBRARY",
+"description": "النسيج العصبي (Nervous Tissue) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch09",
+"title": "النسيج العصبي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر النسيج العصبي."
+},
+{
+"path": "/histology/histology-ch10",
+"title": "الجهاز الدوري (Circulatory System) — DENTAVERSE LIBRARY",
+"description": "الجهاز الدوري (Circulatory System) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch10",
+"title": "الجهاز الدوري — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز الدوري."
+},
+{
+"path": "/histology/histology-ch11",
+"title": "الجلد (Skin) — DENTAVERSE LIBRARY",
+"description": "الجلد (Skin) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch11",
+"title": "الجلد — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجلد."
+},
+{
+"path": "/histology/histology-ch12",
+"title": "الجهاز اللمفاوي (Lymphatic System) — DENTAVERSE LIBRARY",
+"description": "الجهاز اللمفاوي (Lymphatic System) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch12",
+"title": "الجهاز اللمفاوي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز اللمفاوي."
+},
+{
+"path": "/histology/histology-ch13",
+"title": "المراجعة النهائية للعملي (Final Practical Revision) — DENTAVERSE LIBRARY",
+"description": "المراجعة النهائية للعملي (Final Practical Revision) · الهيستولوجي: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/histology/histology-ch13",
+"title": "المراجعة النهائية للعملي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر المراجعة النهائية للعملي."
+},
+{
+"path": "/anatomy/anatomy-ch01",
+"title": "المصطلحات التشريحية (Terminology) — DENTAVERSE LIBRARY",
+"description": "المصطلحات التشريحية (Terminology) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch01",
+"title": "المصطلحات التشريحية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر المصطلحات التشريحية."
+},
+{
+"path": "/anatomy/anatomy-ch02",
+"title": "الأوضاع والمستويات التشريحية (Anatomical Terms (Positions and Planes)) — DENTAVERSE LIBRARY",
+"description": "الأوضاع والمستويات التشريحية (Anatomical Terms (Positions and Planes)) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch02",
+"title": "الأوضاع والمستويات التشريحية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الأوضاع والمستويات التشريحية."
+},
+{
+"path": "/anatomy/anatomy-ch03",
+"title": "مصطلحات الحركة (Terms of Movement) — DENTAVERSE LIBRARY",
+"description": "مصطلحات الحركة (Terms of Movement) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch03",
+"title": "مصطلحات الحركة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر مصطلحات الحركة."
+},
+{
+"path": "/anatomy/anatomy-ch04",
+"title": "العضلات (Muscles) — DENTAVERSE LIBRARY",
+"description": "العضلات (Muscles) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch04",
+"title": "العضلات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر العضلات."
+},
+{
+"path": "/anatomy/anatomy-ch05",
+"title": "الجهاز الهيكلي (العظم) (Skeletal System (Bone)) — DENTAVERSE LIBRARY",
+"description": "الجهاز الهيكلي (العظم) (Skeletal System (Bone)) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch05",
+"title": "الجهاز الهيكلي (العظم) — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز الهيكلي (العظم)."
+},
+{
+"path": "/anatomy/anatomy-ch06",
+"title": "المفاصل (Joints) — DENTAVERSE LIBRARY",
+"description": "المفاصل (Joints) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch06",
+"title": "المفاصل — نسخة للطباعة",
+"description": "نسخة PDF من شابتر المفاصل."
+},
+{
+"path": "/anatomy/anatomy-ch07",
+"title": "تخطيط الجهاز العصبي (Topography of the Nervous System) — DENTAVERSE LIBRARY",
+"description": "تخطيط الجهاز العصبي (Topography of the Nervous System) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch07",
+"title": "تخطيط الجهاز العصبي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تخطيط الجهاز العصبي."
+},
+{
+"path": "/anatomy/anatomy-ch08",
+"title": "الجهاز التنفسي (Respiratory System) — DENTAVERSE LIBRARY",
+"description": "الجهاز التنفسي (Respiratory System) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch08",
+"title": "الجهاز التنفسي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز التنفسي."
+},
+{
+"path": "/anatomy/anatomy-ch09",
+"title": "الجهاز الدوري واللمفاوي (Cardiovascular and Lymphatic System) — DENTAVERSE LIBRARY",
+"description": "الجهاز الدوري واللمفاوي (Cardiovascular and Lymphatic System) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch09",
+"title": "الجهاز الدوري واللمفاوي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز الدوري واللمفاوي."
+},
+{
+"path": "/anatomy/anatomy-ch10",
+"title": "فروة الرأس (Scalp) — DENTAVERSE LIBRARY",
+"description": "فروة الرأس (Scalp) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch10",
+"title": "فروة الرأس — نسخة للطباعة",
+"description": "نسخة PDF من شابتر فروة الرأس."
+},
+{
+"path": "/anatomy/anatomy-ch11",
+"title": "الوجه (Face) — DENTAVERSE LIBRARY",
+"description": "الوجه (Face) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch11",
+"title": "الوجه — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الوجه."
+},
+{
+"path": "/anatomy/anatomy-ch12",
+"title": "الغدة النكفية (Parotid Gland) — DENTAVERSE LIBRARY",
+"description": "الغدة النكفية (Parotid Gland) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch12",
+"title": "الغدة النكفية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الغدة النكفية."
+},
+{
+"path": "/anatomy/anatomy-ch13",
+"title": "مثلثات الرقبة (Triangles of the Neck) — DENTAVERSE LIBRARY",
+"description": "مثلثات الرقبة (Triangles of the Neck) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch13",
+"title": "مثلثات الرقبة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر مثلثات الرقبة."
+},
+{
+"path": "/anatomy/anatomy-ch14",
+"title": "تجويف الجمجمة (Cranial Cavity) — DENTAVERSE LIBRARY",
+"description": "تجويف الجمجمة (Cranial Cavity) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch14",
+"title": "تجويف الجمجمة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تجويف الجمجمة."
+},
+{
+"path": "/anatomy/anatomy-ch15",
+"title": "تطور الوجه (الأجنة) (Development of the Face (Embryology)) — DENTAVERSE LIBRARY",
+"description": "تطور الوجه (الأجنة) (Development of the Face (Embryology)) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch15",
+"title": "تطور الوجه (الأجنة) — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تطور الوجه (الأجنة)."
+},
+{
+"path": "/anatomy/anatomy-ch16",
+"title": "الجهاز الهضمي (Digestive System) — DENTAVERSE LIBRARY",
+"description": "الجهاز الهضمي (Digestive System) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch16",
+"title": "الجهاز الهضمي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز الهضمي."
+},
+{
+"path": "/anatomy/anatomy-ch17",
+"title": "الجهاز البولي (Urinary System) — DENTAVERSE LIBRARY",
+"description": "الجهاز البولي (Urinary System) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch17",
+"title": "الجهاز البولي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز البولي."
+},
+{
+"path": "/anatomy/anatomy-ch18",
+"title": "الجهاز التناسلي (Reproductive System) — DENTAVERSE LIBRARY",
+"description": "الجهاز التناسلي (Reproductive System) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch18",
+"title": "الجهاز التناسلي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز التناسلي."
+},
+{
+"path": "/anatomy/anatomy-ch19",
+"title": "عظام ومفاصل الطرف العلوي (Bones and Joints of the Upper Limb) — DENTAVERSE LIBRARY",
+"description": "عظام ومفاصل الطرف العلوي (Bones and Joints of the Upper Limb) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch19",
+"title": "عظام ومفاصل الطرف العلوي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر عظام ومفاصل الطرف العلوي."
+},
+{
+"path": "/anatomy/anatomy-ch20",
+"title": "عظام ومفاصل الطرف السفلي (Bones and Joints of the Lower Limb) — DENTAVERSE LIBRARY",
+"description": "عظام ومفاصل الطرف السفلي (Bones and Joints of the Lower Limb) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch20",
+"title": "عظام ومفاصل الطرف السفلي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر عظام ومفاصل الطرف السفلي."
+},
+{
+"path": "/anatomy/anatomy-ch21",
+"title": "العملي: عشر جلسات (Practical: Ten Sessions) — DENTAVERSE LIBRARY",
+"description": "العملي: عشر جلسات (Practical: Ten Sessions) · التشريح: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/anatomy/anatomy-ch21",
+"title": "العملي: عشر جلسات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر العملي: عشر جلسات."
+},
+{
+"path": "/biology/biology-ch01",
+"title": "مقدمة في الأحياء العامة والوراثة (Introduction to General Biology and Genetics) — DENTAVERSE LIBRARY",
+"description": "مقدمة في الأحياء العامة والوراثة (Introduction to General Biology and Genetics) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch01",
+"title": "مقدمة في الأحياء العامة والوراثة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر مقدمة في الأحياء العامة والوراثة."
+},
+{
+"path": "/biology/biology-ch02",
+"title": "أساسيات بيولوجيا الخلية (Cell Biology Basics) — DENTAVERSE LIBRARY",
+"description": "أساسيات بيولوجيا الخلية (Cell Biology Basics) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch02",
+"title": "أساسيات بيولوجيا الخلية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر أساسيات بيولوجيا الخلية."
+},
+{
+"path": "/biology/biology-ch03",
+"title": "نوعا الخلايا وتصنيف الكائنات (Two Basic Types of Cells and Classification of Living Organisms) — DENTAVERSE LIBRARY",
+"description": "نوعا الخلايا وتصنيف الكائنات (Two Basic Types of Cells and Classification of Living Organisms) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch03",
+"title": "نوعا الخلايا وتصنيف الكائنات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر نوعا الخلايا وتصنيف الكائنات."
+},
+{
+"path": "/biology/biology-ch04",
+"title": "الخلايا بدائية النواة (Prokaryotic Cells) — DENTAVERSE LIBRARY",
+"description": "الخلايا بدائية النواة (Prokaryotic Cells) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch04",
+"title": "الخلايا بدائية النواة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الخلايا بدائية النواة."
+},
+{
+"path": "/biology/biology-ch05",
+"title": "الخلايا حقيقية النواة (Eukaryotic Cells) — DENTAVERSE LIBRARY",
+"description": "الخلايا حقيقية النواة (Eukaryotic Cells) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch05",
+"title": "الخلايا حقيقية النواة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الخلايا حقيقية النواة."
+},
+{
+"path": "/biology/biology-ch06",
+"title": "دورة الخلية وانقسامها (Cell Cycle and Cell Division) — DENTAVERSE LIBRARY",
+"description": "دورة الخلية وانقسامها (Cell Cycle and Cell Division) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch06",
+"title": "دورة الخلية وانقسامها — نسخة للطباعة",
+"description": "نسخة PDF من شابتر دورة الخلية وانقسامها."
+},
+{
+"path": "/biology/biology-ch07",
+"title": "الوراثة والحمض النووي (Genetics and DNA) — DENTAVERSE LIBRARY",
+"description": "الوراثة والحمض النووي (Genetics and DNA) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch07",
+"title": "الوراثة والحمض النووي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الوراثة والحمض النووي."
+},
+{
+"path": "/biology/biology-ch08",
+"title": "الانقسام الميتوزي والميوزي (Mitosis and Meiosis) — DENTAVERSE LIBRARY",
+"description": "الانقسام الميتوزي والميوزي (Mitosis and Meiosis) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch08",
+"title": "الانقسام الميتوزي والميوزي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الانقسام الميتوزي والميوزي."
+},
+{
+"path": "/biology/biology-ch09",
+"title": "الشذوذات الكروموسومية (Chromosomal Abnormalities) — DENTAVERSE LIBRARY",
+"description": "الشذوذات الكروموسومية (Chromosomal Abnormalities) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch09",
+"title": "الشذوذات الكروموسومية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الشذوذات الكروموسومية."
+},
+{
+"path": "/biology/biology-ch10",
+"title": "تضاعف الحمض النووي (DNA Replication) — DENTAVERSE LIBRARY",
+"description": "تضاعف الحمض النووي (DNA Replication) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch10",
+"title": "تضاعف الحمض النووي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تضاعف الحمض النووي."
+},
+{
+"path": "/biology/biology-ch11",
+"title": "التعبير الجيني (Gene Expression) — DENTAVERSE LIBRARY",
+"description": "التعبير الجيني (Gene Expression) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch11",
+"title": "التعبير الجيني — نسخة للطباعة",
+"description": "نسخة PDF من شابتر التعبير الجيني."
+},
+{
+"path": "/biology/biology-ch12",
+"title": "الطفرات (Mutations) — DENTAVERSE LIBRARY",
+"description": "الطفرات (Mutations) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch12",
+"title": "الطفرات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الطفرات."
+},
+{
+"path": "/biology/biology-ch13",
+"title": "الأيض (Metabolism) — DENTAVERSE LIBRARY",
+"description": "الأيض (Metabolism) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch13",
+"title": "الأيض — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الأيض."
+},
+{
+"path": "/biology/biology-ch14",
+"title": "الإنزيمات (Enzymes) — DENTAVERSE LIBRARY",
+"description": "الإنزيمات (Enzymes) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch14",
+"title": "الإنزيمات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الإنزيمات."
+},
+{
+"path": "/biology/biology-ch15",
+"title": "التطور الجنيني المبكر (Human Early Development: From Zygote to Fetus) — DENTAVERSE LIBRARY",
+"description": "التطور الجنيني المبكر (Human Early Development: From Zygote to Fetus) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch15",
+"title": "التطور الجنيني المبكر — نسخة للطباعة",
+"description": "نسخة PDF من شابتر التطور الجنيني المبكر."
+},
+{
+"path": "/biology/biology-ch16",
+"title": "أسئلة المراجعة والامتحان (Quiz and Exam Questions) — DENTAVERSE LIBRARY",
+"description": "أسئلة المراجعة والامتحان (Quiz and Exam Questions) · الأحياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biology/biology-ch16",
+"title": "أسئلة المراجعة والامتحان — نسخة للطباعة",
+"description": "نسخة PDF من شابتر أسئلة المراجعة والامتحان."
+},
+{
+"path": "/hospital-management/hospital-management-ch01",
+"title": "أنواع المستشفيات ووظائفها (Hospital Types and Functions) — DENTAVERSE LIBRARY",
+"description": "أنواع المستشفيات ووظائفها (Hospital Types and Functions) · إدارة المستشفيات: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/hospital-management/hospital-management-ch01",
+"title": "أنواع المستشفيات ووظائفها — نسخة للطباعة",
+"description": "نسخة PDF من شابتر أنواع المستشفيات ووظائفها."
+},
+{
+"path": "/hospital-management/hospital-management-ch02",
+"title": "إدارة الرعاية الصحية: المفاهيم والمبادئ والوظائف (Healthcare Management: Concepts, Principles and Functions) — DENTAVERSE LIBRARY",
+"description": "إدارة الرعاية الصحية: المفاهيم والمبادئ والوظائف (Healthcare Management: Concepts, Principles and Functions) · إدارة المستشفيات: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/hospital-management/hospital-management-ch02",
+"title": "إدارة الرعاية الصحية: المفاهيم والمبادئ والوظائف — نسخة للطباعة",
+"description": "نسخة PDF من شابتر إدارة الرعاية الصحية: المفاهيم والمبادئ والوظائف."
+},
+{
+"path": "/hospital-management/hospital-management-ch03",
+"title": "التخطيط في منظمات الرعاية الصحية (Planning in Healthcare Organizations) — DENTAVERSE LIBRARY",
+"description": "التخطيط في منظمات الرعاية الصحية (Planning in Healthcare Organizations) · إدارة المستشفيات: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/hospital-management/hospital-management-ch03",
+"title": "التخطيط في منظمات الرعاية الصحية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر التخطيط في منظمات الرعاية الصحية."
+},
+{
+"path": "/hospital-management/hospital-management-ch04",
+"title": "اتخاذ القرار وحل المشكلات في منظمات الرعاية الصحية (Decision-Making and Problem-Solving in Healthcare Organizations) — DENTAVERSE LIBRARY",
+"description": "اتخاذ القرار وحل المشكلات في منظمات الرعاية الصحية (Decision-Making and Problem-Solving in Healthcare Organizations) · إدارة المستشفيات: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/hospital-management/hospital-management-ch04",
+"title": "اتخاذ القرار وحل المشكلات في منظمات الرعاية الصحية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر اتخاذ القرار وحل المشكلات في منظمات الرعاية الصحية."
+},
+{
+"path": "/hospital-management/hospital-management-ch05",
+"title": "إدارة الموارد البشرية في منظمات الرعاية الصحية (Human Resources Management in Healthcare Organizations) — DENTAVERSE LIBRARY",
+"description": "إدارة الموارد البشرية في منظمات الرعاية الصحية (Human Resources Management in Healthcare Organizations) · إدارة المستشفيات: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/hospital-management/hospital-management-ch05",
+"title": "إدارة الموارد البشرية في منظمات الرعاية الصحية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر إدارة الموارد البشرية في منظمات الرعاية الصحية."
+},
+{
+"path": "/hospital-management/hospital-management-ch06",
+"title": "نظم معلومات الرعاية الصحية (Healthcare Information Systems (HCIS)) — DENTAVERSE LIBRARY",
+"description": "نظم معلومات الرعاية الصحية (Healthcare Information Systems (HCIS)) · إدارة المستشفيات: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/hospital-management/hospital-management-ch06",
+"title": "نظم معلومات الرعاية الصحية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر نظم معلومات الرعاية الصحية."
+},
+{
+"path": "/hospital-management/hospital-management-ch07",
+"title": "إدارة جودة الرعاية الصحية وسلامة المرضى (Healthcare Quality Management & Patient Safety) — DENTAVERSE LIBRARY",
+"description": "إدارة جودة الرعاية الصحية وسلامة المرضى (Healthcare Quality Management & Patient Safety) · إدارة المستشفيات: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/hospital-management/hospital-management-ch07",
+"title": "إدارة جودة الرعاية الصحية وسلامة المرضى — نسخة للطباعة",
+"description": "نسخة PDF من شابتر إدارة جودة الرعاية الصحية وسلامة المرضى."
+},
+{
+"path": "/physiology/physiology-ch19",
+"title": "الكرات البيضاء (White Blood Cells) — DENTAVERSE LIBRARY",
+"description": "الكرات البيضاء (White Blood Cells) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch19",
+"title": "الكرات البيضاء — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الكرات البيضاء."
+},
+{
+"path": "/biochemistry/biochemistry-ch01",
+"title": "كيمياء الكربوهيدرات (Carbohydrate Chemistry) — DENTAVERSE LIBRARY",
+"description": "كيمياء الكربوهيدرات (Carbohydrate Chemistry) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch01",
+"title": "كيمياء الكربوهيدرات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر كيمياء الكربوهيدرات."
+},
+{
+"path": "/biochemistry/biochemistry-ch02",
+"title": "كيمياء الدهون (Lipid Chemistry) — DENTAVERSE LIBRARY",
+"description": "كيمياء الدهون (Lipid Chemistry) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch02",
+"title": "كيمياء الدهون — نسخة للطباعة",
+"description": "نسخة PDF من شابتر كيمياء الدهون."
+},
+{
+"path": "/biochemistry/biochemistry-ch03",
+"title": "كيمياء البروتينات (Protein Chemistry) — DENTAVERSE LIBRARY",
+"description": "كيمياء البروتينات (Protein Chemistry) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch03",
+"title": "كيمياء البروتينات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر كيمياء البروتينات."
+},
+{
+"path": "/biochemistry/biochemistry-ch04",
+"title": "الإنزيمات (Enzymes) — DENTAVERSE LIBRARY",
+"description": "الإنزيمات (Enzymes) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch04",
+"title": "الإنزيمات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الإنزيمات."
+},
+{
+"path": "/biochemistry/biochemistry-ch05",
+"title": "الفيتامينات (Vitamins) — DENTAVERSE LIBRARY",
+"description": "الفيتامينات (Vitamins) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch05",
+"title": "الفيتامينات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الفيتامينات."
+},
+{
+"path": "/biochemistry/biochemistry-ch06",
+"title": "البيولوجيا الجزيئية (Molecular Biology) — DENTAVERSE LIBRARY",
+"description": "البيولوجيا الجزيئية (Molecular Biology) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch06",
+"title": "البيولوجيا الجزيئية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر البيولوجيا الجزيئية."
+},
+{
+"path": "/biochemistry/biochemistry-ch07",
+"title": "المعمل: السلامة والأجهزة والفحوص الكيميائية (The Laboratory: Safety, Instruments and Biochemical Tests) — DENTAVERSE LIBRARY",
+"description": "المعمل: السلامة والأجهزة والفحوص الكيميائية (The Laboratory: Safety, Instruments and Biochemical Tests) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch07",
+"title": "المعمل: السلامة والأجهزة والفحوص الكيميائية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر المعمل: السلامة والأجهزة والفحوص الكيميائية."
+},
+{
+"path": "/biochemistry/biochemistry-ch08",
+"title": "تحليل البول: العينة والفحص الظاهري والمكونات غير الطبيعية (Urine Analysis: Specimen, Physical Examination and Abnormal Constituents) — DENTAVERSE LIBRARY",
+"description": "تحليل البول: العينة والفحص الظاهري والمكونات غير الطبيعية (Urine Analysis: Specimen, Physical Examination and Abnormal Constituents) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch08",
+"title": "تحليل البول: العينة والفحص الظاهري والمكونات غير الطبيعية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تحليل البول: العينة والفحص الظاهري والمكونات غير الطبيعية."
+},
+{
+"path": "/biochemistry/biochemistry-ch09",
+"title": "المحلّيات والبوليمرات السنية: الألجينات والكيتوزان (Sweeteners and Dental Polysaccharides: Alginate and Chitosan) — DENTAVERSE LIBRARY",
+"description": "المحلّيات والبوليمرات السنية: الألجينات والكيتوزان (Sweeteners and Dental Polysaccharides: Alginate and Chitosan) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch09",
+"title": "المحلّيات والبوليمرات السنية: الألجينات والكيتوزان — نسخة للطباعة",
+"description": "نسخة PDF من شابتر المحلّيات والبوليمرات السنية: الألجينات والكيتوزان."
+},
+{
+"path": "/biochemistry/biochemistry-ch10",
+"title": "إنزيمات البلازما والتقنيات المعملية (Plasma Enzymes and Laboratory Techniques) — DENTAVERSE LIBRARY",
+"description": "إنزيمات البلازما والتقنيات المعملية (Plasma Enzymes and Laboratory Techniques) · الكيمياء الحيوية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/biochemistry/biochemistry-ch10",
+"title": "إنزيمات البلازما والتقنيات المعملية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر إنزيمات البلازما والتقنيات المعملية."
+},
+{
+"path": "/human-rights/human-rights-ch01",
+"title": "النظام القانوني لقواعد حماية حقوق الإنسان (The Legal System of Human Rights Protection) — DENTAVERSE LIBRARY",
+"description": "النظام القانوني لقواعد حماية حقوق الإنسان (The Legal System of Human Rights Protection) · حقوق الإنسان: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/human-rights/human-rights-ch01",
+"title": "النظام القانوني لقواعد حماية حقوق الإنسان — نسخة للطباعة",
+"description": "نسخة PDF من شابتر النظام القانوني لقواعد حماية حقوق الإنسان."
+},
+{
+"path": "/human-rights/human-rights-ch02",
+"title": "مكافحة الفساد: المفهوم والأنواع والأسباب والآثار (Anti-Corruption: Concept, Types, Causes and Effects) — DENTAVERSE LIBRARY",
+"description": "مكافحة الفساد: المفهوم والأنواع والأسباب والآثار (Anti-Corruption: Concept, Types, Causes and Effects) · حقوق الإنسان: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/human-rights/human-rights-ch02",
+"title": "مكافحة الفساد: المفهوم والأنواع والأسباب والآثار — نسخة للطباعة",
+"description": "نسخة PDF من شابتر مكافحة الفساد: المفهوم والأنواع والأسباب والآثار."
+},
+{
+"path": "/human-rights/human-rights-ch03",
+"title": "وسائل مجابهة الفساد (Tools for Confronting Corruption) — DENTAVERSE LIBRARY",
+"description": "وسائل مجابهة الفساد (Tools for Confronting Corruption) · حقوق الإنسان: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/human-rights/human-rights-ch03",
+"title": "وسائل مجابهة الفساد — نسخة للطباعة",
+"description": "نسخة PDF من شابتر وسائل مجابهة الفساد."
+},
+{
+"path": "/quality/quality-ch01",
+"title": "مقدمة في الجودة: التاريخ والتعريف والتكلفة (Introduction to Quality: History, Definition and Cost) — DENTAVERSE LIBRARY",
+"description": "مقدمة في الجودة: التاريخ والتعريف والتكلفة (Introduction to Quality: History, Definition and Cost): شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/quality/quality-ch01",
+"title": "مقدمة في الجودة: التاريخ والتعريف والتكلفة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر مقدمة في الجودة: التاريخ والتعريف والتكلفة."
+},
+{
+"path": "/quality/quality-ch02",
+"title": "عملاء الرعاية الصحية وأبعاد الجودة ومبادئها (Customers, Dimensions and Principles of Healthcare Quality) — DENTAVERSE LIBRARY",
+"description": "عملاء الرعاية الصحية وأبعاد الجودة ومبادئها (Customers, Dimensions and Principles of Healthcare Quality): شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/quality/quality-ch02",
+"title": "عملاء الرعاية الصحية وأبعاد الجودة ومبادئها — نسخة للطباعة",
+"description": "نسخة PDF من شابتر عملاء الرعاية الصحية وأبعاد الجودة ومبادئها."
+},
+{
+"path": "/quality/quality-ch03",
+"title": "العمليات والأنظمة في ممارسة طب الأسنان (Processes and Systems in Dental Practice) — DENTAVERSE LIBRARY",
+"description": "العمليات والأنظمة في ممارسة طب الأسنان (Processes and Systems in Dental Practice): شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/quality/quality-ch03",
+"title": "العمليات والأنظمة في ممارسة طب الأسنان — نسخة للطباعة",
+"description": "نسخة PDF من شابتر العمليات والأنظمة في ممارسة طب الأسنان."
+},
+{
+"path": "/quality/quality-ch04",
+"title": "قياس الجودة وتحسينها وأدوات التحسين (Quality Measurement, Improvement and Tools) — DENTAVERSE LIBRARY",
+"description": "قياس الجودة وتحسينها وأدوات التحسين (Quality Measurement, Improvement and Tools): شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/quality/quality-ch04",
+"title": "قياس الجودة وتحسينها وأدوات التحسين — نسخة للطباعة",
+"description": "نسخة PDF من شابتر قياس الجودة وتحسينها وأدوات التحسين."
+},
+{
+"path": "/quality/quality-ch05",
+"title": "سلامة المريض وأنواع الأخطاء (Patient Safety and Types of Error) — DENTAVERSE LIBRARY",
+"description": "سلامة المريض وأنواع الأخطاء (Patient Safety and Types of Error): شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/quality/quality-ch05",
+"title": "سلامة المريض وأنواع الأخطاء — نسخة للطباعة",
+"description": "نسخة PDF من شابتر سلامة المريض وأنواع الأخطاء."
+},
+{
+"path": "/english/english-ch01",
+"title": "أقسام الكلام في اللغة الإنجليزية (Parts of Speech) — DENTAVERSE LIBRARY",
+"description": "أقسام الكلام في اللغة الإنجليزية (Parts of Speech) · المصطلحات الطبية السنية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/english/english-ch01",
+"title": "أقسام الكلام في اللغة الإنجليزية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر أقسام الكلام في اللغة الإنجليزية."
+},
+{
+"path": "/english/english-ch02",
+"title": "الغذاء وصحة الفم ونظام الفعل الإنجليزي (Nutrition and Oral Health, and the English Verb System) — DENTAVERSE LIBRARY",
+"description": "الغذاء وصحة الفم ونظام الفعل الإنجليزي (Nutrition and Oral Health, and the English Verb System) · المصطلحات الطبية السنية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/english/english-ch02",
+"title": "الغذاء وصحة الفم ونظام الفعل الإنجليزي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الغذاء وصحة الفم ونظام الفعل الإنجليزي."
+},
+{
+"path": "/english/english-ch03",
+"title": "الفيروسات في ممارسة طب الأسنان والأزمنة الحاضرة (Viruses in Dental Practice, and the Present Tenses) — DENTAVERSE LIBRARY",
+"description": "الفيروسات في ممارسة طب الأسنان والأزمنة الحاضرة (Viruses in Dental Practice, and the Present Tenses) · المصطلحات الطبية السنية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/english/english-ch03",
+"title": "الفيروسات في ممارسة طب الأسنان والأزمنة الحاضرة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الفيروسات في ممارسة طب الأسنان والأزمنة الحاضرة."
+},
+{
+"path": "/english/english-ch04",
+"title": "تجميل الأسنان: الفن والعلم والأزمنة الماضية (Cosmetic Dentistry: Art and Science, and the Past Tenses) — DENTAVERSE LIBRARY",
+"description": "تجميل الأسنان: الفن والعلم والأزمنة الماضية (Cosmetic Dentistry: Art and Science, and the Past Tenses) · المصطلحات الطبية السنية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/english/english-ch04",
+"title": "تجميل الأسنان: الفن والعلم والأزمنة الماضية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تجميل الأسنان: الفن والعلم والأزمنة الماضية."
+},
+{
+"path": "/english/english-ch05",
+"title": "الفراعنة: أول جراحي أسنان والأزمنة المستقبلة (Pharaohs: The First Dental Surgeons, and the Future Tenses) — DENTAVERSE LIBRARY",
+"description": "الفراعنة: أول جراحي أسنان والأزمنة المستقبلة (Pharaohs: The First Dental Surgeons, and the Future Tenses) · المصطلحات الطبية السنية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/english/english-ch05",
+"title": "الفراعنة: أول جراحي أسنان والأزمنة المستقبلة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الفراعنة: أول جراحي أسنان والأزمنة المستقبلة."
+},
+{
+"path": "/english/english-ch06",
+"title": "الأزمنة في السياق والخطابات والأيميلات الطبية (Verb Tenses in Context, and Business Letters and Emails) — DENTAVERSE LIBRARY",
+"description": "الأزمنة في السياق والخطابات والأيميلات الطبية (Verb Tenses in Context, and Business Letters and Emails) · المصطلحات الطبية السنية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/english/english-ch06",
+"title": "الأزمنة في السياق والخطابات والأيميلات الطبية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الأزمنة في السياق والخطابات والأيميلات الطبية."
+},
+{
+"path": "/english/english-ch07",
+"title": "الاختصارات الطبية والسنية: الجزء الأول (Medical & Dental Abbreviations: Part One) — DENTAVERSE LIBRARY",
+"description": "الاختصارات الطبية والسنية: الجزء الأول (Medical & Dental Abbreviations: Part One) · المصطلحات الطبية السنية: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/english/english-ch07",
+"title": "الاختصارات الطبية والسنية: الجزء الأول — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الاختصارات الطبية والسنية: الجزء الأول."
+},
+{
+"path": "/chemistry/chemistry-ch01",
+"title": "أساسيات الكيمياء: المادة والقياس والحسابات (Chemistry Basics: Matter, Measurement and Calculations) — DENTAVERSE LIBRARY",
+"description": "أساسيات الكيمياء: المادة والقياس والحسابات (Chemistry Basics: Matter, Measurement and Calculations) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch01",
+"title": "أساسيات الكيمياء: المادة والقياس والحسابات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر أساسيات الكيمياء: المادة والقياس والحسابات."
+},
+{
+"path": "/chemistry/chemistry-ch02",
+"title": "الإلكترونات في الذرات (Electrons in Atoms) — DENTAVERSE LIBRARY",
+"description": "الإلكترونات في الذرات (Electrons in Atoms) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch02",
+"title": "الإلكترونات في الذرات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الإلكترونات في الذرات."
+},
+{
+"path": "/chemistry/chemistry-ch03",
+"title": "الجدول الدوري والخواص الدورية (The Periodic Table and Periodic Properties) — DENTAVERSE LIBRARY",
+"description": "الجدول الدوري والخواص الدورية (The Periodic Table and Periodic Properties) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch03",
+"title": "الجدول الدوري والخواص الدورية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجدول الدوري والخواص الدورية."
+},
+{
+"path": "/chemistry/chemistry-ch04",
+"title": "الروابط الكيميائية والقطبية (Chemical Bonding and Polarity) — DENTAVERSE LIBRARY",
+"description": "الروابط الكيميائية والقطبية (Chemical Bonding and Polarity) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch04",
+"title": "الروابط الكيميائية والقطبية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الروابط الكيميائية والقطبية."
+},
+{
+"path": "/chemistry/chemistry-ch07",
+"title": "الأكسدة والاختزال (Oxidation and Reduction) — DENTAVERSE LIBRARY",
+"description": "الأكسدة والاختزال (Oxidation and Reduction) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch07",
+"title": "الأكسدة والاختزال — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الأكسدة والاختزال."
+},
+{
+"path": "/chemistry/chemistry-ch10",
+"title": "الأحماض والقواعد والرقم الهيدروجيني (Acids, Bases and pH) — DENTAVERSE LIBRARY",
+"description": "الأحماض والقواعد والرقم الهيدروجيني (Acids, Bases and pH) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch10",
+"title": "الأحماض والقواعد والرقم الهيدروجيني — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الأحماض والقواعد والرقم الهيدروجيني."
+},
+{
+"path": "/chemistry/chemistry-ch21",
+"title": "الأحماض الكربوكسيلية ومشتقاتها (Carboxylic Acids and Their Derivatives) — DENTAVERSE LIBRARY",
+"description": "الأحماض الكربوكسيلية ومشتقاتها (Carboxylic Acids and Their Derivatives) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch21",
+"title": "الأحماض الكربوكسيلية ومشتقاتها — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الأحماض الكربوكسيلية ومشتقاتها."
+},
+{
+"path": "/chemistry/chemistry-ch22",
+"title": "الأمينات (Amines) — DENTAVERSE LIBRARY",
+"description": "الأمينات (Amines) · الكيمياء: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/chemistry/chemistry-ch22",
+"title": "الأمينات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الأمينات."
+},
+{
+"path": "/physiology/physiology-ch01",
+"title": "مقدمة في علم وظائف الأعضاء (Introduction) — DENTAVERSE LIBRARY",
+"description": "مقدمة في علم وظائف الأعضاء (Introduction) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch01",
+"title": "مقدمة في علم وظائف الأعضاء — نسخة للطباعة",
+"description": "نسخة PDF من شابتر مقدمة في علم وظائف الأعضاء."
+},
+{
+"path": "/physiology/physiology-ch02",
+"title": "أساسيات فسيولوجيا الخلية (Basis of Cell Physiology) — DENTAVERSE LIBRARY",
+"description": "أساسيات فسيولوجيا الخلية (Basis of Cell Physiology) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch02",
+"title": "أساسيات فسيولوجيا الخلية — نسخة للطباعة",
+"description": "نسخة PDF من شابتر أساسيات فسيولوجيا الخلية."
+},
+{
+"path": "/physiology/physiology-ch03",
+"title": "الجهاز العصبي الذاتي (Autonomic Nervous System) — DENTAVERSE LIBRARY",
+"description": "الجهاز العصبي الذاتي (Autonomic Nervous System) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch03",
+"title": "الجهاز العصبي الذاتي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الجهاز العصبي الذاتي."
+},
+{
+"path": "/physiology/physiology-ch04",
+"title": "الدم (Blood) — DENTAVERSE LIBRARY",
+"description": "الدم (Blood) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch04",
+"title": "الدم — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الدم."
+},
+{
+"path": "/physiology/physiology-ch05",
+"title": "فسيولوجيا العصب (Physiology of the Nerve) — DENTAVERSE LIBRARY",
+"description": "فسيولوجيا العصب (Physiology of the Nerve) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch05",
+"title": "فسيولوجيا العصب — نسخة للطباعة",
+"description": "نسخة PDF من شابتر فسيولوجيا العصب."
+},
+{
+"path": "/physiology/physiology-ch06",
+"title": "فسيولوجيا العضلات (Physiology of the Muscle) — DENTAVERSE LIBRARY",
+"description": "فسيولوجيا العضلات (Physiology of the Muscle) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch06",
+"title": "فسيولوجيا العضلات — نسخة للطباعة",
+"description": "نسخة PDF من شابتر فسيولوجيا العضلات."
+},
+{
+"path": "/physiology/physiology-ch07",
+"title": "فسيولوجيا الجهاز الدوري (Cardiovascular Physiology) — DENTAVERSE LIBRARY",
+"description": "فسيولوجيا الجهاز الدوري (Cardiovascular Physiology) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch07",
+"title": "فسيولوجيا الجهاز الدوري — نسخة للطباعة",
+"description": "نسخة PDF من شابتر فسيولوجيا الجهاز الدوري."
+},
+{
+"path": "/physiology/physiology-ch08",
+"title": "قواعد المعمل واحتياطات الدم (Lab Rules and Blood Precautions) — DENTAVERSE LIBRARY",
+"description": "قواعد المعمل واحتياطات الدم (Lab Rules and Blood Precautions) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch08",
+"title": "قواعد المعمل واحتياطات الدم — نسخة للطباعة",
+"description": "نسخة PDF من شابتر قواعد المعمل واحتياطات الدم."
+},
+{
+"path": "/physiology/physiology-ch09",
+"title": "الهيماتوكريت (PCV) (Hematocrit (PCV)) — DENTAVERSE LIBRARY",
+"description": "الهيماتوكريت (PCV) (Hematocrit (PCV)) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch09",
+"title": "الهيماتوكريت (PCV) — نسخة للطباعة",
+"description": "نسخة PDF من شابتر الهيماتوكريت (PCV)."
+},
+{
+"path": "/physiology/physiology-ch10",
+"title": "تقدير الهيموجلوبين بطريقة ساهلي (Hemoglobin by Sahli Method) — DENTAVERSE LIBRARY",
+"description": "تقدير الهيموجلوبين بطريقة ساهلي (Hemoglobin by Sahli Method) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch10",
+"title": "تقدير الهيموجلوبين بطريقة ساهلي — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تقدير الهيموجلوبين بطريقة ساهلي."
+},
+{
+"path": "/physiology/physiology-ch11",
+"title": "عدّ الكرات الحمراء (RBC Counting) — DENTAVERSE LIBRARY",
+"description": "عدّ الكرات الحمراء (RBC Counting) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch11",
+"title": "عدّ الكرات الحمراء — نسخة للطباعة",
+"description": "نسخة PDF من شابتر عدّ الكرات الحمراء."
+},
+{
+"path": "/physiology/physiology-ch12",
+"title": "تحديد فصيلة الدم ABO وRh (Blood Grouping (ABO and Rh)) — DENTAVERSE LIBRARY",
+"description": "تحديد فصيلة الدم ABO وRh (Blood Grouping (ABO and Rh)) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch12",
+"title": "تحديد فصيلة الدم ABO وRh — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تحديد فصيلة الدم ABO وRh."
+},
+{
+"path": "/physiology/physiology-ch13",
+"title": "سرعة ترسيب الكرات الحمراء (ESR) (Erythrocyte Sedimentation Rate (ESR)) — DENTAVERSE LIBRARY",
+"description": "سرعة ترسيب الكرات الحمراء (ESR) (Erythrocyte Sedimentation Rate (ESR)) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch13",
+"title": "سرعة ترسيب الكرات الحمراء (ESR) — نسخة للطباعة",
+"description": "نسخة PDF من شابتر سرعة ترسيب الكرات الحمراء (ESR)."
+},
+{
+"path": "/physiology/physiology-ch14",
+"title": "زمن النزيف وزمن التجلط (Bleeding Time and Clotting Time) — DENTAVERSE LIBRARY",
+"description": "زمن النزيف وزمن التجلط (Bleeding Time and Clotting Time) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch14",
+"title": "زمن النزيف وزمن التجلط — نسخة للطباعة",
+"description": "نسخة PDF من شابتر زمن النزيف وزمن التجلط."
+},
+{
+"path": "/physiology/physiology-ch15",
+"title": "النبض (Pulse) — DENTAVERSE LIBRARY",
+"description": "النبض (Pulse) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch15",
+"title": "النبض — نسخة للطباعة",
+"description": "نسخة PDF من شابتر النبض."
+},
+{
+"path": "/physiology/physiology-ch16",
+"title": "ضغط الدم الشرياني (Arterial Blood Pressure) — DENTAVERSE LIBRARY",
+"description": "ضغط الدم الشرياني (Arterial Blood Pressure) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch16",
+"title": "ضغط الدم الشرياني — نسخة للطباعة",
+"description": "نسخة PDF من شابتر ضغط الدم الشرياني."
+},
+{
+"path": "/physiology/physiology-ch17",
+"title": "تخطيط القلب الكهربائي (ECG) (Electrocardiogram (ECG)) — DENTAVERSE LIBRARY",
+"description": "تخطيط القلب الكهربائي (ECG) (Electrocardiogram (ECG)) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch17",
+"title": "تخطيط القلب الكهربائي (ECG) — نسخة للطباعة",
+"description": "نسخة PDF من شابتر تخطيط القلب الكهربائي (ECG)."
+},
+{
+"path": "/physiology/physiology-ch18",
+"title": "فهارس الدم وصورة الدم الكاملة (Blood Indices and CBC) — DENTAVERSE LIBRARY",
+"description": "فهارس الدم وصورة الدم الكاملة (Blood Indices and CBC) · الفسيولوجيا: شرح بالإنجليزي مع ترجمة عربية، صور بمفاتيح مرقّمة، مصطلحات، أسئلة وتعليل، ومصادر."
+},
+{
+"path": "/print/physiology/physiology-ch18",
+"title": "فهارس الدم وصورة الدم الكاملة — نسخة للطباعة",
+"description": "نسخة PDF من شابتر فهارس الدم وصورة الدم الكاملة."
+}
+]

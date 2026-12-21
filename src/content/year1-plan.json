@@ -1,0 +1,288 @@
+{
+ "source": "Credit hours- Marks distribution- Grading scale - CPD points (ملف رسمي، 4 صفحات)",
+ "year": "سنة أولى — الترم الأول",
+ "credits": [
+  {
+   "code": "GAN",
+   "ar": "التشريح العام والرأس والرقبة 1",
+   "en": "General & Head and Neck Anatomy 1",
+   "lecture": 3,
+   "practical": 1,
+   "total": 4
+  },
+  {
+   "code": "GHIS",
+   "ar": "الهيستولوجي العام",
+   "en": "General Histology",
+   "lecture": 2,
+   "practical": 1,
+   "total": 3
+  },
+  {
+   "code": "GBIO",
+   "ar": "الأحياء العامة والوراثة",
+   "en": "General Biology & Genetics",
+   "lecture": 1,
+   "practical": 0,
+   "total": 1
+  },
+  {
+   "code": "BIOC",
+   "ar": "الكيمياء الحيوية 1",
+   "en": "Biochemistry 1",
+   "lecture": 1,
+   "practical": 1,
+   "total": 2
+  },
+  {
+   "code": "GPHY",
+   "ar": "الفسيولوجيا العامة 1",
+   "en": "General Physiology 1",
+   "lecture": 2,
+   "practical": 1,
+   "total": 3
+  },
+  {
+   "code": "ENGL",
+   "ar": "المصطلحات الطبية السنية",
+   "en": "Medico-Dental Terminology 1",
+   "lecture": 1,
+   "practical": 0,
+   "total": 1
+  },
+  {
+   "code": "HR",
+   "ar": "حقوق الإنسان والمواطنة",
+   "en": "Human Rights",
+   "lecture": 2,
+   "practical": 0,
+   "total": 2
+  },
+  {
+   "code": "HA",
+   "ar": "نظم وإدارة المنشآت الصحية",
+   "en": "Hospital Management",
+   "lecture": 2,
+   "practical": 0,
+   "total": 2
+  }
+ ],
+ "creditsTotal": 18,
+ "marks": [
+  {
+   "ar": "التشريح",
+   "en": "Anatomy",
+   "work": 15,
+   "written": 50,
+   "practical": 20,
+   "oral": 15,
+   "total": 100,
+   "gpa": true
+  },
+  {
+   "ar": "الهيستولوجي العام",
+   "en": "General Histology",
+   "work": 15,
+   "written": 50,
+   "practical": 20,
+   "oral": 15,
+   "total": 100,
+   "gpa": true
+  },
+  {
+   "ar": "الكيمياء الحيوية",
+   "en": "Biochemistry",
+   "work": 15,
+   "written": 50,
+   "practical": 20,
+   "oral": 15,
+   "total": 100,
+   "gpa": true
+  },
+  {
+   "ar": "الأحياء",
+   "en": "Biology",
+   "work": 20,
+   "written": 80,
+   "practical": 0,
+   "oral": 0,
+   "total": 100,
+   "gpa": true
+  },
+  {
+   "ar": "الفسيولوجيا",
+   "en": "Physiology",
+   "work": 15,
+   "written": 50,
+   "practical": 20,
+   "oral": 15,
+   "total": 100,
+   "gpa": true
+  },
+  {
+   "ar": "المصطلحات الطبية",
+   "en": "Medical Terminology",
+   "work": 20,
+   "written": 60,
+   "practical": 0,
+   "oral": 20,
+   "total": 100,
+   "gpa": false
+  },
+  {
+   "ar": "حقوق الإنسان",
+   "en": "Human Rights",
+   "work": 20,
+   "written": 80,
+   "practical": 0,
+   "oral": 0,
+   "total": 100,
+   "gpa": false
+  },
+  {
+   "ar": "إدارة المنشآت الصحية",
+   "en": "Hospital Management",
+   "work": 20,
+   "written": 80,
+   "practical": 0,
+   "oral": 0,
+   "total": 100,
+   "gpa": false
+  }
+ ],
+ "marksNote": "درجات حقوق الإنسان والمصطلحات الطبية وإدارة المنشآت الصحية مش بتتضاف للمجموع الكلي ولا للمعدل التراكمي (نص الملف).",
+ "grades": [
+  {
+   "grade": "A+",
+   "from": 90,
+   "to": 100,
+   "weight": 4.0,
+   "ar": "ممتاز"
+  },
+  {
+   "grade": "A",
+   "from": 85,
+   "to": 90,
+   "weight": 3.7,
+   "ar": "ممتاز"
+  },
+  {
+   "grade": "B+",
+   "from": 80,
+   "to": 85,
+   "weight": 3.3,
+   "ar": "جيد جدًا"
+  },
+  {
+   "grade": "B",
+   "from": 78,
+   "to": 80,
+   "weight": 3.0,
+   "ar": "جيد جدًا"
+  },
+  {
+   "grade": "B-",
+   "from": 75,
+   "to": 78,
+   "weight": 2.7,
+   "ar": "جيد"
+  },
+  {
+   "grade": "C+",
+   "from": 72,
+   "to": 75,
+   "weight": 2.3,
+   "ar": "جيد"
+  },
+  {
+   "grade": "C",
+   "from": 69,
+   "to": 72,
+   "weight": 2.0,
+   "ar": "جيد"
+  },
+  {
+   "grade": "C-",
+   "from": 65,
+   "to": 69,
+   "weight": 1.7,
+   "ar": "مقبول"
+  },
+  {
+   "grade": "D+",
+   "from": 62.5,
+   "to": 65,
+   "weight": 1.3,
+   "ar": "مقبول"
+  },
+  {
+   "grade": "D",
+   "from": 60,
+   "to": 62.5,
+   "weight": 1.0,
+   "ar": "مقبول"
+  },
+  {
+   "grade": "F",
+   "from": 0,
+   "to": 60,
+   "weight": 0.0,
+   "ar": "راسب"
+  }
+ ],
+ "gradeNote": "الملف مكتوب فيه إن C+ من 72% لأقل من 78%، وده بيتقاطع مع شريحة B- (75–78)، فالمكتوب هنا 72 لأقل من 75.",
+ "passMark": 60,
+ "cpd": [
+  {
+   "ar": "حضور مؤتمر",
+   "en": "Attending a conference",
+   "points": "نقطة لكل ساعة، بحد أقصى 25"
+  },
+  {
+   "ar": "ورشة دولية",
+   "en": "International workshop",
+   "points": "نقطة لكل ساعة، بحد أقصى 15"
+  },
+  {
+   "ar": "ورشة محلية",
+   "en": "Local workshop",
+   "points": "نصف نقطة لكل ساعة، بحد أقصى 10"
+  },
+  {
+   "ar": "نشر بحث دولي",
+   "en": "Publishing an international research paper",
+   "points": "25 نقطة"
+  },
+  {
+   "ar": "نشر بحث محلي",
+   "en": "Publishing a local research paper",
+   "points": "10 نقاط"
+  },
+  {
+   "ar": "تحكيم بحث دولي",
+   "en": "Reviewing an international research paper",
+   "points": "10 نقاط"
+  },
+  {
+   "ar": "تحكيم بحث محلي",
+   "en": "Reviewing a local research paper",
+   "points": "5 نقاط"
+  },
+  {
+   "ar": "تأليف كتاب علمي",
+   "en": "Authoring a scientific book",
+   "points": "5 نقاط"
+  },
+  {
+   "ar": "برنامج تدريب إكلينيكي معتمد",
+   "en": "Accredited clinical training programs",
+   "points": "20 نقطة لكل شهر، بحد أقصى 60 في السنة"
+  },
+  {
+   "ar": "ويبينار أو قراءة مهنية معتمدة",
+   "en": "Accredited webinars and professional readings",
+   "points": "8 نقاط"
+  }
+ ],
+ "cpdTotal": "نحو 250 نقطة خلال 5 سنين من الترخيص"
+}
