@@ -7,6 +7,9 @@
   var NAME_KEY = 'dv-visitor-name';
   var DEVICE_KEY = 'dv-device';
   var SEEN_KEY = 'dv-visit-logged';
+  /* The prerendered title is the chapter's own; the app replaces it with the site name
+     once it mounts, so it is kept here before that happens. */
+  var EARLY_TITLE = document.title;
 
   var CSS = [
     '#dv-visitor-card{position:fixed!important;inset:0!important;z-index:2147483000!important;',
@@ -45,12 +48,27 @@
     return d;
   }
 
+  /* The chapter heading is the clearest name for a page; the title is the fallback. */
+  function label() {
+    try {
+      var h = document.querySelector('main h1, h1');
+      var t = h && h.textContent ? h.textContent.replace(/\s+/g, ' ').trim() : '';
+      if (t.length > 2 && t.length < 120) return t;
+    } catch (e) {}
+    return EARLY_TITLE || document.title || '';
+  }
+
+  /* Never on the page's critical path: the record goes out a moment later, in the background. */
   function send(kind, name) {
+    setTimeout(function () { post(kind, name); }, 900);
+  }
+
+  function post(kind, name) {
     try {
       var body = JSON.stringify({
         t: kind,
         n: String(name).slice(0, 40),
-        p: (document.title || '').slice(0, 120),
+        p: label().slice(0, 120),
         u: (location.pathname + location.hash).slice(0, 160),
         d: device()
       });
@@ -150,6 +168,9 @@
     else if (!seen) {
       try { window.sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
       send('e', name);
+    } else {
+      /* A returning visitor who opens a chapter straight from a link: record that page. */
+      send('p', name);
     }
     hookHistory();
     window.dvVisitorCard = function () { showCard(get(NAME_KEY) || ''); };
