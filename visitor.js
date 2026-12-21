@@ -48,14 +48,22 @@
     return d;
   }
 
-  /* The chapter heading is the clearest name for a page; the title is the fallback. */
+  /* The prerendered title is the chapter's own name. Inside the app the title becomes the
+     site name, so a page opened by clicking around is named from its address instead. */
+  var LOADED_PATH = location.pathname + location.hash;
+  function fromPath() {
+    var seg = location.pathname.split('/').filter(Boolean);
+    if (!seg.length) return 'الرئيسية';
+    var head = seg[0].replace(/-/g, ' ');
+    head = head.charAt(0).toUpperCase() + head.slice(1);
+    var rest = seg.slice(1).join(' ').replace(/-/g, ' ');
+    return rest ? head + ' — ' + rest : head;
+  }
   function label() {
-    try {
-      var h = document.querySelector('main h1, h1');
-      var t = h && h.textContent ? h.textContent.replace(/\s+/g, ' ').trim() : '';
-      if (t.length > 2 && t.length < 120) return t;
-    } catch (e) {}
-    return EARLY_TITLE || document.title || '';
+    var t = String(EARLY_TITLE || '').replace(/\s+/g, ' ').trim();
+    var generic = !t || /^DENTAVERSE LIBRARY/i.test(t);
+    if (!generic && (location.pathname + location.hash) === LOADED_PATH) return t;
+    return fromPath() || t || document.title || '';
   }
 
   /* Never on the page's critical path: the record goes out a moment later, in the background. */
