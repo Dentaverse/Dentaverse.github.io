@@ -1,0 +1,87 @@
+[
+  {
+    "op": "replace",
+    "path": "/anatomy-ch01/sections/4/blocks/0/text",
+    "value": "The lecture asks which other positions are used to study the body. The answer is two basic positions:"
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch02/sections/27/blocks/1/text",
+    "value": "**Interpretation:** the response may be fainting caused by a temporary fall in blood flow to the brain, and the contributing factor may be the position of the body and anxiety."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch03/sections/37/blocks/0/text",
+    "value": "Try measuring a colleague's opening, lateral movement and protrusion three times in a row, and record the results. You will notice that repetition reduces the variation, and that good recording makes comparison possible. This simple skill is what separates a dentist who really follows up from one who relies on impression."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch04/sections/34/blocks/7/text",
+    "value": "This is a state of simple steadiness in the muscle even at rest, not a full contraction, and it helps keep the position of the jaw."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch05/sections/15/blocks/0/text",
+    "value": "**Bone loss after extraction:** it occurs gradually, which is why preserving bone at the time of extraction matters."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch05/sections/38/blocks/1/text",
+    "value": "**The body:** the thick anterior part, which bears the load."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch06/sections/3/blocks/1/text",
+    "value": "**Secondary cartilaginous:** the bones are covered with hyaline cartilage and joined by fibrocartilage. These joints occur at the midline, are permanent, allow slight movement, and can ossify with age, as in the sacrum. Examples include the pubic symphysis and intervertebral discs."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch07/sections/4/blocks/4/text",
+    "value": "The spinal nerve is a mixed nerve carrying motor, sensory and autonomic fibres. It emerges from the segment through two roots (anterior motor and posterior sensory), then divides quickly into an anterior ramus and a posterior ramus, each of which is mixed."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch08/sections/0/blocks/0/text",
+    "value": "The respiratory system carries air from the nose to the lungs, and that path passes beside the mouth the whole way: the maxillary sinus above the upper molars, the pharynx behind the mouth, and the larynx below the entrance of the pharynx. Any procedure on the maxilla or any sinus inflammation is relevant to this work."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch09/sections/13/blocks/4/text",
+    "value": "The temporal, facial and carotid pulses are palpable, and the temporal pulse is the one felt in the temporal fossa."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch10/sections/0/blocks/0/text",
+    "value": "The scalp is the covering above the skull, and it is a region you pass through in the clinic more than you expect: wounds, hair follicle infections, fungal inflammations, and, before all of those, oral and maxillofacial surgery that reaches the temporal region. The most important thing is that anatomical understanding of the layers explains why a small wound in the scalp bleeds heavily, and why a simple hair follicle infection can lead to serious complications."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch16/sections/1/blocks/6/text",
+    "value": "The external oblique turns into an aponeurosis in front that covers the rectus muscles; its lower border is free, and it forms **the inguinal ligament**."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch17/sections/13/blocks/2/text",
+    "value": "**The vessels:** Two arteries arise from the aorta and have five branches; two veins drain into the vena cava, and the left is longer."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch18/sections/2/blocks/2/text",
+    "value": "**The body:** pear-shaped, with the two tubes opening into it above; it narrows to an internal opening towards the cervix."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch19/sections/6/blocks/0/text",
+    "value": "The scaphoid is the largest bone of the proximal row and the one most exposed to fracture. It has a prominent tubercle to which ligaments are attached, and it helps form the cavity that receives the radius. Its fracture is serious because it can cut off the blood supply to its proximal part in some cases, which is why the patient continues to complain of pain on the lateral side of the wrist."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch20/sections/8/blocks/1/text",
+    "value": "The iliofemoral ligament: on the anterior aspect, it is the strongest ligament in the body and is Y-shaped."
+  },
+  {
+    "op": "replace",
+    "path": "/anatomy-ch21/sections/7/blocks/0/text",
+    "value": "The specimen here is the aortic arch and its branches in the superior mediastinum. Orientation: the arch begins on the right and curves backwards and to the left, and the branches rise from its top. Their order from right to left is what the question asks for."
+  }
+]
