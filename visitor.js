@@ -110,12 +110,12 @@
     wrap.innerHTML =
       '<div class="dv-v-box">' +
         '<div class="dv-v-title">اسمك إيه؟</div>' +
-        '<div class="dv-v-sub">اكتب اسمك مرة واحدة بس، وهيتحفظ على الجهاز ده.</div>' +
+        
         '<label class="dv-v-label" for="dv-visitor-name">الاسم</label>' +
         '<input id="dv-visitor-name" type="text" autocomplete="name" enterkeyhint="go" placeholder="اسمك">' +
         '<div class="dv-v-err" id="dv-visitor-err"></div>' +
         '<button class="dv-v-go" id="dv-visitor-go" type="button">دخول</button>' +
-        '<p class="dv-v-note">بنسأل على اسمك علشان صاحب المكتبة يعرف مين دخل. الاسم بيتحفظ على جهازك، وبيتبعت لسجل الزوار اللي بيشوفه: الاسم، وعدد الزيارات، وأوقاتها، وآخر صفحة فتحتها.</p>' +
+        '<p class="dv-v-note">اسمك بيتحفظ على جهازك</p>' +
       '</div>';
     document.body.appendChild(wrap);
 
