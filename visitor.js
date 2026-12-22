@@ -68,15 +68,21 @@
   }
 
   /* Never on the page's critical path: the record goes out a moment later, in the background. */
-  function send(kind, name) {
-    setTimeout(function () { post(kind, name); }, 900);
+  function send(kind, name, extra) {
+    setTimeout(function () { post(kind, name, extra); }, 900);
   }
 
-  function post(kind, name) {
+  function post(kind, name, extra) {
     try {
       var body = JSON.stringify({
         t: kind,
         n: String(name).slice(0, 40),
+        /* The fields the student filled, exactly as he left them: an empty field is sent empty
+           and nothing is filled in for him. */
+        e: extra && extra.email ? String(extra.email).slice(0, 80) : '',
+        y: extra && extra.year ? String(extra.year).slice(0, 40) : '',
+        f: extra && extra.university ? String(extra.university).slice(0, 80) : '',
+        g: extra && extra.governorate ? String(extra.governorate).slice(0, 40) : '',
         p: label().slice(0, 120),
         u: (location.pathname + location.hash).slice(0, 160),
         d: device()
@@ -197,18 +203,22 @@
     else setTimeout(ask, 900);
     hookHistory();
     window.dvVisitorCard = function () { showCard(get(NAME_KEY) || ''); };
-    /* The app's gate hands the name over here, so the visitor log records the name the student
-       typed once, in the one place he was asked. */
-    window.dvVisitorName = function (typed) {
-      var value = clean(typed);
+    /* The app's gate hands the whole record over here, so the register gets the name and the four
+       fields the student filled, in the one place he was asked. */
+    window.dvVisitorRecord = function (record) {
+      var value = clean(record && record.name);
       if (value.length < 2) return;
       put(NAME_KEY, value);
       try { window.sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
       var card = document.getElementById('dv-visitor-card');
       if (card && card.parentNode) card.parentNode.removeChild(card);
       lastPath = location.pathname + location.hash;
-      send('e', value);
+      send('e', value, {
+        email: record.email, year: record.year,
+        university: record.faculty, governorate: record.governorate
+      });
     };
+    window.dvVisitorName = function (typed) { window.dvVisitorRecord({ name: typed }); };
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
