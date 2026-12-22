@@ -1,0 +1,142 @@
+[
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/0/blocks/0/text",
+    "value": "The hospital is not only a building with beds and doctors; it is an organisation with objectives, departments, functions and management. Understanding the types of hospitals and their functions is the first step towards understanding everything that follows in health-services management, because you cannot manage, plan or assess something whose parts you do not know."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/0/blocks/1/text",
+    "value": "In dentistry, you work inside this organisation or in cooperation with it: a clinic inside a general hospital, a dental department in a university hospital, a specialised hospital, or a health centre. Each form has different management, resources and referral pathways, and someone who works in a dental department without understanding the surrounding organisation is cut off from half of what the patient needs."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/5/blocks/3/text",
+    "value": "The effect of the classification on decisions\nThe higher the level, the greater the need for skills, equipment, maintenance and quality systems, and the higher the running costs. That is why distributing hospitals across levels is a planning decision and not a random one."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch01/sections/21/blocks/2/text",
+    "value": "**The practical step:** stop the bleeding locally, document what was done, send a referral note with the basic information, and follow up on the patient’s arrival."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/0/blocks/0/text",
+    "value": "Management is not administrative work separate from medicine; it determines whether treatment reaches the patient at the right time. The drugs, equipment and doctors may all be available, yet treatment is delayed because scheduling is poor, stock levels are unknown, or nobody makes the decision."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/7/blocks/0/text",
+    "value": "What it means\nControl is comparing actual performance with the planned standards, detecting deviations, and taking corrective action. It is not an inspection of people but a follow-up of the system."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/15/blocks/3/text",
+    "value": "The manager represents, informs and decides, and neglecting any one of these roles affects the work."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch02/sections/21/blocks/0/text",
+    "value": "The principle\nAn administrative decision in health care affects people's rights and their chances of treatment, which is why it is not enough for the decision to be legal or profitable; it also has to be fair and transparent."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/2/blocks/4/text",
+    "value": "Planning gives a direction, priorities, expectations and a standard for accountability."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/3/blocks/0/text",
+    "value": "Strategic planning\nLong-term planning, set by top management, answers the questions: what is the nature of our service? whom do we serve? where are we going in the coming years? It includes the mission, the vision and the general objectives."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/5/blocks/4/text",
+    "value": "Following up and adjusting\nMeasuring the results against the objective and adjusting the plan when new facts appear. A rigid plan that is never adjusted fails silently."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch03/sections/10/blocks/1/text",
+    "value": "Monitoring exposes deviations early, and evaluation explains effectiveness and informs the next planning cycle. One question follows repeatedly: **what prevents the objective being achieved?** Four steps follow it: the likelihood of occurrence, the size of the effect, how we prevent or reduce it, and what the emergency measure is."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/1/blocks/1/text",
+    "value": "Its elements\nA problem or a need, alternatives, criteria for comparison, information, and a person with the authority to make the decision and bear its consequences."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/4/blocks/1/text",
+    "value": "Gathering information\nEnough information, but not complete information, because waiting for perfection means postponing the decision indefinitely. The important piece of information is the one that would change the decision if it changed."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/5/blocks/4/text",
+    "value": "The tools make the comparison visible, and seeing it reduces emotional decision-making."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch04/sections/9/blocks/4/text",
+    "value": "Most bad decisions were not uninformed; they were biased."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch05/sections/7/blocks/2/text",
+    "value": "Evaluating the training\nIt is evaluated by its effect on performance, not by the number of hours. Training that changes no behaviour at work needs its design reviewed, not simply repeated."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch05/sections/16/blocks/3/text",
+    "value": "The team complements one another through its skills and holds together through a shared objective and trust."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch05/sections/17/blocks/0/text",
+    "value": "What it means\nEmpowerment means that the manager gives the worker authority to make decisions within the worker’s scope without referring back for every small matter, such as the assistant arranging the instruments or stopping an unsafe case."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch05/sections/17/blocks/2/text",
+    "value": "Its limits\nDelegation does not mean giving up responsibility; it means setting the scope, the exceptions and when to refer back. Delegation with no limits becomes disorder."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/1/blocks/1/text",
+    "value": "Its components\nTrained people; hardware such as devices and networks; software; data entered from records and devices; and procedures and policies that govern entry and use."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/1/blocks/2/text",
+    "value": "What distinguishes it from an ordinary information system\nThe nature of the data (personal health data), its legal and ethical sensitivity, the clinical team’s need for quick access, and the risk of direct harm if the information is wrong."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/10/blocks/0/text",
+    "value": "What it means\nSome systems alert the doctor when two drugs conflict, when an allergy is recorded, when a result is outside the normal range, or when a follow-up appointment is due."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch06/sections/26/blocks/3/text",
+    "value": "Repeated tests are usually the price of a system that does not communicate with itself."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/0/blocks/0/text",
+    "value": "Quality is not a slogan hung on the wall; it is the difference between a service that is merely delivered and one that is delivered safely and consistently for every patient. Patient safety is the most serious aspect of quality, because an error in health care does not mean only a financial loss but possible harm to a human being."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/1/blocks/2/text",
+    "value": "Why the plurality matters\nBecause improving one dimension may harm another. Speeding up the service may shorten the time for each patient and so harm safety, while reducing costs may harm effectiveness. Real quality is a balance among the dimensions, not excellence in one of them."
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/4/blocks/0/text",
+    "value": "The international accreditation bodies require hospitals to meet six basic goals to prevent avoidable harm:"
+  },
+  {
+    "op": "replace",
+    "path": "/hospital-management-ch07/sections/19/blocks/1/text",
+    "value": "How it is reported\nA short form without naming people to blame, describing what happened, when, where, who was present and what the immediate action was. The aim is to gather information, not to distribute penalties."
+  }
+]
