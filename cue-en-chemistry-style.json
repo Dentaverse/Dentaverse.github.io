@@ -1,0 +1,27 @@
+[
+  {
+    "op": "replace",
+    "path": "/chemistry-ch04/sections/5/blocks/1/text",
+    "value": "What matters is that the pi bond does not rotate freely, which is why the geometry of unsaturated compounds is fixed and why geometric isomers appear."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch04/sections/7/blocks/0/text",
+    "value": "Some molecules are not described by one structure but by several resonance structures, and the real structure is the result between them. Resonance is not a movement of electrons; it is a way of describing their distribution when one structure will not do."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch04/sections/9/blocks/1/text",
+    "value": "In a reaction, bonds break and others form, and the difference between the energy needed to break them and the energy released when forming them is what decides whether the reaction is exothermic or endothermic. That is why looking at one bond is not enough; you must look at the sum of the changes in the whole reaction."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch10/sections/5/blocks/0/text",
+    "value": "In a weak acid not all the molecules ionise, so the hydrogen ion concentration is lower than the concentration of the acid, and it is worked out from the ionisation constant and the starting concentration. The acceptable approximation is that the ionisation is very small, so the amount that ionised is negligible compared with the starting concentration."
+  },
+  {
+    "op": "replace",
+    "path": "/chemistry-ch21/sections/3/blocks/1/text",
+    "value": "The order of activity is: the acid halide is the most active, then the anhydride, then the ester, then the amide. The reason is that the leaving group sets how easy the substitution is, and the weaker a base it is, the better a leaving group it makes."
+  }
+]
