@@ -1,0 +1,82 @@
+[
+  {
+    "op": "replace",
+    "path": "/biology-ch01/sections/1/blocks/0/text",
+    "value": "The first lecture in General Biology and Genetics (Dr Mohamed Taha) and the General Biology lecture (Prof Amr Shalaby) open with the same points, and these are the points the exam asks about:"
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch02/sections/7/blocks/2/text",
+    "value": "**Membrane thickness**: the thicker it is, the slower diffusion is."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch03/sections/23/blocks/3/text",
+    "value": "Before any drug is prescribed, ask three questions: what kind of microbe do we expect, does this drug act on that kind, and what is the alternative if it does not."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch04/sections/4/blocks/15/text",
+    "value": "Flagella are classified by **how many there are and how they are arranged**."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch05/sections/20/blocks/3/text",
+    "value": "Microfilaments are actin, about 7 nm across; intermediate filaments are about 10 nm and provide the most stability; microtubules are about 25 nm, act as the transport track and build the division spindle. These numbers are asked often, and swapping them is one of the commonest mistakes."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch06/sections/2/blocks/9/text",
+    "value": "**Telophase**: a new nuclear envelope forms, and the chromosomes unwind."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch07/sections/12/blocks/4/text",
+    "value": "**A- and T-rich regions are the least stable**, and **G- and C-rich regions are the most stable**, because those pairs carry three hydrogen bonds."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch08/sections/6/blocks/21/text",
+    "value": "They are the same length, and they carry the same genes."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch09/sections/15/blocks/5/text",
+    "value": "It may show variable severity, and many cases are found by testing rather than by the features alone."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch10/sections/5/blocks/6/text",
+    "value": "7. **Ligase**: joins the pieces, especially the Okazaki fragments."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch11/sections/3/blocks/3/text",
+    "value": "Three bases specify an amino acid, and the code is nearly the same in every organism."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch12/sections/19/blocks/3/text",
+    "value": "A deletion or an addition of a number of bases that is not divisible by three, so the reading shifts from the point of change onwards. That is usually harder than a swap."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch13/sections/3/blocks/2/text",
+    "value": "It is rebuilt from ADP plus Pi plus energy from food."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch14/sections/5/blocks/1/text",
+    "value": "**The holoenzyme consists of the protein part, the apoenzyme, plus the non-protein part, the cofactor** — either an organic coenzyme derived from a vitamin or a metal ion such as Zn²⁺ or Mg²⁺."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch15/sections/4/blocks/3/text",
+    "value": "Three layers account for the origin of every tissue in the body, including those of the mouth."
+  },
+  {
+    "op": "replace",
+    "path": "/biology-ch16/sections/10/blocks/1/text",
+    "value": "For example, always attributing gum bleeding to calculus, or caries to inheritance alone. The exam asks about the cause, not the appearance."
+  }
+]
