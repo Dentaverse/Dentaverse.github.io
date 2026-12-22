@@ -1,0 +1,327 @@
+[
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/1/blocks/0/text",
+    "value": "Carbohydrates are organic compounds made of **carbon, hydrogen and oxygen** with a hydrogen-to-oxygen ratio of 2:1 (like water), and their general formula is (CH₂O)ₙ. They are the main source of energy in the body, and they take part in the structure of membranes and nucleic acids."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/9/text",
+    "value": "Carbohydrates are **the most abundant organic material on Earth**, and they are made of carbon, hydrogen and oxygen."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/2/blocks/12/text",
+    "value": "They are building blocks for other materials: they can be converted into fats, amino acids and nucleic acids."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/3/blocks/7/text",
+    "value": "3. Oligosaccharides\n3 to 10 sugar units that take part in the structure of glycoproteins and glycolipids and matter in cell recognition and adhesion."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/7/blocks/0/text",
+    "value": "**Energy**: glucose is the basic fuel of the brain and red blood cells."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/8/blocks/0/text",
+    "value": "Monosaccharides\nThe simplest units, which are not broken down further. The most important are glucose (a six-carbon aldose), fructose (a six-carbon ketose) and galactose. They differ in their spatial structure, not in their molecular formula, and this difference is the origin of the difference in properties."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/9/blocks/0/text",
+    "value": "From the chain to the ring\nIn solution, glucose does not remain in an open chain but turns into a six-membered ring (pyranose) or a five-membered one (furanose). This change explains the phenomenon of mutarotation."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch01/sections/12/blocks/2/text",
+    "value": "Regulation of blood sugar\nInsulin lowers blood sugar and helps glucose enter the cells, whereas glucagon raises it by breaking down glycogen. Disturbance of this balance is the essence of diabetes."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/1/blocks/0/text",
+    "value": "Lipids are organic compounds **insoluble in water** and soluble in organic solvents (ether, chloroform, benzene). This property is the key to all their functions: because they do not mix with water, they form membranes and hold energy in a concentrated form."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/2/blocks/1/text",
+    "value": "**Fats and oils**: glycerol + 3 fatty acids = a **triglyceride**. If it is solid at room temperature, it is a fat (more saturated), and if it is liquid, it is an oil (more unsaturated)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/3/blocks/0/text",
+    "value": "**Saturated**: with no double bonds and a straight chain, so the molecules pack together and are solid (animal fat)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/3/blocks/1/text",
+    "value": "**Unsaturated**: with one or more double bonds, mostly **cis**, so the chain is bent and the fat is liquid (vegetable oils)."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/5/blocks/1/text",
+    "value": "Why we need them\nFats do not dissolve in water, which is why they are carried inside protein-fat particles. The protein determines the destination, and the fat is the load."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/8/blocks/0/text",
+    "value": "The chain and the arm\nA fatty acid is a hydrocarbon chain ending in a carboxyl group. The length of the chain and the presence of double bonds determine its physical properties and function."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/9/blocks/0/text",
+    "value": "The triglycerides\nThree fatty acids are bound to glycerol, forming the basic form of energy storage. They are stored in adipose tissue with no fixed amount of accompanying water, which is why their energy density is higher than that of carbohydrates."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/14/blocks/0/text",
+    "value": "Total cholesterol\nOne number is not enough because it combines types with different functions. That is why LDL, HDL and triglycerides are read together."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch02/sections/21/blocks/0/text",
+    "value": "By the number of carbon atoms\nShort-chain fatty acids have fewer than six carbon atoms, medium-chain fatty acids have six to twelve, and long-chain fatty acids have more than that. Short- and medium-chain fatty acids are absorbed directly into the portal vein, which is why medium-chain oils are used in cases of malabsorption."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/1/blocks/0/text",
+    "value": "The basic structure\nEvery amino acid has an amino group, a carboxyl group and a side chain. The side chain determines the properties of the acid: whether it is acidic or basic, or loves water or hates it."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/2/blocks/0/text",
+    "value": "The bond\nThe carboxyl group of one amino acid binds to the amino group of the next, forming a peptide bridge and releasing a water molecule. This sequence is the primary structure."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/4/blocks/0/text",
+    "value": "The meaning of denaturation\nDenaturation is the loss of tertiary structure and function caused by heat, acidity or a chemical substance, without breaking the peptide bonds. The chain remains, but its shape is lost."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/6/blocks/0/text",
+    "value": "By shape\nGlobular proteins include albumin and haemoglobin, whereas fibrous proteins include collagen and keratin. Globular proteins dissolve in water, while fibrous proteins provide support."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/8/blocks/0/text",
+    "value": "The isoelectric point\nEvery protein has a degree of acidity at which its positive and negative charges are equal; this is called the isoelectric point. At this point, the protein does not move in an electric field."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/10/blocks/0/text",
+    "value": "Albumin\nAlbumin is the most abundant protein in plasma; it maintains oncotic pressure and carries many substances."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch03/sections/13/blocks/0/text",
+    "value": "Their functions\nSaliva contains many proteins that soften food, form a protective layer on the tooth surface, resist microbes and bind calcium and phosphate ions."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch04/sections/0/blocks/0/text",
+    "value": "An enzyme is a protein that speeds up a chemical reaction in the body without being consumed. If enzymes stopped working, almost every reaction in the body would stop because reactions without enzymes are too slow to sustain life."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch04/sections/2/blocks/0/text",
+    "value": "Its definition\nThe active site is a small region on the surface of the enzyme whose shape suits the substrate; defined chemical groups in it react with the substrate."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch04/sections/3/blocks/0/text",
+    "value": "The activation energy\nFor a reaction to happen, energy is needed to start it; this is called the activation energy. The enzyme lowers this energy, so the reaction happens faster under the moderate conditions of the body."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch04/sections/5/blocks/0/text",
+    "value": "The temperature\nEvery enzyme has a temperature at which it works with maximum efficiency. A rise above a certain limit denatures the enzyme, so its activity falls and then stops. This is why enzymes and samples are kept cold."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch04/sections/9/blocks/2/text",
+    "value": "The effect of preserving the sample\nIf the sample is not kept cold, the enzymes lose activity through denaturation and the result appears falsely low. Therefore, the way the sample is collected and transported is part of the accuracy of the analysis."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch04/sections/19/blocks/0/text",
+    "value": "The unit of activity\nThe activity of an enzyme is measured by the rate at which substrate is converted into product per unit of time and is expressed in international units. Laboratory measurement depends on a readable change: light absorbance, colour or the amount of product."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/1/blocks/1/text",
+    "value": "The water-soluble ones\nVitamin C and the B group dissolve in water, and their excess usually leaves in the urine. Toxicity is therefore less likely, but deficiency appears faster because stores are limited."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/3/blocks/0/text",
+    "value": "Its function\nIt takes part in forming the visual pigment in the retina, which is why its deficiency first appears as poor night vision. It also contributes to the health and growth of epithelial cells, membrane immunity and bone growth."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/6/blocks/3/text",
+    "value": "Its relation to the mouth\nA patient with unexplained bleeding of the gums or prolonged bleeding after a simple procedure should be asked about drugs and diseases, not advised to add vitamin K independently. Any change in the vitamin supplements of a patient taking an anticoagulant should be made by the doctor."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/7/blocks/4/text",
+    "value": "Its relation to the mouth\nA deficiency of B12 and folate appears as burning and inflammation of the tongue and mouth ulcers, and it may be the first sign the dentist notices. Therefore, a recurrent mouth ulcer that does not improve warrants a question about nutrition and general disease."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch05/sections/13/blocks/0/text",
+    "value": "The interaction with drugs\nSome drugs affect the absorption or use of vitamins in the body, and some vitamins in high doses affect the action of drugs. Therefore, asking the patient about everything they take, including supplements, is part of the medical history, not an extra question."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/0/blocks/0/text",
+    "value": "Molecular biology is the study of the molecules that carry information and put it into effect: DNA stores the information, RNA carries it, and protein carries it out. This path from gene to protein is the basis for understanding heredity, disease and modern tests."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/1/blocks/0/text",
+    "value": "The nucleotide\nThe nucleotide is the basic unit of DNA. It consists of a five-carbon sugar, a phosphate and a nitrogenous base. The sugar in DNA is deoxyribose, which gives DNA its name."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/3/blocks/0/text",
+    "value": "The semi-conservative principle\nDuring replication, the two strands separate, and each strand acts as a template for building a complementary new strand. Two molecules are produced, each carrying one old strand and one new strand. This is called semi-conservative replication."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/4/blocks/1/text",
+    "value": "Translation\nThe message moves to the cytoplasm, where the ribosome reads it in triplets of bases. Each triplet indicates a particular amino acid or a stop signal. This is the genetic code."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/7/blocks/0/text",
+    "value": "The polymerase chain reaction\nA technique that amplifies a defined piece of DNA millions of times in a tube. It depends on repeated heating and cooling, a heat-resistant enzyme and primers that define the required region. It is the basis of many modern tests."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/13/blocks/0/text",
+    "value": "The saliva is not water\nSaliva is a solution containing proteins, enzymes, ions and cells. It softens food, forms a protective layer on the tooth surface and resists microbes. Therefore, a change in saliva composition changes the tooth’s resistance to caries."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch06/sections/15/blocks/7/text",
+    "value": "A saliva sample is used in many tests, so the way it is collected and preserved affects the result, as in any analysis."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch07/sections/0/blocks/0/text",
+    "value": "The chapters before this one dealt with theoretical chemistry. This chapter is the first practical one: how to work in a laboratory, what each instrument is called and used for, what tests are performed on blood and urine, and what can make a test result wrong before the sample even enters the instrument."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch07/sections/1/blocks/2/text",
+    "value": "**Electrical safety:** keep cables away from walkways, keep hands dry, and disconnect the plug itself, not the cable."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch07/sections/1/blocks/3/text",
+    "value": "**Biological hazards:** handle every patient sample as infectious, and disinfect surfaces at the start and end of the day and after any spill."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch07/sections/2/blocks/0/text",
+    "value": "The book presents them as four steps in order: **remove individuals**, then **activate alarms**, then **confine the fire**, and finally **evacuate safely**."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch07/sections/3/blocks/1/text",
+    "value": "Accuracy means an automatic pipet, precise dilution means a volumetric flask, and a large volume means a graduated cylinder."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch07/sections/8/blocks/0/text",
+    "value": "Pre-analytical errors are those that happen before the sample is analysed, and the book lists four:"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch08/sections/0/blocks/0/text",
+    "value": "Urine is the sample most often used in diagnosis after blood. It is used to follow disease and detect drugs, and incorrect collection can invalidate the whole result. This chapter explains the practical exam questions about sample types and about volume, colour, odour, specific gravity, glucose, protein, ketones and blood."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch08/sections/1/blocks/3/text",
+    "value": "In the routine examination, a refrigerated sample is processed **within 8 hours**."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch08/sections/2/blocks/1/text",
+    "value": "**First morning urine:** the most concentrated sample; glucose, protein and cells that settle overnight are most evident in it, so it is suitable for the routine test."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch08/sections/4/blocks/1/text",
+    "value": "Normal urine is **clear**. Turbidity may be caused by pus cells, white cells, bacteria or fungi, or **chyluria**, the presence of fat."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch08/sections/5/blocks/1/text",
+    "value": "Its clinical importance is the formation of **renal calculi**, or kidney stones; a vegetarian diet produces **alkaline** urine."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch08/sections/7/blocks/1/text",
+    "value": "The most important protein that leaks is **albumin** because it is the most abundant and smallest protein in the blood."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch09/sections/0/blocks/0/text",
+    "value": "Sweeteners, alginates and chitosan are the topics that tie biochemistry directly to dentistry: what in sugar causes caries, which alternative does not ferment, and what material is used to make impressions of the mouth. These questions recur in the practical exam with the same names."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch09/sections/1/blocks/0/text",
+    "value": "Sweeteners are substances added to food to give it a sweet taste, and sometimes they add energy. They are divided in two different ways:"
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch09/sections/1/blocks/2/text",
+    "value": "**By energy:** nutritive or caloric sweeteners, which include sugars and sugar alcohols, and nonnutritive sweeteners, which provide a sweet taste without energy and in a small volume."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch09/sections/2/blocks/8/text",
+    "value": "Very common, **cheaper than sucrose**, and with **the same calories**."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch09/sections/3/blocks/3/text",
+    "value": "**Cariostatic**, with **anticariogenic** properties."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch09/sections/5/blocks/5/text",
+    "value": "Impression materials record structures inside the mouth to make restorations and prostheses. **Agar and alginates** are the two types of hydrocolloid extracted from algae and used for impressions."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch09/sections/6/blocks/8/text",
+    "value": "Modifications to toothpastes and dentifrices."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch10/sections/0/blocks/0/text",
+    "value": "An enzyme in the blood is not a random number: its type tells you where it came from. The practical exam asks about the enzymes that rise in myocardial infarction and liver disease, the therapeutic uses of enzymes, and laboratory techniques from electrophoresis to PCR."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch10/sections/1/blocks/3/text",
+    "value": "**Their substrate is present in the plasma**, as with **lipoprotein lipase**, which breaks down chylomicrons, and the enzymes of blood clotting that form the clot."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch10/sections/2/blocks/2/text",
+    "value": "**Read more:** the time order is what is tested in infarction, so memorise it as a sequence rather than as separate names."
+  },
+  {
+    "op": "replace",
+    "path": "/biochemistry-ch10/sections/4/blocks/1/text",
+    "value": "It is used to separate large molecules such as DNA, RNA and proteins in biological fluids. The factors affecting it are **five**:"
+  }
+]
