@@ -1,0 +1,142 @@
+[
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/0/blocks/0/text",
+    "value": "The lecture on microtechniques and the microscope is the first lecture in histology, and it sets out just three things, which are the same ILOs as those listed at the top of the slides:"
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/0/blocks/1/text",
+    "value": "**Identify the steps of preparing tissues for microscopic examination** — you know the steps of preparing a tissue for microscopy, in order."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/0/blocks/3/text",
+    "value": "**Compare light and electron microscopes** — you know how they differ."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/1/blocks/3/text",
+    "value": "The difference between a tissue and an organ is asked as a 'define' question. The tissue is a level of organisation between the cell and the organ, and that is why when you study epithelium you study its cells, the basement membrane beneath it and the material between the cells, but you do not study the whole organ."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/4/blocks/2/text",
+    "value": "1. It maintains the normal structure of the tissues."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/8/blocks/2/text",
+    "value": "5–10 micrometres is the thickness of a light-microscope section, and it is the most frequently asked number in the chapter. Albumin is what sticks the section down."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch01/sections/11/blocks/1/text",
+    "value": "**Magnification** is the eyepiece power multiplied by the objective power (10 × 40 = 400 times). **Resolution** is the smallest distance between two points at which they can still be distinguished as separate units, and it decides whether the detail will be visible at all."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch02/sections/0/blocks/2/text",
+    "value": "That you know the molecular structure of the cell membrane (lipids, proteins, carbohydrates) and its functions, and can explain the trilaminar appearance of the membrane in the electron microscope."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch02/sections/9/blocks/0/text",
+    "value": "The endoplasmic reticulum is made of a network of anastomosing cisternae, that is, flattened tubules. There are two kinds: rough and smooth."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch02/sections/23/blocks/5/text",
+    "value": "Condensed chromatin is inactive; an active nucleus is pale and has a large nucleolus, and the practical EM drawing has five fixed labels."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch03/sections/1/blocks/0/text",
+    "value": "Your lecture on epithelium starts with the four tissues of the body, then the general properties of epithelium, then four families of epithelium: **surface**, **neuro-epithelium**, **glandular** and **myo-epithelium**. The surface family is the largest and divides into simple and stratified. The last part of the lecture is the **practical**: seven slides asked with the prompts Identify, Label and Site."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch03/sections/2/blocks/0/text",
+    "value": "The lecture opens with the four tissues of the body: **1. epithelial, 2. connective, 3. muscular, 4. nervous**. Epithelium is the first of them, and every other tissue has an epithelial part or is derived from one at some stage."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch03/sections/3/blocks/8/text",
+    "value": "Five of the seven (packed cells, basement membrane, avascular, nerves between the cells, high regeneration) are asked every year. The number seven also reminds you that there are modified cell types."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch03/sections/16/blocks/3/text",
+    "value": "In the final practical revision epithelium is asked the same way, plus a question on two drawings with labels. The slides that appear most often are pseudostratified ciliated, because it has two labels, cilia and goblet cell; keratinised, because it has keratin and C.T; and transitional, because of the binucleated cell."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch04/sections/11/blocks/1/text",
+    "value": "The stain column is what the practical asks: identify the cell and give its special stain, while the function column is what the theory asks."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch04/sections/16/blocks/1/text",
+    "value": "**Brown adipose:** **multilocular**; present in fetuses and newborns, then gradually replaced by white fat and scarce in adults; **its commonest sites, according to the lecture:** between the shoulders (inter-scapular), the neck, the mediastinum and the axilla; it is brown **for two reasons**: many blood vessels, and cytochrome oxidase in the mitochondria, a brown pigment. **Function:** heat production, so it protects the newborn from cold."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch04/sections/19/blocks/3/text",
+    "value": "The fibres carry the chewing load and the ground substance allows fluid passage and defence. Gingival inflammation therefore starts with a change in ground substance and exudation before the fibres are destroyed, which is why bleeding appears before the tooth loosens."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch05/sections/2/blocks/4/text",
+    "value": "**Function:** forming the fibres and the cartilage matrix, so it helps **growth and repair of cartilage**. **The lecture's note:** when a chondroblast becomes trapped in a lacuna, it turns into a mature chondrocyte."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch05/sections/5/blocks/2/text",
+    "value": "If you know the collagen type, the perichondrium and the colour rows, you can answer any comparison question among the three."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch05/sections/7/blocks/2/text",
+    "value": "**Sites where we need elastic recoil:** the auricle, the external auditory canal, the Eustachian tube and the epiglottis."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch06/sections/0/blocks/3/text",
+    "value": "It is **covered externally by periosteum and lined internally by endosteum**."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch07/sections/11/blocks/1/text",
+    "value": "**Note:** the physiology lecture at the same college gives a narrower range (lymphocytes 20–30%, monocytes 2–8%); the numbers above are from the general references, and in each subject's exam you should follow that subject's numbers."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch08/sections/0/blocks/0/text",
+    "value": "The lecture divides muscle into three types at once, using both histological and physiological criteria:"
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch08/sections/1/blocks/0/text",
+    "value": "**Structure:** muscle cells (that is, fibres), supporting connective tissue, and a rich blood and nerve supply."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch08/sections/8/blocks/0/text",
+    "value": "**Non-striated and involuntary.** **Sites:** the walls of blood vessels and internal organs, including the digestive, respiratory and urogenital organs."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch09/sections/8/blocks/4/text",
+    "value": "**The nerve fibre, histologically, is made of:** **1. the axon, 2. the myelin sheath, 3. the neurolemmal sheath, in the PNS only**."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch12/sections/15/blocks/5/text",
+    "value": "A node that has enlarged and persisted for weeks, or is hard and painless, or comes with weight loss or night sweats, or has no clear dental cause. In all these cases, a trial of antibiotics is not enough."
+  },
+  {
+    "op": "replace",
+    "path": "/histology-ch13/sections/2/blocks/1/text",
+    "value": "In cytology the question is repeated in the same form: identify, then label or function or special stain. And the three stains asked here are silver for the Golgi, Janus green B for mitochondria, and iron haematoxylin for the centriole."
+  }
+]
