@@ -1,0 +1,92 @@
+[
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/0/blocks/1/text",
+    "value": "The aim of the course, as written on the slide, is to build the conceptual capacity of undergraduate dental students so that they can use the basic principles of quality and clinic management in their future practice."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/4/blocks/2/text",
+    "value": "Quality = excellence that meets or exceeds the customer's expectations."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/6/blocks/0/text",
+    "value": "Quality in health care means **achieving the greatest possible benefit from treatment, avoiding risks, and reducing harm**."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch01/sections/10/blocks/0/text",
+    "value": "The assignment at the end of the lecture is this: **patients wait more than an hour for appointments booked in advance**. You are asked to set out:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/5/blocks/0/text",
+    "value": "The slide lists **12 dimensions**, but the best-known framework for judging quality came from the Institute of Medicine (IOM) book Crossing the Quality Chasm in 2001: **six aims** for the health care system, summarised in the same way by the AHRQ source at the end of this chapter:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/6/blocks/2/text",
+    "value": "These six principles reappear in the lecture on processes and systems, so they form the spine of the whole subject."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch02/sections/7/blocks/0/text",
+    "value": "The same assignment: **patients wait more than an hour for appointments booked in advance**. The slide works out the consequences:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/1/blocks/0/text",
+    "value": "The slide identifies three parties involved in the clinic:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/6/blocks/0/text",
+    "value": "The slide presents the quality management programme as three connected pillars:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch03/sections/7/blocks/0/text",
+    "value": "The assignment is to **describe the system and process of using a treatment in the outpatient clinic** in a table with five columns: **INPUT, PROCESS, OUTPUT, OUTCOME, IMPACT**."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/1/blocks/0/text",
+    "value": "Measuring the quality of health care is **the process by which care providers or doctors review their own performance, make adjustments and investigate the causes of shortfalls in order to improve patient health outcomes**."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/2/blocks/0/text",
+    "value": "Measurement is a tool, usually **a number or a statistic**, used to monitor the quality of one aspect of health care services. The slide presents four ways of expressing the number:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch04/sections/9/blocks/0/text",
+    "value": "Lean management is **adding value for the customer and reducing waste, cost and lead time**. It consists of five steps:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/2/blocks/0/text",
+    "value": "Large numbers of patients are harmed by their health care, through permanent injury, **a longer length of stay (LOS)** in health institutions, or even death."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/3/blocks/0/text",
+    "value": "The best way to control incidents and injuries is **to prevent them**. The slide calls for:"
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/6/blocks/1/text",
+    "value": "The question that follows is: **whose error?** The possibilities are an error by the patient, the hospital staff, or both, or a physical, mechanical or electrical fault."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/8/blocks/0/text",
+    "value": "The **Swiss cheese** model describes how incidents happen: the system has **layers of protection**, and each layer has **holes**, some caused by active failure and others by latent conditions."
+  },
+  {
+    "op": "replace",
+    "path": "/quality-ch05/sections/10/blocks/0/text",
+    "value": "All errors fall into two main groups:"
+  }
+]
