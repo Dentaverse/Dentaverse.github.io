@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>الدم — نسخة للطباعة</title>
+<meta name="description" content="نسخة PDF من شابتر الدم.">
+<meta name="application-name" content="Dentaverse Library">
+<link rel="canonical" href="https://dentaverse.github.io/print/physiology/physiology-ch04">
+<meta property="og:title" content="الدم — نسخة للطباعة">
+<meta property="og:description" content="نسخة PDF من شابتر الدم.">
+<meta property="og:url" content="https://dentaverse.github.io/print/physiology/physiology-ch04">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dentaverse Library">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="الدم — نسخة للطباعة">
+<meta name="twitter:description" content="نسخة PDF من شابتر الدم.">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/vmxybwk7p/main.css">
+</head>
+<body>
+<div id="root"></div>
+<script>
+/* A deep link arrives as /?dv=<path>; put the real path back before the app boots. */
+(function () {
+  try {
+    var m = location.search.match(/[?&]dv=([^&]*)/);
+    if (!m) return;
+    var path = decodeURIComponent(m[1]);
+    if (path && path.charAt(0) === '/') history.replaceState(history.state, '', path);
+  } catch (e) {}
+})();
+</script>
+<script>
+/* A file that fails to load leaves a blank page and no way out. This puts a real message and a
+   retry on the screen instead, and keeps the failure visible in the title for a quick check. */
+window.addEventListener("error", function (e) {
+  /* the failure stays in the console; the page keeps the title it came with */
+  try {
+    var root = document.getElementById("root");
+    if (root && !root.textContent.trim()) {
+      root.innerHTML = '<div style="font-family:system-ui;direction:rtl;padding:40px 20px;text-align:center">' +
+        '<p style="font-size:17px;margin:0 0 10px">الصفحة ما نزلتش كاملة.</p>' +
+        '<p style="color:#666;font-size:14px;margin:0 0 18px">غالبًا النت قطع في النص. جرّب تاني.</p>' +
+        '<button onclick="location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:1px solid #0b3b57;background:#0b3b57;color:#fff">إعادة المحاولة</button></div>';
+    }
+  } catch (err) {}
+}, true);
+window.addEventListener("unhandledrejection", function (e) { try { console.warn("unhandled", e.reason); } catch (err) {} });
+</script>
+<script type="module" src="/vmxybwk7p/main.js"></script>
+<script>
+/* Keep the shell on the device: a second visit or a lost signal opens the library instead of a
+   blank page. Hashed files never change, so they are served from the cache; a page request
+   goes to the network first and only falls back to the cache when the network is gone. */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    var reloading = false;
+    navigator.serviceWorker.register('/sw.js').then(function (reg) {
+      try { reg.update(); } catch (e) {}
+      /* A page left open still notices a new build within a minute. */
+      setInterval(function () { try { reg.update(); } catch (e) {} }, 60000);
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) { try { reg.update(); } catch (e) {} } });
+      if (reg.waiting) reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+      reg.addEventListener('updatefound', function () {
+        var next = reg.installing;
+        if (!next) return;
+        next.addEventListener('statechange', function () {
+          if (next.state === 'installed' && navigator.serviceWorker.controller) {
+            next.postMessage({ type: 'SKIP_WAITING' });
+          }
+        });
+      });
+    }).catch(function () {});
+    /* A new build took over: reload once so the page in front of him is the new one. The
+       counter stops a reload loop if a browser keeps re-registering. */
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (reloading) return;
+      reloading = true;
+      var n = 0;
+      try { n = Number(sessionStorage.getItem('dv-sw-reload') || '0'); } catch (e) {}
+      if (n >= 2) return;
+      try { sessionStorage.setItem('dv-sw-reload', String(n + 1)); } catch (e) {}
+      window.location.reload();
+    });
+    /* Once the page has been open for a while, the counter resets. */
+    setTimeout(function () { try { sessionStorage.removeItem('dv-sw-reload'); } catch (e) {} }, 12000);
+    /* Ask the worker to hold this year's reading, now and whenever the year changes. */
+    window.addEventListener('dv-year', function (event) {
+      var year = (event && event.detail) || 1;
+      var send = function () {
+        if (navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({ type: 'PRECACHE_YEAR', year: year });
+      };
+      if (navigator.serviceWorker.ready) navigator.serviceWorker.ready.then(send); else send();
+    });
+  });
+}
+</script>
+<script src="/visitor.js?v=6" defer></script>
+</body>
+</html>

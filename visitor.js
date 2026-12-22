@@ -33,7 +33,8 @@
     'font-family:inherit!important;font-size:16px!important;font-weight:700!important;line-height:1.2!important;',
     'padding:13px!important;border:0!important;border-radius:12px!important;background:#0b3b57!important;',
     'color:#fff!important;cursor:pointer!important;box-shadow:none!important}',
-    '#dv-visitor-card .dv-v-note{font-size:12px!important;color:#6b7c89!important;line-height:1.75!important;margin:12px 0 0!important}'
+    '#dv-visitor-card .dv-v-note{font-size:12px!important;color:#6b7c89!important;line-height:1.75!important;margin:12px 0 0!important}',
+    '@media print{#dv-visitor-card{display:none!important}}'
   ].join('');
 
   function get(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
@@ -171,17 +172,43 @@
     var seen = false;
     try { seen = window.sessionStorage.getItem(SEEN_KEY) === '1'; } catch (e) {}
     var reopen = /(?:^|[?&])visitor(?:=1)?(?:&|$)/.test(location.search) || location.hash === '#visitor';
-    if (reopen) { showCard(name || ''); }
-    else if (!name) { showCard(''); }
-    else if (!seen) {
-      try { window.sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
-      send('e', name);
-    } else {
-      /* A returning visitor who opens a chapter straight from a link: record that page. */
-      send('p', name);
-    }
+    /* The library's own gate asks for the name on the front door. This card is the fallback for a
+       page that has no gate of its own, so a first visit is never asked for a name twice. */
+    var appGate = function () { return !!document.querySelector('.dv-gate, #dv-signup, .dv-signup-gate'); };
+    var ask = function () {
+      if (reopen) { showCard(name || ''); return; }
+      if (appGate()) {
+        /* The app's gate writes the name here when it is answered; until then there is nothing
+           to record and no card to draw. */
+        if (name && !seen) { try { window.sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {} send('e', name); }
+        return;
+      }
+      if (!name) { showCard(''); return; }
+      if (!seen) {
+        try { window.sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
+        send('e', name);
+      } else {
+        /* A returning visitor who opens a chapter straight from a link: record that page. */
+        send('p', name);
+      }
+    };
+    /* React draws its gate a moment after this script runs, so the check waits for it. */
+    if (reopen) ask();
+    else setTimeout(ask, 900);
     hookHistory();
     window.dvVisitorCard = function () { showCard(get(NAME_KEY) || ''); };
+    /* The app's gate hands the name over here, so the visitor log records the name the student
+       typed once, in the one place he was asked. */
+    window.dvVisitorName = function (typed) {
+      var value = clean(typed);
+      if (value.length < 2) return;
+      put(NAME_KEY, value);
+      try { window.sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
+      var card = document.getElementById('dv-visitor-card');
+      if (card && card.parentNode) card.parentNode.removeChild(card);
+      lastPath = location.pathname + location.hash;
+      send('e', value);
+    };
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
