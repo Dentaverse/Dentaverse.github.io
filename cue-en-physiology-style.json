@@ -1,0 +1,352 @@
+[
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/0/blocks/0/text",
+    "value": "This chapter is the first lecture in physiology, and its job is to build the ladder you will climb for the rest of the subject: what the cell is, how cells join with others to form a tissue, how the tissue forms an organ, and how the organs work together as a system. After that the lecture goes inside the cell itself and tells you what it is made of, and stops at the plasma membrane because it is the boundary that everything passes through."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/0/blocks/2/text",
+    "value": "The cell is the unit of building and function, and the tissue and the organ and the system repeat the same idea at larger scales, and the plasma membrane is its gate."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/1/blocks/1/text",
+    "value": "After the definition, it moves outward step by step:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/3/blocks/1/text",
+    "value": "The five basic materials that make up the protoplasm, in approximate proportions that differ from one cell to another (the lecture's numbers), are: these numbers are tested in multiple-choice questions:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/4/blocks/0/text",
+    "value": "The plasma membrane is the boundary that separates the inside of the cell from the outside. The lecture says it is made up of three components: **phospholipid** and **protein** and **glycocalyx**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/5/blocks/1/text",
+    "value": "**The head**: a fat and a phosphate group, so it is **hydrophilic** and dissolves in water."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/5/blocks/3/text",
+    "value": "The heads face the water (whether the water outside the cell or the cytoplasm), and the tails hide inside the two layers. This shape makes the membrane a **selective barrier**: small uncharged molecules such as O₂ and CO₂ pass quickly, water does pass but slowly (about a billion times faster than a sodium or potassium ion), charged ions hardly pass at all, however small they are, unless there is a channel, and the fatty materials pass easily."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/7/blocks/1/text",
+    "value": "**Integral protein**: it spans **the whole thickness of the membrane**. Its function is to make **channels** and **pumps**, like the sodium and potassium channels and the Na⁺/K⁺ pump."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/8/blocks/0/text",
+    "value": "The **glycocalyx** is a carbohydrate joined to a protein or a fat on the outer surface of the membrane. Its functions are three:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch01/sections/9/blocks/1/text",
+    "value": "**Passive transport**: simple diffusion, facilitated diffusion, osmosis. **Without energy and without a carrier** in the simple, and without energy and **with a carrier** in facilitated diffusion."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/0/blocks/0/text",
+    "value": "This lecture is the second part of the lecture on the cell (Prof. Azza Maged), and the preceding part of the chapter covered the progression from the cell to the system. Here we go inside the membrane to examine how it is built in detail, what it lets through and what it does not, and by which route."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/1/blocks/0/text",
+    "value": "The membrane is a double layer of **phospholipid**, with **proteins** embedded in it, and covered on its outer surface with a **glycocalyx**. These three components are what the lecture calls \"the structure of the membrane\"."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/7/blocks/0/text",
+    "value": "**Leakage channel**: always open, responsible for the resting potential."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/9/blocks/3/text",
+    "value": "**It pumps 3 sodium ions out** while **letting 2 potassium ions in**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/10/blocks/0/text",
+    "value": "Secondary transport **does not use ATP directly**. It exploits the **strong sodium gradient** that the Na⁺/K⁺ pump made in the primary transport, and uses it as the driving force."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch02/sections/11/blocks/1/text",
+    "value": "**Endocytosis**: the large molecules enter the cell. Its two kinds: **pinocytosis** (the cell drinking fluids) and **phagocytosis** (the cell eating, solid particles like the bacteria)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/0/blocks/0/text",
+    "value": "This chapter is built on the lecture \"the autonomic nervous system\" by Dr Sherin El-Arabi, and it contains many specific details; the exam asks \"what is the effect of the sympathetic on such and such?\" and \"what are the symptoms of Horner's syndrome?\""
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/2/blocks/1/text",
+    "value": "**Parasympathetic**: **cranio-sacral**, from motor nuclei in the cranial nerves **III, VII, IX and X**, and from the lateral horns of the sacral segments **second, third and fourth**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/3/blocks/1/text",
+    "value": "**Widening of the palpebral fissure**: by the contraction of the superior tarsal muscle, which is Müller's muscle."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/4/blocks/1/text",
+    "value": "**The salivary glands**: they constrict in their blood vessels, and the secretion is **trophic**, little and viscous and concentrated, and expel the secretion."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/5/blocks/3/text",
+    "value": "**Enophthalmos**: the retraction of the eye inward because of the paralysis of the superior tarsal muscle, that is Müller's muscle (in the animals)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/7/blocks/0/text",
+    "value": "**The digestive tract**: relaxation of the wall with **contraction of the sphincters**, so the passage of food is delayed, and **a general inhibition of the secretions**. The vessels of the tract: constricted via **α** receptors and dilated via **β** (and the predominant is constriction)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/7/blocks/5/text",
+    "value": "**The adrenal medulla**: **preganglionic cholinergic** fibres reach the gland without making a synapse in a ganglion, and make a synapse directly with its secretory cells which **have replaced the postganglionic neuron**, which is why it is called **a modified sympathetic ganglion**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/9/blocks/1/text",
+    "value": "**The vessels of the skeletal muscle**: **dilatation** by a **cholinergic** effect, producing the **Orbeli phenomenon**, which increases the blood flow to the muscle, so it leads to: a better contraction, and **a delay in the onset of fatigue**, and **a quicker recovery from fatigue**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/10/blocks/1/text",
+    "value": "**During an emergency (alarm / stress response)**: in fighting and fleeing and muscular exercise, the sympathetic excites the body so that it faces the situation with a better performance, and the results that are asked:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/11/blocks/4/text",
+    "value": "Note the difference that is asked: **the sympathetic** gives a **little viscous** salivary secretion, and **the parasympathetic** gives a **true, abundant, dilute** secretion. The parotid gland is on the ninth nerve, and the submandibular and sublingual on the seventh."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/14/blocks/0/text",
+    "value": "The lecture and the theory book divide the autonomic nerves according to **the chemical transmitter** they secrete: the nerve that secretes **acetylcholine (ACh)** is called **cholinergic**, and the nerve that secretes **noradrenaline** is called **adrenergic**. Likewise, the receptors that are activated by acetylcholine are called cholinergic, and those activated by noradrenaline are called adrenergic."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/14/blocks/4/text",
+    "value": "**Drugs that affect the release**: some drugs increase its release like **carbachol**, and some inhibit the release like **magnesium and phosphate and EDTA** because they disable the function of the calcium."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/20/blocks/0/text",
+    "value": "The autonomic system governs almost everything in the clinic. The anxiety before the injection raises sympathetic activity: a faster pulse, a higher pressure, a dry mouth (little viscous sympathetic saliva), and hands that tremble. This is also the cause of the vasovagal fainting: the stimulation of the vagus lowers the pulse and the pressure suddenly."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch03/sections/20/blocks/1/text",
+    "value": "The adrenaline in the anaesthetic solution affects the heart and the vessels directly, and the patient with high blood pressure who takes beta blockers may show a slowness in the pulse. Any anticholinergic drug the patient takes (for the stomach or for asthma) will dry his mouth and make swallowing hard in the session."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/0/blocks/1/text",
+    "value": "In the clinic, the blood is the first thing you stop at before any procedure: a patient with anaemia will faint in the chair, and a patient with a clotting problem will bleed after an extraction, and for a patient taking an anticoagulant, you must know how to deal with it."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/1/blocks/1/text",
+    "value": "1) A transport function"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/3/blocks/1/text",
+    "value": "**The volume of the blood** is about **7% of the body weight**, that is about **5 litres** in a 70-kg adult man."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/3/blocks/2/text",
+    "value": "**The plasma** is about **5% of the body weight** and **55% of the volume of the blood**, and its colour is straw-yellow."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/4/blocks/2/text",
+    "value": "**Albumin**: the highest concentration and, relatively, the lowest molecular weight, and it is **the main one responsible for the osmotic pressure** (and the function of carrying materials as well)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/4/blocks/3/text",
+    "value": "**Globulin**: the highest molecular weight, one of which is **γ globulin** which does the defensive function (antibodies)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/5/blocks/0/text",
+    "value": "The lecture counts the functions of the plasma proteins, and this is a list commonly tested in the question, \"state\":"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/5/blocks/7/text",
+    "value": "**The permeability of the capillaries**: they partly close the pores of the capillaries."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/6/blocks/11/text",
+    "value": "Five causes and three manifestations, and all of them trace back to the liver, the kidney, or nutrition."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/7/blocks/8/text",
+    "value": "**Preventing its bursting** in a state of increased hydration."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/8/blocks/0/text",
+    "value": "**Its structure**: **four haem groups**, each consisting of **iron + a pigment (protoporphyrin)**, and **one globin** that is made of **4 polypeptide chains**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/9/blocks/0/text",
+    "value": "**The site in adults**: the bone marrow in **the membranous bones**: the sternum, and the ribs, and the vertebrae, and the bones of the skull, and the ends of the long bones (like the femur)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/9/blocks/10/text",
+    "value": "It is the place of formation, so any damage to it from the toxins or the infection or the radiation or the tumours makes **an aplastic anaemia**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/9/blocks/16/text",
+    "value": "**B12** has many names in the lecture: **the extrinsic factor** = **the maturation factor** = **the anti-pernicious-anaemia factor**. The body takes it from the food, and **the intrinsic factor** from the stomach carries it and protects it from digestion, it is absorbed in **the terminal ileum**, stored in **the liver**, and then released into the blood for transport to the bone marrow."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/13/blocks/0/text",
+    "value": "Haemolytic anaemia is caused either **inside the cell (intracorpuscular)** or **outside it (extracorpuscular)**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/13/blocks/3/text",
+    "value": "**An enzyme defect**: a lack of **glucose 6 phosphate dehydrogenase (G6PD)** reduces the level of reduced glutathione, so its oxidation leads to the oxidation of the fats of the cell membrane by oxidising substances (**fava beans, sulpha, the drugs of malaria, snake venom**) and its breakdown. The disease is **hereditary and X-linked recessive**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/15/blocks/8/text",
+    "value": "**The platelets (thrombocytes)**: oval flat discs, their diameter **2 to 4 microns**, their number **150,000 to 350,000 per mm³**, and they are formed in the bone marrow from large cells called **megakaryocytes** which release fragments into the circulation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/16/blocks/5/text",
+    "value": "**Removal of calcium** using 3.8% sodium citrate."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/17/blocks/1/text",
+    "value": "A bleeding disease characterised by bleeding **under the skin and the mucous membranes** in the form of: small **petechiae** the size of a pinhead, and large **ecchymoses**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/17/blocks/5/text",
+    "value": "**The test**: **the bleeding time**, which is the time needed to stop the bleeding from a small wound **without the formation of a clot**, and the normal time is **1 to 4 minutes**, and it is prolonged in purpura."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch04/sections/17/blocks/11/text",
+    "value": "**The test**: **the clotting time**, which is the time between the beginning of the bleeding and the formation of the clot, and the normal time is **4 to 8 minutes**, and it is prolonged in haemophilia. And it **measures the intrinsic mechanism** of coagulation."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/10/blocks/9/text",
+    "value": "The Schwann cells **divide** and form cords of cells, leaving **an empty neurilemmal tube**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/11/blocks/0/text",
+    "value": "The regeneration of **the cell body** begins **20 days** after the nerve is cut: the nucleus returns to the centre, and the cell returns to its size and its shape, and the Nissl granules and the Golgi return. The regeneration of the cell body is complete in about **80 days**."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch05/sections/12/blocks/1/text",
+    "value": "Its structure has three components:"
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/2/blocks/10/text",
+    "value": "Note the order: the T-tubule for the electricity, and the longitudinal tubule for the calcium, and the triad is the point of meeting. In response to the question \"what is the function of the transverse tubule?\", the answer is **the spread of the action potential**, not the storage of calcium."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch06/sections/7/blocks/4/text",
+    "value": "An example that fixes the difference: when you lift a cup and move it upwards, the muscle of the arm shortens and the tension is constant, this is **isotonic** and does work. But when you hold the cup still in the air, the muscle pulls without shortening, this is **isometric** and there is no mechanical work."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/5/blocks/2/text",
+    "value": "These 1% are the cells that make the beat, and the 99% are the ones that pump the blood. If the 1% stop, the heart stops even if the muscle is sound. If the muscle weakens (like heart failure), the beat is there but the pumping is weak."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/7/blocks/1/text",
+    "value": "**the sinoatrial node (SAN)** is the one with **the highest rate of rhythm**, so it is the one that serves as **the pacemaker** of the heart, and the rest are in a state of readiness (latent pacemakers)."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch07/sections/13/blocks/8/text",
+    "value": "**the nodal tissue (AVN) is the slowest region of conduction**. This delay is deliberate: it gives the two atria time to empty the blood into the two ventricles before the ventricles contract."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/0/blocks/0/text",
+    "value": "The rules of the laboratory are not routine procedures to memorise for the exam; they are what prevents the transmission of infection from a sample of blood to a student or a technician or a patient. The blood is the biological fluid we touch most in the laboratory, which is why the rules are built around it."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/2/blocks/3/text",
+    "value": "**The instruments for the draw**: a tourniquet, alcohol swabs, a needle or a syringe or a vacuum system of collection, and tubes with EDTA or citrate according to the test."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/5/blocks/0/text",
+    "value": "**Not wearing the gloves** or taking them off in the middle of the work, which exposes the worker to blood."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/5/blocks/1/text",
+    "value": "**Recapping the needle** with your hand, the most common cause of needle injury."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/5/blocks/2/text",
+    "value": "**Disposing of the needle in an ordinary bag**, creating a danger for cleaning workers."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/5/blocks/3/text",
+    "value": "**Touching the tube from the opening** or placing it in the pocket, causing contamination of the sample and of the worker."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/5/blocks/5/text",
+    "value": "**A long draw with the tourniquet**, causing haemoconcentration (haemoconcentration) and results higher than the real ones."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/5/blocks/6/text",
+    "value": "**Shaking the tube violently**, causing haemolysis and incorrect results in the potassium and the haemoglobin."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/5/blocks/7/text",
+    "value": "**A delay of the transport**, causing changes in the results, especially the ESR and the blood sugar."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/8/blocks/3/text",
+    "value": "The most important of them is the exposure to the blood through the skin or a wound, and the contamination by the spray or the droplets on the conjunctiva or the nose or the mouth, and the touching of the contaminated surfaces and then the face. That is why hand hygiene is the cheapest procedure and the most effective."
+  },
+  {
+    "op": "replace",
+    "path": "/physiology-ch08/sections/24/blocks/0/text",
+    "value": "A student in the laboratory tried to recap the needle and cut his finger, and the sample was the blood of a patient whose status was unknown."
+  }
+]
