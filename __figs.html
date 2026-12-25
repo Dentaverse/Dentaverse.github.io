@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"></head><body>
+<iframe id="f" style="width:1200px;height:900px"></iframe><pre id="out">pending</pre>
+<script>
+const q=new URLSearchParams(location.search); const target=q.get('u');
+const f=document.getElementById('f'); let pass=0;
+f.onload=()=>{ const doc=f.contentDocument; pass+=1;
+  if(pass===1){ try{doc.defaultView.localStorage.setItem('dentaverse-gate-skipped.v1','1');}catch(e){} f.src=target+(target.includes('?')?'&':'?')+'r=1'; return; }
+  setTimeout(()=>{ const d=f.contentDocument;
+    const imgs=[...d.querySelectorAll('img')];
+    const ok=imgs.filter(i=>i.complete && i.naturalWidth>0).length;
+    const figEls=d.querySelectorAll('figure, .dv-figure').length;
+    document.getElementById('out').textContent=JSON.stringify({url:target, figures:figEls, imgs:imgs.length, loaded:ok, broken: imgs.length-ok});
+  }, 4000); };
+f.src=target;
+</script></body></html>
