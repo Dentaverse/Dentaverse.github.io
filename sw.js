@@ -1,6 +1,6 @@
-/* Generated vma2a */
-const CACHE = 'dv-vma2a';
-const SHELL = ['/', '/vma2a/main.js', '/vma2a/main.css'];
+/* Generated vmperf14 */
+const CACHE = 'dv-vmperf14';
+const SHELL = ['/', '/vmperf14/main.js', '/vmperf14/main.css'];
 const NAV_TIMEOUT = 4000;
 const OFFLINE_HTML = '<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الصفحة مش على الجهاز — Dr. Abdullah El-Sebaey</title><body style="font-family:system-ui;text-align:center;padding:44px 22px;background:#f7f9fb;color:#16212b"><h1 style="font-size:20px;color:#2a85d6;margin:0 0 14px">الصفحة دي مش محمّلة على الجهاز</h1><p style="font-size:15px;line-height:1.9;color:#41505f;margin:0 auto 10px;max-width:34em">النت واقف، والصفحة اللي طلبتها ما نزّلتهاش قبل كده. الشباتر اللي فتحتها قبل كده شغالة من غير نت، لأن المكتبة بتحتفظ بمادة سنتك على الجهاز.</p><p style="font-size:15px;line-height:1.9;color:#41505f;margin:0 auto 18px;max-width:34em">رجّع النت وافتحها تاني، أو ارجع للرئيسية وتابع من اللي نزّلته.</p><p style="margin:0"><a href="/" style="display:inline-block;padding:12px 22px;border-radius:12px;background:#2a85d6;color:#fff;text-decoration:none;font-size:15px">الرئيسية</a></p></body></html>';
 const putOne = (cache, url) => fetch(url).then(function (res) { if (res && res.ok) return cache.put(url, res); }).catch(function () {});
@@ -30,7 +30,7 @@ async function precacheYear(year) {
   try {
     const manifest = await (await fetch('/precache.json', { cache: 'no-store' })).json();
     const urls = ((manifest.years && manifest.years[String(year)]) || [])
-      .map(function (u) { return String(u).replace(/^\/site2(?=\/)/, ''); });
+      .map(function (u) { return String(u).replace(/^[/]site2(?=[/])/, ''); });
     const cache = await caches.open(CACHE);
     let done = 0;
     for (const url of urls) {
@@ -66,6 +66,11 @@ self.addEventListener('fetch', function (e) {
   }
   /* Pages go to the network first, with a short timeout; the cache answers only when the
      network genuinely fails, so a new build is never held back by an old copy. */
+  /* A static file (sitemap.xml, manifest, robots) is not a page: never answer it with the app
+     shell, online or offline. */
+  if (/[.][a-z0-9]+$/i.test(new URL(req.url).pathname)) {
+    return;
+  }
   if (req.mode === 'navigate') {
     e.respondWith((async function () {
       const controller = new AbortController();
@@ -85,11 +90,6 @@ self.addEventListener('fetch', function (e) {
         clearTimeout(timer);
         const hit = await caches.match(req);
         if (hit) return hit;
-        /* A static file (sitemap.xml, manifest, robots) is not a page: never answer it
-           with the app shell, online or offline. */
-        if (/\.[a-z0-9]+$/i.test(url.pathname)) {
-          return new Response('Offline', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
-        }
         const root = await caches.match('/');
         return root || new Response(OFFLINE_HTML, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
       }

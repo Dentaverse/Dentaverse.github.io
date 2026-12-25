@@ -3,11 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0b3b57">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1622">
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("dv-theme");document.documentElement.setAttribute("data-theme",t==="dark"||t==="light"?t:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))}catch(e){}</script>
 <title>بنك الأسئلة · الهيستولوجي — Dr. Abdullah El-Sebaey</title>
 <meta name="description" content="بنك الأسئلة لمادة الهيستولوجي.">
 <meta name="application-name" content="Dentaverse Library — Dr. Abdullah El-Sebaey">
 <link rel="canonical" href="https://dentaverse.github.io/histology/bank">
+
 <meta property="og:title" content="بنك الأسئلة · الهيستولوجي — Dr. Abdullah El-Sebaey">
 <meta property="og:description" content="بنك الأسئلة لمادة الهيستولوجي.">
 <meta property="og:url" content="https://dentaverse.github.io/histology/bank">
@@ -23,8 +27,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/vma2a/main.css">
-</head>
+<link rel="stylesheet" href="/vmperf14/main.css">
+<link rel="preload" as="font" type="font/woff" href="/vmperf14/assets/cairo-ZBML3OID.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff" href="/vmperf14/assets/plexar-regular-4K4VODSN.woff" crossorigin></head>
 <body>
 <div id="root"></div>
 <script>
@@ -41,8 +46,7 @@
 <script>
 /* A file that fails to load leaves a blank page and no way out. This puts a real message and a
    retry on the screen instead, and keeps the failure visible in the title for a quick check. */
-window.addEventListener("error", function (e) {
-  /* the failure stays in the console; the page keeps the title it came with */
+var dvShowLoadFailure = function () {
   try {
     var root = document.getElementById("root");
     if (root && !root.textContent.trim()) {
@@ -52,10 +56,17 @@ window.addEventListener("error", function (e) {
         '<button onclick="location.reload()" style="font:inherit;padding:10px 22px;border-radius:999px;border:1px solid #0b3b57;background:#0b3b57;color:#fff">إعادة المحاولة</button></div>';
     }
   } catch (err) {}
+};
+/* Only a failed script or stylesheet, or a root still empty after twelve seconds, is a load
+   failure: a single missing image must not replace the whole page with an error. */
+window.addEventListener("error", function (e) {
+  var t = e && e.target;
+  if (t && (t.tagName === "SCRIPT" || t.tagName === "LINK")) dvShowLoadFailure();
 }, true);
+setTimeout(dvShowLoadFailure, 12000);
 window.addEventListener("unhandledrejection", function (e) { try { console.warn("unhandled", e.reason); } catch (err) {} });
 </script>
-<script type="module" src="/vma2a/main.js"></script>
+<script type="module" src="/vmperf14/main.js"></script>
 <script>
 /* Keep the shell on the device: a second visit or a lost signal opens the library instead of a
    blank page. Hashed files never change, so they are served from the cache; a page request
@@ -103,6 +114,23 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
-<script src="/visitor.js?v=10" defer></script>
+<script>
+/* These three do not draw anything: the visitor counter, the interface patches and the analytics
+   tag. They used to be requested alongside the bundle; now they arrive after the page is up, so
+   the first screen is not waiting on them. */
+window.addEventListener('load', function () {
+  var later = ['/visitor.js?v=10', '/ux-patch.js?v=1', '/vmperf14/analytics.js'];
+  var i = 0;
+  var next = function () {
+    if (i >= later.length) return;
+    var s = document.createElement('script');
+    s.src = later[i++];
+    s.defer = true;
+    s.onload = next; s.onerror = next;
+    document.body.appendChild(s);
+  };
+  if ('requestIdleCallback' in window) requestIdleCallback(next, { timeout: 2000 }); else setTimeout(next, 300);
+});
+</script>
 </body>
 </html>

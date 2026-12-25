@@ -1,0 +1,145 @@
+/* Dentaverse UX patch layer (2026-12-25): theme, bookmarks, back-to-subject, keyboard
+   shortcuts. Kept separate from the generated bundle above so a rebuild can re-apply it.
+   Everything is defensive: a failure here must never break reading. */
+(function () {
+  try {
+    var root = document.documentElement;
+    function storedTheme() { try { return window.localStorage.getItem("dv-theme"); } catch (e) { return null; } }
+    function applyTheme(t) { root.setAttribute("data-theme", t); }
+    var pref = storedTheme();
+    applyTheme(pref === "dark" || pref === "light" ? pref
+      : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+
+    var BM_KEY = "dv-bookmarks.v1";
+    function bookmarks() {
+      try { var v = JSON.parse(window.localStorage.getItem(BM_KEY) || "[]"); return Array.isArray(v) ? v : []; }
+      catch (e) { return []; }
+    }
+    function saveBookmarks(list) { try { window.localStorage.setItem(BM_KEY, JSON.stringify(list.slice(0, 60))); } catch (e) {} }
+    function chapterMatch() { return window.location.pathname.match(/^\/([a-z-]+)\/([a-z0-9-]*ch\d+)\/?$/); }
+    function isBookmarked(path) { return bookmarks().some(function (b) { return b && b.path === path; }); }
+    function toggleBookmark() {
+      var path = window.location.pathname;
+      var list = bookmarks();
+      if (isBookmarked(path)) list = list.filter(function (b) { return b.path !== path; });
+      else list.unshift({ path: path, title: (document.title || path).replace(/\s*[—-]\s*Dentaverse Library.*$/, ""), at: Date.now() });
+      saveBookmarks(list);
+      syncBookmarkButton();
+    }
+    function syncBookmarkButton() {
+      var btn = document.getElementById("dv-bookmark-btn");
+      if (!btn) return;
+      var on = isBookmarked(window.location.pathname);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.querySelector(".dv-bookmark-label").textContent = on ? "محفوظ" : "احفظ الشابتر";
+    }
+    var BM_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
+    var MOON_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>';
+
+    function inject() {
+      /* Theme toggle beside the menu button. */
+      var actions = document.querySelector(".dv-top-actions");
+      if (actions && !document.getElementById("dv-theme-btn")) {
+        var tb = document.createElement("button");
+        tb.type = "button"; tb.id = "dv-theme-btn"; tb.className = "dv-theme-btn";
+        tb.innerHTML = MOON_SVG;
+        var syncThemeBtn = function () {
+          var dark = root.getAttribute("data-theme") === "dark";
+          tb.setAttribute("aria-pressed", dark ? "true" : "false");
+          tb.setAttribute("aria-label", dark ? "الوضع النهاري" : "الوضع الليلي");
+          tb.title = dark ? "الوضع النهاري" : "الوضع الليلي";
+        };
+        tb.addEventListener("click", function () {
+          var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          applyTheme(next);
+          try { window.localStorage.setItem("dv-theme", next); } catch (e) {}
+          syncThemeBtn();
+        });
+        syncThemeBtn();
+        actions.insertBefore(tb, actions.firstChild);
+      }
+      /* Back-to-subject + bookmark inside the chapter bar. */
+      var m = chapterMatch();
+      var bar = document.querySelector(".dv-secbar");
+      if (m && bar && !document.getElementById("dv-bookmark-btn")) {
+        var back = document.createElement("a");
+        back.className = "dv-secbar-chip dv-subject-back";
+        back.href = "/" + m[1];
+        back.textContent = "شباتر المادة";
+        var bm = document.createElement("button");
+        bm.type = "button"; bm.id = "dv-bookmark-btn";
+        bm.className = "dv-secbar-chip dv-bookmark-btn";
+        bm.innerHTML = BM_SVG + '<span class="dv-bookmark-label">احفظ الشابتر</span>';
+        bm.addEventListener("click", toggleBookmark);
+        var lang = bar.querySelector(".dv-lang-chip");
+        if (lang) { bar.insertBefore(bm, lang); bar.insertBefore(back, bm); }
+        else { bar.appendChild(back); bar.appendChild(bm); }
+        syncBookmarkButton();
+      }
+      if (!m) {
+        var old = document.getElementById("dv-bookmark-btn");
+        if (old) { var sb = old.parentNode.querySelector(".dv-subject-back"); if (sb) sb.remove(); old.remove(); }
+      } else syncBookmarkButton();
+      /* Saved chapters on the progress page. */
+      if (window.location.pathname.replace(/\/$/, "") === "/progress" && !document.getElementById("dv-bookmarks")) {
+        var list = bookmarks();
+        var host = document.querySelector(".file-card") || document.getElementById("root");
+        if (host) {
+          var sec = document.createElement("section");
+          sec.id = "dv-bookmarks"; sec.className = "dv-bookmarks";
+          var h = document.createElement("h2"); h.textContent = "شباتر محفوظة"; sec.appendChild(h);
+          if (!list.length) {
+            var p = document.createElement("p");
+            p.textContent = "لسه ما حفظتش شابتر. افتح أي شابتر ودوس «احفظ الشابتر» وهتلاقيه هنا.";
+            sec.appendChild(p);
+          } else list.forEach(function (b) {
+            var a = document.createElement("a");
+            a.href = b.path; a.className = "dv-bookmark-link"; a.textContent = b.title || b.path;
+            sec.appendChild(a);
+          });
+          host.appendChild(sec);
+        }
+      }
+    }
+    var scheduled = false;
+    function schedule() {
+      if (scheduled) return; scheduled = true;
+      window.setTimeout(function () { scheduled = false; try { inject(); } catch (e) {} }, 60);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", schedule);
+    else schedule();
+    try { new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
+    window.addEventListener("popstate", schedule);
+
+    function help() {
+      if (document.getElementById("dv-shortcuts")) return;
+      var box = document.createElement("div");
+      box.id = "dv-shortcuts"; box.className = "dv-shortcuts"; box.setAttribute("role", "dialog");
+      box.setAttribute("aria-label", "اختصارات لوحة المفاتيح");
+      box.innerHTML = "<h2>اختصارات لوحة المفاتيح</h2><ul>" +
+        "<li><kbd>/</kbd> البحث</li><li><kbd>b</kbd> حفظ الشابتر / إلغاء الحفظ</li>" +
+        "<li><kbd>l</kbd> تبديل لغة الشرح</li><li><kbd>?</kbd> الاختصارات دي</li>" +
+        "<li><kbd>Esc</kbd> إغلاق</li></ul>";
+      var close = document.createElement("button");
+      close.type = "button"; close.className = "dv-done-btn"; close.textContent = "تمام";
+      close.addEventListener("click", function () { box.remove(); });
+      box.appendChild(close);
+      document.body.appendChild(box);
+      close.focus();
+    }
+    document.addEventListener("keydown", function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      var t = e.target;
+      var typing = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable);
+      if (e.key === "Escape") { var box = document.getElementById("dv-shortcuts"); if (box) box.remove(); return; }
+      if (typing) return;
+      if (e.key === "/") {
+        var input = document.querySelector(".dv-search-input, .dv-hub-search");
+        if (input) { e.preventDefault(); input.focus(); input.scrollIntoView({ block: "center" }); }
+      } else if (e.key === "b" || e.key === "B") { if (chapterMatch()) toggleBookmark(); }
+      else if (e.key === "l" || e.key === "L" || e.key === "ل") {
+        var chip = document.querySelector(".dv-lang-chip"); if (chip) chip.click();
+      } else if (e.key === "?") { e.preventDefault(); help(); }
+    });
+  } catch (e) { /* reading first */ }
+})();
