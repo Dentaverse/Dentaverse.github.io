@@ -29,7 +29,8 @@ self.addEventListener('message', function (e) {
 async function precacheYear(year) {
   try {
     const manifest = await (await fetch('/precache.json', { cache: 'no-store' })).json();
-    const urls = (manifest.years && manifest.years[String(year)]) || [];
+    const urls = ((manifest.years && manifest.years[String(year)]) || [])
+      .map(function (u) { return String(u).replace(/^\/site2(?=\/)/, ''); });
     const cache = await caches.open(CACHE);
     let done = 0;
     for (const url of urls) {
@@ -74,13 +75,21 @@ self.addEventListener('fetch', function (e) {
            request always asks the host for the current document instead of a stale copy. */
         const res = await fetch(req, { signal: controller.signal, cache: 'reload' });
         clearTimeout(timer);
-        const copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        const type = res.headers.get('content-type') || '';
+        if (res.ok && type.indexOf('text/html') !== -1) {
+          const copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        }
         return res;
       } catch (err) {
         clearTimeout(timer);
         const hit = await caches.match(req);
         if (hit) return hit;
+        /* A static file (sitemap.xml, manifest, robots) is not a page: never answer it
+           with the app shell, online or offline. */
+        if (/\.[a-z0-9]+$/i.test(url.pathname)) {
+          return new Response('Offline', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+        }
         const root = await caches.match('/');
         return root || new Response(OFFLINE_HTML, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
       }

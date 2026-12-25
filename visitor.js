@@ -96,6 +96,10 @@
   }
 
   function start() {
+    /* A reader who asked the browser not to be tracked is not logged at all. */
+    try {
+      if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+    } catch (e) {}
     var seen = false;
     try { seen = window.sessionStorage.getItem(SEEN_KEY) === '1'; } catch (e) {}
     /* One entry record per visit, then one per page as the reader moves. No name is asked for
