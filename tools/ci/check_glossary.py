@@ -36,12 +36,57 @@ import sys
 from collections import defaultdict
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-ENTRY_RE = re.compile(
-    r'\{ar:"(?P<ar>(?:[^"\\]|\\.)*)",en:"(?P<en>(?:[^"\\]|\\.)*)",'
-    r'definition:"(?P<definition>(?:[^"\\]|\\.)*)"'
-    r'(?:,chapters:\[[^\]]*\])?'
-    r'(?:,definitionEn:"(?P<definitionEn>(?:[^"\\]|\\.)*)")?'
-)
+def blocks_of(text):
+    """Yield each top-level object literal, read with a scanner that knows about string quoting,
+    so a brace inside a term or a definition can never split an entry in half."""
+    depth = 0
+    start = None
+    quote = None
+    escaped = False
+    for i, ch in enumerate(text):
+        if quote:
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == quote:
+                quote = None
+            continue
+        if ch in "\"'`":
+            quote = ch
+            continue
+        if ch == "{":
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == "}":
+            if depth:
+                depth -= 1
+                if depth == 0 and start is not None:
+                    yield text[start:i + 1]
+                    start = None
+
+
+FIELD_RE = {
+    key: re.compile(r'(?<![A-Za-z])' + key + r':([\'"])((?:\\.|(?!\1)[^\\])*)\1')
+    for key in ("ar", "en", "definition", "definitionEn")
+}
+
+
+def entries_of(text):
+    """Each entry is an object literal whose field order the bundler decides, so every field is
+    picked out by name instead of matching the whole shape in one expression: an entry whose
+    fields came in another order used to be counted as having an empty English definition."""
+    out = []
+    for block in blocks_of(text):
+        if 'definition:' not in block:
+            continue
+        row = {}
+        for key, rx in FIELD_RE.items():
+            m = rx.search(block)
+            row[key] = m.group(2) if m else None
+        out.append(row)
+    return out
 
 
 def decode(s):
@@ -61,8 +106,8 @@ def check_file(path):
     with open(path, encoding="utf-8", errors="ignore") as fh:
         text = fh.read()
     entries = [
-        {k: decode(v) for k, v in m.groupdict().items()}
-        for m in ENTRY_RE.finditer(text)
+        {k: decode(v or "") for k, v in row.items()}
+        for row in entries_of(text)
     ]
     problems = []
     by_term = defaultdict(list)
