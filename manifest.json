@@ -5,7 +5,7 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#f6f4ef",
   "theme_color": "#0b3b57",
   "lang": "ar",
   "dir": "rtl",
@@ -27,6 +27,46 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "description": "مكتبة تعليمية لسنة أولى طب أسنان: شباتر مشروحة بالإنجليزي مع ترجمة عربية، مصطلحات، أسئلة وامتحانات.",
+  "categories": [
+    "education",
+    "medical"
+  ],
+  "shortcuts": [
+    {
+      "name": "محاكي الامتحان",
+      "url": "/exam",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "كروت المراجعة",
+      "url": "/cards",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "المسرد",
+      "url": "/glossary",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
