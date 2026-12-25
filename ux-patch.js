@@ -143,3 +143,60 @@
     });
   } catch (e) { /* reading first */ }
 })();
+
+/* English text inside an RTL page was laid out right-to-left, which put a full stop or a
+   question mark at the start of the line and reversed long sentences. Any element whose own
+   text is Latin and carries no Arabic is set to LTR, left aligned and isolated, so the rule
+   covers every page instead of one component at a time. Arabic text is left untouched. */
+(function () {
+  var AR = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
+  var LAT = /[A-Za-z]/;
+
+  function fixOne(el) {
+    if (!el || el.nodeType !== 1) return;
+    if (el.children && el.children.length) return;            /* leaf blocks only */
+    var tag = el.tagName;
+    if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT" || tag === "SVG") return;
+    var text = (el.textContent || "").trim();
+    if (!text || text.length < 2 || !LAT.test(text) || AR.test(text)) return;
+    if (el.getAttribute("dir") === "ltr" && el.style.textAlign === "left") return;
+    el.setAttribute("dir", "ltr");
+    el.style.textAlign = "left";
+    el.style.unicodeBidi = "isolate";
+  }
+
+  function pass(root) {
+    if (!root || !root.querySelectorAll) return;
+    fixOne(root);
+    var nodes = root.querySelectorAll("*");
+    for (var i = 0; i < nodes.length; i++) fixOne(nodes[i]);
+  }
+
+  var queued = false;
+  function boot() {
+    pass(document.body);
+    try {
+      new MutationObserver(function (muts) {
+        if (queued) return;
+        queued = true;
+        (window.requestAnimationFrame || window.setTimeout)(function () {
+          queued = false;
+          for (var i = 0; i < muts.length; i++) {
+            var m = muts[i];
+            if (m.type === "childList") {
+              for (var j = 0; j < m.addedNodes.length; j++) {
+                var n = m.addedNodes[j];
+                if (n.nodeType === 1) pass(n);
+              }
+            } else if (m.type === "characterData" && m.target.parentElement) {
+              fixOne(m.target.parentElement);
+            }
+          }
+        }, 60);
+      }).observe(document.body, { childList: true, subtree: true, characterData: true });
+    } catch (e) { /* reading first */ }
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
