@@ -2,7 +2,7 @@
 """فحص المسارد: تعريفات مكررة / مبدّلة / فارغة.
 Glossary checker: duplicate, swapped/copied, and empty definitions.
 
-Parses vma2a/chunks/*-glossary-*.js entries of the shape
+Parses <stamp>/chunks/*-glossary-*.js entries of the shape
   {ar:"...", en:"...", definition:"...", chapters:[...], definitionEn:"..."}
 and reports, per subject file:
   - duplicate English term with *different* definitions (conflict)
@@ -16,6 +16,20 @@ definition backlog; pass --strict to fail CI on conflicts.
 Stdlib only.
 """
 import glob
+def build_tree(root):
+    """The build tree that is actually published: the stamp in BUILD.txt, else the newest vm* dir."""
+    try:
+        stamp = open(os.path.join(root, "BUILD.txt"), encoding="utf-8").read().strip()
+        if stamp and os.path.isdir(os.path.join(root, stamp, "chunks")):
+            return os.path.join(root, stamp)
+    except OSError:
+        pass
+    candidates = sorted(
+        (d for d in os.listdir(root) if d.startswith("vm") and os.path.isdir(os.path.join(root, d, "chunks"))),
+        key=lambda d: os.path.getmtime(os.path.join(root, d)),
+    )
+    return os.path.join(root, candidates[-1]) if candidates else os.path.join(root, "vm")
+
 import os
 import re
 import sys
@@ -79,7 +93,7 @@ def check_file(path):
 
 def main():
     strict = "--strict" in sys.argv
-    files = sorted(glob.glob(os.path.join(ROOT, "vma2a", "chunks", "*-glossary-*.js")))
+    files = sorted(glob.glob(os.path.join(build_tree(ROOT), "chunks", "*-glossary-*.js")))
     if not files:
         print("[glossary] WARNING: no *-glossary-*.js chunks found — pattern may have changed")
         return 1 if strict else 0

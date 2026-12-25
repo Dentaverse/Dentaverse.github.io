@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """فحص الأرقام اللاصقة بالأسئلة / Glued-number-in-question checker.
 
-Scans vma2a/chunks/*-question-bank-*.js stems/options for the known
+Scans <stamp>/chunks/*-question-bank-*.js stems/options for the known
 data-entry defect where a stray number is glued to the question number
 or to the first word, e.g. "12.3 Which...", "345Which...", "٣٤٥سؤال".
 Heuristics (stem or option text, after unicode decoding):
@@ -14,6 +14,20 @@ Report-only by default (exit 0); pass --strict to fail CI.
 Stdlib only.
 """
 import glob
+def build_tree(root):
+    """The build tree that is actually published: the stamp in BUILD.txt, else the newest vm* dir."""
+    try:
+        stamp = open(os.path.join(root, "BUILD.txt"), encoding="utf-8").read().strip()
+        if stamp and os.path.isdir(os.path.join(root, stamp, "chunks")):
+            return os.path.join(root, stamp)
+    except OSError:
+        pass
+    candidates = sorted(
+        (d for d in os.listdir(root) if d.startswith("vm") and os.path.isdir(os.path.join(root, d, "chunks"))),
+        key=lambda d: os.path.getmtime(os.path.join(root, d)),
+    )
+    return os.path.join(root, candidates[-1]) if candidates else os.path.join(root, "vm")
+
 import os
 import re
 import sys
@@ -37,7 +51,7 @@ def decode(s):
 
 def main():
     strict = "--strict" in sys.argv
-    files = sorted(glob.glob(os.path.join(ROOT, "vma2a", "chunks", "*-question-bank-*.js")))
+    files = sorted(glob.glob(os.path.join(build_tree(ROOT), "chunks", "*-question-bank-*.js")))
     if not files:
         print("[questions] WARNING: no *-question-bank-*.js chunks found — pattern may have changed")
         return 1 if strict else 0

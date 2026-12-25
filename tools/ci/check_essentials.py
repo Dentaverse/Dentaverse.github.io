@@ -10,10 +10,25 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+def build_tree(root):
+    """The build tree that is actually published: the stamp in BUILD.txt, else the newest vm* dir."""
+    try:
+        stamp = open(os.path.join(root, "BUILD.txt"), encoding="utf-8").read().strip()
+        if stamp and os.path.isdir(os.path.join(root, stamp, "chunks")):
+            return os.path.join(root, stamp)
+    except OSError:
+        pass
+    candidates = sorted(
+        (d for d in os.listdir(root) if d.startswith("vm") and os.path.isdir(os.path.join(root, d, "chunks"))),
+        key=lambda d: os.path.getmtime(os.path.join(root, d)),
+    )
+    return os.path.join(root, candidates[-1]) if candidates else os.path.join(root, "vm")
+
 REQUIRED = [
     "index.html", "404.html", "robots.txt", "sitemap.xml",
     "manifest.webmanifest", "sw.js",
-    os.path.join("vma2a", "main.js"), os.path.join("vma2a", "main.css"),
+    os.path.join(os.path.basename(build_tree(ROOT)), "main.js"),
+    os.path.join(os.path.basename(build_tree(ROOT)), "main.css"),
 ]
 HOMEPAGE_CHECKS = [
     (r"<title>[^<]+</title>", "title"),

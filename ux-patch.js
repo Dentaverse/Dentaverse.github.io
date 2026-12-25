@@ -141,21 +141,5 @@
         var chip = document.querySelector(".dv-lang-chip"); if (chip) chip.click();
       } else if (e.key === "?") { e.preventDefault(); help(); }
     });
-
-    /* New-content link (2026-12-25 additions). Defensive. */
-    function injectExtra() {
-      try {
-        var actions = document.querySelector(".dv-top-actions");
-        if (actions && !document.getElementById("dv-extra-link")) {
-          var a = document.createElement("a");
-          a.id = "dv-extra-link"; a.href = "/extra/"; a.textContent = "إضافات جديدة";
-          a.style.cssText = "font-weight:700;color:#0d9488;text-decoration:none;padding:6px 10px";
-          actions.appendChild(a);
-        }
-      } catch (e) {}
-    }
-    var extraObs = new MutationObserver(function () { injectExtra(); });
-    try { extraObs.observe(document.documentElement, { childList: true, subtree: true }); } catch (e) {}
-    injectExtra();
   } catch (e) { /* reading first */ }
 })();
