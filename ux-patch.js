@@ -172,27 +172,42 @@
     for (var i = 0; i < nodes.length; i++) fixOne(nodes[i]);
   }
 
+  /* React renders a screen in bursts, so every mutation is collected and the whole batch is
+     handled once per frame; dropping the ones that arrive while a frame is queued left most of
+     a chapter screen unconverted. */
+  var queue = [];
   var queued = false;
+
+  function flush() {
+    queued = false;
+    var batch = queue;
+    queue = [];
+    for (var i = 0; i < batch.length; i++) pass(batch[i]);
+  }
+
+  function enqueue(node) {
+    if (!node) return;
+    queue.push(node);
+    if (queued) return;
+    queued = true;
+    (window.requestAnimationFrame || function (fn) { return window.setTimeout(fn, 60); })(flush);
+  }
+
   function boot() {
     pass(document.body);
     try {
       new MutationObserver(function (muts) {
-        if (queued) return;
-        queued = true;
-        (window.requestAnimationFrame || window.setTimeout)(function () {
-          queued = false;
-          for (var i = 0; i < muts.length; i++) {
-            var m = muts[i];
-            if (m.type === "childList") {
-              for (var j = 0; j < m.addedNodes.length; j++) {
-                var n = m.addedNodes[j];
-                if (n.nodeType === 1) pass(n);
-              }
-            } else if (m.type === "characterData" && m.target.parentElement) {
-              fixOne(m.target.parentElement);
+        for (var i = 0; i < muts.length; i++) {
+          var m = muts[i];
+          if (m.type === "childList") {
+            for (var j = 0; j < m.addedNodes.length; j++) {
+              var n = m.addedNodes[j];
+              if (n.nodeType === 1) enqueue(n);
             }
+          } else if (m.type === "characterData" && m.target.parentElement) {
+            enqueue(m.target.parentElement);
           }
-        }, 60);
+        }
       }).observe(document.body, { childList: true, subtree: true, characterData: true });
     } catch (e) { /* reading first */ }
   }
