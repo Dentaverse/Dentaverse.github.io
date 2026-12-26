@@ -27,9 +27,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/vmperf50/main.css">
-<link rel="preload" as="font" type="font/woff" href="/vmperf50/assets/cairo-ZBML3OID.woff" crossorigin>
-<link rel="preload" as="font" type="font/woff" href="/vmperf50/assets/plexar-regular-4K4VODSN.woff" crossorigin></head>
+<link rel="stylesheet" href="/vmperf51/main.css">
+<link rel="preload" as="font" type="font/woff" href="/vmperf51/assets/cairo-ZBML3OID.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff" href="/vmperf51/assets/plexar-regular-4K4VODSN.woff" crossorigin></head>
 <body>
 <div id="root"></div>
 <script>
@@ -66,7 +66,7 @@ window.addEventListener("error", function (e) {
 setTimeout(dvShowLoadFailure, 12000);
 window.addEventListener("unhandledrejection", function (e) { try { console.warn("unhandled", e.reason); } catch (err) {} });
 </script>
-<script type="module" src="/vmperf50/main.js"></script>
+<script type="module" src="/vmperf51/main.js"></script>
 <script>
 /* Keep the shell on the device: a second visit or a lost signal opens the library instead of a
    blank page. Hashed files never change, so they are served from the cache; a page request
@@ -119,7 +119,7 @@ if ('serviceWorker' in navigator) {
    tag. They used to be requested alongside the bundle; now they arrive after the page is up, so
    the first screen is not waiting on them. */
 window.addEventListener('load', function () {
-  var later = ['/visitor.js?v=10', '/ux-patch.js?v=1', '/vmperf50/analytics.js'];
+  var later = ['/visitor.js?v=10', '/ux-patch.js?v=1', '/vmperf51/analytics.js'];
   var i = 0;
   var next = function () {
     if (i >= later.length) return;
