@@ -215,38 +215,3 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 })();
-
-/* Dentaverse share bar (2026-12-26): WhatsApp / Telegram / copy link on chapter pages.
-   Defensive and separate so a rebuild can re-apply it from source. */
-(function () {
-  try {
-    if (!/^\/[a-z-]+\/[a-z0-9-]*ch\d+\/?$/.test(window.location.pathname)) return;
-    function add() {
-      if (document.getElementById("dv-share-bar")) return;
-      var url = window.location.href;
-      var title = (document.title || "Dentaverse").replace(/\s*[—-]\s*Dentaverse Library.*$/, "");
-      var text = title + " — شرح وأسئلة مجانًا في مكتبة Dentaverse: " + url;
-      var bar = document.createElement("div");
-      bar.id = "dv-share-bar";
-      bar.setAttribute("dir", "rtl");
-      bar.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:14px 12px;margin:18px auto;max-width:640px;font-family:inherit";
-      function btn(label, href) {
-        var a = document.createElement("a");
-        a.textContent = label; a.href = href; a.target = "_blank"; a.rel = "noopener";
-        a.style.cssText = "padding:10px 16px;border-radius:999px;border:1px solid rgba(0,191,234,.55);color:inherit;text-decoration:none;font-weight:700;font-size:14px";
-        return a;
-      }
-      bar.appendChild(btn("ابعت لزميلك واتساب", "https://wa.me/?text=" + encodeURIComponent(text)));
-      bar.appendChild(btn("تيليجرام", "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(title + " — شرح وأسئلة مجانًا في مكتبة Dentaverse")));
-      var copy = btn("انسخ اللينك", "#");
-      copy.addEventListener("click", function (e) {
-        e.preventDefault();
-        try { navigator.clipboard.writeText(url); copy.textContent = "اتنسخ ✓"; } catch (err) {}
-      });
-      bar.appendChild(copy);
-      document.body.appendChild(bar);
-    }
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
-    setTimeout(add, 1500);
-  } catch (e) {}
-})();
