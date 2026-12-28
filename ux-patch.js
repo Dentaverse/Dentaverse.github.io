@@ -250,3 +250,41 @@
     setTimeout(add, 1500);
   } catch (e) {}
 })();
+
+/* Dentaverse subject books (2026-12-28): Abdullah decision 26 Dec - no extra books
+   section; each subject's book + Master Summary live inside its own subject page.
+   Links open from their Google Drive source. Port to build source. */
+(function () {
+  try {
+    var BOOKS = {
+      "anatomy": [["Master Summary — Anatomy","https://drive.google.com/file/d/18ev7ExfTJXQ7AmTVMdsCiDK1kBPxQwd1/view?usp=drivesdk","27.3 MB"],["كتاب المادة — Anatomy 1 (2026-2027)","https://drive.google.com/file/d/1jlhp1EpbV8wl17qE98BtsGGAO9F4VxJL/view?usp=drivesdk","7.7 MB"]],
+      "histology": [["Master Summary — Histology (من غير الملغي)","https://drive.google.com/file/d/1aXkNuAD76bvcOaPZ8ocituPfuA2ElIts/view?usp=drivesdk","25.1 MB"],["كتاب المادة — General Histology (2026-2027)","https://drive.google.com/file/d/1ZcI_ZlVccumqHx3Auh68-KrfnSL5yET9/view?usp=drivesdk","6.5 MB"]],
+      "physiology": [["Master Summary — Physiology (من غير الملغي)","https://drive.google.com/file/d/1arCsXe1DJ79pCIhsdF6qDk8Z16mTfIWs/view?usp=drivesdk","4.1 MB"],["كتاب المادة — Physiology (2026-2027)","https://drive.google.com/file/d/1NuxS1bu-knjFW_JL1mDX62srLa3d7E90/view?usp=drivesdk","3.3 MB"]],
+      "biochemistry": [["Master Summary — Biochemistry (من غير الملغي)","https://drive.google.com/file/d/1Z6rPwx1j9GaFLe04ikQNvbPls1RKUFBm/view?usp=drivesdk","26.2 MB"],["كتاب المادة — Biochemistry (2026-2027)","https://drive.google.com/file/d/1VrL9Ar4lI5RL6vzcQKnQnTYffVQM2nNm/view?usp=drivesdk","2.6 MB"]],
+      "biology": [["Master Summary — Biology","https://drive.google.com/file/d/1w1nh4EwcRuEUoT4dw1lzeZAcVlKr-u_x/view?usp=drivesdk","4.1 MB"],["كتاب المادة — General Biology and Genetics (2026)","https://drive.google.com/file/d/10UtexcWDQsOS6Cu5BG0QeWdh8xH3FQHY/view?usp=drivesdk","6.0 MB"]],
+      "english": [["كتاب المادة — Medical Terminology (2026-2027)","https://drive.google.com/file/d/1qwPwnjGTKfdZCUh8oqg5PUHrLsQ9i32f/view?usp=drivesdk","14.4 MB"]],
+      "hospital-management": [["كتاب المادة — Hospital Management (2027)","https://drive.google.com/file/d/1alzDESiHJbZbGCTvYzDh9eAJN9856Ov5/view?usp=drivesdk","1.5 MB"]],
+      "human-rights": [["الاستراتيجية الوطنية لمكافحة الفساد","https://drive.google.com/file/d/1VQE2aqpzk06LEnYU7pPHoQPGeD9gZ_ee/view?usp=drivesdk","1.4 MB"],["الفصل الأول","https://drive.google.com/file/d/1VrkdRkdNxwN-PrMqvRjMrpfCKTOrmcgU/view?usp=drivesdk","8.3 MB"],["الفصل الثاني","https://drive.google.com/file/d/1lefXSxaQJ12o210tdcEMwyjHJRlZ_iig/view?usp=drivesdk","5.7 MB"],["الفصل الثالث","https://drive.google.com/file/d/1p1sF_0GVMf2ms9iFfGszOLN36LdBLuDv/view?usp=drivesdk","6.4 MB"]],
+      "grades": [["توزيع الدرجات والساعات المعتمدة","https://drive.google.com/file/d/1QXWsihgQ8ECDQIhvtYsPS8I7JMRzA3Ml/view?usp=drivesdk","81 KB"]]
+    };
+    var m = window.location.pathname.match(/^\/([a-z-]+)\/?$/);
+    if (!m || !BOOKS[m[1]]) return;
+    function add() {
+      if (document.getElementById("dv-subject-books")) return;
+      var sec = document.createElement("section");
+      sec.id = "dv-subject-books"; sec.setAttribute("dir", "rtl");
+      sec.style.cssText = "max-width:860px;margin:24px auto;padding:16px 20px;border:1px solid rgba(13,148,136,.45);border-radius:14px;font-family:inherit;line-height:1.9";
+      var h = document.createElement("h2"); h.textContent = "كتاب المادة والملخص"; h.style.cssText = "margin:0 0 8px;font-size:20px";
+      sec.appendChild(h);
+      BOOKS[m[1]].forEach(function (b) {
+        var p = document.createElement("p"); p.style.cssText = "margin:6px 0";
+        var a = document.createElement("a"); a.href = b[1]; a.target = "_blank"; a.rel = "noopener";
+        a.textContent = b[0] + " (" + b[2] + ")"; a.style.cssText = "color:#0d9488;font-weight:700";
+        p.appendChild(a); sec.appendChild(p);
+      });
+      document.body.appendChild(sec);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
+    setTimeout(add, 1500); setTimeout(add, 3500);
+  } catch (e) {}
+})();
