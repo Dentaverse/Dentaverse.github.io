@@ -253,7 +253,10 @@
 
 /* Dentaverse subject books (2026-12-28): Abdullah decision 26 Dec - no extra books
    section; each subject's book + Master Summary live inside its own subject page.
-   Links open from their Google Drive source. Port to build source. */
+   Links open from their Google Drive source.
+   28 Dec: the block is a page section, not a sticker on the end of the body. It sits inside
+   <main>, before the site footer, and wears the page's own section classes (file-group /
+   dv-extra-nav / dv-extra-link) so it lines up with the chapter groups above it. */
 (function () {
   try {
     var BOOKS = {
@@ -271,18 +274,35 @@
     if (!m || !BOOKS[m[1]]) return;
     function add() {
       if (document.getElementById("dv-subject-books")) return;
+      var main = document.querySelector("main");
+      if (!main) return;
       var sec = document.createElement("section");
-      sec.id = "dv-subject-books"; sec.setAttribute("dir", "rtl");
-      sec.style.cssText = "max-width:860px;margin:24px auto;padding:16px 20px;border:1px solid rgba(13,148,136,.45);border-radius:14px;font-family:inherit;line-height:1.9";
-      var h = document.createElement("h2"); h.textContent = "كتاب المادة والملخص"; h.style.cssText = "margin:0 0 8px;font-size:20px";
-      sec.appendChild(h);
+      sec.id = "dv-subject-books";
+      sec.className = "file-group";
+      sec.setAttribute("dir", "rtl");
+      var head = document.createElement("hgroup");
+      head.className = "file-group-head";
+      var label = document.createElement("p");
+      label.className = "file-group-label";
+      label.textContent = "من ملفات المادة";
+      var title = document.createElement("h2");
+      title.className = "file-group-heading";
+      title.textContent = "كتاب المادة والملخص";
+      head.appendChild(label); head.appendChild(title); sec.appendChild(head);
+      var wrap = document.createElement("div");
+      wrap.className = "dv-extra-nav";
       BOOKS[m[1]].forEach(function (b) {
-        var p = document.createElement("p"); p.style.cssText = "margin:6px 0";
-        var a = document.createElement("a"); a.href = b[1]; a.target = "_blank"; a.rel = "noopener";
-        a.textContent = b[0] + " (" + b[2] + ")"; a.style.cssText = "color:#0d9488;font-weight:700";
-        p.appendChild(a); sec.appendChild(p);
+        var a = document.createElement("a");
+        a.className = "dv-extra-link";
+        a.href = b[1]; a.target = "_blank"; a.rel = "noopener";
+        var t = document.createElement("span");
+        t.className = "dv-extra-link-ar";
+        t.textContent = b[0] + " (" + b[2] + ")";
+        a.appendChild(t); wrap.appendChild(a);
       });
-      document.body.appendChild(sec);
+      sec.appendChild(wrap);
+      var foot = main.querySelector("footer.dv-sitefoot");
+      if (foot) main.insertBefore(sec, foot); else main.appendChild(sec);
     }
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
     setTimeout(add, 1500); setTimeout(add, 3500);
