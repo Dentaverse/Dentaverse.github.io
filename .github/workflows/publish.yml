@@ -1,0 +1,80 @@
+name: publish
+
+# Building and publishing happen here, in the repo, with the repo's own token.
+# Only a change to build/ starts a run: the commit this workflow pushes touches
+# the site folders, not build/, so it cannot start another run. The message guard
+# covers the one file the build rewrites inside build/ (route-titles.json).
+on:
+  push:
+    branches: [main]
+    paths: ['build/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    if: ${{ !contains(github.event.head_commit.message || '', 'publish vm') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: install build dependencies
+        working-directory: build
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: build
+        id: build
+        env:
+          DV_ROOT: ${{ github.workspace }}/build
+          DV_OUT: /tmp/site2
+          DV_STAMP: vmci${{ github.run_number }}
+        run: |
+          cd build
+          node build.mjs 2>&1 | tail -5
+          test -f /tmp/site2/BUILD.txt
+          cat /tmp/site2/BUILD.txt
+          ls /tmp/site2 | wc -l
+
+      - name: content checks
+        run: |
+          cd /tmp/site2
+          python3 tools/ci/run_all.py 2>&1 | tail -30
+          python3 tools/ci/run_all.py > /tmp/ci.log 2>&1 || { cat /tmp/ci.log; exit 1; }
+          grep -q "ALL CHECKS PASSED" /tmp/ci.log
+
+      - name: publish
+        env:
+          STAMP: vmci${{ github.run_number }}
+        run: |
+          set -e
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "Dentaverse"
+          git config user.email "dentaverse@users.noreply.github.com"
+          git fetch -q origin main
+          git reset -q --hard origin/main
+          rm -rf chemistry chemistry.html print/chemistry print/chemistry.html rescue/chemistry rescue/chemistry.html
+          rsync -a --exclude '.git' --exclude 'vm[0-9a-z]*' /tmp/site2/ .
+          rsync -a "/tmp/site2/$STAMP" .
+          cp -f /tmp/site2/BUILD.txt BUILD.txt
+          for d in vm*; do [ "$d" = "$STAMP" ] || rm -rf "$d"; done
+          ls -d vm*
+          git add -A
+          git commit -q -m "publish $STAMP (automatic build from build/)"
+          git log --oneline -1
+          git push -q origin HEAD:main
