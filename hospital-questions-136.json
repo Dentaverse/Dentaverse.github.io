@@ -1,0 +1,2827 @@
+{
+ "subject": "hospital-management",
+ "build_base": "vmperf169",
+ "added": 136,
+ "by_chapter": {
+  "hospital-management-ch01": 8,
+  "hospital-management-ch05": 50,
+  "hospital-management-ch02": 23,
+  "hospital-management-ch03": 16,
+  "hospital-management-ch04": 31,
+  "hospital-management-ch06": 8
+ },
+ "questions": [
+  {
+   "chapter": "ch01",
+   "stemEn": "Blood bank is a __________.",
+   "optionsEn": [
+    "Outpatient Department",
+    "Accident & Emergency Department",
+    "Medical Department",
+    "Paramedical Department"
+   ],
+   "stem": "بنك الدم هو __________.",
+   "options": [
+    "قسم العيادات الخارجية",
+    "قسم الحوادث والطوارئ",
+    "قسم طبي",
+    "قسم مساعد طبي (Paramedical)"
+   ],
+   "answer_index": 3,
+   "explanation": "بنك الدم خدمة مساندة تشخيصية/علاجية مساعدة، فيُصنَّف ضمن الأقسام المساعدة الطبية.",
+   "explanationEn": "A blood bank is a supporting diagnostic/therapeutic service, classified as a paramedical department.",
+   "answer_text": "قسم مساعد طبي (Paramedical)"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "The department responsible for transfer and termination of employment is:",
+   "optionsEn": [
+    "Purchasing Department",
+    "Medical Records Department",
+    "Admitting Department",
+    "Personnel Department"
+   ],
+   "stem": "القسم المسؤول عن النقل وإنهاء الخدمة هو:",
+   "options": [
+    "قسم المشتريات",
+    "قسم السجلات الطبية",
+    "قسم الدخول",
+    "قسم شؤون العاملين"
+   ],
+   "answer_index": 3,
+   "explanation": "النقل وإنهاء الخدمة من مهام إدارة الموارد البشرية/شؤون العاملين.",
+   "explanationEn": "Transfers and termination of employment are personnel (human resources) functions.",
+   "answer_text": "قسم شؤون العاملين"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Efficiency in management refers to:",
+   "optionsEn": [
+    "Staff satisfaction",
+    "Goal attainment",
+    "Productivity only",
+    "Resource usage"
+   ],
+   "stem": "الكفاءة في الإدارة تشير إلى:",
+   "options": [
+    "رضا العاملين",
+    "تحقيق الأهداف",
+    "الإنتاجية فقط",
+    "استخدام الموارد"
+   ],
+   "answer_index": 3,
+   "explanation": "الكفاءة هي تحقيق النتائج بأقل موارد؛ أما تحقيق الأهداف فهو الفعالية.",
+   "explanationEn": "Efficiency means achieving results with minimal resources; goal attainment is effectiveness.",
+   "answer_text": "استخدام الموارد"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "__________ establish plans and goals that affect the entire organization.",
+   "optionsEn": [
+    "First-line managers",
+    "Middle managers",
+    "Board members",
+    "Top managers"
+   ],
+   "stem": "__________ يضعون الخطط والأهداف التي تؤثر في المنظمة كلها.",
+   "options": [
+    "مديرو الخط الأول",
+    "المديرون المتوسطون",
+    "أعضاء مجلس الإدارة",
+    "المديرون في الإدارة العليا"
+   ],
+   "answer_index": 3,
+   "explanation": "الإدارة العليا مسؤولة عن الخطط والأهداف على مستوى المنظمة بأكملها.",
+   "explanationEn": "Top managers are responsible for organization-wide plans and goals.",
+   "answer_text": "المديرون في الإدارة العليا"
+  },
+  {
+   "chapter": "ch01",
+   "stemEn": "In a closed-staff hospital:",
+   "optionsEn": [
+    "Nursing staff manage treatment",
+    "Only emergency cases are treated",
+    "Physicians are responsible for all medical care",
+    "Any community physician can admit patients"
+   ],
+   "stem": "في المستشفى ذي الطاقم الطبي المغلق (Closed-staff):",
+   "options": [
+    "طاقم التمريض يدير العلاج",
+    "تُعالج الحالات الطارئة فقط",
+    "الأطباء مسؤولون عن كل الرعاية الطبية",
+    "يمكن لأي طبيب في المجتمع إدخال المرضى"
+   ],
+   "answer_index": 2,
+   "explanation": "في نظام الطاقم المغلق يقتصر تقديم الرعاية الطبية على أطباء المستشفى المعتمدين/المتعاقدين، فهم المسؤولون عنها.",
+   "explanationEn": "In a closed-staff hospital, only the hospital's approved physicians provide and are responsible for medical care.",
+   "answer_text": "الأطباء مسؤولون عن كل الرعاية الطبية"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "The primary functional managerial activity involves:",
+   "optionsEn": [
+    "Staffing and directing employees",
+    "Establishing an overall strategy for achieving goals",
+    "Controlling employee performance",
+    "Motivating workers"
+   ],
+   "stem": "النشاط الإداري الوظيفي الأساسي الأول يتضمن:",
+   "options": [
+    "التوظيف وتوجيه العاملين",
+    "وضع استراتيجية عامة لتحقيق الأهداف",
+    "الرقابة على أداء العاملين",
+    "تحفيز العاملين"
+   ],
+   "answer_index": 1,
+   "explanation": "التخطيط هو الوظيفة الإدارية الأولى، ويشمل وضع الاستراتيجية لتحقيق الأهداف.",
+   "explanationEn": "Planning is the primary management function and involves setting strategy to achieve goals.",
+   "answer_text": "وضع استراتيجية عامة لتحقيق الأهداف"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Formal planning is characterized by:",
+   "optionsEn": [
+    "Short-term focus",
+    "Lack of shared goals",
+    "Being specific to one unit only",
+    "Being written and long-term"
+   ],
+   "stem": "يتميز التخطيط الرسمي بأنه:",
+   "options": [
+    "قصير المدى",
+    "يفتقر إلى أهداف مشتركة",
+    "خاص بوحدة واحدة فقط",
+    "مكتوب وطويل المدى"
+   ],
+   "answer_index": 3,
+   "explanation": "التخطيط الرسمي موثّق كتابةً ويغطي أهدافًا طويلة المدى للمنظمة.",
+   "explanationEn": "Formal planning is written/documented and long-term in scope.",
+   "answer_text": "مكتوب وطويل المدى"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "The goals related to profits and financial performance are:",
+   "optionsEn": [
+    "Real goals",
+    "Stated goals",
+    "Financial goals",
+    "Strategic goals"
+   ],
+   "stem": "الأهداف المتعلقة بالأرباح والأداء المالي هي:",
+   "options": [
+    "الأهداف الحقيقية",
+    "الأهداف المعلنة",
+    "الأهداف المالية",
+    "الأهداف الاستراتيجية"
+   ],
+   "answer_index": 2,
+   "explanation": "الأهداف التي تخص الربح والأداء المالي تُسمى أهدافًا مالية.",
+   "explanationEn": "Goals concerning profit and financial performance are financial goals.",
+   "answer_text": "الأهداف المالية"
+  },
+  {
+   "chapter": "ch01",
+   "stemEn": "All are secondary departments EXCEPT:",
+   "optionsEn": [
+    "HR Department",
+    "Billing Department",
+    "Training Department",
+    "Patient Care Department"
+   ],
+   "stem": "كل ما يلي أقسام ثانوية (مساندة) ما عدا:",
+   "options": [
+    "قسم الموارد البشرية",
+    "قسم الفواتير",
+    "قسم التدريب",
+    "قسم رعاية المرضى"
+   ],
+   "answer_index": 3,
+   "explanation": "رعاية المرضى قسم أساسي/أولي، بينما الموارد البشرية والفواتير والتدريب أقسام مساندة.",
+   "explanationEn": "Patient care is a primary department; HR, billing and training are secondary/supporting.",
+   "answer_text": "قسم رعاية المرضى"
+  },
+  {
+   "chapter": "ch01",
+   "stemEn": "__________ contain specialized units.",
+   "optionsEn": [
+    "General hospitals",
+    "Short-term hospitals",
+    "Public hospitals",
+    "Closed-staff hospitals"
+   ],
+   "stem": "__________ تحتوي على وحدات متخصصة.",
+   "options": [
+    "المستشفيات العامة",
+    "مستشفيات الإقامة القصيرة",
+    "المستشفيات العامة الحكومية",
+    "مستشفيات الطاقم المغلق"
+   ],
+   "answer_index": 0,
+   "explanation": "المستشفى العام يضم وحدات وأقسامًا متخصصة متعددة لخدمة حالات متنوعة.",
+   "explanationEn": "A general hospital contains multiple specialized units/departments for varied conditions.",
+   "answer_text": "المستشفيات العامة"
+  },
+  {
+   "chapter": "ch01",
+   "stemEn": "A hospital with more than 500 beds is considered:",
+   "optionsEn": [
+    "Teaching",
+    "Large",
+    "Medium",
+    "Small"
+   ],
+   "stem": "المستشفى الذي يزيد عدد أسرّته عن 500 سرير يُعدّ:",
+   "options": [
+    "تعليميًا",
+    "كبيرًا",
+    "متوسطًا",
+    "صغيرًا"
+   ],
+   "answer_index": 1,
+   "explanation": "بحسب التصنيف بالحجم، أكثر من 500 سرير يعني مستشفى كبيرًا.",
+   "explanationEn": "By bed-size classification, more than 500 beds is a large hospital.",
+   "answer_text": "كبيرًا"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "A one-time plan specifically designed to meet the needs of a unique situation is called:",
+   "optionsEn": [
+    "Single-Use Plan",
+    "Standing Plan",
+    "Operational Plan",
+    "Directional Plan"
+   ],
+   "stem": "الخطة التي تُصمَّم لمرة واحدة لتلبية حاجة موقف فريد تُسمى:",
+   "options": [
+    "خطة للاستخدام الواحد",
+    "خطة دائمة",
+    "خطة تشغيلية",
+    "خطة توجيهية"
+   ],
+   "answer_index": 0,
+   "explanation": "الخطة أحادية الاستخدام تُعدّ لموقف محدد لا يتكرر بنفس الصورة.",
+   "explanationEn": "A single-use plan is designed once for a unique, non-recurring situation.",
+   "answer_text": "خطة للاستخدام الواحد"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "SMART goals are all EXCEPT:",
+   "optionsEn": [
+    "Ambiguous",
+    "Measurable",
+    "Time-framed",
+    "Specific"
+   ],
+   "stem": "أهداف SMART هي كل ما يلي ما عدا:",
+   "options": [
+    "غامضة",
+    "قابلة للقياس",
+    "محددة زمنيًا",
+    "محددة"
+   ],
+   "answer_index": 0,
+   "explanation": "أهداف SMART محددة وقابلة للقياس ومحددة زمنيًا، وليست غامضة.",
+   "explanationEn": "SMART goals are specific, measurable and time-framed, not ambiguous.",
+   "answer_text": "غامضة"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Strategic planning is mainly carried out by:",
+   "optionsEn": [
+    "Lower management levels",
+    "Middle management levels",
+    "Higher management levels",
+    "Operational units"
+   ],
+   "stem": "يُجرى التخطيط الاستراتيجي أساسًا بواسطة:",
+   "options": [
+    "مستويات الإدارة الدنيا",
+    "مستويات الإدارة الوسطى",
+    "مستويات الإدارة العليا",
+    "الوحدات التشغيلية"
+   ],
+   "answer_index": 2,
+   "explanation": "التخطيط الاستراتيجي مسؤولية الإدارة العليا لأنه يخص المنظمة كلها وطويل المدى.",
+   "explanationEn": "Strategic planning is done by top management as it is organization-wide and long-term.",
+   "answer_text": "مستويات الإدارة العليا"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Analyzing the environment includes:",
+   "optionsEn": [
+    "All of the above",
+    "Forecasting",
+    "Environmental scanning",
+    "Benchmarking"
+   ],
+   "stem": "تحليل البيئة يشمل:",
+   "options": [
+    "كل ما سبق",
+    "التنبؤ",
+    "المسح البيئي",
+    "المقارنة المرجعية (Benchmarking)"
+   ],
+   "answer_index": 0,
+   "explanation": "تحليل البيئة يستخدم المسح والتنبؤ والمقارنة المرجعية معًا.",
+   "explanationEn": "Environmental analysis uses scanning, forecasting and benchmarking.",
+   "answer_text": "كل ما سبق"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Budgets are best described as:",
+   "optionsEn": [
+    "Numerical plans for allocating resources",
+    "Schedules of activities",
+    "Verbal plans",
+    "Competitive analysis tools"
+   ],
+   "stem": "تُوصف الميزانيات على أفضل وجه بأنها:",
+   "options": [
+    "خطط رقمية لتخصيص الموارد",
+    "جداول أنشطة",
+    "خطط شفوية",
+    "أدوات تحليل تنافسي"
+   ],
+   "answer_index": 0,
+   "explanation": "الميزانية خطة معبَّر عنها بأرقام لتخصيص الموارد.",
+   "explanationEn": "A budget is a numerical plan for allocating resources.",
+   "answer_text": "خطط رقمية لتخصيص الموارد"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Strategic planning primarily focuses on:",
+   "optionsEn": [
+    "Departmental supervision",
+    "Routine activities",
+    "Immediate problem solving",
+    "Organizational goals"
+   ],
+   "stem": "يركز التخطيط الاستراتيجي أساسًا على:",
+   "options": [
+    "الإشراف على الأقسام",
+    "الأنشطة الروتينية",
+    "حل المشكلات الفوري",
+    "أهداف المنظمة"
+   ],
+   "answer_index": 3,
+   "explanation": "التخطيط الاستراتيجي يركز على أهداف المنظمة الكلية واتجاهها طويل المدى.",
+   "explanationEn": "Strategic planning focuses on overall organizational goals and long-term direction.",
+   "answer_text": "أهداف المنظمة"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Which of the following is a benefit of planning?",
+   "optionsEn": [
+    "Eliminates competition",
+    "Increases duplication of work",
+    "Minimizes risks and uncertainty",
+    "Reduces coordination"
+   ],
+   "stem": "أي مما يلي من فوائد التخطيط؟",
+   "options": [
+    "يلغي المنافسة",
+    "يزيد ازدواج العمل",
+    "يقلل المخاطر وعدم اليقين",
+    "يقلل التنسيق"
+   ],
+   "answer_index": 2,
+   "explanation": "التخطيط يستبق التغيرات فيقلل المخاطر وعدم اليقين.",
+   "explanationEn": "Planning anticipates change, minimizing risk and uncertainty.",
+   "answer_text": "يقلل المخاطر وعدم اليقين"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Goals in planning are defined as:",
+   "optionsEn": [
+    "Desired outcomes of the organization",
+    "Financial budgets",
+    "Rules and procedures",
+    "Daily activities"
+   ],
+   "stem": "تُعرَّف الأهداف في التخطيط بأنها:",
+   "options": [
+    "النتائج المرغوبة للمنظمة",
+    "الميزانيات المالية",
+    "القواعد والإجراءات",
+    "الأنشطة اليومية"
+   ],
+   "answer_index": 0,
+   "explanation": "الهدف هو النتيجة المرغوب تحقيقها.",
+   "explanationEn": "A goal is a desired outcome to be achieved.",
+   "answer_text": "النتائج المرغوبة للمنظمة"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Internal environmental analysis focuses on:",
+   "optionsEn": [
+    "Political forces only",
+    "Factors the organization cannot control",
+    "Market competition",
+    "Resources and internal processes"
+   ],
+   "stem": "يركز تحليل البيئة الداخلية على:",
+   "options": [
+    "القوى السياسية فقط",
+    "عوامل لا تستطيع المنظمة التحكم فيها",
+    "منافسة السوق",
+    "الموارد والعمليات الداخلية"
+   ],
+   "answer_index": 3,
+   "explanation": "التحليل الداخلي يفحص موارد المنظمة وعملياتها وقدراتها.",
+   "explanationEn": "Internal analysis examines the organization's resources and internal processes.",
+   "answer_text": "الموارد والعمليات الداخلية"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "SWOT analysis is used to:",
+   "optionsEn": [
+    "Measure employee performance",
+    "Allocate budgets",
+    "Develop schedules",
+    "Identify strengths, weaknesses, opportunities, and threats"
+   ],
+   "stem": "يُستخدم تحليل SWOT من أجل:",
+   "options": [
+    "قياس أداء العاملين",
+    "تخصيص الميزانيات",
+    "وضع الجداول",
+    "تحديد نقاط القوة والضعف والفرص والتهديدات"
+   ],
+   "answer_index": 3,
+   "explanation": "SWOT يحدد نقاط القوة والضعف داخليًا والفرص والتهديدات خارجيًا.",
+   "explanationEn": "SWOT identifies internal strengths/weaknesses and external opportunities/threats.",
+   "answer_text": "تحديد نقاط القوة والضعف والفرص والتهديدات"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Strengths and weaknesses are identified through:",
+   "optionsEn": [
+    "External analysis",
+    "Benchmarking",
+    "Market analysis",
+    "Internal analysis"
+   ],
+   "stem": "تُحدَّد نقاط القوة والضعف من خلال:",
+   "options": [
+    "التحليل الخارجي",
+    "المقارنة المرجعية",
+    "تحليل السوق",
+    "التحليل الداخلي"
+   ],
+   "answer_index": 3,
+   "explanation": "نقاط القوة والضعف عوامل داخلية تُكتشف بالتحليل الداخلي.",
+   "explanationEn": "Strengths and weaknesses are internal factors found by internal analysis.",
+   "answer_text": "التحليل الداخلي"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Adoption of new clinical technology represents:",
+   "optionsEn": [
+    "Internal force for change",
+    "Human change",
+    "External force for change",
+    "Structural change"
+   ],
+   "stem": "تبنّي تقنية سريرية جديدة يمثل:",
+   "options": [
+    "قوة داخلية للتغيير",
+    "تغييرًا بشريًا",
+    "قوة خارجية للتغيير",
+    "تغييرًا هيكليًا"
+   ],
+   "answer_index": 2,
+   "explanation": "التقنية قوة خارجية تدفع المنظمة إلى التغيير.",
+   "explanationEn": "Technology is an external force driving organizational change.",
+   "answer_text": "قوة خارجية للتغيير"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "Gaining competitive advantage allows an organization to:",
+   "optionsEn": [
+    "Eliminate all risks",
+    "Reduce employees",
+    "Match competitors' performance",
+    "Outperform competitors"
+   ],
+   "stem": "اكتساب ميزة تنافسية يتيح للمنظمة أن:",
+   "options": [
+    "تلغي كل المخاطر",
+    "تقلل العاملين",
+    "تطابق أداء المنافسين",
+    "تتفوق على المنافسين"
+   ],
+   "answer_index": 3,
+   "explanation": "الميزة التنافسية تعني أداءً يفوق المنافسين.",
+   "explanationEn": "Competitive advantage means outperforming competitors.",
+   "answer_text": "تتفوق على المنافسين"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "The first phase of the strategic planning process is:",
+   "optionsEn": [
+    "Evaluation",
+    "Situation analysis",
+    "Strategy formulation",
+    "Direction"
+   ],
+   "stem": "المرحلة الأولى من عملية التخطيط الاستراتيجي هي:",
+   "options": [
+    "التقييم",
+    "تحليل الموقف",
+    "صياغة الاستراتيجية",
+    "الاتجاه"
+   ],
+   "answer_index": 1,
+   "explanation": "تبدأ العملية بتحليل الموقف الحالي وبيئة المنظمة قبل تحديد الاتجاه وصياغة الاستراتيجية.",
+   "explanationEn": "The process starts with situation analysis of the current position and environment.",
+   "answer_text": "تحليل الموقف"
+  },
+  {
+   "chapter": "ch03",
+   "stemEn": "The evaluation phase of strategic planning aims to:",
+   "optionsEn": [
+    "Allocate resources",
+    "Develop operational plans",
+    "Set new goals",
+    "Assess effectiveness and take corrective actions"
+   ],
+   "stem": "تهدف مرحلة التقييم في التخطيط الاستراتيجي إلى:",
+   "options": [
+    "تخصيص الموارد",
+    "وضع خطط تشغيلية",
+    "وضع أهداف جديدة",
+    "تقييم الفعالية واتخاذ إجراءات تصحيحية"
+   ],
+   "answer_index": 3,
+   "explanation": "التقييم يقيس فعالية الاستراتيجية ويصحح الانحرافات.",
+   "explanationEn": "Evaluation assesses effectiveness and triggers corrective action.",
+   "answer_text": "تقييم الفعالية واتخاذ إجراءات تصحيحية"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Programmed decisions are used for:",
+   "optionsEn": [
+    "Routine problems",
+    "Strategic issues",
+    "Complex problems",
+    "New problems"
+   ],
+   "stem": "تُستخدم القرارات المبرمجة من أجل:",
+   "options": [
+    "المشكلات الروتينية",
+    "القضايا الاستراتيجية",
+    "المشكلات المعقدة",
+    "المشكلات الجديدة"
+   ],
+   "answer_index": 0,
+   "explanation": "القرارات المبرمجة تعالج مشكلات روتينية متكررة بإجراءات جاهزة.",
+   "explanationEn": "Programmed decisions handle routine, recurring problems by established procedures.",
+   "answer_text": "المشكلات الروتينية"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Job analysis primarily aims to:",
+   "optionsEn": [
+    "Increase salary",
+    "Improve discipline",
+    "Understand and optimize a job",
+    "Reduce workforce"
+   ],
+   "stem": "يهدف تحليل الوظيفة أساسًا إلى:",
+   "options": [
+    "زيادة الراتب",
+    "تحسين الانضباط",
+    "فهم الوظيفة وتحسينها",
+    "تقليل القوى العاملة"
+   ],
+   "answer_index": 2,
+   "explanation": "تحليل الوظيفة يجمع معلومات عنها لفهمها وتحسين تصميمها ومتطلباتها.",
+   "explanationEn": "Job analysis gathers information to understand and optimize the job.",
+   "answer_text": "فهم الوظيفة وتحسينها"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "The most time-consuming data collection method is:",
+   "optionsEn": [
+    "Employee diary",
+    "Observation",
+    "Interview",
+    "Questionnaire"
+   ],
+   "stem": "طريقة جمع البيانات الأكثر استهلاكًا للوقت هي:",
+   "options": [
+    "مذكرات العامل",
+    "الملاحظة",
+    "المقابلة",
+    "الاستبيان"
+   ],
+   "answer_index": 1,
+   "explanation": "الملاحظة المباشرة تستغرق وقتًا طويلًا مقارنة بالاستبيان والمقابلة.",
+   "explanationEn": "Direct observation is the most time-consuming data-collection method.",
+   "answer_text": "الملاحظة"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Flexitime refers to:",
+   "optionsEn": [
+    "Choosing working hours",
+    "Sharing jobs",
+    "Compressed workweek",
+    "Working from home"
+   ],
+   "stem": "العمل المرن زمنيًا (Flexitime) يعني:",
+   "options": [
+    "اختيار ساعات العمل",
+    "تقاسم الوظائف",
+    "أسبوع عمل مضغوط",
+    "العمل من المنزل"
+   ],
+   "answer_index": 0,
+   "explanation": "Flexitime يتيح للعامل اختيار ساعات بدء وانتهاء عمله ضمن حدود محددة.",
+   "explanationEn": "Flexitime lets employees choose their working hours within set limits.",
+   "answer_text": "اختيار ساعات العمل"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Orientation mainly helps new employees to:",
+   "optionsEn": [
+    "Understand the organization and job",
+    "Avoid appraisal",
+    "Increase salary",
+    "Improve promotion chances"
+   ],
+   "stem": "تساعد التهيئة (Orientation) العاملين الجدد أساسًا على:",
+   "options": [
+    "فهم المنظمة والوظيفة",
+    "تجنب التقييم",
+    "زيادة الراتب",
+    "تحسين فرص الترقية"
+   ],
+   "answer_index": 0,
+   "explanation": "التهيئة تعرّف العامل الجديد بالمنظمة ووظيفته وسياساتها.",
+   "explanationEn": "Orientation familiarizes new employees with the organization and their job.",
+   "answer_text": "فهم المنظمة والوظيفة"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Resistance to change due to fear of job security is caused by:",
+   "optionsEn": [
+    "Facilitation",
+    "Uncertainty",
+    "Different perceptions",
+    "Self-interest"
+   ],
+   "stem": "مقاومة التغيير بسبب الخوف على الأمان الوظيفي سببها:",
+   "options": [
+    "التيسير",
+    "عدم اليقين",
+    "اختلاف التصورات",
+    "المصلحة الذاتية"
+   ],
+   "answer_index": 3,
+   "explanation": "الخوف على الوظيفة والمكاسب الشخصية مقاومة بدافع المصلحة الذاتية.",
+   "explanationEn": "Fear for one's job and personal interests is self-interest resistance.",
+   "answer_text": "المصلحة الذاتية"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Training differs from development because training is:",
+   "optionsEn": [
+    "Job-specific",
+    "Career-oriented",
+    "Long-term",
+    "Self-directed"
+   ],
+   "stem": "يختلف التدريب عن التطوير لأن التدريب:",
+   "options": [
+    "خاص بالوظيفة",
+    "موجه للمسار المهني",
+    "طويل المدى",
+    "ذاتي التوجيه"
+   ],
+   "answer_index": 0,
+   "explanation": "التدريب قصير المدى ويركز على مهارات الوظيفة الحالية، والتطوير لمستقبل المسار المهني.",
+   "explanationEn": "Training is short-term and job-specific; development is for future career growth.",
+   "answer_text": "خاص بالوظيفة"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "The ADDIE model starts with:",
+   "optionsEn": [
+    "Development",
+    "Analysis",
+    "Design",
+    "Evaluation"
+   ],
+   "stem": "يبدأ نموذج ADDIE بـ:",
+   "options": [
+    "التطوير",
+    "التحليل",
+    "التصميم",
+    "التقييم"
+   ],
+   "answer_index": 1,
+   "explanation": "ADDIE: تحليل ثم تصميم ثم تطوير ثم تنفيذ ثم تقييم.",
+   "explanationEn": "ADDIE begins with Analysis, then Design, Development, Implementation, Evaluation.",
+   "answer_text": "التحليل"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "Electronic Medical Record (EMR) differs from Electronic Health Record (EHR) because EMR:",
+   "optionsEn": [
+    "Is limited to one organization",
+    "Is paper-based",
+    "Includes wellness data",
+    "Can be shared across institutions"
+   ],
+   "stem": "يختلف السجل الطبي الإلكتروني (EMR) عن السجل الصحي الإلكتروني (EHR) لأن EMR:",
+   "options": [
+    "مقتصر على منظمة واحدة",
+    "ورقي",
+    "يشمل بيانات العافية",
+    "يمكن مشاركته بين المؤسسات"
+   ],
+   "answer_index": 0,
+   "explanation": "EMR سجل داخل منشأة واحدة، بينما EHR أشمل ويُشارك بين المؤسسات.",
+   "explanationEn": "EMR is limited to one organization; EHR is broader and shared across institutions.",
+   "answer_text": "مقتصر على منظمة واحدة"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "Telemedicine mainly aims to:",
+   "optionsEn": [
+    "Improve billing",
+    "Replace hospitals",
+    "Provide remote clinical care",
+    "Reduce staff"
+   ],
+   "stem": "تهدف الرعاية الطبية عن بُعد (Telemedicine) أساسًا إلى:",
+   "options": [
+    "تحسين الفواتير",
+    "استبدال المستشفيات",
+    "تقديم رعاية سريرية عن بُعد",
+    "تقليل العاملين"
+   ],
+   "answer_index": 2,
+   "explanation": "Telemedicine تقدم رعاية سريرية للمريض عن بُعد بتقنيات الاتصال.",
+   "explanationEn": "Telemedicine provides remote clinical care via communication technology.",
+   "answer_text": "تقديم رعاية سريرية عن بُعد"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "A Personal Health Record (PHR) is managed by:",
+   "optionsEn": [
+    "Hospital",
+    "Patient",
+    "Insurance company",
+    "Physician"
+   ],
+   "stem": "السجل الصحي الشخصي (PHR) يديره:",
+   "options": [
+    "المستشفى",
+    "المريض",
+    "شركة التأمين",
+    "الطبيب"
+   ],
+   "answer_index": 1,
+   "explanation": "PHR يملكه ويديره المريض نفسه.",
+   "explanationEn": "A PHR is owned and managed by the patient.",
+   "answer_text": "المريض"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Identifying what types of training methods to use is done mainly during:",
+   "optionsEn": [
+    "Implementation",
+    "Design",
+    "Analysis",
+    "Evaluation"
+   ],
+   "stem": "تحديد أنواع أساليب التدريب المستخدمة يتم أساسًا أثناء:",
+   "options": [
+    "التنفيذ",
+    "التصميم",
+    "التحليل",
+    "التقييم"
+   ],
+   "answer_index": 1,
+   "explanation": "في مرحلة التصميم من ADDIE تُختار أساليب ووسائل التدريب.",
+   "explanationEn": "Training methods are selected in the Design phase of ADDIE.",
+   "answer_text": "التصميم"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "In healthcare, products include:",
+   "optionsEn": [
+    "Equipment",
+    "Services and ideas",
+    "Buildings",
+    "Drugs only"
+   ],
+   "stem": "في الرعاية الصحية، تشمل المنتجات:",
+   "options": [
+    "المعدات",
+    "الخدمات والأفكار",
+    "المباني",
+    "الأدوية فقط"
+   ],
+   "answer_index": 1,
+   "explanation": "منتج الرعاية الصحية أساسًا خدمة، ويشمل أيضًا الأفكار، لا سلعًا مادية فقط.",
+   "explanationEn": "The healthcare product is primarily services, and also ideas, not only tangible goods.",
+   "answer_text": "الخدمات والأفكار"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Promotion includes:",
+   "optionsEn": [
+    "Advertising and publicity",
+    "Pricing strategy",
+    "Location selection",
+    "Service delivery only"
+   ],
+   "stem": "يشمل الترويج:",
+   "options": [
+    "الإعلان والدعاية",
+    "استراتيجية التسعير",
+    "اختيار الموقع",
+    "تقديم الخدمة فقط"
+   ],
+   "answer_index": 0,
+   "explanation": "الترويج يشمل الإعلان والدعاية والعلاقات العامة والبيع الشخصي.",
+   "explanationEn": "Promotion includes advertising, publicity, public relations and personal selling.",
+   "answer_text": "الإعلان والدعاية"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Healthcare marketing should prioritize:",
+   "optionsEn": [
+    "Wants only",
+    "Advertising",
+    "Medical needs",
+    "Profit only"
+   ],
+   "stem": "ينبغي أن تعطي أولوية تسويق الرعاية الصحية لـ:",
+   "options": [
+    "الرغبات فقط",
+    "الإعلان",
+    "الاحتياجات الطبية",
+    "الربح فقط"
+   ],
+   "answer_index": 2,
+   "explanation": "تسويق الرعاية الصحية يجب أن يقدّم الاحتياجات الطبية الحقيقية على الرغبات والربح.",
+   "explanationEn": "Healthcare marketing should prioritize genuine medical needs over wants and profit.",
+   "answer_text": "الاحتياجات الطبية"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "A structured orientation program refers to:",
+   "optionsEn": [
+    "Informal orientation",
+    "Formal orientation",
+    "Serial orientation",
+    "Disjunctive orientation"
+   ],
+   "stem": "برنامج التهيئة المنظم يشير إلى:",
+   "options": [
+    "تهيئة غير رسمية",
+    "تهيئة رسمية",
+    "تهيئة متسلسلة",
+    "تهيئة منفصلة"
+   ],
+   "answer_index": 1,
+   "explanation": "البرنامج المنظم والمخطط تهيئة رسمية.",
+   "explanationEn": "A structured, planned program is formal orientation.",
+   "answer_text": "تهيئة رسمية"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "Healthcare Information Technology (HIT) involves:",
+   "optionsEn": [
+    "Paper-based health records",
+    "Managing and exchanging health information",
+    "Clinical decision-making only",
+    "Medical devices used in hospitals"
+   ],
+   "stem": "تتضمن تقنية المعلومات الصحية (HIT):",
+   "options": [
+    "السجلات الصحية الورقية",
+    "إدارة المعلومات الصحية وتبادلها",
+    "اتخاذ القرار السريري فقط",
+    "الأجهزة الطبية المستخدمة في المستشفيات"
+   ],
+   "answer_index": 1,
+   "explanation": "HIT هي استخدام التقنية لإدارة المعلومات الصحية وتبادلها إلكترونيًا.",
+   "explanationEn": "HIT is using technology to manage and exchange health information electronically.",
+   "answer_text": "إدارة المعلومات الصحية وتبادلها"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "Which of the following is a value of EMR and EHR?",
+   "optionsEn": [
+    "Reduced patient access",
+    "Increased medication errors",
+    "Increased paperwork",
+    "Improved quality and patient safety"
+   ],
+   "stem": "أي مما يلي قيمة للسجلين EMR وEHR؟",
+   "options": [
+    "تقليل وصول المريض",
+    "زيادة أخطاء الأدوية",
+    "زيادة الأعمال الورقية",
+    "تحسين الجودة وسلامة المريض"
+   ],
+   "answer_index": 3,
+   "explanation": "السجلات الإلكترونية تحسن الجودة وسلامة المريض وتقلل الأخطاء.",
+   "explanationEn": "Electronic records improve quality and patient safety and reduce errors.",
+   "answer_text": "تحسين الجودة وسلامة المريض"
+  },
+  {
+   "chapter": "ch01",
+   "stemEn": "According to WHO, health is defined as:",
+   "optionsEn": [
+    "Ability to work productively",
+    "Absence of disease",
+    "Physical well-being only",
+    "Complete physical, mental, and social well-being"
+   ],
+   "stem": "بحسب منظمة الصحة العالمية، تُعرَّف الصحة بأنها:",
+   "options": [
+    "القدرة على العمل بإنتاجية",
+    "غياب المرض",
+    "العافية البدنية فقط",
+    "العافية الكاملة بدنيًا وعقليًا واجتماعيًا"
+   ],
+   "answer_index": 3,
+   "explanation": "تعريف WHO: حالة عافية كاملة بدنية وعقلية واجتماعية، لا مجرد غياب المرض.",
+   "explanationEn": "WHO defines health as complete physical, mental and social well-being, not merely absence of disease.",
+   "answer_text": "العافية الكاملة بدنيًا وعقليًا واجتماعيًا"
+  },
+  {
+   "chapter": "ch01",
+   "stemEn": "Hospitals owned and controlled by government are called:",
+   "optionsEn": [
+    "Voluntary hospitals",
+    "Public hospitals",
+    "Proprietary hospitals",
+    "Private hospitals"
+   ],
+   "stem": "المستشفيات المملوكة والخاضعة لسيطرة الحكومة تُسمى:",
+   "options": [
+    "مستشفيات تطوعية",
+    "مستشفيات عامة حكومية",
+    "مستشفيات ربحية خاصة",
+    "مستشفيات خاصة"
+   ],
+   "answer_index": 1,
+   "explanation": "المستشفيات الحكومية ملكيتها وإدارتها للدولة وتُسمى عامة.",
+   "explanationEn": "Government-owned and controlled hospitals are public hospitals.",
+   "answer_text": "مستشفيات عامة حكومية"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Marketing is best defined as a process concerned primarily with:",
+   "optionsEn": [
+    "Managing hospital finances",
+    "Regulating healthcare policies",
+    "Controlling patient behavior",
+    "Communicating the value of a product to customers"
+   ],
+   "stem": "يُعرَّف التسويق على أفضل وجه بأنه عملية تهتم أساسًا بـ:",
+   "options": [
+    "إدارة مالية المستشفى",
+    "تنظيم سياسات الرعاية الصحية",
+    "التحكم في سلوك المريض",
+    "إيصال قيمة منتج إلى العملاء"
+   ],
+   "answer_index": 3,
+   "explanation": "التسويق يخلق قيمة ويوصلها للعملاء ويبادلها معهم.",
+   "explanationEn": "Marketing creates, communicates and delivers value to customers.",
+   "answer_text": "إيصال قيمة منتج إلى العملاء"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "Healthcare information systems are used only by clinicians.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "تُستخدم نظم المعلومات الصحية بواسطة الأطباء السريريين فقط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 1,
+   "explanation": "يستخدمها أيضًا الإداريون والتمريض والفواتير والمرضى وغيرهم.",
+   "explanationEn": "HCIS are also used by administrators, nurses, billing staff, patients and others.",
+   "answer_text": "خطأ"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "Telemedicine and telehealth mean exactly the same thing.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "الرعاية الطبية عن بُعد (Telemedicine) والصحة عن بُعد (Telehealth) تعنيان الشيء نفسه تمامًا.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 1,
+   "explanation": "Telehealth أوسع، تشمل خدمات غير سريرية كالتعليم والمتابعة، وTelemedicine سريرية.",
+   "explanationEn": "Telehealth is broader, including non-clinical services; telemedicine is clinical care.",
+   "answer_text": "خطأ"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Marketing research involves systematic data collection from customers.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "يتضمن بحث التسويق جمع بيانات منهجي من العملاء.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 0,
+   "explanation": "بحث التسويق جمع وتحليل منهجي لبيانات العملاء والسوق.",
+   "explanationEn": "Marketing research is systematic collection and analysis of customer/market data.",
+   "answer_text": "صح"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Promotion is the only element of the marketing mix.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "الترويج هو العنصر الوحيد في المزيج التسويقي.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 1,
+   "explanation": "المزيج يشمل المنتج والسعر والمكان والترويج وغيرها.",
+   "explanationEn": "The marketing mix also includes product, price and place.",
+   "answer_text": "خطأ"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Development focuses on career growth and future possibilities.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "يركز التطوير على النمو المهني وإمكانيات المستقبل.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 0,
+   "explanation": "التطوير طويل المدى لإعداد العامل لأدوار مستقبلية ونمو مساره المهني.",
+   "explanationEn": "Development is long-term, preparing employees for future roles and career growth.",
+   "answer_text": "صح"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Hospital management aims to achieve high efficiency and high effectiveness.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "تهدف إدارة المستشفى إلى تحقيق كفاءة عالية وفعالية عالية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 0,
+   "explanation": "الإدارة الجيدة تحقق الأهداف (فعالية) بأقل موارد (كفاءة).",
+   "explanationEn": "Good management achieves goals (effectiveness) with minimal resources (efficiency).",
+   "answer_text": "صح"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Organizational marketing success requires pressure, capacity, vision, and an action plan.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "يتطلب نجاح التسويق في المنظمة ضغطًا وقدرة ورؤية وخطة عمل.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 0,
+   "explanation": "نجاح التسويق يحتاج دافعًا/ضغطًا وقدرة تنفيذ ورؤية واضحة وخطة عمل.",
+   "explanationEn": "Marketing success needs pressure/motivation, capacity, vision and an action plan.",
+   "answer_text": "صح"
+  },
+  {
+   "chapter": "ch06",
+   "stemEn": "Administrative information includes scheduling and billing.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "تشمل المعلومات الإدارية الجدولة والفواتير.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 0,
+   "explanation": "الجدولة والفواتير والقبول معلومات إدارية في نظم المعلومات الصحية.",
+   "explanationEn": "Scheduling, billing and admission are administrative information in HCIS.",
+   "answer_text": "صح"
+  },
+  {
+   "chapter": "ch01",
+   "stemEn": "Health plays a vital role in human resources development and economic growth.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "تلعب الصحة دورًا حيويًا في تنمية الموارد البشرية والنمو الاقتصادي.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 0,
+   "explanation": "السكان الأصحاء أكثر إنتاجية، فتدعم الصحة التنمية والنمو الاقتصادي.",
+   "explanationEn": "A healthy population is more productive, supporting development and economic growth.",
+   "answer_text": "صح"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Orientation is a random and unplanned activity.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "التهيئة نشاط عشوائي وغير مخطط.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 1,
+   "explanation": "التهيئة برنامج مخطط ومنظم لاستقبال العاملين الجدد.",
+   "explanationEn": "Orientation is a planned, structured program for new employees.",
+   "answer_text": "خطأ"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Training is a long-term process focused on future roles.",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "stem": "التدريب عملية طويلة المدى تركز على الأدوار المستقبلية.",
+   "options": [
+    "صح",
+    "خطأ"
+   ],
+   "answer_index": 1,
+   "explanation": "التدريب قصير المدى للوظيفة الحالية؛ والتطوير هو طويل المدى للأدوار المستقبلية.",
+   "explanationEn": "Training is short-term for the current job; development is long-term for future roles.",
+   "answer_text": "خطأ"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "What is organizational change?",
+   "optionsEn": [
+    "Moving an organization from one state of affairs to another",
+    "Changing only the manager",
+    "Reducing the organization’s expenses",
+    "Increasing the number of employees"
+   ],
+   "stem": "ما التغيير التنظيمي؟",
+   "options": [
+    "نقل المنظمة من وضع قائم إلى وضع آخر",
+    "تغيير المدير فقط",
+    "تقليل مصروفات المنظمة",
+    "زيادة عدد الموظفين"
+   ],
+   "answer_index": 0,
+   "explanation": "التغيير التنظيمي هو انتقال المنظمة من حالتها الحالية إلى حالة مختلفة في الهيكل أو العمليات أو السلوك.",
+   "explanationEn": "Organizational change is moving an organization from its current state of affairs to a different one.",
+   "answer_text": "نقل المنظمة من وضع قائم إلى وضع آخر"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Which of the following is an external force for organizational change?",
+   "optionsEn": [
+    "Nature of workforce",
+    "Management deficiencies",
+    "Change in managerial personnel",
+    "Technology"
+   ],
+   "stem": "أي مما يلي يُعد قوة خارجية تدفع إلى التغيير التنظيمي؟",
+   "options": [
+    "طبيعة القوى العاملة",
+    "قصور الإدارة",
+    "تغيير القيادات الإدارية",
+    "التكنولوجيا"
+   ],
+   "answer_index": 3,
+   "explanation": "التكنولوجيا تأتي من البيئة الخارجية، بينما طبيعة القوى العاملة والقيادات وقصور الإدارة عوامل داخلية.",
+   "explanationEn": "Technology comes from the external environment, while workforce nature, managerial personnel and management deficiencies are internal.",
+   "answer_text": "التكنولوجيا"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Changes in consumers’ needs, desires, and expectations are related to:",
+   "optionsEn": [
+    "Marketing conditions",
+    "Managerial personnel",
+    "Nature of workforce",
+    "Technology"
+   ],
+   "stem": "ترتبط التغيرات في احتياجات المستهلكين ورغباتهم وتوقعاتهم بـ:",
+   "options": [
+    "ظروف التسويق",
+    "القيادات الإدارية",
+    "طبيعة القوى العاملة",
+    "التكنولوجيا"
+   ],
+   "answer_index": 0,
+   "explanation": "تغير احتياجات العملاء وتوقعاتهم جزء من ظروف السوق والتسويق التي تضغط على المنظمة للتغيير.",
+   "explanationEn": "Changing consumer needs and expectations are part of market/marketing conditions pressing the organization to change.",
+   "answer_text": "ظروف التسويق"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Change in managerial personnel is classified as:",
+   "optionsEn": [
+    "An internal force",
+    "A marketing force",
+    "A technological force",
+    "An external force"
+   ],
+   "stem": "يُصنَّف تغيير القيادات الإدارية على أنه:",
+   "options": [
+    "قوة داخلية",
+    "قوة تسويقية",
+    "قوة تكنولوجية",
+    "قوة خارجية"
+   ],
+   "answer_index": 0,
+   "explanation": "تغيير الأشخاص في المناصب الإدارية يحدث داخل المنظمة، فهو قوة داخلية للتغيير.",
+   "explanationEn": "A change in managerial personnel happens inside the organization, so it is an internal force for change.",
+   "answer_text": "قوة داخلية"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Organizations may need change to avoid developing:",
+   "optionsEn": [
+    "Communication",
+    "Flexibility",
+    "Inertia",
+    "Teamwork"
+   ],
+   "stem": "قد تحتاج المنظمات إلى التغيير لتجنب نشوء:",
+   "options": [
+    "التواصل",
+    "المرونة",
+    "الجمود (القصور الذاتي)",
+    "العمل الجماعي"
+   ],
+   "answer_index": 2,
+   "explanation": "بدون تغيير تميل المنظمة إلى الجمود والتمسك بالوضع القائم رغم تغير البيئة حولها.",
+   "explanationEn": "Without change an organization tends toward inertia, clinging to the status quo despite a changing environment.",
+   "answer_text": "الجمود (القصور الذاتي)"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Which type of organizational change involves work processes and equipment?",
+   "optionsEn": [
+    "Technological change",
+    "Human change",
+    "Structural change",
+    "Cultural change"
+   ],
+   "stem": "أي نوع من التغيير التنظيمي يشمل عمليات العمل والمعدات؟",
+   "options": [
+    "التغيير التكنولوجي",
+    "التغيير البشري",
+    "التغيير الهيكلي",
+    "التغيير الثقافي"
+   ],
+   "answer_index": 0,
+   "explanation": "التغيير التكنولوجي يمس طرق أداء العمل والمعدات والأنظمة المستخدمة فيه.",
+   "explanationEn": "Technological change affects work processes, equipment and the systems used to do the work.",
+   "answer_text": "التغيير التكنولوجي"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Rearranging product groups into different divisions is an example of:",
+   "optionsEn": [
+    "Structural change",
+    "Political change",
+    "Human change",
+    "Technological change"
+   ],
+   "stem": "إعادة ترتيب مجموعات المنتجات في إدارات مختلفة مثال على:",
+   "options": [
+    "التغيير الهيكلي",
+    "التغيير السياسي",
+    "التغيير البشري",
+    "التغيير التكنولوجي"
+   ],
+   "answer_index": 0,
+   "explanation": "إعادة توزيع الوحدات والمنتجات على إدارات مختلفة تغيير في هيكل المنظمة وتصميمها.",
+   "explanationEn": "Regrouping products into different divisions changes the organization's structure and design.",
+   "answer_text": "التغيير الهيكلي"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Changing employees’ attitudes, behavior, and perceptions is called:",
+   "optionsEn": [
+    "Human change",
+    "Technological change",
+    "Structural change",
+    "Marketing change"
+   ],
+   "stem": "يُسمى تغيير اتجاهات الموظفين وسلوكهم وإدراكهم:",
+   "options": [
+    "التغيير البشري",
+    "التغيير التكنولوجي",
+    "التغيير الهيكلي",
+    "التغيير التسويقي"
+   ],
+   "answer_index": 0,
+   "explanation": "التغيير البشري يستهدف الإنسان نفسه: اتجاهاته وسلوكه وطريقة إدراكه للعمل.",
+   "explanationEn": "Human change targets people themselves: their attitudes, behavior and perceptions.",
+   "answer_text": "التغيير البشري"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "One major benefit of change management is that it:",
+   "optionsEn": [
+    "Always increases sales",
+    "Always reduces costs",
+    "Reduces the risk of a new system being rejected",
+    "Eliminates all employee problems"
+   ],
+   "stem": "من الفوائد الرئيسية لإدارة التغيير أنها:",
+   "options": [
+    "تزيد المبيعات دائمًا",
+    "تخفض التكاليف دائمًا",
+    "تقلل خطر رفض النظام الجديد",
+    "تقضي على كل مشكلات الموظفين"
+   ],
+   "answer_index": 2,
+   "explanation": "إدارة التغيير الجيدة تُشرك الناس وتُهيئهم، فيقل احتمال رفضهم للنظام الجديد عند تطبيقه.",
+   "explanationEn": "Good change management prepares and involves people, reducing the risk that the new system is rejected.",
+   "answer_text": "تقلل خطر رفض النظام الجديد"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Which of the following is a reason why employees resist change?",
+   "optionsEn": [
+    "Teamwork",
+    "Uncertainty",
+    "Education",
+    "Participation"
+   ],
+   "stem": "أي مما يلي سبب لمقاومة الموظفين للتغيير؟",
+   "options": [
+    "العمل الجماعي",
+    "عدم اليقين",
+    "التعليم",
+    "المشاركة"
+   ],
+   "answer_index": 1,
+   "explanation": "الخوف من المجهول وعدم معرفة ما سيحدث يدفع الموظفين لمقاومة التغيير، بينما التعليم والمشاركة يقللان المقاومة.",
+   "explanationEn": "Uncertainty about what will happen drives resistance, whereas education and participation reduce it.",
+   "answer_text": "عدم اليقين"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Employees may resist change because they are worried about:",
+   "optionsEn": [
+    "Increased teamwork",
+    "Improved efficiency",
+    "Better communication",
+    "Their ability to meet new job demands"
+   ],
+   "stem": "قد يقاوم الموظفون التغيير لأنهم قلقون بشأن:",
+   "options": [
+    "زيادة العمل الجماعي",
+    "تحسن الكفاءة",
+    "تحسن التواصل",
+    "قدرتهم على تلبية متطلبات العمل الجديدة"
+   ],
+   "answer_index": 3,
+   "explanation": "يخشى بعض الموظفين ألا يمتلكوا المهارات اللازمة لمتطلبات العمل بعد التغيير فيقاومونه.",
+   "explanationEn": "Some employees fear they lack the skills for the new job demands, so they resist the change.",
+   "answer_text": "قدرتهم على تلبية متطلبات العمل الجديدة"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "When a manager resists a change because it threatens his position or interests, this is known as:",
+   "optionsEn": [
+    "Facilitation",
+    "Uncertainty",
+    "Education",
+    "Self-interest"
+   ],
+   "stem": "عندما يقاوم مدير تغييرًا لأنه يهدد منصبه أو مصالحه، يُعرف ذلك بـ:",
+   "options": [
+    "التيسير",
+    "عدم اليقين",
+    "التعليم",
+    "المصلحة الذاتية"
+   ],
+   "answer_index": 3,
+   "explanation": "المقاومة بدافع حماية المنصب أو المكاسب الشخصية هي مقاومة المصلحة الذاتية.",
+   "explanationEn": "Resisting to protect one's position or personal gains is self-interest resistance.",
+   "answer_text": "المصلحة الذاتية"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Which of the following is an example of a feeling of loss caused by change?",
+   "optionsEn": [
+    "Marketing conditions",
+    "Government policies",
+    "Social relationships",
+    "New technology"
+   ],
+   "stem": "أي مما يلي مثال على الشعور بالفقد الناتج عن التغيير؟",
+   "options": [
+    "ظروف التسويق",
+    "سياسات الحكومة",
+    "العلاقات الاجتماعية",
+    "التكنولوجيا الجديدة"
+   ],
+   "answer_index": 2,
+   "explanation": "قد يفقد الموظف علاقاته الاجتماعية المعتادة مع زملائه عند إعادة التنظيم، فيشعر بالفقد ويقاوم.",
+   "explanationEn": "Reorganization can break established social relationships with colleagues, creating a feeling of loss.",
+   "answer_text": "العلاقات الاجتماعية"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Employee participation helps overcome resistance because employees:",
+   "optionsEn": [
+    "Can avoid the change",
+    "Receive higher salaries automatically",
+    "Can eliminate management",
+    "Better understand the reasons for the change"
+   ],
+   "stem": "تساعد مشاركة الموظفين في التغيير على تجاوز المقاومة لأن الموظفين:",
+   "options": [
+    "يستطيعون تجنب التغيير",
+    "يحصلون على رواتب أعلى تلقائيًا",
+    "يستطيعون إلغاء الإدارة",
+    "يفهمون أسباب التغيير بشكل أفضل"
+   ],
+   "answer_index": 3,
+   "explanation": "حين يشارك الموظفون في صنع التغيير يفهمون أسبابه ويشعرون بملكيته، فتقل مقاومتهم له.",
+   "explanationEn": "When employees participate they understand the reasons for change and feel ownership, so resistance falls.",
+   "answer_text": "يفهمون أسباب التغيير بشكل أفضل"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Education and communication can reduce resistance by:",
+   "optionsEn": [
+    "Increasing uncertainty",
+    "Preventing employees from participating",
+    "Narrowing employees’ horizons",
+    "Broadening employees’ horizons"
+   ],
+   "stem": "يمكن للتعليم والتواصل أن يقللا المقاومة عن طريق:",
+   "options": [
+    "زيادة عدم اليقين",
+    "منع الموظفين من المشاركة",
+    "تضييق آفاق الموظفين",
+    "توسيع آفاق الموظفين"
+   ],
+   "answer_index": 3,
+   "explanation": "شرح أسباب التغيير وفوائده يوسع فهم الموظفين للصورة الكاملة فيقل خوفهم ومقاومتهم.",
+   "explanationEn": "Explaining the reasons and benefits broadens employees' horizons, reducing fear and resistance.",
+   "answer_text": "توسيع آفاق الموظفين"
+  },
+  {
+   "chapter": "ch05",
+   "stemEn": "Which of the following is an example of facilitation?",
+   "optionsEn": [
+    "Making unnecessary changes",
+    "Introducing change gradually",
+    "Hiding changes from employees",
+    "Introducing all changes immediately"
+   ],
+   "stem": "أي مما يلي مثال على التيسير (Facilitation)؟",
+   "options": [
+    "إجراء تغييرات غير ضرورية",
+    "إدخال التغيير تدريجيًا",
+    "إخفاء التغييرات عن الموظفين",
+    "إدخال كل التغييرات فورًا"
+   ],
+   "answer_index": 1,
+   "explanation": "التيسير يعني دعم الموظفين أثناء التغيير، ومن صوره إدخاله تدريجيًا بدل فرضه دفعة واحدة.",
+   "explanationEn": "Facilitation supports employees through change, e.g. introducing it gradually rather than all at once.",
+   "answer_text": "إدخال التغيير تدريجيًا"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "What is a decision?",
+   "optionsEn": [
+    "Identifying a problem",
+    "Making a choice from two or more alternatives",
+    "Implementing a policy",
+    "Evaluating employees"
+   ],
+   "stem": "ما القرار؟",
+   "options": [
+    "تحديد مشكلة",
+    "الاختيار من بين بديلين أو أكثر",
+    "تنفيذ سياسة",
+    "تقييم الموظفين"
+   ],
+   "answer_index": 1,
+   "explanation": "القرار هو اختيار بديل واحد من بين بديلين أو أكثر متاحين.",
+   "explanationEn": "A decision is a choice made from two or more alternatives.",
+   "answer_text": "الاختيار من بين بديلين أو أكثر"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "How many steps are included in the decision-making process?",
+   "optionsEn": [
+    "8",
+    "10",
+    "5",
+    "6"
+   ],
+   "stem": "كم عدد خطوات عملية اتخاذ القرار؟",
+   "options": [
+    "8",
+    "10",
+    "5",
+    "6"
+   ],
+   "answer_index": 0,
+   "explanation": "عملية اتخاذ القرار في النموذج القياسي ثماني خطوات، من تحديد المشكلة إلى تقييم فعالية القرار.",
+   "explanationEn": "The standard decision-making process has eight steps, from identifying the problem to evaluating effectiveness.",
+   "answer_text": "8"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "What is the first step in the decision-making process?",
+   "optionsEn": [
+    "Developing alternatives",
+    "Selecting an alternative",
+    "Identifying decision criteria",
+    "Identifying a problem"
+   ],
+   "stem": "ما أول خطوة في عملية اتخاذ القرار؟",
+   "options": [
+    "وضع البدائل",
+    "اختيار بديل",
+    "تحديد معايير القرار",
+    "تحديد المشكلة"
+   ],
+   "answer_index": 3,
+   "explanation": "تبدأ العملية بتحديد المشكلة بدقة، فبدونها لا معنى للمعايير أو البدائل.",
+   "explanationEn": "The process starts by identifying the problem; without it, criteria and alternatives have no basis.",
+   "answer_text": "تحديد المشكلة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "A problem is defined as:",
+   "optionsEn": [
+    "A discrepancy between an existing and a desired state of affairs",
+    "A wrong decision",
+    "A lack of resources",
+    "A disagreement between employees"
+   ],
+   "stem": "تُعرَّف المشكلة بأنها:",
+   "options": [
+    "فجوة بين الوضع القائم والوضع المرغوب",
+    "قرار خاطئ",
+    "نقص في الموارد",
+    "خلاف بين الموظفين"
+   ],
+   "answer_index": 0,
+   "explanation": "المشكلة هي التباين بين ما هو قائم فعلًا وما ينبغي أن يكون.",
+   "explanationEn": "A problem is a discrepancy between an existing state of affairs and a desired one.",
+   "answer_text": "فجوة بين الوضع القائم والوضع المرغوب"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Which of the following is necessary for a manager to identify a true problem?",
+   "optionsEn": [
+    "The manager must avoid taking action",
+    "The manager must ignore symptoms",
+    "The manager must be aware of the problem",
+    "The manager must have unlimited resources"
+   ],
+   "stem": "أي مما يلي ضروري لكي يحدد المدير مشكلة حقيقية؟",
+   "options": [
+    "أن يتجنب المدير اتخاذ إجراء",
+    "أن يتجاهل المدير الأعراض",
+    "أن يكون المدير واعيًا بالمشكلة",
+    "أن يمتلك المدير موارد غير محدودة"
+   ],
+   "answer_index": 2,
+   "explanation": "لا يمكن التعامل مع مشكلة لا يدرك المدير وجودها؛ الوعي بها شرط أول لتحديدها.",
+   "explanationEn": "A manager cannot address a problem he is not aware of; awareness is the first requirement.",
+   "answer_text": "أن يكون المدير واعيًا بالمشكلة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Decision criteria are:",
+   "optionsEn": [
+    "Rules that employees must follow",
+    "Alternative solutions",
+    "Factors that are important to resolve the problem",
+    "The final decision"
+   ],
+   "stem": "معايير القرار هي:",
+   "options": [
+    "قواعد يجب على الموظفين اتباعها",
+    "حلول بديلة",
+    "العوامل المهمة لحل المشكلة",
+    "القرار النهائي"
+   ],
+   "answer_index": 2,
+   "explanation": "معايير القرار هي العوامل ذات الصلة التي يُحكم بها على البدائل عند حل المشكلة.",
+   "explanationEn": "Decision criteria are the relevant factors used to judge alternatives in resolving the problem.",
+   "answer_text": "العوامل المهمة لحل المشكلة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Why does a decision maker assign weights to decision criteria?",
+   "optionsEn": [
+    "To eliminate alternatives",
+    "To avoid analyzing alternatives",
+    "Because all criteria have equal importance",
+    "To give each criterion its appropriate priority"
+   ],
+   "stem": "لماذا يخصص متخذ القرار أوزانًا لمعايير القرار؟",
+   "options": [
+    "لاستبعاد البدائل",
+    "لتجنب تحليل البدائل",
+    "لأن كل المعايير متساوية الأهمية",
+    "لإعطاء كل معيار أولويته المناسبة"
+   ],
+   "answer_index": 3,
+   "explanation": "المعايير ليست متساوية الأهمية، فتُوزن لتعكس أولوية كل معيار في الحكم على البدائل.",
+   "explanationEn": "Criteria differ in importance, so weights give each its appropriate priority when judging alternatives.",
+   "answer_text": "لإعطاء كل معيار أولويته المناسبة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "In Step 4, the decision maker should:",
+   "optionsEn": [
+    "Assign weights",
+    "Develop viable alternatives",
+    "Evaluate the final decision",
+    "Implement the decision"
+   ],
+   "stem": "في الخطوة الرابعة، يجب على متخذ القرار أن:",
+   "options": [
+    "يخصص الأوزان",
+    "يضع بدائل قابلة للتطبيق",
+    "يقيّم القرار النهائي",
+    "ينفذ القرار"
+   ],
+   "answer_index": 1,
+   "explanation": "الخطوة الرابعة هي وضع قائمة بالبدائل القابلة للتطبيق التي يمكن أن تحل المشكلة.",
+   "explanationEn": "Step 4 is developing viable alternatives that could resolve the problem.",
+   "answer_text": "يضع بدائل قابلة للتطبيق"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Analyzing alternatives involves evaluating their:",
+   "optionsEn": [
+    "Employees only",
+    "Rules and policies",
+    "Strengths and weaknesses",
+    "Costs only"
+   ],
+   "stem": "يتضمن تحليل البدائل تقييم:",
+   "options": [
+    "الموظفين فقط",
+    "القواعد والسياسات",
+    "نقاط قوتها وضعفها",
+    "تكاليفها فقط"
+   ],
+   "answer_index": 2,
+   "explanation": "يُحلَّل كل بديل في ضوء المعايير الموزونة للوقوف على نقاط قوته وضعفه.",
+   "explanationEn": "Each alternative is analyzed against the weighted criteria to reveal its strengths and weaknesses.",
+   "answer_text": "نقاط قوتها وضعفها"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Selecting an alternative means:",
+   "optionsEn": [
+    "Ignoring all alternatives",
+    "Evaluating employee performance",
+    "Choosing the best alternative from those identified and assessed",
+    "Creating a new problem"
+   ],
+   "stem": "يعني اختيار بديل:",
+   "options": [
+    "تجاهل كل البدائل",
+    "تقييم أداء الموظفين",
+    "اختيار أفضل بديل من بين البدائل المحددة والمقيَّمة",
+    "خلق مشكلة جديدة"
+   ],
+   "answer_index": 2,
+   "explanation": "الاختيار هو انتقاء البديل الأفضل وفق المعايير بعد تحديد البدائل وتقييمها.",
+   "explanationEn": "Selecting means choosing the best alternative among those identified and assessed.",
+   "answer_text": "اختيار أفضل بديل من بين البدائل المحددة والمقيَّمة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Implementing an alternative means:",
+   "optionsEn": [
+    "Identifying the problem",
+    "Assigning weights",
+    "Developing alternatives",
+    "Putting the chosen alternative into action"
+   ],
+   "stem": "يعني تنفيذ البديل:",
+   "options": [
+    "تحديد المشكلة",
+    "تخصيص الأوزان",
+    "وضع البدائل",
+    "وضع البديل المختار موضع التطبيق"
+   ],
+   "answer_index": 3,
+   "explanation": "التنفيذ هو تحويل القرار المختار إلى عمل فعلي وإبلاغ المعنيين به والحصول على التزامهم.",
+   "explanationEn": "Implementation puts the chosen alternative into action and gains commitment from those affected.",
+   "answer_text": "وضع البديل المختار موضع التطبيق"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "The final step of the decision-making process is:",
+   "optionsEn": [
+    "Evaluating decision effectiveness",
+    "Selecting an alternative",
+    "Developing alternatives",
+    "Identifying decision criteria"
+   ],
+   "stem": "الخطوة الأخيرة في عملية اتخاذ القرار هي:",
+   "options": [
+    "تقييم فعالية القرار",
+    "اختيار بديل",
+    "وضع البدائل",
+    "تحديد معايير القرار"
+   ],
+   "answer_index": 0,
+   "explanation": "تنتهي العملية بتقييم ما إذا كان القرار قد حل المشكلة فعلًا، واتخاذ إجراء تصحيحي عند الحاجة.",
+   "explanationEn": "The process ends by evaluating whether the decision actually solved the problem.",
+   "answer_text": "تقييم فعالية القرار"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Rational decision making involves choices that are:",
+   "optionsEn": [
+    "Consistent and value-maximizing within specified constraints",
+    "Based only on feelings",
+    "Always made quickly",
+    "Based on incomplete information"
+   ],
+   "stem": "يتضمن اتخاذ القرار الرشيد اختيارات:",
+   "options": [
+    "متسقة وتعظّم القيمة ضمن قيود محددة",
+    "قائمة على المشاعر فقط",
+    "تُتخذ دائمًا بسرعة",
+    "قائمة على معلومات ناقصة"
+   ],
+   "answer_index": 0,
+   "explanation": "القرار الرشيد اختيار متسق يحقق أكبر قيمة ممكنة في حدود القيود المفروضة.",
+   "explanationEn": "Rational decision making makes consistent, value-maximizing choices within specified constraints.",
+   "answer_text": "متسقة وتعظّم القيمة ضمن قيود محددة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Which of the following is an assumption of rational decision making?",
+   "optionsEn": [
+    "The manager is completely logical and objective",
+    "The manager relies mainly on intuition",
+    "The manager has limited information",
+    "The manager chooses the first acceptable alternative"
+   ],
+   "stem": "أي مما يلي من افتراضات اتخاذ القرار الرشيد؟",
+   "options": [
+    "المدير منطقي وموضوعي تمامًا",
+    "يعتمد المدير أساسًا على الحدس",
+    "لدى المدير معلومات محدودة",
+    "يختار المدير أول بديل مقبول"
+   ],
+   "answer_index": 0,
+   "explanation": "يفترض النموذج الرشيد متخذ قرار منطقيًا وموضوعيًا تمامًا ولديه معلومات كاملة عن البدائل.",
+   "explanationEn": "The rational model assumes a completely logical, objective decision maker with full information.",
+   "answer_text": "المدير منطقي وموضوعي تمامًا"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "In rational decision making, the manager should make decisions in:",
+   "optionsEn": [
+    "His/her own interests",
+    "The interests of customers only",
+    "The interests of competitors",
+    "The best interests of the organization"
+   ],
+   "stem": "في اتخاذ القرار الرشيد، يجب أن يتخذ المدير القرارات بما يحقق:",
+   "options": [
+    "مصلحته الشخصية",
+    "مصالح العملاء فقط",
+    "مصالح المنافسين",
+    "مصلحة المنظمة الفضلى"
+   ],
+   "answer_index": 3,
+   "explanation": "يفترض النموذج الرشيد أن المدير يقرر لمصلحة المنظمة لا لمصلحته الشخصية.",
+   "explanationEn": "The rational model assumes the manager decides in the best interests of the organization.",
+   "answer_text": "مصلحة المنظمة الفضلى"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Bounded rationality means that managers:",
+   "optionsEn": [
+    "Make rational decisions but are limited by their ability to process information",
+    "Always make perfect decisions",
+    "Never make rational decisions",
+    "Depend only on organizational policies"
+   ],
+   "stem": "تعني العقلانية المحدودة أن المديرين:",
+   "options": [
+    "يتخذون قرارات رشيدة لكن تحدّهم قدرتهم على معالجة المعلومات",
+    "يتخذون دائمًا قرارات مثالية",
+    "لا يتخذون قرارات رشيدة أبدًا",
+    "يعتمدون على سياسات المنظمة فقط"
+   ],
+   "answer_index": 0,
+   "explanation": "يحاول المديرون التصرف بعقلانية لكن قدرتهم المحدودة على معالجة المعلومات تحدّ من ذلك.",
+   "explanationEn": "Managers try to be rational but are limited by their ability to process information.",
+   "answer_text": "يتخذون قرارات رشيدة لكن تحدّهم قدرتهم على معالجة المعلومات"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "A satisficing decision means:",
+   "optionsEn": [
+    "Evaluating every possible alternative",
+    "Choosing the first alternative that satisfactorily solves the problem",
+    "Choosing the most innovative alternative",
+    "Choosing the most expensive alternative"
+   ],
+   "stem": "يعني القرار المُرضي (Satisficing):",
+   "options": [
+    "تقييم كل بديل ممكن",
+    "اختيار أول بديل يحل المشكلة بشكل مرضٍ",
+    "اختيار البديل الأكثر ابتكارًا",
+    "اختيار البديل الأغلى"
+   ],
+   "answer_index": 1,
+   "explanation": "بدل البحث عن الأمثل، يقبل المدير أول بديل يحقق حلًا مرضيًا للمشكلة.",
+   "explanationEn": "Instead of optimizing, the manager accepts the first alternative that satisfactorily solves the problem.",
+   "answer_text": "اختيار أول بديل يحل المشكلة بشكل مرضٍ"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Which of the following can influence bounded rational decision making?",
+   "optionsEn": [
+    "Weather conditions only",
+    "Organizational culture and internal politics",
+    "Government laws only",
+    "Customer satisfaction only"
+   ],
+   "stem": "أي مما يلي يمكن أن يؤثر في اتخاذ القرار بالعقلانية المحدودة؟",
+   "options": [
+    "أحوال الطقس فقط",
+    "ثقافة المنظمة والسياسات الداخلية",
+    "قوانين الحكومة فقط",
+    "رضا العملاء فقط"
+   ],
+   "answer_index": 1,
+   "explanation": "تشكّل ثقافة المنظمة والسياسات الداخلية طريقة إدراك المدير للمشكلات والبدائل المقبولة.",
+   "explanationEn": "Organizational culture and internal politics shape how managers perceive problems and acceptable alternatives.",
+   "answer_text": "ثقافة المنظمة والسياسات الداخلية"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Intuitive decision making is based on:",
+   "optionsEn": [
+    "Mathematical calculations only",
+    "Complete information",
+    "Experience, feelings, and accumulated judgment",
+    "Rules and procedures only"
+   ],
+   "stem": "يقوم اتخاذ القرار الحدسي على:",
+   "options": [
+    "الحسابات الرياضية فقط",
+    "معلومات كاملة",
+    "الخبرة والمشاعر والحكم المتراكم",
+    "القواعد والإجراءات فقط"
+   ],
+   "answer_index": 2,
+   "explanation": "القرار الحدسي يعتمد على الخبرة المتراكمة والمشاعر والحكم الشخصي لا على التحليل المنهجي وحده.",
+   "explanationEn": "Intuitive decision making rests on experience, feelings and accumulated judgment.",
+   "answer_text": "الخبرة والمشاعر والحكم المتراكم"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Rational and intuitive decision making:",
+   "optionsEn": [
+    "Always contradict each other",
+    "Are exactly the same",
+    "Can complement each other",
+    "Cannot be used together"
+   ],
+   "stem": "اتخاذ القرار الرشيد والحدسي:",
+   "options": [
+    "يتعارضان دائمًا",
+    "متطابقان تمامًا",
+    "يمكن أن يكمل كل منهما الآخر",
+    "لا يمكن استخدامهما معًا"
+   ],
+   "answer_index": 2,
+   "explanation": "غالبًا ما يكمل الحدس التحليل الرشيد، خاصة عند نقص المعلومات أو ضيق الوقت.",
+   "explanationEn": "Intuition often complements rational analysis, especially with incomplete information or time pressure.",
+   "answer_text": "يمكن أن يكمل كل منهما الآخر"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Structured problems are:",
+   "optionsEn": [
+    "Always uncertain",
+    "Impossible to solve",
+    "New and unusual",
+    "Straightforward, familiar, and easily defined"
+   ],
+   "stem": "المشكلات المهيكلة هي مشكلات:",
+   "options": [
+    "غير مؤكدة دائمًا",
+    "يستحيل حلها",
+    "جديدة وغير مألوفة",
+    "واضحة ومألوفة وسهلة التحديد"
+   ],
+   "answer_index": 3,
+   "explanation": "المشكلة المهيكلة واضحة ومألوفة ويمكن تحديدها بسهولة، فتناسبها القرارات المبرمجة.",
+   "explanationEn": "Structured problems are straightforward, familiar and easily defined, suiting programmed decisions.",
+   "answer_text": "واضحة ومألوفة وسهلة التحديد"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "A programmed decision is:",
+   "optionsEn": [
+    "A decision based only on intuition",
+    "A repetitive decision handled by a routine approach",
+    "A unique decision requiring a custom-made solution",
+    "A decision made only by top managers"
+   ],
+   "stem": "القرار المبرمج هو:",
+   "options": [
+    "قرار قائم على الحدس فقط",
+    "قرار متكرر يُعالج بأسلوب روتيني",
+    "قرار فريد يحتاج حلًا مصممًا خصيصًا",
+    "قرار يتخذه كبار المديرين فقط"
+   ],
+   "answer_index": 1,
+   "explanation": "القرار المبرمج يعالج مشكلة متكررة بأسلوب روتيني جاهز كإجراء أو قاعدة أو سياسة.",
+   "explanationEn": "A programmed decision handles a repetitive problem through a routine approach.",
+   "answer_text": "قرار متكرر يُعالج بأسلوب روتيني"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Which of the following is a series of interrelated sequential steps used to respond to a structured problem?",
+   "optionsEn": [
+    "Strategy",
+    "Procedure",
+    "Policy",
+    "Rule"
+   ],
+   "stem": "أي مما يلي سلسلة من الخطوات المتتابعة المترابطة تُستخدم للاستجابة لمشكلة مهيكلة؟",
+   "options": [
+    "الاستراتيجية",
+    "الإجراء",
+    "السياسة",
+    "القاعدة"
+   ],
+   "answer_index": 1,
+   "explanation": "الإجراء سلسلة خطوات متتابعة مترابطة يتبعها المدير للاستجابة لمشكلة مهيكلة.",
+   "explanationEn": "A procedure is a series of interrelated sequential steps for responding to a structured problem.",
+   "answer_text": "الإجراء"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "A policy is:",
+   "optionsEn": [
+    "An explicit statement about what managers can or cannot do",
+    "A unique solution",
+    "A series of sequential steps",
+    "A guideline for making decisions"
+   ],
+   "stem": "السياسة هي:",
+   "options": [
+    "بيان صريح بما يجوز للمديرين فعله أو لا يجوز",
+    "حل فريد",
+    "سلسلة من الخطوات المتتابعة",
+    "دليل إرشادي لاتخاذ القرارات"
+   ],
+   "answer_index": 3,
+   "explanation": "السياسة إطار إرشادي عام يوجه تفكير المدير عند اتخاذ القرار، بينما البيان الصريح بما يجوز أو لا يجوز هو القاعدة.",
+   "explanationEn": "A policy is a guideline for making decisions; an explicit can/cannot statement is a rule.",
+   "answer_text": "دليل إرشادي لاتخاذ القرارات"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Unstructured problems are best handled by:",
+   "optionsEn": [
+    "Programmed decisions",
+    "Procedures",
+    "Rules",
+    "Non-programmed decisions"
+   ],
+   "stem": "تُعالج المشكلات غير المهيكلة على أفضل وجه بـ:",
+   "options": [
+    "القرارات المبرمجة",
+    "الإجراءات",
+    "القواعد",
+    "القرارات غير المبرمجة"
+   ],
+   "answer_index": 3,
+   "explanation": "المشكلات الجديدة وغير المألوفة تحتاج حلولًا مصممة خصيصًا، أي قرارات غير مبرمجة.",
+   "explanationEn": "New, unusual problems need custom-made solutions, i.e. non-programmed decisions.",
+   "answer_text": "القرارات غير المبرمجة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Which bias occurs when decision makers seek information that confirms their previous choices and ignore contradictory information?",
+   "optionsEn": [
+    "Hindsight bias",
+    "Availability bias",
+    "Confirmation bias",
+    "Anchoring bias"
+   ],
+   "stem": "أي انحياز يحدث عندما يبحث متخذو القرار عن معلومات تؤكد اختياراتهم السابقة ويتجاهلون المعلومات المناقضة؟",
+   "options": [
+    "انحياز الإدراك المتأخر (Hindsight)",
+    "انحياز التوافر (Availability)",
+    "انحياز التأكيد (Confirmation)",
+    "انحياز التثبيت (Anchoring)"
+   ],
+   "answer_index": 2,
+   "explanation": "انحياز التأكيد هو انتقاء المعلومات المؤيدة للرأي السابق وتجاهل ما يناقضه.",
+   "explanationEn": "Confirmation bias is seeking information that confirms prior choices and ignoring contradictory information.",
+   "answer_text": "انحياز التأكيد (Confirmation)"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "New economic policies are considered a:",
+   "optionsEn": [
+    "Political force",
+    "Structural force",
+    "Human force",
+    "Marketing force"
+   ],
+   "stem": "تُعد السياسات الاقتصادية الجديدة:",
+   "options": [
+    "قوة سياسية",
+    "قوة هيكلية",
+    "قوة بشرية",
+    "قوة تسويقية"
+   ],
+   "answer_index": 0,
+   "explanation": "السياسات الاقتصادية التي تضعها الحكومة قوة خارجية سياسية/حكومية تضغط على المنظمات للتغيير.",
+   "explanationEn": "Government economic policies are an external political force pressing organizations to change.",
+   "answer_text": "قوة سياسية"
+  },
+  {
+   "chapter": "ch02",
+   "stemEn": "Which of the following is an internal force for change?",
+   "optionsEn": [
+    "Political environment",
+    "Nature of workforce",
+    "Technology",
+    "Marketing conditions"
+   ],
+   "stem": "أي مما يلي قوة داخلية للتغيير؟",
+   "options": [
+    "البيئة السياسية",
+    "طبيعة القوى العاملة",
+    "التكنولوجيا",
+    "ظروف التسويق"
+   ],
+   "answer_index": 1,
+   "explanation": "طبيعة القوى العاملة (أعمارها ومهاراتها وتنوعها) عامل داخلي، بينما التكنولوجيا والسوق والسياسة عوامل خارجية.",
+   "explanationEn": "The nature of the workforce is internal, while technology, market conditions and politics are external.",
+   "answer_text": "طبيعة القوى العاملة"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "A true problem puts pressure on the manager to:",
+   "optionsEn": [
+    "Take action",
+    "Hire employees",
+    "Change the organization",
+    "Postpone action"
+   ],
+   "stem": "تضع المشكلة الحقيقية ضغطًا على المدير لكي:",
+   "options": [
+    "يتصرف ويتخذ إجراء",
+    "يوظف موظفين",
+    "يغيّر المنظمة",
+    "يؤجل التصرف"
+   ],
+   "answer_index": 0,
+   "explanation": "المشكلة الحقيقية تضغط على المدير للتصرف، وتتطلب رغبة وقدرة وموارد لمعالجتها.",
+   "explanationEn": "A true problem puts pressure on the manager to take action to resolve it.",
+   "answer_text": "يتصرف ويتخذ إجراء"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "In identifying a problem, a manager should identify:",
+   "optionsEn": [
+    "The actual problem rather than its symptom",
+    "Only employee opinions",
+    "The symptom instead of the actual problem",
+    "Only the financial cost"
+   ],
+   "stem": "عند تحديد المشكلة، يجب على المدير أن يحدد:",
+   "options": [
+    "المشكلة الفعلية لا عرضها",
+    "آراء الموظفين فقط",
+    "العرض بدلًا من المشكلة الفعلية",
+    "التكلفة المالية فقط"
+   ],
+   "answer_index": 0,
+   "explanation": "الخلط بين العرض والمشكلة يقود لحل خاطئ؛ يجب الوصول إلى المشكلة الفعلية وراء الأعراض.",
+   "explanationEn": "Confusing a symptom with the problem leads to the wrong solution; identify the actual problem.",
+   "answer_text": "المشكلة الفعلية لا عرضها"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Which decision-making condition occurs when all outcomes are known?",
+   "optionsEn": [
+    "Risk",
+    "Certainty",
+    "Ambiguity",
+    "Uncertainty"
+   ],
+   "stem": "أي حالة لاتخاذ القرار تحدث عندما تكون كل النتائج معروفة؟",
+   "options": [
+    "المخاطرة",
+    "اليقين",
+    "الغموض",
+    "عدم اليقين"
+   ],
+   "answer_index": 1,
+   "explanation": "في حالة اليقين يعرف متخذ القرار نتيجة كل بديل بدقة قبل الاختيار.",
+   "explanationEn": "Under certainty, the outcome of every alternative is known in advance.",
+   "answer_text": "اليقين"
+  },
+  {
+   "chapter": "ch04",
+   "stemEn": "Which decision-making style has high tolerance for ambiguity and a rational way of thinking?",
+   "optionsEn": [
+    "Directive",
+    "Analytic",
+    "Behavioral",
+    "Conceptual"
+   ],
+   "stem": "أي أسلوب لاتخاذ القرار يتميز بتحمل عالٍ للغموض وطريقة تفكير عقلانية؟",
+   "options": [
+    "التوجيهي (Directive)",
+    "التحليلي (Analytic)",
+    "السلوكي (Behavioral)",
+    "المفاهيمي (Conceptual)"
+   ],
+   "answer_index": 1,
+   "explanation": "الأسلوب التحليلي يجمع بين تحمل عالٍ للغموض والتفكير العقلاني المتأني في البدائل.",
+   "explanationEn": "The analytic style combines high tolerance for ambiguity with rational thinking.",
+   "answer_text": "التحليلي (Analytic)"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "الوظيفة هي عمل يؤديه الشخص مقابل أجر أو لكسب المال.",
+   "explanationEn": "A job is work performed by a person to earn money.",
+   "options": [
+    "سياسة إدارية",
+    "مجموعة من الأنشطة غير المترابطة",
+    "برنامج تدريبي",
+    "عمل يقوم به شخص لكسب المال"
+   ],
+   "optionsEn": [
+    "A management policy",
+    "A group of unrelated activities",
+    "A training program",
+    "Work that someone does to earn money"
+   ],
+   "stem": "ما هي الوظيفة؟",
+   "stemEn": "What is a job?",
+   "answer_text": "عمل يقوم به شخص لكسب المال"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "تحليل الوظيفة يجمع بصورة منهجية معلومات كاملة عن الوظيفة ومتطلباتها.",
+   "explanationEn": "Job analysis systematically collects complete information about a job and its requirements.",
+   "options": [
+    "تصميم الرواتب",
+    "تقييم أرباح الشركة",
+    "استقطاب الموظفين فقط",
+    "جمع معلومات كاملة عن الوظيفة"
+   ],
+   "optionsEn": [
+    "Designing salaries",
+    "Evaluating company profits",
+    "Recruiting employees only",
+    "Collecting complete information about a job"
+   ],
+   "stem": "تحليل الوظيفة عملية منهجية تهدف إلى:",
+   "stemEn": "Job analysis is a systematic process of:",
+   "answer_text": "جمع معلومات كاملة عن الوظيفة"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "يركز تحليل الوظيفة على تحديد واجبات الوظيفة ومهامها ومسؤولياتها.",
+   "explanationEn": "Job analysis identifies a job's duties, tasks, and responsibilities.",
+   "options": [
+    "ثقافة المنظمة فقط",
+    "استراتيجية التسويق",
+    "الأرباح والخسائر",
+    "واجبات الوظيفة ومهامها ومسؤولياتها"
+   ],
+   "optionsEn": [
+    "Organizational culture only",
+    "Marketing strategy",
+    "Profits and losses",
+    "Duties, tasks, and responsibilities"
+   ],
+   "stem": "يحدد تحليل الوظيفة:",
+   "stemEn": "Job analysis determines the job’s:",
+   "answer_text": "واجبات الوظيفة ومهامها ومسؤولياتها"
+  },
+  {
+   "answer_index": 0,
+   "chapter": "ch05",
+   "explanation": "ينتج تحليل الوظيفة أساسًا وصفًا للوظيفة ومواصفات لشاغلها.",
+   "explanationEn": "Job analysis mainly produces a job description and a job specification.",
+   "options": [
+    "وصف الوظيفة ومواصفات الوظيفة",
+    "التدريب والتطوير",
+    "التعويضات والمزايا",
+    "الاستقطاب والاختيار"
+   ],
+   "optionsEn": [
+    "Job description and job specification",
+    "Training and development",
+    "Compensation and benefits",
+    "Recruitment and selection"
+   ],
+   "stem": "المنتجان الرئيسيان لتحليل الوظيفة هما:",
+   "stemEn": "The two main end products of job analysis are:",
+   "answer_text": "وصف الوظيفة ومواصفات الوظيفة"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "وصف الوظيفة يركز على ما تتضمنه الوظيفة من واجبات ومهام ومسؤوليات.",
+   "explanationEn": "A job description focuses on the job's duties, tasks, and responsibilities.",
+   "options": [
+    "عمر الموظف وتعليمه",
+    "شخصية الموظف",
+    "مؤهلات الموظف",
+    "واجبات الوظيفة ومهامها ومسؤولياتها"
+   ],
+   "optionsEn": [
+    "The employee’s age and education",
+    "The employee’s personality",
+    "The qualifications of the employee",
+    "Duties, tasks, and responsibilities of the job"
+   ],
+   "stem": "يصف وصف الوظيفة أساسًا:",
+   "stemEn": "A job description mainly describes:",
+   "answer_text": "واجبات الوظيفة ومهامها ومسؤولياتها"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "مواصفات الوظيفة تحدد المعارف والمهارات والقدرات اللازمة لأدائها.",
+   "explanationEn": "A job specification states the knowledge, skills, and abilities required for the job.",
+   "options": [
+    "ظروف العمل فقط",
+    "الهيكل التنظيمي",
+    "المعارف والمهارات والقدرات المطلوبة للوظيفة",
+    "الواجبات التي يؤديها الموظف"
+   ],
+   "optionsEn": [
+    "Working conditions only",
+    "The organizational structure",
+    "Knowledge, skills, and abilities required for the job",
+    "The duties performed by the employee"
+   ],
+   "stem": "تصف مواصفات الوظيفة:",
+   "stemEn": "A job specification describes:",
+   "answer_text": "المعارف والمهارات والقدرات المطلوبة للوظيفة"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "تُستخدم نتائج تحليل الوظيفة في الاستقطاب والاختيار والتدريب والتطوير وتقييم الأداء.",
+   "explanationEn": "Job analysis supports recruitment, selection, training, development, and performance appraisal.",
+   "options": [
+    "الاستقطاب والاختيار",
+    "تقييم الأداء",
+    "التدريب والتطوير",
+    "كل ما سبق"
+   ],
+   "optionsEn": [
+    "Recruitment and selection",
+    "Performance appraisal",
+    "Training and development",
+    "All of the above"
+   ],
+   "stem": "يشكل تحليل الوظيفة أساسًا لـ:",
+   "stemEn": "Job analysis forms the basis for:",
+   "answer_text": "كل ما سبق"
+  },
+  {
+   "answer_index": 0,
+   "chapter": "ch05",
+   "explanation": "يلزم تحليل الوظيفة عند إنشاء وظيفة أو منظمة أو تغيّر أداء العمل بسبب تقنية جديدة.",
+   "explanationEn": "Job analysis is needed for new jobs or organizations and when technology changes how work is done.",
+   "options": [
+    "كل ما سبق",
+    "تغيّر تقنية جديدة طريقة أداء الوظيفة",
+    "تبدأ منظمة جديدة",
+    "تُنشأ وظيفة جديدة"
+   ],
+   "optionsEn": [
+    "All of the above",
+    "New technology changes how a job is performed",
+    "An organization is started",
+    "A new job is created"
+   ],
+   "stem": "ينبغي إجراء تحليل الوظيفة عندما:",
+   "stemEn": "Job analysis should be carried out when:",
+   "answer_text": "كل ما سبق"
+  },
+  {
+   "answer_index": 1,
+   "chapter": "ch05",
+   "explanation": "يبدأ تحليل الوظيفة بتحديد الغرض منه قبل جمع البيانات وإعداد الوصف والمواصفات.",
+   "explanationEn": "Job analysis begins by determining its purpose before collecting data or preparing documents.",
+   "options": [
+    "إعداد مواصفات الوظيفة",
+    "تحديد الغرض من تحليل الوظيفة",
+    "إعداد وصف الوظيفة",
+    "جمع البيانات"
+   ],
+   "optionsEn": [
+    "Prepare job specifications",
+    "Determine the purpose of the job analysis",
+    "Prepare job description",
+    "Collect data"
+   ],
+   "stem": "ما الخطوة الأولى في عملية تحليل الوظيفة؟",
+   "stemEn": "What is the first step in the job analysis process?",
+   "answer_text": "تحديد الغرض من تحليل الوظيفة"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "يمكن الحصول على بيانات تحليل الوظيفة من الخبراء والموظفين والمشرفين.",
+   "explanationEn": "Job analysis data can come from experts, employees, and supervisors.",
+   "options": [
+    "المشرفون",
+    "خبراء تحليل الوظائف",
+    "كل ما سبق",
+    "الموظفون"
+   ],
+   "optionsEn": [
+    "Supervisors",
+    "Job analyst experts",
+    "All of the above",
+    "Employees"
+   ],
+   "stem": "أي مما يلي يُعد مصدرًا لبيانات تحليل الوظيفة؟",
+   "stemEn": "Which of the following is a source of job analysis data?",
+   "answer_text": "كل ما سبق"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "المقابلة تعتمد على مناقشة مباشرة وجهًا لوجه مع الموظفين أو المشرفين.",
+   "explanationEn": "An interview involves direct face-to-face discussion with employees or supervisors.",
+   "options": [
+    "الاستبيان",
+    "الملاحظة",
+    "المقابلة",
+    "مذكرات الموظف"
+   ],
+   "optionsEn": [
+    "Questionnaire",
+    "Observation",
+    "Interview",
+    "Employee diary"
+   ],
+   "stem": "أي طريقة تتضمن مناقشة وجهًا لوجه مع الموظفين أو المشرفين؟",
+   "stemEn": "Which method involves face-to-face discussion with employees or supervisors?",
+   "answer_text": "المقابلة"
+  },
+  {
+   "answer_index": 0,
+   "chapter": "ch05",
+   "explanation": "الاستبيانات فعالة وقليلة التكلفة وتسمح بجمع بيانات كثيرة من عدد كبير في وقت قصير.",
+   "explanationEn": "Questionnaires are effective and inexpensive for collecting much data quickly.",
+   "options": [
+    "الاستبيانات",
+    "الملاحظات",
+    "المقابلات",
+    "مذكرات الموظفين"
+   ],
+   "optionsEn": [
+    "Questionnaires",
+    "Observations",
+    "Interviews",
+    "Employee diaries"
+   ],
+   "stem": "أي طريقة تُعد فعالة والأقل تكلفة لجمع قدر كبير من البيانات في وقت قصير؟",
+   "stemEn": "Which method is considered effective and least costly for collecting a large amount of data in a short time?",
+   "answer_text": "الاستبيانات"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "في طريقة مذكرات الموظف يسجل شاغل الوظيفة أنشطته اليومية بنفسه.",
+   "explanationEn": "With an employee diary, jobholders record their own daily activities.",
+   "options": [
+    "المقابلة",
+    "الملاحظة",
+    "مذكرات الموظف",
+    "الاستبيان"
+   ],
+   "optionsEn": [
+    "Interview",
+    "Observation",
+    "Employee diary",
+    "Questionnaire"
+   ],
+   "stem": "أي طريقة لتحليل الوظيفة تتطلب من شاغلي الوظيفة تسجيل أنشطتهم اليومية؟",
+   "stemEn": "Which job analysis method requires jobholders to record their daily activities?",
+   "answer_text": "مذكرات الموظف"
+  },
+  {
+   "answer_index": 0,
+   "chapter": "ch05",
+   "explanation": "الملاحظة المباشرة لأداء العمل تستغرق عادة وقتًا أطول من الطرق الأخرى.",
+   "explanationEn": "Direct observation of work usually takes more time than the other methods.",
+   "options": [
+    "الملاحظة",
+    "مذكرات الموظف",
+    "الاستبيان",
+    "المقابلة"
+   ],
+   "optionsEn": [
+    "Observation",
+    "Employee diary",
+    "Questionnaire",
+    "Interview"
+   ],
+   "stem": "أي طريقة لتحليل الوظيفة هي الأكثر استهلاكًا للوقت؟",
+   "stemEn": "Which job analysis method is the most time-consuming?",
+   "answer_text": "الملاحظة"
+  },
+  {
+   "answer_index": 0,
+   "chapter": "ch05",
+   "explanation": "وصف الوظيفة وثيقة مكتوبة توضح ما تتضمنه الوظيفة من مهام ومسؤوليات.",
+   "explanationEn": "A job description is a written account of what the job entails.",
+   "options": [
+    "وصف مكتوب لما تتضمنه الوظيفة",
+    "إعلان استقطاب",
+    "قائمة بسمات شخصية الموظف فقط",
+    "خطة تدريب"
+   ],
+   "optionsEn": [
+    "A written description of what the job entails",
+    "A recruitment advertisement",
+    "A list of employee personality traits only",
+    "A training plan"
+   ],
+   "stem": "وصف الوظيفة هو:",
+   "stemEn": "A job description is:",
+   "answer_text": "وصف مكتوب لما تتضمنه الوظيفة"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "يشمل وصف الوظيفة تعريفها وملخصها وظروف العمل بها.",
+   "explanationEn": "A job description includes job identification, a job summary, and working conditions.",
+   "options": [
+    "ملخص الوظيفة",
+    "ظروف العمل",
+    "كل ما سبق",
+    "تعريف الوظيفة"
+   ],
+   "optionsEn": [
+    "Job summary",
+    "Working conditions",
+    "All of the above",
+    "Job identification"
+   ],
+   "stem": "أي مما يلي يُعد مكوّنًا من مكونات وصف الوظيفة؟",
+   "stemEn": "Which of the following is a component of job description?",
+   "answer_text": "كل ما سبق"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "تعريف الوظيفة يحدد بياناتها الأساسية مثل المسمى الوظيفي والقسم التابعة له.",
+   "explanationEn": "Job identification gives basic details such as the job title and department.",
+   "options": [
+    "هوايات الموظف",
+    "شخصية الموظف",
+    "رضا العملاء",
+    "المسمى الوظيفي والقسم"
+   ],
+   "optionsEn": [
+    "Employee hobbies",
+    "Employee personality",
+    "Customer satisfaction",
+    "Job title and department"
+   ],
+   "stem": "يشمل تعريف الوظيفة:",
+   "stemEn": "Job identification includes:",
+   "answer_text": "المسمى الوظيفي والقسم"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "ملخص الوظيفة يقدم نظرة عامة على غرض الوظيفة وطبيعتها.",
+   "explanationEn": "The job summary gives an overview of the job's purpose and general nature.",
+   "options": [
+    "راتب الموظف فقط",
+    "الخصائص الجسدية للموظف",
+    "الغرض من الوظيفة وطبيعتها العامة",
+    "خطة التسويق بالشركة"
+   ],
+   "optionsEn": [
+    "Only the employee’s salary",
+    "The employee’s physical characteristics",
+    "The purpose and general nature of the job",
+    "The company’s marketing plan"
+   ],
+   "stem": "يصف ملخص الوظيفة:",
+   "stemEn": "The job summary describes:",
+   "answer_text": "الغرض من الوظيفة وطبيعتها العامة"
+  },
+  {
+   "answer_index": 1,
+   "chapter": "ch05",
+   "explanation": "مكوّن العلاقات يوضح خطوط الإشراف والجهات التي يعمل معها الموظف.",
+   "explanationEn": "The relationships component shows reporting lines and who the employee works with.",
+   "options": [
+    "ملخص الوظيفة",
+    "العلاقات",
+    "معايير الأداء",
+    "ظروف العمل"
+   ],
+   "optionsEn": [
+    "Job summary",
+    "Relationships",
+    "Standards of performance",
+    "Working conditions"
+   ],
+   "stem": "أي مكوّن من مكونات وصف الوظيفة يوضح لمن يرفع الموظف تقاريره ومع من يعمل؟",
+   "stemEn": "Which component of job description shows who the employee reports to and works with?",
+   "answer_text": "العلاقات"
+  },
+  {
+   "answer_index": 1,
+   "chapter": "ch05",
+   "explanation": "تشمل ظروف العمل ساعات العمل وموقعه والمخاطر المرتبطة به.",
+   "explanationEn": "Working conditions include working hours, location, and hazards.",
+   "options": [
+    "الموقع",
+    "كل ما سبق",
+    "المخاطر",
+    "ساعات العمل"
+   ],
+   "optionsEn": [
+    "Location",
+    "All of the above",
+    "Hazards",
+    "Working hours"
+   ],
+   "stem": "أي مما يلي يدخل ضمن ظروف العمل؟",
+   "stemEn": "Which of the following is included under working conditions?",
+   "answer_text": "كل ما سبق"
+  },
+  {
+   "answer_index": 0,
+   "chapter": "ch05",
+   "explanation": "مواصفات الوظيفة تحدد السمات والخبرة المطلوبة في الشخص الذي يشغل الوظيفة.",
+   "explanationEn": "A job specification identifies the personal traits and experience needed in the jobholder.",
+   "options": [
+    "ما السمات الشخصية والخبرة المطلوبة؟",
+    "ما الذي يفعله العامل فعليًا؟",
+    "كم تكسب الشركة؟",
+    "أين يعمل الموظف؟"
+   ],
+   "optionsEn": [
+    "What personal traits and experience are needed?",
+    "What does the worker actually do?",
+    "How much does the company earn?",
+    "Where does the employee work?"
+   ],
+   "stem": "تجيب مواصفات الوظيفة أساسًا عن سؤال:",
+   "stemEn": "Job specification mainly addresses the question:",
+   "answer_text": "ما السمات الشخصية والخبرة المطلوبة؟"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "تشمل الخصائص الشخصية المطلوبة التعليم والخبرة الوظيفية والمهارات.",
+   "explanationEn": "Personal characteristics in a job specification include education, experience, and skills.",
+   "options": [
+    "التعليم",
+    "الخبرة الوظيفية",
+    "المهارات",
+    "كل ما سبق"
+   ],
+   "optionsEn": [
+    "Education",
+    "Job experience",
+    "Skills",
+    "All of the above"
+   ],
+   "stem": "أي مما يلي يُعد من الخصائص الشخصية في مواصفات الوظيفة؟",
+   "stemEn": "Which of the following is a personal characteristic in job specification?",
+   "answer_text": "كل ما سبق"
+  },
+  {
+   "answer_index": 1,
+   "chapter": "ch05",
+   "explanation": "الذكاء والذاكرة وحسن التقدير قدرات عقلية.",
+   "explanationEn": "Intelligence, memory, and judgment are mental characteristics.",
+   "options": [
+    "الخصائص الاجتماعية",
+    "الخصائص العقلية",
+    "الخصائص الجسدية",
+    "الخصائص الشخصية"
+   ],
+   "optionsEn": [
+    "Social characteristics",
+    "Mental characteristics",
+    "Physical characteristics",
+    "Personal characteristics"
+   ],
+   "stem": "الذكاء العام والذاكرة والحكم على الأمور أمثلة على:",
+   "stemEn": "General intelligence, memory, and judgment are examples of:",
+   "answer_text": "الخصائص العقلية"
+  },
+  {
+   "answer_index": 1,
+   "chapter": "ch05",
+   "explanation": "هذه الصفات تتعلق بالجوانب الاجتماعية والنفسية لشاغل الوظيفة.",
+   "explanationEn": "These traits are social and psychological characteristics of the jobholder.",
+   "options": [
+    "الخصائص العقلية",
+    "الخصائص الاجتماعية والنفسية",
+    "ظروف العمل",
+    "الخصائص الجسدية"
+   ],
+   "optionsEn": [
+    "Mental characteristics",
+    "Social and psychological characteristics",
+    "Working conditions",
+    "Physical characteristics"
+   ],
+   "stem": "القدرة الانفعالية والمرونة وحسن التصرف والقدرة على التعامل مع الآخرين أمثلة على:",
+   "stemEn": "Emotional ability, flexibility, manners, and interpersonal ability are examples of:",
+   "answer_text": "الخصائص الاجتماعية والنفسية"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "تصميم الوظيفة ينظم هيكل العمل والأنشطة المحددة التي تتكون منها الوظيفة.",
+   "explanationEn": "Job design structures work and its specific activities.",
+   "options": [
+    "اختيار المرشحين",
+    "استقطاب الموظفين",
+    "تقييم رواتب الموظفين",
+    "هيكلة العمل وتصميم أنشطة محددة"
+   ],
+   "optionsEn": [
+    "Selecting candidates",
+    "Recruiting employees",
+    "Evaluating employee salaries",
+    "Structuring work and designing specific activities"
+   ],
+   "stem": "تصميم الوظيفة هو عملية:",
+   "stemEn": "Job design is the process of:",
+   "answer_text": "هيكلة العمل وتصميم أنشطة محددة"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "عمق الوظيفة يقيس مدى استقلالية الموظف وسلطته في تخطيط عمله وتنظيمه.",
+   "explanationEn": "Job depth is the employee's autonomy or authority in planning and organizing work.",
+   "options": [
+    "عدد الموظفين في القسم",
+    "راتب الموظف",
+    "عدد المهام المؤداة",
+    "الاستقلالية أو السلطة التي يتمتع بها الموظف في تخطيط العمل وتنظيمه"
+   ],
+   "optionsEn": [
+    "The number of employees in a department",
+    "The employee’s salary",
+    "The number of tasks performed",
+    "The autonomy or authority the employee has in planning and organizing work"
+   ],
+   "stem": "يشير عمق الوظيفة إلى:",
+   "stemEn": "Job depth refers to:",
+   "answer_text": "الاستقلالية أو السلطة التي يتمتع بها الموظف في تخطيط العمل وتنظيمه"
+  },
+  {
+   "answer_index": 3,
+   "chapter": "ch05",
+   "explanation": "تدوير الوظائف ينقل الموظفين دوريًا بين وظائف بديلة لاكتساب خبرات متنوعة.",
+   "explanationEn": "Job rotation periodically moves employees among alternative jobs.",
+   "options": [
+    "زيادة نطاق الوظيفة وعمقها معًا",
+    "تكليف الموظفين بأنشطة إضافية من المستوى نفسه",
+    "السماح للموظفين بالعمل من المنزل",
+    "تكليف الموظفين دوريًا بوظائف بديلة"
+   ],
+   "optionsEn": [
+    "Increasing both job scope and depth",
+    "Assigning employees additional same-level activities",
+    "Allowing employees to work from home",
+    "Periodically assigning employees to alternative jobs"
+   ],
+   "stem": "يعني تدوير الوظائف:",
+   "stemEn": "Job rotation means:",
+   "answer_text": "تكليف الموظفين دوريًا بوظائف بديلة"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "توسيع الوظيفة يزيد عدد المهام من المستوى نفسه، أي يزيد نطاق الوظيفة.",
+   "explanationEn": "Job enlargement adds more same-level activities, increasing job scope.",
+   "options": [
+    "تقليل مسؤوليات الوظيفة",
+    "نقل الموظفين إلى شركة أخرى",
+    "زيادة عدد الأنشطة المؤداة من المستوى نفسه",
+    "زيادة سلطة الموظف فقط"
+   ],
+   "optionsEn": [
+    "Reducing job responsibilities",
+    "Moving employees to another company",
+    "Increasing the number of same-level activities performed",
+    "Increasing employee authority only"
+   ],
+   "stem": "يتضمن توسيع الوظيفة:",
+   "stemEn": "Job enlargement involves:",
+   "answer_text": "زيادة عدد الأنشطة المؤداة من المستوى نفسه"
+  },
+  {
+   "answer_index": 2,
+   "chapter": "ch05",
+   "explanation": "إثراء الوظيفة يزيد نطاقها وعمقها، فيضيف مهام ومسؤولية واستقلالية أكبر.",
+   "explanationEn": "Job enrichment increases both job scope and job depth.",
+   "options": [
+    "عدد الموظفين",
+    "ساعات العمل فقط",
+    "نطاق الوظيفة وعمقها معًا",
+    "الراتب والمزايا"
+   ],
+   "optionsEn": [
+    "The number of employees",
+    "Working hours only",
+    "Both job scope and job depth",
+    "Salary and benefits"
+   ],
+   "stem": "يتضمن إثراء الوظيفة زيادة:",
+   "stemEn": "Job enrichment involves increasing:",
+   "answer_text": "نطاق الوظيفة وعمقها معًا"
+  },
+  {
+   "answer_index": 0,
+   "chapter": "ch05",
+   "explanation": "الاستقطاب يجذب المرشحين، والاختيار يختار الأنسب، والتعيين يسند إليه الوظيفة المحددة.",
+   "explanationEn": "Recruitment attracts candidates, selection chooses the most suitable applicant, and placement assigns the specific job.",
+   "options": [
+    "الاستقطاب يجذب المرشحين، والاختيار يختار المتقدم الأنسب، والتعيين يسند الوظيفة المحددة",
+    "الاستقطاب يسند الوظائف، والاختيار يجذب المرشحين، والتعيين يقيم الأداء",
+    "الاستقطاب والاختيار هما العملية نفسها تمامًا",
+    "الاستقطاب يختار أفضل متقدم، والاختيار يجذب المتقدمين، والتعيين يدرب الموظفين"
+   ],
+   "optionsEn": [
+    "Recruitment attracts candidates; selection chooses the most suitable applicant; placement assigns the specific job",
+    "Recruitment assigns jobs; selection attracts candidates; placement evaluates performance",
+    "Recruitment and selection are exactly the same process",
+    "Recruitment chooses the best applicant; selection attracts applicants; placement trains employees"
+   ],
+   "stem": "أي عبارة تميز تمييزًا صحيحًا بين الاستقطاب والاختيار والتعيين؟",
+   "stemEn": "Which statement correctly distinguishes recruitment, selection, and placement?",
+   "answer_text": "الاستقطاب يجذب المرشحين، والاختيار يختار المتقدم الأنسب، والتعيين يسند الوظيفة المحددة"
+  }
+ ]
+}
