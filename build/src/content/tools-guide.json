@@ -1,0 +1,403 @@
+{
+ "version": 1,
+ "title": {
+  "ar": "دليل الأجهزة والأدوات",
+  "en": "Guide to Equipment and Instruments"
+ },
+ "note": {
+  "ar": "كل صورة من مكتبة المكتبة نفسها وبترخيصها المكتوب.",
+  "en": "Every image comes from the library itself, with its stated licence."
+ },
+ "subjects": [
+  {
+   "id": "biochemistry",
+   "ar": "الكيمياء الحيوية",
+   "en": "Biochemistry",
+   "items": [
+    {
+     "nameAr": "ماصة أوتوماتيكية",
+     "nameEn": "Automatic pipette",
+     "lineAr": "تنقل حجمًا دقيقًا من السائل، زي 1000 ميكرولتر، بدل الماصة العادية.",
+     "lineEn": "It transfers an exact volume of liquid, such as 1000 microlitres.",
+     "image": "images/biochemistry/biochemistry-ch07-02-automatic-pipette.webp",
+     "license": "CC0",
+     "credit": "Wetitpig0",
+     "source": "https://commons.wikimedia.org/wiki/File:P5000_pipette.jpg",
+     "chapter": "biochemistry-ch07",
+     "inFigures": true
+    },
+    {
+     "nameAr": "أطراف الماصة",
+     "nameEn": "Micropipette tips",
+     "lineAr": "القطعة اللي بتتركب على الماصة الأوتوماتيكية وهي اللي بتمس السائل.",
+     "lineEn": "The disposable tip that fits on the automatic pipette and touches the liquid.",
+     "image": "images/biochemistry/biochemistry-ch07-fig4.jpg",
+     "license": "CC BY 4.0",
+     "credit": "Alyssa LaGrange · CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Micropipette_Rack.jpg",
+     "chapter": "biochemistry-ch07",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز طرد مركزي صغير",
+     "nameEn": "Tabletop centrifuge",
+     "lineAr": "يفصل مكونات العينة بالدوران السريع، فينزل الراسب لتحت ويطلع السائل فوق.",
+     "lineEn": "It separates the parts of a sample by spinning, so the pellet goes down and the liquid stays above.",
+     "image": "images/biochemistry/biochemistry-ch07-03-centrifuge.webp",
+     "license": "CC BY 1.0",
+     "credit": "Magnus Manske",
+     "source": "https://commons.wikimedia.org/wiki/File:Tabletop_centrifuge.jpg",
+     "chapter": "biochemistry-ch07",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز تعقيم",
+     "nameEn": "Steriliser",
+     "lineAr": "يقضي على الميكروبات من الأدوات الزجاجية والمعادن قبل الاستخدام.",
+     "lineEn": "It kills microbes on glassware and metal tools before use.",
+     "image": "images/biochemistry/biochemistry-ch07-fig5.jpg",
+     "license": "CC BY-SA 3.0",
+     "credit": "KOchstudiO · CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Sterilisator_offen.jpg",
+     "chapter": "biochemistry-ch07",
+     "inFigures": true
+    },
+    {
+     "nameAr": "ميزان معمل رقمي",
+     "nameEn": "Digital laboratory balance",
+     "lineAr": "يوزن المواد بالجرام أو أقل بدقة، والشاشة بتقرأ الوزن مباشرة.",
+     "lineEn": "It weighs materials to the gram or finer, with the reading on the screen.",
+     "image": "images/biochemistry/biochemistry-ch07-fig6.jpg",
+     "license": "Public domain",
+     "credit": "Karelj · Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Balance_Kern.jpg",
+     "chapter": "biochemistry-ch07",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز رحلان كهربي للبروتينات",
+     "nameEn": "Protein electrophoresis apparatus",
+     "lineAr": "يفصل البروتينات في الهلام بحسب شحنتها وحجمها لما يمرر التيار الكهربي.",
+     "lineEn": "It separates proteins in the gel by their charge and size when the current is applied.",
+     "image": "images/biochemistry/biochemistry-ch03-fig3.jpg",
+     "license": "CC BY-SA 2.0",
+     "credit": "Jean-Etienne Minh-Duy Poirrier · CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Polyacrylamide_gel_electrophoresis_of_Proteins.jpg",
+     "chapter": "biochemistry-ch03",
+     "inFigures": true
+    },
+    {
+     "nameAr": "تحميل الجل للفصل الكهربي",
+     "nameEn": "Gel loading with a micropipette",
+     "lineAr": "تحميل العينة في آبار الجل بالماصة الدقيقة قبل تشغيل الفصل.",
+     "lineEn": "It loads the sample into the gel wells with the micropipette before the run.",
+     "image": "images/biochemistry/biochemistry-ch10-01-electrophoresis-gel-comb.webp",
+     "license": "CC BY-SA 4.0",
+     "credit": "Cirosantilli2",
+     "source": "https://commons.wikimedia.org/wiki/File:Gel_electrophoresis_insert_comb.jpg",
+     "chapter": "biochemistry-ch10",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز PCR",
+     "nameEn": "PCR machine",
+     "lineAr": "يرفع الحرارة ويخفضها في دورات متتالية، فتتضاعف قطعة DNA في كل دورة.",
+     "lineEn": "It cycles the temperature up and down so a piece of DNA doubles each cycle.",
+     "image": "images/biochemistry/biochemistry-ch10-fig7.jpg",
+     "license": "Public domain",
+     "credit": "Tinojasontran · Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:PCR_machine.jpg",
+     "chapter": "biochemistry-ch10",
+     "inFigures": true
+    },
+    {
+     "nameAr": "طبق ELISA",
+     "nameEn": "ELISA microtiter plate",
+     "lineAr": "الآبار اللي بيتحط فيها العينة والكواشف، واللون بيظهر في الآبار الموجبة.",
+     "lineEn": "The wells that hold the sample and the reagents, with colour appearing in the positive wells.",
+     "image": "images/biochemistry/biochemistry-ch10-fig3.jpg",
+     "license": "CC0",
+     "credit": "Ajpolino · CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:ELISA_TMB.jpg",
+     "chapter": "biochemistry-ch10",
+     "inFigures": true
+    },
+    {
+     "nameAr": "قارئ ELISA",
+     "nameEn": "ELISA reader",
+     "lineAr": "يقيس الكثافة الضوئية لكل بئر ويحوّلها لنتيجة رقمية.",
+     "lineEn": "It measures the optical density of each well and turns it into a number.",
+     "image": "images/biochemistry/biochemistry-ch10-fig4.jpg",
+     "license": "CC BY-SA 4.0",
+     "credit": "Ajay Kumar Chaurasiya · CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:ELISA_reader_with_microtiter_plate.jpg",
+     "chapter": "biochemistry-ch10",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز قياس الأس الهيدروجيني",
+     "nameEn": "pH meter",
+     "lineAr": "يقرأ الأس الهيدروجيني للمحلول بالقطب المغموس فيه.",
+     "lineEn": "It reads the pH of a solution with the electrode dipped into it.",
+     "image": "images/biochemistry/biochemistry-ch10-04-ph-meter.webp",
+     "license": "Public domain",
+     "credit": "Datamax",
+     "source": "https://commons.wikimedia.org/wiki/File:PH_Meter.jpg",
+     "chapter": "biochemistry-ch10",
+     "inFigures": true
+    },
+    {
+     "nameAr": "أنابيب عينات البول في حاملها",
+     "nameEn": "Urine sample tubes in a rack",
+     "lineAr": "بتجمع عينات البول باختلاف لونها وعكارتها للمقارنة والفحص.",
+     "lineEn": "It holds urine samples of different colour and clarity for comparison and testing.",
+     "image": "images/biochemistry/biochemistry-ch08-fig1.jpg",
+     "license": "CC BY 4.0",
+     "credit": "Lehmann R. · CC BY 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Urine_samples_of_varying_colour_and_clarity.jpg",
+     "chapter": "biochemistry-ch08",
+     "inFigures": true
+    }
+   ]
+  },
+  {
+   "id": "biology",
+   "ar": "الأحياء",
+   "en": "Biology",
+   "items": [
+    {
+     "nameAr": "مجهر ضوئي",
+     "nameEn": "Light microscope",
+     "lineAr": "يكبّر العينة بالضوء، وأجزاؤه هي العدسة العينية والشيئية والمنصة وأزرار الضبط.",
+     "lineEn": "It magnifies a specimen with light; its parts are the eyepiece, the objective, the stage and the focus knobs.",
+     "image": "images/biology/biology-ch01-01-light-microscope.webp",
+     "license": "Public domain",
+     "credit": "GcG(jawp)",
+     "source": "https://commons.wikimedia.org/wiki/File:Optical_microscope_nikon_alphaphot.jpg",
+     "chapter": "biology-ch01",
+     "inFigures": true
+    }
+   ]
+  },
+  {
+   "id": "histology",
+   "ar": "الأنسجة",
+   "en": "Histology",
+   "items": [
+    {
+     "nameAr": "جهاز معالجة الأنسجة",
+     "nameEn": "Tissue processor",
+     "lineAr": "يمرّر العينة على الكحول والزيلين ثم الشمع، وهي الخطوات اللي تسبق التضمين والتقطيع.",
+     "lineEn": "It passes the sample through alcohol, xylene and then wax, the steps before embedding and sectioning.",
+     "image": "images/histology/ch01-fig4.jpg",
+     "license": "CC BY-SA 3.0",
+     "credit": "Alex_brollo · CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Tissue_processor.jpg",
+     "chapter": "histology-ch01",
+     "inFigures": true
+    }
+   ]
+  },
+  {
+   "id": "hospital-management",
+   "ar": "إدارة المستشفيات",
+   "en": "Hospital management",
+   "items": [
+    {
+     "nameAr": "أدوات زجاجية قبل دورة التعقيم",
+     "nameEn": "Glassware covered before sterilisation",
+     "lineAr": "بتتغطى بورق ألومنيوم قبل دورة التعقيم، والتغطية بتحفظ التعقيم لحد لحظة الاستخدام.",
+     "lineEn": "It is covered with aluminium foil before the sterilisation cycle, and the cover keeps it sterile until use.",
+     "image": "images/hospital-management/ch07-fig1.webp",
+     "license": "CC BY-SA 4.0",
+     "credit": "Luis Fernando Flores LAB · CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Autoclave_sterilization.jpg",
+     "chapter": "hospital-management-ch07",
+     "inFigures": true
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "ar": "الإنجليزية",
+   "en": "English",
+   "items": [
+    {
+     "nameAr": "مقياس ألوان الأسنان",
+     "nameEn": "Dental shade guide",
+     "lineAr": "الطبيب بيحطه جنب السن عشان يختار اللون.",
+     "lineEn": "The dentist holds it next to the tooth to choose the shade.",
+     "image": "images/english/english-ch04-03-shade-guide.webp",
+     "license": "CC BY-SA 4.0",
+     "credit": "Matthew Ferguson 57",
+     "source": "https://commons.wikimedia.org/wiki/File:VITA_shade_guide.jpg",
+     "chapter": "english-ch04",
+     "inFigures": true
+    }
+   ]
+  },
+  {
+   "id": "physiology",
+   "ar": "الفسيولوجيا",
+   "en": "Physiology",
+   "items": [
+    {
+     "nameAr": "صندوق الأدوات الحادة",
+     "nameEn": "Sharps container",
+     "lineAr": "الإبر والزجاج المكسور بتُلقى فيه فورًا، وهو أول ما يحمي الطالب وفريقه.",
+     "lineEn": "Needles and broken glass go into it at once; it is the first thing that protects the student and the team.",
+     "image": "images/physiology/physiology-ch08-fig1.jpg",
+     "license": "CC BY 2.5",
+     "credit": "Photographed by William Rafti of the William Rafti Institute. · CC BY 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Sharps_Container.jpg",
+     "chapter": "physiology-ch08",
+     "inFigures": true
+    },
+    {
+     "nameAr": "مشرط واخز معقّم",
+     "nameEn": "Sterile blood lancet",
+     "lineAr": "بيُستخدم لوخزة الإصبع في زمن النزيف، ويُفتح مرة واحدة ثم يُلقى في صندوق الأدوات الحادة.",
+     "lineEn": "It is used for the finger prick in the bleeding time, opened once and then thrown into the sharps box.",
+     "image": "images/physiology/physiology-ch14-fig1.jpg",
+     "license": "CC BY-SA 4.0",
+     "credit": "Dineshkumar Nallaveerappan، رخصة CC BY-SA 4.0، عبر ويكيميديا كومنز",
+     "source": "https://commons.wikimedia.org/wiki/File:Blood_Lancet.jpg",
+     "chapter": "physiology-ch14",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز طرد مركزي للأنابيب الشعرية",
+     "nameEn": "Microhematocrit centrifuge",
+     "lineAr": "بيفصل الكرات الحمراء عن البلازما في الأنبوب الشعري.",
+     "lineEn": "It separates the red cells from the plasma in the capillary tube.",
+     "image": "images/physiology/physiology-ch09-fig2.jpg",
+     "license": "CC BY-SA 3.0",
+     "credit": "Marek M، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+     "source": "https://commons.wikimedia.org/wiki/File:Separator_for_hematocrit_0005.JPG",
+     "chapter": "physiology-ch09",
+     "inFigures": true
+    },
+    {
+     "nameAr": "قارئ الهيماتوكريت",
+     "nameEn": "Hematocrit reader",
+     "lineAr": "مسطرة مدرّجة بتقرأ ارتفاع عمود الكرات بالنسبة للدم الكلي.",
+     "lineEn": "A graduated scale that reads the height of the red cell column against the whole blood.",
+     "image": "images/physiology/physiology-ch09-fig3.jpg",
+     "license": "CC BY-SA 3.0",
+     "credit": "Marek M، رخصة CC BY-SA 3.0، عبر ويكيميديا كومنز",
+     "source": "https://commons.wikimedia.org/wiki/File:Separator_for_hematocrit_0006_reading.JPG",
+     "chapter": "physiology-ch09",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز ساهلي للهيموجلوبين",
+     "nameEn": "Sahli hemometer",
+     "lineAr": "أنبوبة مدرّجة ومقارن قياسي بني، والقراءة من المقارنة بينهم.",
+     "lineEn": "A graduated tube with a brown standard for comparison, and the reading comes from comparing the two.",
+     "image": "images/physiology/physiology-ch10-01-sahli-hemometer.webp",
+     "license": "CC BY 4.0",
+     "credit": "Kiran Vati K",
+     "source": "https://commons.wikimedia.org/wiki/File:Haemometer.jpg",
+     "chapter": "physiology-ch10",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز هيموجلوبين ضوئي",
+     "nameEn": "Photoelectric hemoglobinometer",
+     "lineAr": "القراءة من الضوء اللي بيمتصه المحلول، مش من العين.",
+     "lineEn": "It reads from the light the solution absorbs, not by eye.",
+     "image": "images/physiology/physiology-ch10-03-photoelectric-hemoglobinometer.webp",
+     "license": "CC0",
+     "credit": "Paragem",
+     "source": "https://commons.wikimedia.org/wiki/File:American_Optical_Company_hemoglobinometer.jpg",
+     "chapter": "physiology-ch10",
+     "inFigures": true
+    },
+    {
+     "nameAr": "أنابيب ترسيب Westergren",
+     "nameEn": "Westergren ESR tubes",
+     "lineAr": "أنابيب مملوءة بالدم في حاملها، وبتتقرأ بعد ساعة.",
+     "lineEn": "Tubes filled with blood in their rack, read after one hour.",
+     "image": "images/physiology/physiology-ch13-01-esr-pipettes.webp",
+     "license": "CC0",
+     "credit": "MechESR",
+     "source": "https://commons.wikimedia.org/wiki/File:StaRRsed_pipet_array.jpg",
+     "chapter": "physiology-ch13",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز ترسيب آلي",
+     "nameEn": "Automated ESR analyser",
+     "lineAr": "بيقرأ نفس هبوط الكرات من غير متابعة الأنبوبة بالعين.",
+     "lineEn": "It reads the same settling of the cells without watching the tube by eye.",
+     "image": "images/physiology/physiology-ch13-02-esr-analyzer.webp",
+     "license": "CC BY 4.0",
+     "credit": "Bondarev.gal",
+     "source": "https://commons.wikimedia.org/wiki/File:ESR_Automated_Analyzer.jpg",
+     "chapter": "physiology-ch13",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز ضغط زئبقي",
+     "nameEn": "Mercury sphygmomanometer",
+     "lineAr": "كفة قابلة للنفخ وتدريج من 0 لـ260 مم زئبق، وبيقاس بيه الضغط.",
+     "lineEn": "An inflatable cuff with a 0 to 260 mmHg scale, used to measure blood pressure.",
+     "image": "images/physiology/ch16-fig1.webp",
+     "license": "CC BY-SA 3.0",
+     "credit": "Michael V Hayes at English Wikipedia · CC BY-SA 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Mercury_manometer.jpg",
+     "chapter": "physiology-ch16",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز ضغط هوائي",
+     "nameEn": "Aneroid sphygmomanometer",
+     "lineAr": "كفة ومنفاخ ومقياس بمؤشر، وبيُقاس بيه الضغط بالسمع.",
+     "lineEn": "A cuff, a bulb and a dial gauge, used for the auscultatory blood pressure.",
+     "image": "images/physiology/physiology-ch16-fig2.jpg",
+     "license": "Public domain",
+     "credit": "ML5 at English Wikipedia، رخصة Public domain، عبر ويكيميديا كومنز",
+     "source": "https://commons.wikimedia.org/wiki/File:Sphygmomanometer%26Cuff.JPG",
+     "chapter": "physiology-ch16",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز تخطيط القلب",
+     "nameEn": "ECG machine",
+     "lineAr": "الأقطاب بتغذّيه وهو بيكتب أثر القلب على الورق.",
+     "lineEn": "The electrodes feed it and it writes the heart trace on paper.",
+     "image": "images/physiology/physiology-ch17-03-ecg-machine.webp",
+     "license": "CC BY-SA 4.0",
+     "credit": "Jud McCranie",
+     "source": "https://commons.wikimedia.org/wiki/File:EKG_sensor.jpg",
+     "chapter": "physiology-ch17",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز عدّ الدم",
+     "nameEn": "Blood cell counter",
+     "lineAr": "بيعدّ الخلايا ويطبع الفهارس من العينة نفسها.",
+     "lineEn": "It counts the cells and prints the indices from the same sample.",
+     "image": "images/physiology/physiology-ch18-01-cbc-analyzer.webp",
+     "license": "CC BY-SA 4.0",
+     "credit": "Ptrump16",
+     "source": "https://commons.wikimedia.org/wiki/File:Sysmex_XT-4000i.jpg",
+     "chapter": "physiology-ch18",
+     "inFigures": true
+    },
+    {
+     "nameAr": "جهاز تحليل دم آلي",
+     "nameEn": "Automated hematology analyser",
+     "lineAr": "بيطلع صورة الدم الكاملة والفهارس في المعمل الحديث بدل العدّ اليدوي.",
+     "lineEn": "It produces the full blood picture and indices in the modern lab instead of manual counting.",
+     "image": "images/physiology/physiology-ch18-fig1.jpg",
+     "license": "CC BY-SA 4.0",
+     "credit": "Ptrump16 · CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Automated_hematology_analyzer.jpg",
+     "chapter": "physiology-ch18",
+     "inFigures": true
+    }
+   ]
+  }
+ ]
+}

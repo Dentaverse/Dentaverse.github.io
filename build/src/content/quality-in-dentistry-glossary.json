@@ -1,0 +1,1403 @@
+[
+ {
+  "ar": "الجودة",
+  "en": "Quality",
+  "definition": "تعريف الجودة في الرعاية الصحية: الوصول الأمثل للفائدة العلاجية، وتجنب المخاطر، وتقليل الضرر.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Quality in health care: reaching the best possible therapeutic benefit, avoiding risks and reducing harm."
+ },
+ {
+  "ar": "التميز",
+  "en": "Excellence",
+  "definition": "التميز: الجودة هي التميز في المنتج أو الخدمة اللي بيحقق أو بيتجاوز توقعات العميل.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Excellence: quality is excellence in a product or service that meets or exceeds what the customer expects."
+ },
+ {
+  "ar": "العميل",
+  "en": "Customer",
+  "definition": "العميل: اللي بتتقارن بيه جودة الخدمة، لأن الجودة مش صفة مطلقة في المنتج لكن مقارنة بين الأداء والتوقع.",
+  "chapters": [
+   1,
+   3
+  ],
+  "definitionEn": "The customer: the person the quality of the service is measured against, because quality is not an absolute property of a product but a comparison between performance and expectation."
+ },
+ {
+  "ar": "الفحص",
+  "en": "Inspection",
+  "definition": "الفرق العملي: الفحص بيكتشف العيب بعد ما حصل، أما إدارة الجودة الشاملة فبتحاول تمنع العيب من أصله.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The practical difference: inspection finds the defect after it has happened, while total quality management tries to stop the defect at its source."
+ },
+ {
+  "ar": "ضبط الجودة",
+  "en": "Quality Control",
+  "definition": "ضبط الجودة هو الإشراف والمراقبة المستمرة للأنشطة وأداء العاملين للتأكد إن الأنشطة والمسؤوليات الروتينية بتتعمل صح وبثبات.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Quality control is the continuous supervision and monitoring of activities and of how staff perform, to make sure the routine activities and responsibilities are done correctly and consistently."
+ },
+ {
+  "ar": "توكيد الجودة",
+  "en": "Quality Assurance (QA)",
+  "definition": "توكيد الجودة: مرحلة تشمل العملية والمنتج معًا لضمان الجودة، وهي أوسع من فحص المنتج وحده.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Quality assurance: a stage that covers the process and the product together to guarantee quality, and it is wider than checking the product alone."
+ },
+ {
+  "ar": "إدارة الجودة الشاملة",
+  "en": "Total Quality Management (TQM)",
+  "definition": "إدارة الجودة الشاملة بتركز على المؤسسة والعملية والمنتج مع بعض.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Total quality management focuses on the organisation, the process and the product together."
+ },
+ {
+  "ar": "دورة التخطيط والتنفيذ والفحص والتصحيح",
+  "en": "PDCA (Plan, Do, Check, Act)",
+  "definition": "دورة التخطيط والتنفيذ والفحص والتصحيح: دورة تحسين من أربع خطوات: خطط، نفّذ، افحص، صحّح؛ صيغتها اليابانية 1951 من دورة شوهارت.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The plan-do-check-act cycle: a four-step improvement cycle — plan, do, check, act; its Japanese form dates from 1951 and comes from the Shewhart cycle."
+ },
+ {
+  "ar": "تكلفة الجودة الرديئة",
+  "en": "Cost of poor quality",
+  "definition": "تكلفة الجودة الرديئة (Cost of poor quality) هي فعليًا تكلفة عمل الأشياء غلط، يعني التكاليف المرتبطة بتقديم منتج أو خدمة سيئة الجودة.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The cost of poor quality is in effect the cost of doing things wrong: the costs attached to delivering a product or service of poor quality."
+ },
+ {
+  "ar": "الفائدة العلاجية",
+  "en": "Therapeutic benefit",
+  "definition": "الفائدة العلاجية: أفضل نتيجة ممكنة يحققها العلاج للمريض مع تجنّب المخاطر وتقليل الضرر.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Therapeutic benefit: the best result the treatment can achieve for the patient while avoiding risks and reducing harm."
+ },
+ {
+  "ar": "الهدر",
+  "en": "Waste",
+  "definition": "الجودة في الصحة = فائدة أكتر، ضرر أقل، وتكلفة أقل عن طريق شيل الهدر.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Quality in health means more benefit, less harm and lower cost by removing waste."
+ },
+ {
+  "ar": "سلامة المريض",
+  "en": "Patient safety",
+  "definition": "سلامة المريض: تقليل وتخفيف الأفعال غير الآمنة داخل نظام الرعاية الصحية واستخدام أفضل الممارسات، أي غياب الضرر الذي يمكن منعه أثناء الرعاية.",
+  "chapters": [
+   1,
+   5
+  ],
+  "definitionEn": "Patient safety: reducing and mitigating unsafe acts within the health care system and using best practices, that is, the absence of preventable harm during care."
+ },
+ {
+  "ar": "التزام المريض بالعلاج",
+  "en": "Patient compliance",
+  "definition": "التزام المريض بالعلاج: مدى التزام المريض بتعليمات العلاج والمواعيد والأدوية كما وصفها الطبيب.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Patient compliance: how far the patient follows the treatment instructions, the appointments and the medicines as the doctor prescribed them."
+ },
+ {
+  "ar": "توقعات العميل",
+  "en": "Customer expectations",
+  "definition": "توقعات العميل: المستوى اللي بيتقاس بيه الأداء؛ لو الأداء وصله أو عدّاه تبقى جودة الخدمة عالية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Customer expectations: the level performance is measured against; if performance reaches it or passes it, the quality of the service is high."
+ },
+ {
+  "ar": "العميل الخارجي",
+  "en": "External customer",
+  "definition": "العميل الخارجي: من يتأثر بعمل المؤسسة وليس جزءًا منها، كالمرضى وجهات الدفع والتأمين وأصحاب العمل والجهات الحكومية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The external customer: someone affected by the organisation's work who is not part of it, such as patients, payers, insurers, employers and government bodies."
+ },
+ {
+  "ar": "العميل الداخلي",
+  "en": "Internal customer",
+  "definition": "العميل الداخلي: من يعمل داخل المؤسسة ويتأثر بمخرجات عمل غيره، كالزميل في المعمل.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The internal customer: someone who works inside the organisation and is affected by the output of someone else's work, such as a colleague in the laboratory."
+ },
+ {
+  "ar": "الجهة الدافعة بالنيابة",
+  "en": "Third-party payer",
+  "definition": "الجهة الدافعة بالنيابة: جهة تدفع تكلفة العلاج عن المريض، كشركات التأمين وأصحاب العمل والجهات الحكومية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The third-party payer: a body that pays the cost of treatment on the patient's behalf, such as insurance companies, employers and government bodies."
+ },
+ {
+  "ar": "مثلث الخدمة الصحية",
+  "en": "Health Care Services Triad",
+  "definition": "مثلث الخدمة الصحية: مثلث يقيس الجودة من ثلاث زوايا، وكل طرف فيه يرى الجودة من منظوره.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The health care services triad: a triangle that measures quality from three angles, and each side of it sees quality from its own point of view."
+ },
+ {
+  "ar": "الملاءمة",
+  "en": "Appropriateness",
+  "definition": "الملاءمة: أن يكون التدخل مناسبًا لاحتياجات المريض، أي عمل الأشياء الصحيحة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Appropriateness: that the intervention fits the patient's needs — doing the right things."
+ },
+ {
+  "ar": "التوفر",
+  "en": "Availability",
+  "definition": "التوفر: أن تكون الخدمة موجودة فعلًا ومواردها وقدرتها كافية لحاجة السكان.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Availability: that the service actually exists and that its resources and capacity are enough for the needs of the population."
+ },
+ {
+  "ar": "التوقيت",
+  "en": "Timeliness",
+  "definition": "الواجب بيوريك إن المشكلة الإدارية بتتحول فورًا لطابور وفلوس وتوتر، وده بالظبط اللي بتقيسه أبعاد الجودة: التوقيت والاحترام والكفاءة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The homework shows that an administrative problem turns at once into a queue, money and stress, and that is exactly what the dimensions of quality measure: timeliness, respect and efficiency."
+ },
+ {
+  "ar": "الكفاءة المهنية",
+  "en": "Competency",
+  "definition": "الكفاءة المهنية: الالتزام بالمعايير المهنية للرعاية والممارسة، من حيث المهارات والقدرة والأداء الفعلي.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Professional competency: adherence to the professional standards of care and practice in skills, ability and actual performance."
+ },
+ {
+  "ar": "الاستمرارية",
+  "en": "Continuity",
+  "definition": "الاستمرارية: تنسيق الخدمات التي يحتاجها المريض عبر كل المؤسسات المشاركة مع الوقت.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Continuity: coordinating the services the patient needs across every organisation involved, over time."
+ },
+ {
+  "ar": "الفاعلية المثالية",
+  "en": "Efficacy",
+  "definition": "الفاعلية المثالية: قدرة الإجراء أو العلاج على تحسين الصحة كما أثبتت الأبحاث العلمية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Ideal efficacy: the ability of a procedure or treatment to improve health as scientific research has shown."
+ },
+ {
+  "ar": "الفاعلية",
+  "en": "Effectiveness",
+  "definition": "الفاعلية: مدى وصول الإجراء أو العلاج إلى النتائج المطلوبة في الممارسة الواقعية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Effectiveness: how far a procedure or treatment reaches the required results in actual practice."
+ },
+ {
+  "ar": "الكفاءة",
+  "en": "Efficiency",
+  "definition": "الكفاءة: استخدام أقل قدر من الجهد أو الموارد للوصول للنتيجة المطلوبة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Efficiency: using the least effort or resources to reach the required result."
+ },
+ {
+  "ar": "العدالة",
+  "en": "Equity",
+  "definition": "العدالة: الخدمة تتقدم لكل اللي محتاجها من غير ما تختلف جودتها بسبب الجنس أو العرق أو المكان أو المستوى الاجتماعي والاقتصادي.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Equity: the service is given to everyone who needs it, and its quality does not vary with sex, race, place or social and economic level."
+ },
+ {
+  "ar": "الاحترام والاهتمام",
+  "en": "Respect and Caring",
+  "definition": "الاحترام والاهتمام: مشاركة المريض في القرار، واستجابة مقدم الرعاية لاحتياجاته.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Respect and caring: sharing the decision with the patient, and the carer responding to his needs."
+ },
+ {
+  "ar": "مدخل العملية",
+  "en": "Process approach",
+  "definition": "مدخل العملية: إدارة الأنشطة والموارد المرتبطة بها كعملية واحدة، لتحقيق النتيجة بكفاءة أعلى.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The process approach: managing the activities and the resources tied to them as one process, to reach the result with higher efficiency."
+ },
+ {
+  "ar": "التحسين المستمر",
+  "en": "Continual improvement",
+  "definition": "التحسين المستمر: أن يكون تحسين الأداء الكلي للمؤسسة هدفًا دائمًا لها.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Continual improvement: that improving the organisation's overall performance is a permanent goal for it."
+ },
+ {
+  "ar": "مقدم الخدمة",
+  "en": "Provider",
+  "definition": "مقدم الخدمة: الأفراد المسؤولون عن تقديم خدمة رعاية الأسنان.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Provider: the individuals responsible for delivering the dental care service."
+ },
+ {
+  "ar": "صاحب المصلحة",
+  "en": "Stakeholder",
+  "definition": "لاحظ إن صاحب المصلحة مش بالضرورة مريض ولا طبيب، لكن قراره بيغيّر شغلك، زي جهة تمويل أو جهة بتضع سياسة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Note that a stakeholder is not necessarily a patient or a doctor, but his decision changes your work, such as a funding body or a body that sets policy."
+ },
+ {
+  "ar": "العملية",
+  "en": "Process",
+  "definition": "تسلسل من الخطوات بتتحول فيها المدخلات من الموردين إلى مخرجات للعملاء.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A sequence of steps in which inputs from suppliers are turned into outputs for customers."
+ },
+ {
+  "ar": "الخوارزمية الإكلينيكية",
+  "en": "Clinical algorithm",
+  "definition": "الخوارزمية الإكلينيكية: العمليات التي يُتخذ بها القرار الإكلينيكي.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Clinical algorithm: the processes by which the clinical decision is taken."
+ },
+ {
+  "ar": "تدفق المعلومات",
+  "en": "Information flow",
+  "definition": "تدفق المعلومات: العمليات التي تُتشارك بها المعلومات بين الأشخاص المشاركين في الرعاية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Information flow: the processes by which information is shared between the people involved in care."
+ },
+ {
+  "ar": "تدفق المواد",
+  "en": "Material flow",
+  "definition": "تدفق المواد: العمليات التي تتحرك بها المواد (أدوية ومستلزمات وأكل) خلال النظام.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Material flow: the processes by which materials (medicines, supplies, food) move through the system."
+ },
+ {
+  "ar": "تدفق المرضى",
+  "en": "Patient flow",
+  "definition": "تدفق المرضى: العمليات التي يتحرك بها المريض داخل المنشأة وهو يطلب الرعاية ويستقبلها.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Patient flow: the processes by which the patient moves inside the facility as he asks for care and receives it."
+ },
+ {
+  "ar": "النظام",
+  "en": "System",
+  "definition": "النظام هو «مجموع كل العناصر (بما فيها العمليات) اللي بتتفاعل مع بعض لإنتاج هدف أو منتج مشترك».",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A system is «the sum of all the elements (including the processes) that interact with one another to produce a shared goal or product»."
+ },
+ {
+  "ar": "تحليل النظام",
+  "en": "System analysis",
+  "definition": "تحليل النظام بيركز على المدخلات، والعمليات، والمخرجات، والنتائج (outcomes)، والأثر (impact) للخدمات الصحية المقدمة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "System analysis focuses on the inputs, the processes, the outputs, the outcomes and the impact of the health services provided."
+ },
+ {
+  "ar": "نموذج دونابيديان",
+  "en": "Donabedian model",
+  "definition": "والسلايد بتربط ده بـنموذج دونابيديان (Donabedian model) اللي بيوصف علاقة سببية بينهم.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The slide ties this to the Donabedian model, which describes a causal relation between them."
+ },
+ {
+  "ar": "الهيكل / المدخلات",
+  "en": "Structure / Inputs",
+  "definition": "الهيكل / المدخلات: الموارد اللازمة للنشاط، من مواد ومال وموارد بشرية وأجهزة وسياسات.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Structure / inputs: the resources the activity needs — materials, money, people, equipment and policies."
+ },
+ {
+  "ar": "النتيجة",
+  "en": "Outcome",
+  "definition": "النتيجة: النتيجة النهائية للرعاية، والتغير في الحالة الصحية الحالية والمستقبلية للمريض بسبب التدخلات.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Outcome: the end result of care, and the change in the patient's present and future health status caused by the interventions."
+ },
+ {
+  "ar": "تخطيط الجودة",
+  "en": "Quality planning",
+  "definition": "تخطيط الجودة: تحديد الاتجاه والأهداف وتخصيص الموارد ووضع المعايير في برنامج إدارة الجودة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Quality planning: setting the direction and the goals, allocating resources and setting the standards in the quality management programme."
+ },
+ {
+  "ar": "الاعتماد",
+  "en": "Accreditation",
+  "definition": "اعتماد خارجي للجودة: معايير مستقلة بتتحدد للمؤسسة، والشهادات (certification) جزء منها.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "External accreditation of quality: independent standards are set for the organisation, and certification is part of it."
+ },
+ {
+  "ar": "المؤشر",
+  "en": "Indicators",
+  "definition": "وأدوات القياس المذكورة في المحاضرة: المؤشرات (Indicators)، الاستبيانات (Surveys)، أوراق جمع البيانات (Data collection Sheets)، ورأي الخبراء (Expert Opinion) وهو نوعي. والنقطة دي مهمة: المؤشر منبّه على وجود مشكلة، مش حكم نهائي على الجودة.",
+  "chapters": [
+   3,
+   4
+  ],
+  "syn": [
+   "Indicator"
+  ],
+  "definitionEn": "The measurement tools the lecture names: indicators, surveys, data collection sheets, and expert opinion, which is qualitative. The point matters: an indicator is a signal that a problem exists, not a final judgement on quality."
+ },
+ {
+  "ar": "قياس الجودة",
+  "en": "Quality measurement",
+  "definition": "تعريف قياس الجودة والمؤشرات (Quality measurement and indicators).",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The definition of quality measurement and indicators."
+ },
+ {
+  "ar": "العدد المطلق",
+  "en": "Absolute number",
+  "definition": "العدد المطلق: رقم خام بلا مقارنة، مثل عدد المرضى الذين خُدموا أو عدد أخطاء الفواتير.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Absolute number: a raw number with nothing to compare it to, such as the number of patients served or the number of billing errors."
+ },
+ {
+  "ar": "النسبة المئوية",
+  "en": "Percentage",
+  "definition": "النسبة المئوية: رقم يعبّر عن جزء من مئة، مثل نسبة السكان الذين أصابتهم عدوى، ويسمح بالمقارنة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Percentage: a number that expresses a part of a hundred, such as the percentage of the population who caught an infection, and it allows comparison."
+ },
+ {
+  "ar": "المتوسط",
+  "en": "Average",
+  "definition": "الفرق العملي: العدد بيقولك كام، والنسبة بتقولك من إجمالي كام، والمتوسط بيوصف الحالة المعتادة، والـratio بيقارن كميات ببعضها.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The practical difference: the number tells you how many, the percentage tells you out of how much in total, the average describes the usual state, and the ratio compares quantities with one another."
+ },
+ {
+  "ar": "مؤشر النتيجة",
+  "en": "Outcome indicator",
+  "definition": "مؤشر النتيجة: ما يحدث أو لا يحدث نتيجة لعملية أو عمليات.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Outcome indicator: what happens or does not happen as a result of a process or processes."
+ },
+ {
+  "ar": "مؤشر العملية",
+  "en": "Process indicator",
+  "definition": "مؤشر العملية: نشاط محدد يُعمل لتقديم رعاية أو خدمة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Process indicator: a defined activity carried out to deliver care or a service."
+ },
+ {
+  "ar": "مؤشر الهيكل",
+  "en": "Structure indicator",
+  "definition": "مؤشر الهيكل: المدخلات والموارد المخصصة لتقديم الرعاية.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Structure indicator: the inputs and resources allocated to delivering care."
+ },
+ {
+  "ar": "تحسين الجودة",
+  "en": "Quality improvement (QI)",
+  "definition": "تحسين الجودة (QI) هو العملية المستمرة اليومية لتحديد فرص التحسين وتنفيذ حلول ليها.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Quality improvement (QI) is the continuous daily process of identifying opportunities for improvement and carrying out solutions for them."
+ },
+ {
+  "ar": "تحليل الأسباب",
+  "en": "Cause analysis",
+  "definition": "تحليل الأسباب: خطوة منهجية لمعرفة أسباب المشكلة قبل تطوير استراتيجية التحسين.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Cause analysis: a systematic step to find the causes of the problem before developing an improvement strategy."
+ },
+ {
+  "ar": "التحسين المستمر للجودة",
+  "en": "Continuous quality improvement (CQI)",
+  "definition": "التحسين المستمر للجودة: نهج يثبّت ما نجح ويتشاور ويحسّن من جديد، فيتحسن الأداء باستمرار.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Continuous quality improvement: an approach that fixes what worked, consults and improves again, so performance keeps getting better."
+ },
+ {
+  "ar": "التوحيد القياسي",
+  "en": "Standardisation",
+  "definition": "السلايد بترسم التحسين المستمر حوالين التوحيد القياسي (Standardisation) والتشاور (Consultation): تثبّت اللي نجح، وتشاور، وتحسّن تاني.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The slide draws continual improvement around standardisation and consultation: fix what worked, consult, and improve again."
+ },
+ {
+  "ar": "العصف الذهني",
+  "en": "Brainstorming",
+  "definition": "العصف الذهني: توليد عدد كبير من الأفكار والحلول والأسباب الجذرية وأفكار رضا العملاء في وقت قصير.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Brainstorming: generating a large number of ideas, solutions, root causes and customer-satisfaction ideas in a short time."
+ },
+ {
+  "ar": "مخطط عظمة السمكة",
+  "en": "Fishbone diagram",
+  "definition": "مخطط عظمة السمكة (cause-effect): أداة لاكتشاف كل الأسباب المحتملة لتأثير معين.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The fishbone (cause-effect) diagram: a tool for finding all the possible causes of a given effect."
+ },
+ {
+  "ar": "المخطط الانسيابي",
+  "en": "Flowchart",
+  "definition": "المخطط الانسيابي: تمثيل جرافيكي لطريقة عمل العملية وتسلسل خطواتها.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Flowchart: a graphic representation of how the process works and the sequence of its steps."
+ },
+ {
+  "ar": "مخطط باريتو",
+  "en": "Pareto chart",
+  "definition": "مخطط باريتو: فيه أعمدة وخط مع بعض، القيم الفردية بتترتب تنازليًا بالأعمدة، والمجموع التراكمي بيتنسب للخط.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Pareto chart: bars and a line together; the individual values are ordered from high to low as bars, and the cumulative total is shown as the line."
+ },
+ {
+  "ar": "ورقة الفحص",
+  "en": "Check sheet",
+  "definition": "ورقة الفحص (Check Sheet): مستند بسيط لجمع البيانات في الوقت الحقيقي وفي المكان اللي بتتولد فيه البيانات.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Check sheet: a simple document for collecting data in real time and in the place where the data is generated."
+ },
+ {
+  "ar": "الهيستوجرام",
+  "en": "Histogram",
+  "definition": "الهيستوجرام: مخطط أعمدة رأسي بيوضح توزيع مجموعة بيانات في نقطة زمنية واحدة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Histogram: a vertical bar chart that shows the distribution of a set of data at one point in time."
+ },
+ {
+  "ar": "مخطط التشتت",
+  "en": "Scatter diagram",
+  "definition": "مخطط التشتت (Scatter diagram): لكل حالة نقطة على محورين، محور للسبب المحتمل ومحور للنتيجة، فتتبان العلاقة بينهم: طردية أو عكسية أو مفيش علاقة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Scatter diagram: each case is a point on two axes, one for the possible cause and one for the result, so the relation between them shows: direct, inverse, or none."
+ },
+ {
+  "ar": "زمن الانتظار",
+  "en": "Lead time",
+  "definition": "زمن الانتظار: الوقت اللي بتستغرقه العملية من أولها لآخرها، وLean management بتهدف لتقليله مع الهدر والتكلفة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Lead time: the time the process takes from start to finish; lean management aims to shorten it along with waste and cost."
+ },
+ {
+  "ar": "السلامة",
+  "en": "Safety",
+  "definition": "السلامة (SAFETY): الحرية من الخطر والمخاطر والإصابة (freedom from danger, risks, and injury).",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Safety: freedom from danger, risks and injury."
+ },
+ {
+  "ar": "مدة الإقامة",
+  "en": "Length of stay (LOS)",
+  "definition": "أعداد كبيرة من المرضى بيتأذوا بسبب رعايتهم الصحية، سواء بإصابة دائمة، أو زيادة مدة الإقامة (LOS) في المؤسسات الصحية، أو حتى الوفاة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Large numbers of patients are harmed by their care, whether by permanent injury, a longer length of stay (LOS) in health facilities, or even death."
+ },
+ {
+  "ar": "الفشل النشط",
+  "en": "Active failure",
+  "definition": "الفشل النشط: الخطأ اللي مصدره تصرف لحظي من شخص، وده نوع من نوعين في نموذج الجبن السويسري — التاني هو الظروف الكامنة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Active failure: the error whose source is a momentary act by a person; this is one of two kinds in the Swiss cheese model, the other being latent conditions."
+ },
+ {
+  "ar": "الظروف الكامنة",
+  "en": "Latent conditions",
+  "definition": "الظروف الكامنة: عيوب في النظام أو التنظيم بتفضل مستخبية وتفتح الطريق للخطأ؛ والسلايد بتأكد إن أغلب الأخطاء مصدرها النظام مش الشخص.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Latent conditions: defects in the system or the organisation that stay hidden and open the way for error; the slide confirms that most errors come from the system, not the person."
+ },
+ {
+  "ar": "نموذج الجبنة السويسرية",
+  "en": "Swiss cheese model",
+  "definition": "الحالة دي بتجمع الفشل النشط (إعطاء دواء غير محدد) مع الفشل الكامن (مفيش بروتوكول وسوم وتواصل في القسم)، وده بالظبط اللي بيقوله نموذج الجبنة السويسرية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "This case brings the active failure (giving an unspecified medicine) together with the latent failure (no labelling protocol and no communication on the ward), which is exactly what the Swiss cheese model says."
+ },
+ {
+  "ar": "الحدث الضار",
+  "en": "Adverse health care event",
+  "definition": "الحدث الضار: حدث ضار أثناء الرعاية الإكلينيكية يسبب إصابة جسدية أو نفسية للمريض.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Adverse event: a harmful event during clinical care that causes physical or psychological injury to the patient."
+ },
+ {
+  "ar": "الخطأ",
+  "en": "Error",
+  "definition": "الخطأ: فشل إجراء مخطط في أن يتم كما قُصد، أو استخدام خطة خاطئة لتحقيق هدف، وقد يسبب ضررًا أو لا يسبب.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Error: the failure of a planned action to be completed as intended, or the use of a wrong plan to achieve an aim; it may or may not cause harm."
+ },
+ {
+  "ar": "الحادث الوشيك",
+  "en": "Near miss",
+  "definition": "الحادث الوشيك: موقف لم يسبب ضررًا للمريض، لكن كان ممكن أن يسببه.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Near miss: a situation that caused the patient no harm but could have caused it."
+ },
+ {
+  "ar": "التفاعل الدوائي الضار",
+  "en": "Adverse drug reaction",
+  "definition": "التفاعل الدوائي الضار: رد فعل ضار وغير مقصود لدواء أُخذ بالجرعة العادية للوقاية أو التشخيص أو العلاج.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Adverse drug reaction: a harmful and unintended response to a medicine taken at the normal dose for prevention, diagnosis or treatment."
+ },
+ {
+  "ar": "الحدث الجسيم",
+  "en": "Sentinel event",
+  "definition": "الحدث الجسيم: حدث غير متوقع يشمل الوفاة أو إصابة جسدية أو نفسية جسيمة أو خطر حدوثها.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Sentinel event: an unexpected event involving death, serious physical or psychological injury, or the risk of them."
+ },
+ {
+  "ar": "أخطاء الدواء",
+  "en": "Medication errors",
+  "definition": "وأخطاء الدواء ممكن تحصل أثناء الكتابة أو الصرف أو التحضير أو الإعطاء أو المراقبة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Medication errors can happen during prescribing, dispensing, preparation, administration or monitoring."
+ },
+ {
+  "ar": "مكافحة العدوى",
+  "en": "Infection control",
+  "definition": "أمثلته: مريض بياخد عدوى مكتسبة من المستشفى بسبب ضعف مكافحة العدوى، أو مريض بيقع في المستشفى ويتكسر، أو مريض بتحصل له مضاعفات بسبب خطأ في تقديم الرعاية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Examples: a patient who catches a hospital-acquired infection because infection control is weak, a patient who falls in hospital and fractures, or a patient who suffers complications because of an error in delivering care."
+ },
+ {
+  "ar": "التفاعل التحسسي الشديد",
+  "en": "Anaphylaxis",
+  "definition": "التفاعل التحسسي الشديد: رد فعل تحسسي جهازي خطير يهدد مجرى الهواء والتنفس والدورة الدموية، وعلاجه الأول الأدرينالين 0.3–0.5 مجم عضليًا.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Anaphylaxis: a severe systemic allergic reaction threatening the airway, breathing and circulation; its first treatment is adrenaline 0.3–0.5 mg intramuscularly."
+ },
+ {
+  "ar": "الأدرينالين",
+  "en": "Adrenaline (epinephrine)",
+  "definition": "الأدرينالين: هرمون ودواء يرفع ضربات القلب ويوسّع الشعب، ويُستخدم في الحساسية الشديدة كدواء أول.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Adrenaline (epinephrine): a hormone and a medicine that raises the heart rate and widens the airways, and is used in severe allergy as the first-line drug."
+ },
+ {
+  "ar": "التحقق المزدوج",
+  "en": "Double checking",
+  "definition": "إعطاء مادة من غير التحقق والتحقق المزدوج من إنها إيه.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Giving a substance without checking, and double checking, what it is."
+ },
+ {
+  "ar": "دورة شوهارت",
+  "definition": "دورة للجودة نشرها شوهارت سنة 1939، ونُقلت لاحقًا إلى اليابان وتحولت إلى صيغ أخرى.",
+  "chapters": [
+   1
+  ],
+  "en": "Shewhart cycle",
+  "definitionEn": "A quality cycle published by Shewhart in 1939; it was later carried to Japan and turned into other forms."
+ },
+ {
+  "ar": "عجلة ديمنج",
+  "definition": "الاسم الذي أصبحت تُعرف به دورة شوهارت بعد نقلها إلى اليابان.",
+  "chapters": [
+   1
+  ],
+  "en": "Deming wheel",
+  "definitionEn": "The name the Shewhart cycle came to be known by after it was carried to Japan."
+ },
+ {
+  "en": "PDSA",
+  "definition": "صيغة للدورة تعني خطط، اعمل، ادرس، اضبط؛ ويفضّلها ديمنج لأن الدراسة تختبر التوقعات وتعدّل النظرية.",
+  "chapters": [
+   1
+  ],
+  "ar": "خطط، اعمل، ادرس، اضبط",
+  "definitionEn": "A form of the cycle meaning plan, do, study, act; Deming prefers it because study tests the expectations and adjusts the theory."
+ },
+ {
+  "en": "Study",
+  "definition": "جزء من صيغة PDSA يختبر التوقعات ويعدّل النظرية.",
+  "chapters": [
+   1
+  ],
+  "ar": "ادرس",
+  "definitionEn": "The part of the PDSA form that tests the expectations and adjusts the theory."
+ },
+ {
+  "en": "Check",
+  "definition": "جزء من صيغة PDCA يتحقق من الالتزام بالخطة.",
+  "chapters": [
+   1
+  ],
+  "ar": "تحقق",
+  "definitionEn": "The part of the PDCA form that checks adherence to the plan."
+ },
+ {
+  "ar": "جوران",
+  "definition": "صاحب تصور إداري للجودة يركز على أنشطة الجودة المخطط لها والمحسّنة والمضبوطة.",
+  "chapters": [
+   1
+  ],
+  "en": "Juran",
+  "definitionEn": "The author of a management conception of quality that focuses on planned, improved and controlled quality activities."
+ },
+ {
+  "ar": "الوصول الأمثل للفائدة العلاجية",
+  "definition": "تحقيق أقصى فائدة علاجية مع تجنب المخاطر وتقليل الضرر بوصفه تعريفًا لجودة الرعاية الصحية.",
+  "chapters": [
+   1
+  ],
+  "en": "Optimal therapeutic benefit",
+  "definitionEn": "Reaching the greatest therapeutic benefit while avoiding risks and reducing harm, as the definition of the quality of health care."
+ },
+ {
+  "ar": "التكاليف الظاهرة",
+  "en": "Visible",
+  "definition": "تكاليف الجودة الرديئة التي تظهر في الحسابات، مثل سوء استخدام الموارد وطول مدة المرض والتشخيص أو العلاج الخطأ.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The costs of poor quality that show up in the accounts, such as misuse of resources, a longer illness, and wrong diagnosis or treatment."
+ },
+ {
+  "ar": "التكاليف الخفية",
+  "en": "Hidden",
+  "definition": "تكاليف الجودة الرديئة التي غالبًا لا تُحسب، مثل فقدان ثقة المجتمع والوقت المهدر والعلاج أو التحاليل غير الضرورية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The costs of poor quality that are usually not counted, such as the loss of public trust, wasted time, and unnecessary treatment or tests."
+ },
+ {
+  "ar": "التكلفة النسبية",
+  "definition": "قيمة تقارن تكلفة تصحيح الخطأ بحسب وقت التصحيح، وتكون 1 أو 10 أو 100 في القاعدة المذكورة.",
+  "chapters": [
+   1
+  ],
+  "en": "Relative cost",
+  "definitionEn": "A value that compares the cost of correcting an error with when it is corrected, and it is 1, 10 or 100 in the rule the lecture gives."
+ },
+ {
+  "ar": "مدير المؤسسة الصحية",
+  "definition": "طرف في منظومة الجودة يهتم بإدارة موارد المؤسسة بكفاءة والوصول إلى الأهداف ودعم العاملين والإشراف عليهم.",
+  "chapters": [
+   1
+  ],
+  "en": "The manager",
+  "definitionEn": "One side of the quality system: concerned with managing the organisation's resources efficiently, reaching the goals, and supporting and supervising the staff."
+ },
+ {
+  "ar": "قاعدة 1 : 10 : 100",
+  "definition": "قاعدة توضح أن تصحيح الخطأ يكلف 1 إذا صُحح فورًا، و10 إذا صُحح والمريض في المؤسسة، و100 إذا أُعيد المريض من منزله للتصحيح.",
+  "chapters": [
+   1
+  ],
+  "en": "1 : 10 : 100 rule",
+  "definitionEn": "A rule showing that correcting an error costs 1 if it is corrected at once, 10 if it is corrected while the patient is in the facility, and 100 if the patient is brought back from home to correct it."
+ },
+ {
+  "ar": "أنواع العملاء",
+  "en": "types of customers",
+  "definition": "تصنيف العملاء في الرعاية الصحية إلى عملاء خارجيين وعملاء داخليين بحسب تأثرهم بالعمل.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The classification of customers in health care into external and internal customers according to how the work affects them."
+ },
+ {
+  "ar": "وجهات نظر الجودة",
+  "en": "perspectives of quality",
+  "definition": "الزوايا المختلفة التي يُنظر من خلالها إلى جودة الخدمة الصحية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The different angles from which the quality of a health service is looked at."
+ },
+ {
+  "ar": "الرعاية الصحية",
+  "definition": "خدمات وتدخلات تُقدَّم للمرضى بهدف تلبية احتياجاتهم وتحسين صحتهم.",
+  "chapters": [
+   2
+  ],
+  "en": "Health care",
+  "definitionEn": "Services and interventions given to patients to meet their needs and improve their health."
+ },
+ {
+  "ar": "الخدمات الصحية",
+  "definition": "خدمات تُقيَّم جودتها من منظور المجتمع وفريق الصحة ومدير المؤسسة.",
+  "chapters": [
+   2
+  ],
+  "en": "Health services",
+  "definitionEn": "Services whose quality is assessed from the point of view of the community, the health team and the manager of the facility."
+ },
+ {
+  "ar": "فريق الصحة",
+  "en": "Health Team",
+  "definition": "طرف في مثلث الخدمة الصحية ينظر إلى الجودة من خلال المهارات التقنية والموارد وبيئة العمل وتحقيق الأهداف.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "One side of the health care services triad: it looks at quality through technical skills, resources, the working environment and reaching the goals."
+ },
+ {
+  "ar": "مدير المؤسسة",
+  "en": "HC Manager",
+  "definition": "طرف في مثلث الخدمة الصحية يقيّم الجودة من خلال أفضل خدمة وأقل تكلفة وأفضل نتيجة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "One side of the health care services triad: it judges quality by the best service, the lowest cost and the best result."
+ },
+ {
+  "ar": "الإتاحة",
+  "en": "Accessibility",
+  "definition": "قدرة الفرد نفسه على الوصول إلى الخدمة، وهي مختلفة عن وجود الخدمة وكفاية مواردها.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The individual's own ability to reach the service, which is different from the service existing and its resources being enough."
+ },
+ {
+  "ar": "الوقاية والاكتشاف المبكر",
+  "en": "Prevention & Early detection",
+  "definition": "بُعد يعبّر عن مدى تعزيز التدخلات للصحة والوقاية من المرض واكتشافه مبكرًا.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A dimension expressing how far interventions promote health, prevent disease and detect it early."
+ },
+ {
+  "ar": "محور المريض",
+  "en": "Patient-centered",
+  "definition": "هدف جودة تحترم فيه الخدمة تفضيلات المريض واحتياجاته وقيمه، وتوجّه قيمه القرار.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A quality goal in which the service respects the patient's preferences, needs and values, and his values guide the decision."
+ },
+ {
+  "ar": "آمن",
+  "en": "Safe",
+  "definition": "هدف جودة تكون فيه الخدمة غير مسببة لضرر المريض ومقصودة أصلًا لنفعه.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A quality goal in which the service does not cause the patient harm and is intended for his benefit."
+ },
+ {
+  "ar": "فعّال",
+  "en": "Effective",
+  "definition": "هدف جودة تكون فيه الخدمة مبنية على العلم، وتصل إلى من يمكن أن يستفيد منها ولا تُقدَّم لمن لا يُتوقع أن ينتفع بها.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A quality goal in which the service is based on science and reaches those who can benefit from it, and is not given to those not expected to benefit."
+ },
+ {
+  "ar": "في وقته",
+  "en": "Timely",
+  "definition": "هدف جودة يقلل الانتظار والتأخير الضار للمريض وللفريق الذي يقدم الخدمة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A quality goal that reduces waiting and delays that harm the patient and the team delivering the service."
+ },
+ {
+  "ar": "كفء",
+  "en": "Efficient",
+  "definition": "هدف جودة يتجنب الهدر في الأجهزة والمستلزمات والأفكار والطاقة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A quality goal that avoids waste in equipment, supplies, ideas and energy."
+ },
+ {
+  "ar": "عادل",
+  "en": "Equitable",
+  "definition": "هدف جودة لا تختلف فيه الخدمة حسب مكان المريض أو مستواه الاجتماعي والاقتصادي.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A quality goal in which the service does not vary with the patient's place or social and economic level."
+ },
+ {
+  "ar": "التركيز على المرضى",
+  "en": "Patients focus",
+  "definition": "مبدأ إداري يجعل المؤسسة تفهم احتياجات المرضى الحالية والمستقبلية، وتلبي متطلباتهم وتتجاوز توقعاتهم.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A management principle that makes the organisation understand the patients' present and future needs, meet their requirements and exceed their expectations."
+ },
+ {
+  "ar": "القيادة",
+  "en": "Leadership",
+  "definition": "مبدأ يحدد فيه القادة وحدة الهدف واتجاه المؤسسة ويحافظون على بيئة داخلية مندمجة في تحقيق الأهداف.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A principle in which leaders set the unity of purpose and the direction of the organisation, and keep an internal environment that is integrated in reaching the goals."
+ },
+ {
+  "ar": "مشاركة الناس/العاملين",
+  "en": "Involvement of people",
+  "definition": "مبدأ يرى أن العاملين في كل المستويات جوهر المؤسسة وأن مشاركتهم الكاملة تسخّر قدراتهم لخدمتها.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A principle holding that staff at every level are the essence of the organisation, and their full involvement puts their abilities at its service."
+ },
+ {
+  "ar": "المدخل النظامي للإدارة",
+  "en": "System approach",
+  "definition": "مبدأ يركز على تحديد وفهم وإدارة العمليات المترابطة كنظام لتحسين فعالية المؤسسة وكفاءتها.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A principle that focuses on identifying, understanding and managing the interlinked processes as a system, to improve the organisation's effectiveness and efficiency."
+ },
+ {
+  "en": "Multiple flow processes",
+  "definition": "عمليات متعددة التدفقات تتحرك فيها مكونات مثل المريض والمعلومة والمادة في الوقت نفسه.",
+  "chapters": [
+   3
+  ],
+  "ar": "عمليات متعددة التدفقات",
+  "definitionEn": "Processes of multiple flows in which components such as the patient, the information and the material move at the same time."
+ },
+ {
+  "ar": "المخرجات",
+  "en": "Output",
+  "definition": "اللي بتنتجه العملية بعد تحويل المدخلات، زي عدد المرضى اللي اتعالجوا أو الخدمة اللي اتقدمت.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "What the process produces after turning the inputs, such as the number of patients treated or the service delivered."
+ },
+ {
+  "ar": "المعالجة",
+  "en": "Processing",
+  "definition": "الجزء من العملية الذي يضم الأنشطة أو المهام التي تحوّل المدخلات إلى منتجات وخدمات.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The part of the process that holds the activities or tasks turning inputs into products and services."
+ },
+ {
+  "ar": "الأثر",
+  "en": "impact",
+  "definition": "الأثر العائد على المجتمع، زي تقليل الاعتلال والوفاة ومجتمع صحي، وبيتدرس في تحليل النظام مع المدخلات والعمليات والمخرجات والنتائج.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The impact returning to the community, such as lower morbidity and mortality and a healthy community; it is studied in system analysis with the inputs, processes, outputs and outcomes."
+ },
+ {
+  "ar": "المعايير",
+  "definition": "مستويات أو مواصفات تُوضع ضمن تخطيط الجودة وتُستخدم لمقارنة النتائج في ضبط الجودة.",
+  "chapters": [
+   3
+  ],
+  "en": "Standards",
+  "definitionEn": "Levels or specifications set within quality planning and used to compare results in quality control."
+ },
+ {
+  "ar": "الشهادات",
+  "en": "certification",
+  "definition": "أحد أشكال التنظيم التي يمكن تصميمها ضمن ترتيبات الجودة إلى جانب معايير الاعتماد.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "One form of regulation that can be designed within the quality arrangements alongside accreditation standards."
+ },
+ {
+  "ar": "الجودة المتوقعة",
+  "definition": "المستوى المتوقع للجودة الذي تُقارن به نتائج الأداء في خطوة ضبط الجودة.",
+  "chapters": [
+   3
+  ],
+  "en": "Expected quality",
+  "definitionEn": "The expected level of quality that performance results are compared with in the quality control step."
+ },
+ {
+  "ar": "إحصاءة",
+  "en": "statistic",
+  "definition": "رقم يُستخدم لمراقبة جودة جانب من جوانب خدمات الرعاية الصحية.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A number used to monitor the quality of one aspect of health care services."
+ },
+ {
+  "ar": "النسبة",
+  "en": "ratio",
+  "definition": "مقياس يقارن كميات ببعضها، مثل نسبة التمريض للمرضى.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A measure that compares quantities with one another, such as the nurse-to-patient ratio."
+ },
+ {
+  "en": "Six Sigma",
+  "definition": "منهج إداري لتقليل الأخطاء ونقل المؤسسة من معدل أخطائها الحالي إلى معدل منخفض جدًا.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A management approach for reducing errors and moving the organisation from its present error rate to a very low one.",
+  "ar": "ستة سيجما"
+ },
+ {
+  "en": "Lean management",
+  "definition": "منهج يضيف قيمة للعميل ويقلل الهدر والتكلفة وزمن الانتظار.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "An approach that adds value for the customer and reduces waste, cost and lead time.",
+  "ar": "الإدارة الرشيقة"
+ },
+ {
+  "en": "Lean Six Sigma",
+  "definition": "طريقة لتحسين الجودة تجمع بين Lean وSix Sigma.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A method of improving quality that brings lean and Six Sigma together.",
+  "ar": "الإدارة الرشيقة وستة سيجما"
+ },
+ {
+  "ar": "التشاور",
+  "en": "Consultation",
+  "definition": "استشارة العاملين وأصحاب المصلحة قبل تنفيذ أي تحسين — خطوة أساسية في التحسين المستمر جنب التوحيد القياسي.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Consulting the staff and the stakeholders before carrying out any improvement — an essential step in continual improvement, beside standardisation."
+ },
+ {
+  "ar": "التباين",
+  "en": "Variation",
+  "definition": "اختلاف تستهدف Six Sigma تقليله.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Variation, which Six Sigma aims to reduce."
+ },
+ {
+  "en": "Define Value",
+  "definition": "خطوة تحدد ما يستعد العميل للدفع مقابله وما يخلق قيمة فعلية له.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The step that defines what the customer is willing to pay for and what creates real value for him.",
+  "ar": "حدّد القيمة"
+ },
+ {
+  "en": "Map the Value Stream",
+  "definition": "تحليل دورة حياة المنتج أو الخدمة لتحديد الخطوات التي لا تضيف قيمة وإزالتها.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Analysing the life cycle of the product or service to identify the steps that add no value and remove them.",
+  "ar": "ارسم خريطة التدفق"
+ },
+ {
+  "en": "Create Flow",
+  "definition": "جعل خطوات إضافة القيمة تسير بسلاسة دون انقطاع مع إزالة الاختناقات والتأخيرات.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Making the value-adding steps run smoothly without interruption, removing bottlenecks and delays.",
+  "ar": "اعمل التدفق"
+ },
+ {
+  "en": "Establish Pull",
+  "definition": "تقديم المنتجات أو الخدمات بحسب الطلب الفعلي لا بحسب التوقعات.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Delivering products or services according to actual demand, not according to forecasts.",
+  "ar": "ثبّت السحب"
+ },
+ {
+  "en": "Seek Perfection",
+  "definition": "تحسين العمليات باستمرار لإزالة الهدر والوصول إلى أقصى قيمة، مع اختبار الحلول وقياس النتائج.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Improving the processes continually to remove waste and reach the greatest value, testing the solutions and measuring the results.",
+  "ar": "اسع للكمال"
+ },
+ {
+  "ar": "أدوات العمليات",
+  "en": "Process tools",
+  "definition": "فئة من أدوات تحسين الجودة تشمل العصف الذهني ومخطط عظمة السمكة والمخططات الانسيابية.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A category of quality improvement tools that includes brainstorming, the fishbone diagram and flowcharts."
+ },
+ {
+  "ar": "أدوات إحصائية",
+  "en": "Statistical tools",
+  "definition": "فئة من الأدوات تشمل مخططات باريتو وأوراق الفحص والهيستوجرام ومخططي التشغيل والتشتت.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A category of tools that includes Pareto charts, check sheets, histograms, run charts and scatter diagrams."
+ },
+ {
+  "ar": "مخطط التشغيل",
+  "en": "Run chart",
+  "definition": "مخطط يرسم نقاط القياس بالترتيب الزمني لكشف الأنماط والاتجاه والتغير بعد التدخل، ولا يقيس حجم التغير.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A chart that plots the measurement points in time order to reveal patterns, trend and change after an intervention; it does not measure the size of the change."
+ },
+ {
+  "ar": "البيانات الأساسية",
+  "en": "baseline",
+  "definition": "بيانات تُجمع قبل اختبار التغيير وتُستخدم للمقارنة مع بيانات العملية الجديدة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Data collected before testing a change and used for comparison with the data of the new process."
+ },
+ {
+  "ar": "الاعتلال",
+  "definition": "حالة يُراد تقليلها بوصفها أثرًا لاستخدام العلاج في العيادة الخارجية.",
+  "chapters": [
+   4
+  ],
+  "en": "Morbidity",
+  "definitionEn": "A condition the use of treatment in the outpatient clinic aims to reduce, as its impact."
+ },
+ {
+  "ar": "منظمة الصحة العالمية",
+  "en": "WHO",
+  "definition": "الجهة التي يورد الفصل تعريفها لسلامة المريض بوصفها تقليل الأفعال غير الآمنة وغياب الضرر القابل للمنع أثناء الرعاية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The body whose definition of patient safety the chapter gives: reducing unsafe acts and the absence of preventable harm during care."
+ },
+ {
+  "ar": "أفضل الممارسات",
+  "definition": "ممارسات أثبتت أنها توصل إلى أفضل نتائج للمريض.",
+  "chapters": [
+   5
+  ],
+  "en": "Best practices",
+  "definitionEn": "Practices shown to reach the best results for the patient."
+ },
+ {
+  "ar": "الضرر اللي يمكن منعه",
+  "definition": "ضرر يصف الفصل سلامة المريض بأنها غيابه أثناء عملية الرعاية.",
+  "chapters": [
+   5
+  ],
+  "en": "Preventable harm",
+  "definitionEn": "Harm whose absence during the care process the chapter calls patient safety."
+ },
+ {
+  "ar": "عوامل نظامية",
+  "en": "Systemic factors",
+  "definition": "عوامل مرتبطة بالنظام، مثل تعقيد عمليات وبيئات الرعاية وغياب الممارسات الإدارية الثابتة والصيانة المؤجلة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "System-related factors, such as the complexity of care processes and environments, the absence of settled management practices, and deferred maintenance."
+ },
+ {
+  "ar": "عوامل بشرية",
+  "en": "Human factors",
+  "definition": "عوامل مرتبطة بالبشر، مثل المعرفة المحدودة والإجهاد والتشتت والتدريب غير الكافي والاعتماد على الذاكرة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Human factors, such as limited knowledge, stress, distraction, inadequate training and relying on memory."
+ },
+ {
+  "ar": "عدوى مكتسبة من المستشفى",
+  "en": "hospital-acquired infection",
+  "definition": "عدوى يصاب بها المريض أثناء الرعاية بسبب ضعف مكافحة العدوى.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "An infection the patient catches during care because infection control is weak."
+ },
+ {
+  "ar": "تفاعل انحلالي",
+  "definition": "تفاعل يذكره الفصل مثالًا على حدث جسيم في نقل الدم بسبب عدم توافق فصائل رئيسية.",
+  "chapters": [
+   5
+  ],
+  "en": "Haemolytic reaction",
+  "definitionEn": "A reaction the chapter gives as an example of a sentinel event in blood transfusion, caused by incompatibility of major blood groups."
+ },
+ {
+  "ar": "عدم توافق فصائل رئيسية",
+  "definition": "عدم توافق في فصائل الدم يورده الفصل سببًا لتفاعل انحلالي أثناء نقل الدم.",
+  "chapters": [
+   5
+  ],
+  "en": "Incompatibility of major blood groups",
+  "definitionEn": "An incompatibility of blood groups that the chapter gives as the cause of a haemolytic reaction during transfusion."
+ },
+ {
+  "ar": "مريض غلط",
+  "en": "Wrong patient",
+  "definition": "نوع من أخطاء الدواء يحدث فيه إعطاء الدواء لمريض غير المقصود.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of medication error in which the medicine is given to a patient who was not the intended one."
+ },
+ {
+  "ar": "دواء غلط",
+  "en": "Wrong drug",
+  "definition": "نوع من أخطاء الدواء يحدث فيه إعطاء دواء مختلف عن الدواء المكتوب.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of medication error in which a medicine different from the one prescribed is given."
+ },
+ {
+  "ar": "جرعة غلط",
+  "en": "Wrong dose",
+  "definition": "نوع من أخطاء الدواء يحدث فيه إعطاء جرعة أعلى أو أقل من الجرعة المكتوبة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of medication error in which a dose higher or lower than the prescribed dose is given."
+ },
+ {
+  "ar": "طريق غلط",
+  "en": "Wrong route",
+  "definition": "نوع من أخطاء الدواء يحدث فيه إعطاء الدواء عبر طريق غير صحيح، مثل إعطاء دواء وريدي عن طريق الفم.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of medication error in which the medicine is given by the wrong route, such as giving an intravenous medicine by mouth."
+ },
+ {
+  "ar": "وقت غلط",
+  "en": "Wrong time",
+  "definition": "نوع من أخطاء الدواء يحدث فيه إعطاء الدواء في وقت غير صحيح.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of medication error in which the medicine is given at the wrong time."
+ },
+ {
+  "ar": "سلامة بيئية",
+  "en": "environmental safety",
+  "definition": "سلامة بيئية: نوع من أنواع السلامة المطلوبة في المؤسسة، وبيخص البيئة اللي بيتعامل معاها المريض والعامل.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Environmental safety: one of the kinds of safety required in the facility, and it concerns the environment the patient and the worker deal with."
+ },
+ {
+  "ar": "سلامة طبية",
+  "en": "medical safety",
+  "definition": "سلامة طبية: نوع من أنواع السلامة المطلوبة في المؤسسة، وبيخص الممارسة الطبية نفسها.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Medical safety: one of the kinds of safety required in the facility, and it concerns the medical practice itself."
+ },
+ {
+  "ar": "سلامة جراحية",
+  "en": "surgical safety",
+  "definition": "سلامة جراحية: نوع من أنواع السلامة المطلوبة في المؤسسة، وبيخص التدخلات الجراحية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Surgical safety: one of the kinds of safety required in the facility, and it concerns surgical interventions."
+ },
+ {
+  "ar": "سلامة كهربائية",
+  "en": "electrical safety",
+  "definition": "سلامة كهربائية: نوع من أنواع السلامة المطلوبة في المؤسسة، وبيخص الأجهزة والتوصيلات الكهربائية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Electrical safety: one of the kinds of safety required in the facility, and it concerns electrical equipment and connections."
+ },
+ {
+  "ar": "سلامة معملية",
+  "en": "laboratory safety",
+  "definition": "سلامة معملية: نوع من أنواع السلامة المطلوبة في المؤسسة، وبيخص العمل داخل المعمل.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Laboratory safety: one of the kinds of safety required in the facility, and it concerns work inside the laboratory."
+ },
+ {
+  "ar": "سلامة تركيب الأجهزة",
+  "en": "equipment installation safety",
+  "definition": "نوع من السلامة يتعلق بتركيب الأجهزة ضمن أنواع السلامة المطلوبة في المؤسسة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of safety that concerns installing equipment, among the kinds of safety required in the facility."
+ },
+ {
+  "ar": "سلامة الدم",
+  "en": "blood safety",
+  "definition": "نوع من السلامة المطلوبة في المؤسسة ويتعلق بالدم.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of safety required in the facility that concerns blood."
+ },
+ {
+  "ar": "الصحة ومكافحة العدوى",
+  "en": "sanitation infection control",
+  "definition": "نوع من السلامة يجمع بين الصحة ومكافحة العدوى.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A kind of safety that brings hygiene and infection control together."
+ },
+ {
+  "ar": "المجتمع",
+  "definition": "طرف في مثلث الخدمة الصحية، وبيشوف جودة الخدمة من خلال إتاحتها وراحتها وإنسانيتها.",
+  "chapters": [
+   2
+  ],
+  "en": "The community",
+  "definitionEn": "One side of the health care services triad: it sees the quality of the service through its availability, its comfort and its humanity."
+ }
+]

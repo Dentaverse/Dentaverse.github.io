@@ -1,0 +1,21 @@
+{
+  "images/hospital-management/ch01-fig1.webp": "An inpatient ward: beds in a row, each with oxygen and vacuum outlets on the wall behind it, and a corridor wide enough for a bed to pass. This is the smallest unit the hospital manages.",
+  "images/hospital-management/hospital-management-ch02-fig1.jpg": "A hospital reception desk with the corridor to the departments behind it: the first point where a patient meets the organisation.",
+  "images/hospital-management/hospital-management-ch02-fig2.jpg": "A single inpatient room. The bed, the space around it and the movement it allows are what management is really allocating when it counts beds.",
+  "images/hospital-management/ch03-fig1.webp": "An old ward with beds in two parallel rows. The photograph shows how planning decisions - bed numbers, their distribution, the space left for movement - become the physical layout of a building.",
+  "images/hospital-management/hospital-management-ch06-fig1.jpg": "A blank paper medical record: fixed columns, a number, and every entry written by hand in one place. Finding anything in it means searching by hand.",
+  "images/hospital-management/hospital-management-ch06-fig2.jpg": "A server room: rows of racks, cabling and cooling, the physical base any health information system stands on.",
+  "images/hospital-management/ch07-fig1.webp": "Glassware wrapped in aluminium foil before the sterilisation cycle. The wrapping keeps the contents sterile from the moment they leave the machine until they are used, and it is one of the quality checks the chapter describes.",
+  "images/quality/quality-ch03-fig1.jpg": "A complete dental operatory: chair, unit with handpieces and suction, light, and cabinetry. Each of these is an input that enters the treatment process.",
+  "images/quality/quality-ch04-fig1.jpg": "A chairside screen showing radiographs and the dental chart. Digital images and the measurements taken on screen are the raw material of any quality indicator.",
+  "images/quality/quality-ch04-fig2.png": "The PDCA cycle: plan, do, check, act, and then round again, each turn beginning from a point higher than the last.",
+  "images/quality/quality-ch05-fig2.jpg": "Sealed sterilisation pouches with a chemical indicator on the tape. A colour change means the pouch met the stated conditions of heat, steam and time; it does not prove that sterilisation itself worked. Sterilisation is monitored by that indicator together with the machine's own readout and a biological spore test, which the CDC requires at least weekly. Any torn pouch is discarded.",
+  "images/quality/quality-ch05-fig1.png": "The Swiss cheese model with no labels: each slice is a layer of protection, each hole a defect in it, and the red line the path of an error that passes through a hole in every layer.",
+  "images/human-rights/ch01-fig1.webp": "The printed Universal Declaration of Human Rights as published on 10 December 1948: the preamble and the thirty articles.",
+  "images/human-rights/ch01-fig2.webp": "The General Assembly hall of the United Nations in New York, where the human rights resolutions were adopted.",
+  "images/human-rights/human-rights-ch02-fig2.jpg": "The Egyptian High Court building in Cairo. A report of suspected corruption ends at a judicial body, and this building is the last stop on that road.",
+  "images/human-rights/human-rights-ch02-fig1.png": "World map: green marks the states that have ratified the UN Convention against Corruption, Egypt among them; red marks states that signed but have not yet ratified. Other colours fall outside this classification. International commitment is the ground the indicators are measured against.",
+  "images/human-rights/ch03-fig1.webp": "The headquarters of the Arab League in Cairo, where the Arab Convention against Corruption was signed on 21 December 2010.",
+  "images/human-rights/ch03-fig2.webp": "The headquarters of the African Union in Addis Ababa. The African Union Convention on Preventing and Combating Corruption was adopted in Maputo in 2003 and entered into force in 2006.",
+  "images/physiology/ch19-fig1.jpg": "A stained blood smear: four neutrophils, each with a nucleus of several lobes (2 to 5) and pale cytoplasm with fine granules, among many red blood cells, with two platelets."
+}

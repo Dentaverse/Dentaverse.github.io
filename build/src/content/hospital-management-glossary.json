@@ -1,0 +1,3284 @@
+[
+ {
+  "ar": "سجل الوصول",
+  "en": "Access log",
+  "definition": "تسجيل مين دخل على الملف وإمتى؛ وهو اللي بيكشف الاستخدام غير المبرر.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Recording who opened the file and when; it is what reveals unjustified use."
+ },
+ {
+  "ar": "صلاحية الوصول",
+  "en": "Access rights",
+  "definition": "لكل مستخدم مستوى وصول على قد شغله: الطبيب يشوف الملف السريري والموظف الإداري مش محتاج التشخيص.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Every user has a level of access matching his work: the doctor sees the clinical file, and the administrative employee does not need the diagnosis."
+ },
+ {
+  "ar": "المساءلة",
+  "en": "Accountability",
+  "definition": "الرد على النتيجة؛ وهي الحاجة الوحيدة اللي لا تُفوَّض: تفضل مع المدير مهما فوّض من مهام وسلطات.",
+  "chapters": [
+   2,
+   4,
+   5
+  ],
+  "aliases": [
+   "مساءلة"
+  ],
+  "definitionEn": "Answering for the result; it is the one thing that is not delegated: it stays with the manager however many tasks and powers he delegates."
+ },
+ {
+  "ar": "اعتماد",
+  "en": "Accreditation",
+  "definition": "تقييم خارجي رسمي من نظراء بيتأكد إن المستشفى مطابق لمعايير جودة وسلامة معتمدة؛ والشهادة بتتقاس بالورق والجودة بتتقاس باللي بيحصل للمريض.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A formal external assessment by peers confirming that the hospital meets approved quality and safety standards; the certificate is measured on paper and the quality is measured by what happens to the patient."
+ },
+ {
+  "ar": "حادث عارض",
+  "en": "Adverse event",
+  "definition": "إصابة سببها التعامل الطبي مش المرض نفسه.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An injury caused by the medical handling, not by the illness itself."
+ },
+ {
+  "ar": "بديل",
+  "en": "Alternative",
+  "definition": "حل ممكن من كذا حل لنفس المشكلة؛ والتخطيط الحسن بيقارن البدائل مش بياخد أول واحد، والقرار محتاج تلاتة على الأقل.",
+  "chapters": [
+   3,
+   4
+  ],
+  "definitionEn": "A solution possible among several for the same problem; good planning compares the alternatives rather than taking the first, and a decision needs at least three."
+ },
+ {
+  "ar": "تعيين",
+  "en": "Appointment",
+  "definition": "إجراء إداري بيشمل العقد وتحديد المهام والحقوق والواجبات والسرية المهنية وسياسات المنظمة؛ ووضوحه من الأول بيمنع نزاعات كتير بعدين.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "An administrative step that includes the contract and the setting of duties, rights, obligations, professional confidentiality and the organisation's policies; making it clear from the start prevents many disputes later."
+ },
+ {
+  "ar": "أرشفة",
+  "en": "Archiving",
+  "definition": "الاحتفاظ بالبيانات للمدة اللي يحددها القانون في مكان منظم، قبل الإتلاف.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Keeping the data for the period the law sets, in an organised place, before destruction."
+ },
+ {
+  "ar": "السلطة",
+  "en": "Authority",
+  "definition": "حق ممنوح للمدير في اتخاذ قرار أو إصدار تعليم في نطاق موقعه، وبيتسمى كذلك السلطة.",
+  "chapters": [
+   2,
+   4,
+   5
+  ],
+  "aliases": [
+   "صلاحية"
+  ],
+  "definitionEn": "A right granted to the manager to take a decision or issue an instruction within his position, and it is also called authority."
+ },
+ {
+  "ar": "نسخ احتياطي",
+  "en": "Backup",
+  "definition": "نسخة من البيانات بتتحفظ؛ والنسخة اللي ما اتجربتش استعادتها مش نسخة موثوقة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A copy of the data that is kept; and a copy whose restore has not been tested is not a trustworthy copy."
+ },
+ {
+  "ar": "أجر أساسي",
+  "en": "Base salary",
+  "definition": "الأجر اللي بيتحدد بالوظيفة والخبرة والسوق، ولازم يكون واضح ومكتوب ومتسق داخليًا عشان ما يخلقش إحساس بالظلم.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The pay fixed by the post, the experience and the market, and it must be clear, written and internally consistent so that it does not create a sense of injustice."
+ },
+ {
+  "ar": "الطاقة الاستيعابية",
+  "en": "Bed capacity",
+  "definition": "القدرة اللي المستشفى يقدر يستوعبها من المرضى (عدد الأسرّة وما يشبهها)؛ ومؤشرات استخدام الأسرّة بتقيس إزاي بتتستخدم فعلًا.",
+  "chapters": [
+   1,
+   3
+  ],
+  "definitionEn": "The capacity the hospital can take in patients (the number of beds and the like); and bed-use indicators measure how they are actually used."
+ },
+ {
+  "ar": "تحيز",
+  "en": "Bias",
+  "definition": "ميل بيخلي القرار يبان مدروس وهو في الحقيقة مُبرَّر، زي التحيز للتجربة السابقة أو البحث عن المعلومة المريحة بس.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A slant that makes the decision look studied when it is in fact justified after the fact, such as bias towards past experience or looking only for the comfortable information."
+ },
+ {
+  "ar": "عقلانية محدودة",
+  "en": "Bounded rationality",
+  "definition": "المدير بيقرر بمعلومات ناقصة ووقت محدود وضغوط، فبياخد قرار حسن بما هو متاح مش قرار مثالي؛ والاعتراف بكده بيخلي القرار أحسن لأنه بيدفع للمتابعة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The manager decides with incomplete information, limited time and pressure, so he takes a good decision with what is available, not an ideal one; admitting this makes the decision better because it pushes for follow-up."
+ },
+ {
+  "ar": "عصف ذهني",
+  "en": "Brainstorming",
+  "definition": "توليد أفكار بلا نقد في الأول وبعدين تصفيتها؛ والخلط بين التوليد والنقد بيقتل الأفكار قبل ما تظهر.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Generating ideas with no criticism at first and sifting them afterwards; mixing generation with criticism kills the ideas before they appear."
+ },
+ {
+  "ar": "موازنة",
+  "en": "Budget",
+  "definition": "اللي بيحدد إحنا نقدر ندفع إيه؛ وبتتكتب مع الخطة، لأن خطة بلا تمويل تفضل وثيقة وميزانية بلا خطة بتتصرف على اللي متيسر مش على اللي يلزم.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "What fixes how much we can pay; it is written with the plan, because a plan without funding stays a document and a budget without a plan is spent on what is easy, not on what is needed."
+ },
+ {
+  "ar": "الاحتراق الوظيفي",
+  "en": "Burnout",
+  "definition": "حالة مرتبطة بالضغط المهني المطول: إنهاك جسدي وانفعالي مستمر، وبيظهر كفقدان الحماس والانفصال عن المريض والإحساس إن الجهد بلا معنى.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A state tied to prolonged professional stress: continuous physical and emotional exhaustion, showing as loss of enthusiasm, detachment from the patient and a feeling that the effort is meaningless."
+ },
+ {
+  "ar": "مسار وظيفي",
+  "en": "Career path",
+  "definition": "الطريق الواضح اللي العامل يعرف منه هيترقى إزاي؛ وغيابه من أسباب دوران العمل.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The clear route by which the worker knows how he will be promoted; its absence is one of the causes of staff turnover."
+ },
+ {
+  "ar": "تحليل الأسباب",
+  "en": "Cause analysis",
+  "definition": "ترتيب الأسباب المحتملة في مجموعات (أشخاص، أجهزة، مواد، طريقة عمل، بيئة) عشان ما نكتفيش بأول سبب يخطر في البال.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Ordering the possible causes into groups (people, equipment, materials, method of work, environment) so that we do not stop at the first cause that comes to mind."
+ },
+ {
+  "ar": "نظام دعم القرار السريري",
+  "en": "CDSS",
+  "definition": "نظام بيقدم معلومات خاصة بالمريض أو الموقف تساعد في القرار، زي تنبيه حساسية أو تحذير تداخل دوائي أو نتيجة معمل غير طبيعية؛ بيساند القرار السريري ومش بيحل محله.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A system that gives information specific to the patient or the situation to help the decision, such as an allergy alert, a drug interaction warning or an abnormal lab result; it supports the clinical decision and does not replace it."
+ },
+ {
+  "ar": "قائمة تحقق",
+  "en": "Checklist",
+  "definition": "قايمة قصيرة قبل الإجراء: هوية المريض والسن والحساسية والمواد والتعقيم؛ من أرخص الأدوات وأكترها فاعلية.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A short list before the procedure: the patient's identity, age, allergy, materials and sterilisation; one of the cheapest tools and the most effective."
+ },
+ {
+  "ar": "تنبيه سريري",
+  "en": "Clinical alert",
+  "definition": "تنبيه من النظام عند تعارض دواءين أو حساسية مسجلة أو نتيجة خارج المعدل أو موعد مستحق؛ ولو كترت التنبيهات غير المهمة الفريق بيتجاهل كلها.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "An alert from the system when two drugs conflict, an allergy is recorded, a result is out of range or an appointment is due; and if unimportant alerts multiply the team ignores them all."
+ },
+ {
+  "ar": "قائمة المقارنة",
+  "en": "Comparison matrix",
+  "definition": "جدول بيحط البدائل في صفوف والمعايير في أعمدة، فبيخلي المقارنة مرئية بدل ما تفضل في الدماغ.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A table putting the alternatives in rows and the criteria in columns, so the comparison becomes visible instead of staying in the head."
+ },
+ {
+  "ar": "شكوى",
+  "en": "Complaint",
+  "definition": "معلومة عن خلل في النظام مش هجوم شخصي؛ وتحليلها دوريًا بيكشف أنماط مش بتظهر في شكوى منفردة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Information about a fault in the system, not an attack on a person; analysing it periodically reveals patterns that a single complaint does not show."
+ },
+ {
+  "ar": "مهارة فكرية",
+  "en": "Conceptual skill",
+  "definition": "المهارة في التحليل والتخطيط ورؤية الصورة الكبيرة؛ وبتزيد الحاجة ليها في الإدارة العليا.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The skill of analysis, planning and seeing the big picture; the need for it rises in senior management."
+ },
+ {
+  "ar": "سرية",
+  "en": "Confidentiality",
+  "definition": "إن بيانات المريض ما تتشاركش مع اللي مش محتاج معرفتها؛ وده التزام مهني وأخلاقي وقانوني مش إجراء إداري بس.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "That the patient's data is not shared with those who do not need to know it; and this is a professional, ethical and legal obligation, not only an administrative step."
+ },
+ {
+  "ar": "اتساق البيانات",
+  "en": "Consistency",
+  "definition": "إن نفس المصطلحات والوحدات تتستخدم في كل الأقسام، وإلا التقرير الإداري يبقى مضلل.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "That the same terms and units are used in every department, otherwise the management report is misleading."
+ },
+ {
+  "ar": "خطة بديلة",
+  "en": "Contingency plan",
+  "definition": "إجراء مكتوب للعمل وقت انقطاع الكهرباء أو الشبكة (نماذج ورقية، أرقام تواصل)، عشان الخدمة ما تقفش.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A written procedure for work during a power or network outage (paper forms, contact numbers), so that the service does not stop."
+ },
+ {
+  "ar": "تحسين مستمر",
+  "en": "Continuous improvement",
+  "definition": "إن كل دورة تحسين تبدأ من مشكلة محددة مقاسة وتغيير صغير بيتقاس أثره، بدل شعار أو مشروع شامل مش بيتكمل.",
+  "chapters": [
+   3,
+   7
+  ],
+  "definitionEn": "That every improvement cycle starts from a specific measured problem and a small change whose effect is measured, instead of a slogan or a comprehensive project that is never finished."
+ },
+ {
+  "ar": "رقابة",
+  "en": "Controlling",
+  "definition": "مقارنة الأداء الفعلي بالمعايير المخططة، واكتشاف الانحراف، واتخاذ إجراء تصحيحي؛ وهي متابعة للنظام مش تفتيش على الأشخاص.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Comparing actual performance with the planned standards, detecting the deviation and taking corrective action; it is a follow-up of the system, not an inspection of people."
+ },
+ {
+  "ar": "الاعتماد المهني",
+  "en": "Credential verification",
+  "definition": "التأكد من مؤهلات العامل وتراخيصه المهنية وشهاداته وخبرته قبل ما يشتغل.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Confirming the worker's qualifications, professional licences, certificates and experience before he starts work."
+ },
+ {
+  "ar": "أزمة",
+  "en": "Crisis",
+  "definition": "موقف لازم فيه قرار تحت ضغط وقت ومعلومات ناقصة، ومحتاج صلاحية معروفة قبل الأزمة مش وقتها.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A situation needing a decision under time pressure and with incomplete information, and it needs an authority known before the crisis, not during it."
+ },
+ {
+  "ar": "معيار",
+  "en": "Criterion",
+  "definition": "الوجه اللي بنقارن بيه البدائل، زي الأثر والتكلفة والوقت والمخاطر وقابلية التنفيذ وقبول الفريق.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The aspect the alternatives are compared on, such as effect, cost, time, risks, feasibility and the team's acceptance."
+ },
+ {
+  "ar": "توثيق الدورة",
+  "en": "Cycle documentation",
+  "definition": "تسجيل تاريخ كل دورة تعقيم ونتيجة اختبارها ومين عملها؛ وهو اللي بيسمح بالتحقق لاحقًا وتحديد مدى الانتشار عند أي فشل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Recording the date of every sterilisation cycle, the result of its test and who did it; it is what allows later verification and fixing the extent of spread after any failure."
+ },
+ {
+  "ar": "دقة البيانات",
+  "en": "Data accuracy",
+  "definition": "إن المعلومة تعكس الواقع فعلًا، مش مدخلة بسرعة أو منسوخة من مريض تاني.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "That the information reflects reality, not entered in haste or copied from another patient."
+ },
+ {
+  "ar": "اكتمال البيانات",
+  "en": "Data completeness",
+  "definition": "إن الملف فيه اللي يلزم للقرار: الحساسية والأدوية والتشخيص والنتائج؛ والحقل الفارغ مش معلومة محايدة، ده ثغرة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "That the file holds what the decision needs: the allergy, the medicines, the diagnosis and the results; an empty field is not neutral information, it is a gap."
+ },
+ {
+  "ar": "ترحيل البيانات",
+  "en": "Data migration",
+  "definition": "نقل البيانات القديمة للنظام الجديد؛ وبيحتاج تدقيق لأن نقل الأخطاء القديمة بيدّيها ثقة زائفة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Moving the old data to the new system; it needs checking, because moving old errors gives them false confidence."
+ },
+ {
+  "ar": "جودة البيانات",
+  "en": "Data quality",
+  "definition": "إن البيانات تعكس الواقع، وتكون كاملة ومتاحة في وقتها ومتسقة؛ ووجود النظام لوحده مش دليل على جودة بياناته.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "That the data reflects reality and is complete, available on time and consistent; the existence of the system alone is no proof of the quality of its data."
+ },
+ {
+  "ar": "قاعدة بيانات",
+  "en": "Database",
+  "definition": "مكان التخزين المنظم للبيانات، بصلاحيات محددة ونسخ احتياطي منتظم.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The organised place where the data is stored, with defined rights and a regular backup."
+ },
+ {
+  "ar": "توثيق القرار",
+  "en": "Decision documentation",
+  "definition": "إن القرار يتكتب بسببه؛ ده بيحمي صاحبه عند المراجعة، ويحمي المريض من قرار غير مبرر، ويحمي المنظمة من الاجتهاد الشخصي في موضع لازم يكون فيه نظام.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "That the decision is written with its reason; this protects its owner at review, protects the patient from an unjustified decision, and protects the organisation from personal judgement in a place that must have a system."
+ },
+ {
+  "ar": "دعم القرار",
+  "en": "Decision support",
+  "definition": "مساعدة النظام في القرار بتنبيهات ومعلومات، بتقلل الأخطاء الناتجة عن النسيان أو تشتت المعلومة، بس ما بتستبدلش الحكم السريري.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The system's help in the decision with alerts and information; it reduces errors caused by forgetting or by scattered information, but does not replace clinical judgement."
+ },
+ {
+  "ar": "شجرة القرار",
+  "en": "Decision tree",
+  "definition": "أداة بتترسم فيها كل خطوة واحتمالاتها ونتائجها لما النتائج تتفرع، ومفيدة في القرارات المتسلسلة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A tool in which every step, its possibilities and its results are drawn when the results branch out; useful in sequential decisions."
+ },
+ {
+  "ar": "التفويض",
+  "en": "Delegation",
+  "definition": "إن المدير يسلّم مسؤولية المهمة والسلطة اللازمة لها لغيره، لكنه يفضل محتفظًا بالمساءلة النهائية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "That the manager hands the responsibility of the task and the authority it needs to someone else, but keeps the final accountability."
+ },
+ {
+  "ar": "قسم الأسنان",
+  "en": "Dental department",
+  "definition": "قسم جوه المستشفى بيعتمد على الأشعة والمعمل والتعقيم والصيدلية؛ وتعطّل واحد منهم معناه تأجيل علاج، مش مجرد إزعاج.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A department inside the hospital that depends on radiology, the laboratory, sterilisation and the pharmacy; one of them breaking down means treatment is postponed, not merely an annoyance."
+ },
+ {
+  "ar": "التبلد",
+  "en": "Depersonalization",
+  "definition": "واحد من تلات عناصر الاحتراق: إن العامل يفصل نفسه انفعاليًا عن المريض ويتهكم؛ والعنصرين التانيين الإنهاك ونقص الإحساس بالفاعلية المهنية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "One of the three elements of burnout: the worker detaches emotionally from the patient and becomes cynical; the other two are exhaustion and a reduced sense of professional effectiveness."
+ },
+ {
+  "ar": "تطوير",
+  "en": "Development",
+  "definition": "إعداد الشخص لمهام ومسؤوليات مستقبلية؛ والمنظمة اللي بتدرّب بس من غير تطوير بتفقد كفاءاتها لصالح اللي بيطوّر.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Preparing the person for future tasks and responsibilities; an organisation that only trains without developing loses its competences to the one that develops."
+ },
+ {
+  "ar": "خطأ تشخيصي",
+  "en": "Diagnostic error",
+  "definition": "تأخر التشخيص أو نسيان احتمال مهم؛ ووقايته مراجعة الحالة عند عدم التحسن وطلب رأي تاني عند الشك.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A delayed diagnosis or a forgotten important possibility; its prevention is reviewing the case when there is no improvement and asking for a second opinion when in doubt."
+ },
+ {
+  "ar": "توجيه",
+  "en": "Directing",
+  "definition": "تحريك الفريق ناحية الأهداف: تعليمات واضحة، وتحفيز، وحل خلافات، وتطوير مهارات.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Moving the team towards the goals: clear instructions, motivation, settling disputes and developing skills."
+ },
+ {
+  "ar": "عدالة التوزيع",
+  "en": "Distributive justice",
+  "definition": "إحساس العامل إن التوزيع والمعاملة عادلين؛ والشعور بالظلم فيه بيهدّ التحفيز أسرع من أي حاجة، فوضح قواعد المكافأة أهم من حجمها أحيانًا.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The worker's sense that the distribution and the treatment are fair; a sense of injustice undermines motivation faster than anything, so making the reward rules clear is sometimes more important than their size."
+ },
+ {
+  "ar": "إطار دونابيديان",
+  "en": "Donabedian framework",
+  "definition": "تلاتية لتقييم الجودة: البنية (الموارد) والعملية (طريقة تقديم الخدمة) والنتيجة (اللي بيحصل للمريض).",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A triad for assessing quality: structure (resources), process (how the service is delivered) and outcome (what happens to the patient)."
+ },
+ {
+  "ar": "حساسية دواء",
+  "en": "Drug allergy",
+  "definition": "حساسية مسجلة في ملف المريض؛ ولو مش متاحة في لحظة الوصف ممكن تتكرر غلطة إعطاء دواء ممنوع، والعلاج تصميم مسار مش لوم شخص.",
+  "chapters": [
+   6,
+   7
+  ],
+  "definitionEn": "An allergy recorded in the patient's file; if it is not available at the moment of prescribing, the error of giving a forbidden drug can repeat, and the remedy is designing the path, not blaming a person."
+ },
+ {
+  "ar": "تكرار الفحوص",
+  "en": "Duplicate testing",
+  "definition": "إن نفس التحليل يتطلب تاني؛ وغالبًا سببه إن النتيجة موجودة بس مش ظاهرة في ملف القسم اللي طلبها، يعني مشكلة نظام مش مشكلة طبيب.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The same test being requested again; its cause is usually that the result exists but is not visible in the file of the department that requested it, that is, a system problem, not a doctor problem."
+ },
+ {
+  "ar": "فعالية",
+  "en": "Effectiveness",
+  "definition": "إنك توصل للنتيجة المطلوبة فعلًا؛ الفعالية في الوصول.",
+  "chapters": [
+   2,
+   7
+  ],
+  "definitionEn": "That you actually reach the required result; effectiveness is in the reaching."
+ },
+ {
+  "ar": "كفاءة",
+  "en": "Efficiency",
+  "definition": "إنك تعمل الشغل بأقل موارد وبأقل هدر؛ الكفاءة في الطريق.",
+  "chapters": [
+   2,
+   7
+  ],
+  "definitionEn": "That you do the work with the fewest resources and the least waste; efficiency is in the route."
+ },
+ {
+  "ar": "السجل الصحي الإلكتروني",
+  "en": "EHR",
+  "definition": "سجل رقمي لصحة المريض مصمم يستمر مع الوقت وعبر أكتر من جهة رعاية، وبيشمل التاريخ والتشخيص والحساسية والأدوية ونتائج المعمل والأشعة والملاحظات والتطعيمات وخطة العلاج وملخص الخروج.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A digital record of the patient's health designed to last over time and across more than one care body, and it includes the history, the diagnosis, the allergy, the medicines, the lab and radiology results, the notes, the vaccinations, the treatment plan and the discharge summary."
+ },
+ {
+  "ar": "خطة الطوارئ",
+  "en": "Emergency plan",
+  "definition": "خطة مكتوبة لأحداث غير متوقعة أو قليلة الاحتمال وعالية الأثر، فيها أدوار معروفة وتدريب دوري ومخزون احتياطي ومسار تواصل بديل.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A written plan for unexpected, low-probability and high-impact events, with known roles, periodic training, a reserve stock and an alternative route of communication."
+ },
+ {
+  "ar": "السجل الطبي الإلكتروني",
+  "en": "EMR",
+  "definition": "سجل رقمي جوه جهة واحدة (مستشفى أو عيادة)؛ نسخة محلية من السجل، فمش بيعدّي حدود المنشأة زي الـEHR.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A digital record inside one body (a hospital or a clinic); a local copy of the record, so it does not cross the facility's boundary like the EHR."
+ },
+ {
+  "ar": "العدالة",
+  "en": "Equity",
+  "definition": "إن المرضى ياخدوا مستوى متقارب من الرعاية.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "That patients receive a comparable level of care."
+ },
+ {
+  "ar": "خطأ",
+  "en": "Error",
+  "definition": "فشل خطة كان مقصود تنفيذها كما هي، أو استخدام خطة غلط للوصول لهدف؛ وهو مخالفة إجراء، وقد يحدث من غير ضرر.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "The failure of a plan that was meant to be carried out as it was, or the use of a wrong plan to reach a goal; it is a deviation from a procedure, and it may happen without harm."
+ },
+ {
+  "ar": "قرار أخلاقي",
+  "en": "Ethical decision",
+  "definition": "قرار بيوازن بين المصلحة المهنية وحقوق المريض والعدالة بين المرضى وموارد المنظمة، زي ترتيب قايمة الانتظار على أساس الحاجة الطبية.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A decision balancing the professional interest, the patient's rights, fairness between patients and the organisation's resources, such as ordering the waiting list on the basis of medical need."
+ },
+ {
+  "ar": "تقييم",
+  "en": "Evaluation",
+  "definition": "تقييم منظم لتحقق النتائج وأسبابها، سؤاله: اشتغل ولا لأ وليه؛ وبيغذي التخطيط اللي بعده.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A systematic assessment of whether the results were achieved and why: did it work, and why; and it feeds the planning that follows."
+ },
+ {
+  "ar": "بيئة خارجية",
+  "en": "External environment",
+  "definition": "الظروف اللي على الإدارة إنها تتكيف معاها ومش بتقدر تغيرها: السياسات والقوانين، والتمويل، والمنافسة، والطلب الصحي، والتطور التقني.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The conditions the management must adapt to and cannot change: policies and laws, funding, competition, health demand and technical development."
+ },
+ {
+  "ar": "تغذية راجعة",
+  "en": "Feedback",
+  "definition": "المعلومات اللي بترجع من نتائج العلاج ورضا المرضى والمؤشرات، وبتتستخدم لتصحيح المدخلات والعمليات؛ والنظام اللي ملهاش بيكرر أخطاءه.",
+  "chapters": [
+   2,
+   4,
+   5
+  ],
+  "definitionEn": "The information coming back from treatment results, patient satisfaction and the indicators, used to correct the inputs and the processes; a system without it repeats its errors."
+ },
+ {
+  "ar": "حافز مالي",
+  "en": "Financial incentive",
+  "definition": "مقابل مادي مرتبط بالأداء؛ والتنويع مهم لأن اللي بيحفز شخص مش بالضرورة بيحفز التاني، والحافز المرتبط بالكمية وحده بيشتري سرعة وبيبيع جودة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A material return tied to performance; variety matters because what motivates one person does not necessarily motivate another, and a reward tied to quantity alone buys speed and sells quality."
+ },
+ {
+  "ar": "تحليل أنماط الفشل وآثاره",
+  "en": "FMEA",
+  "definition": "أداة استباقية بتُستخدم قبل تنفيذ عملية سريرية لتحديد أين وإمتى يمكن أن تفشل وتقييم أثر كل فشل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A proactive tool used before a clinical process is carried out, to identify where and when it can fail and to assess the effect of each failure."
+ },
+ {
+  "ar": "تحليل الفجوة",
+  "en": "Gap analysis",
+  "definition": "مقارنة الوضع الحالي بالوضع المطلوب لمعرفة الفرق اللي لازم يتقفل، والفرق ده هو أساس تحديد الأنشطة والموارد.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Comparing the present state with the required state to find the gap that must be closed, and that gap is the basis for fixing the activities and the resources."
+ },
+ {
+  "ar": "مستشفى عام",
+  "en": "General hospital",
+  "definition": "بيقدّم تخصصات متعددة وبيستقبل كل الأعمار والحالات، وهو الشكل الأكثر شيوعًا. كثرة أقسامه معناها حاجة أكبر للتنسيق بينها، ولأنظمة سجلات ومختبرات وأشعة.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "It offers several specialties and receives all ages and cases, and it is the most common form. Its many departments mean a greater need for coordination between them, and for record, laboratory and radiology systems."
+ },
+ {
+  "ar": "نظافة الأيدي",
+  "en": "Hand hygiene",
+  "definition": "أبسط إجراء وأكتره أثرًا في منع العدوى، ومحتاج أحواض ومطهرات وتدريب وتذكير وقياس للالتزام.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "The simplest step and the most effective in preventing infection, and it needs sinks, disinfectants, training, reminding and measuring compliance."
+ },
+ {
+  "ar": "ضرر",
+  "en": "Harm",
+  "definition": "أثر فعلي على المريض؛ وقد يحدث من غير خطأ ظاهر، زي تلف عصب بعد إجراء.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An actual effect on the patient; it may happen without a visible error, such as nerve damage after a procedure."
+ },
+ {
+  "ar": "نظام معلومات صحية",
+  "en": "Health information system",
+  "definition": "نظام معلومات بيشتغل على بيانات صحية شخصية، فبيتميز بحساسية قانونية وأخلاقية، وبحاجة الفريق السريري لسرعة الوصول، وبخطر ضرر مباشر لو المعلومة غلط.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "An information system working on personal health data, so it has a legal and ethical sensitivity, the clinical team's need for fast access, and the risk of direct harm if the information is wrong."
+ },
+ {
+  "ar": "منظمة صحية",
+  "en": "Health organization",
+  "definition": "أي منشأة منظّمة بتقدّم خدمة صحية، زي المستشفى أو المركز الصحي أو العيادة؛ المستشفى واحد منها، بس مش كل منظمة صحية مستشفى.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Any organised facility delivering a health service, such as a hospital, a health centre or a clinic; a hospital is one of them, but not every health organisation is a hospital."
+ },
+ {
+  "ar": "إدارة صحية",
+  "en": "Healthcare management",
+  "definition": "تطبيق وظائف الإدارة على منظمات الرعاية الصحية، مع اعتبار خاص لطبيعة الخدمة: إنها بتخص حياة إنسان، والطلب عليها غير منتظم، وقراراتها بتتخذ غالبًا تحت ضغط الوقت.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Applying the functions of management to health care organisations, with special regard for the nature of the service: it concerns a human life, demand for it is irregular, and its decisions are often taken under time pressure."
+ },
+ {
+  "ar": "نظام معلومات المستشفى",
+  "en": "HIS",
+  "definition": "المنظومة الشاملة اللي بتغطي التسجيل والدخول والفوترة وتكامل الأقسام.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The comprehensive system covering registration, admission, billing and the integration of the departments."
+ },
+ {
+  "ar": "مستشفى",
+  "en": "Hospital",
+  "definition": "منظمة صحية بتقدّم خدمات تشخيصية وعلاجية وتأهيلية لمقيمين وغير مقيمين، وشغّالة على مدار الساعة في معظم أشكالها، وفيها موارد بشرية ومادية وتقنية منظّمة. وأي منشأة تفقد الإقامة أو التنظيم الإداري أو استمرارية العمل مش مستشفى بالمعنى الإداري.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A health organisation delivering diagnostic, therapeutic and rehabilitative services to residents and non-residents, working round the clock in most of its forms, with organised human, material and technical resources. Any facility that loses residence, administrative organisation or continuity of work is not a hospital in the administrative sense."
+ },
+ {
+  "ar": "الموارد البشرية",
+  "en": "Human resources",
+  "definition": "وظيفة إدارية معناها اختيار الشخص المناسب للمكان المناسب، وتدريبه، وتقييمه، وتحفيزه، والحفاظ عليه؛ وهي أهم مورد في المنظمة الصحية لأن الخدمة بتقدّم بأيدي بشرية.",
+  "chapters": [
+   1,
+   2
+  ],
+  "definitionEn": "A management function meaning choosing the right person for the right place, training, assessing, motivating and keeping him; it is the most important resource in the health organisation because the service is delivered by human hands."
+ },
+ {
+  "ar": "إدارة الموارد البشرية",
+  "en": "Human resources management",
+  "definition": "الأنشطة اللي بتهدف لجلب العاملين المناسبين وتنميتهم وتحفيزهم والاحتفاظ بيهم، بما يحقق أهداف المنظمة وأهدافهم في نفس الوقت.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The activities aiming to bring in the right workers, develop them, motivate them and keep them, achieving the organisation's goals and their own at the same time."
+ },
+ {
+  "ar": "مهارة إنسانية",
+  "en": "Human skill",
+  "definition": "المهارة في التعامل مع الناس؛ الحاجة ليها بتزيد في المستويات الأعلى، وغيابها بيطلع قسم متوتر.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The skill of dealing with people; the need for it rises at the higher levels, and its absence shows as a tense department."
+ },
+ {
+  "ar": "مؤشر أثر",
+  "en": "Impact indicator",
+  "definition": "مؤشر بيقيس الأثر طويل المدى على السكان، زي تحسن صحة السكان.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "An indicator measuring the long-term effect on the population, such as an improvement in the population's health."
+ },
+ {
+  "ar": "دورة التحسين",
+  "en": "Improvement cycle",
+  "definition": "خطوات متكررة: تحديد المشكلة وقياسها وتحليل أسبابها وتجربة تغيير صغير وقياس النتيجة، وبعدها تعميم اللي نجح.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Repeated steps: identifying the problem, measuring it, analysing its causes, trying a small change and measuring the result, then spreading what worked."
+ },
+ {
+  "ar": "إبلاغ عن الحوادث",
+  "en": "Incident reporting",
+  "definition": "نموذج قصير بلا أسماء لوم بيوصف اللي حصل وإمتى وأين والإجراء الفوري؛ والهدف جمع معلومات، وبيتبعه تحليل وتغيير وتبليغ الفريق.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A short form with no blame names describing what happened, when, where and the immediate action; the aim is gathering information, followed by analysis, a change and telling the team."
+ },
+ {
+  "ar": "مكافحة العدوى",
+  "en": "Infection control",
+  "definition": "الوقاية من العدوى المرتبطة بالرعاية بنظافة الأيدي والتعقيم والتخلص الآمن من النفايات الحادة؛ وهي أرخص برنامج جودة وأعلى مردود.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Preventing care-associated infection with hand hygiene, sterilisation and the safe disposal of sharps; it is the cheapest quality programme and the one with the highest return."
+ },
+ {
+  "ar": "نظام معلومات",
+  "en": "Information system",
+  "definition": "مجموعة العناصر اللي بتجمع البيانات وتخزنها وتعالجها وتطلع منها معلومات تدعم الخدمة والإدارة والقرار؛ فهو مش برنامج بس، ده بيانات وأجهزة وأفراد وسياسات.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The set of elements that collect, store and process the data and produce information from it supporting the service, the management and the decision; it is not only software but data, devices, people and policies."
+ },
+ {
+  "ar": "مريض مقيم",
+  "en": "Inpatient",
+  "definition": "المريض اللي بيبات جوه المستشفى ويتلقى رعاية مقيمة متكاملة؛ ووجود الرعاية المقيمة هو أحد العناصر اللي بتخلي المنشأة مستشفى.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The patient who stays inside the hospital and receives full inpatient care; inpatient care is one of the elements that make a facility a hospital."
+ },
+ {
+  "ar": "مدخلات",
+  "en": "Inputs",
+  "definition": "اللي بيدخل المنظمة: المرضى، والفريق، والأجهزة، والأدوية، والمعلومات، والمال.",
+  "chapters": [
+   2,
+   6
+  ],
+  "definitionEn": "What enters the organisation: the patients, the team, the equipment, the medicines, the information and the money."
+ },
+ {
+  "ar": "أهداف سلامة المريض الدولية",
+  "en": "IPSGs",
+  "definition": "ستة أهداف بتُلزم بيها جهات الاعتماد المستشفيات: التعرف الصحيح على المريض، التواصل الفعال، سلامة الأدوية عالية الخطورة، الجراحة الصحيحة، تقليل العدوى، وتقليل خطر السقوط.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Six goals the accrediting bodies bind hospitals to: correct patient identification, effective communication, safety of high-risk medicines, correct surgery, reducing infection, and reducing the risk of falls."
+ },
+ {
+  "ar": "تحليل العمل",
+  "en": "Job analysis",
+  "definition": "دراسة اللي بيعمله صاحب الوظيفة فعلًا: المهام والمسؤوليات والصلاحيات والعلاقات وظروف العمل، وهو أساس أي وصف وظيفي سليم.",
+  "chapters": [
+   5
+  ],
+  "aliases": [
+   "تحليل الوظائف",
+   "تحليل الوظيفة"
+  ],
+  "definitionEn": "Studying what the job holder actually does: the tasks, responsibilities, powers, relations and working conditions, and it is the basis of any sound job description."
+ },
+ {
+  "ar": "وصف وظيفي",
+  "en": "Job description",
+  "definition": "وثيقة بتحدد المسمى والمهام والمسؤوليات والتبعية الإدارية للوظيفة، ووظيفتها منع التداخل والفراغ في المهام.",
+  "chapters": [
+   3,
+   5
+  ],
+  "definitionEn": "A document fixing the title, the tasks, the responsibilities and the line of reporting of the post, and its function is preventing overlap and gaps in the tasks."
+ },
+ {
+  "ar": "مقابلة عمل",
+  "en": "Job interview",
+  "definition": "أداة اختيار، بس ناقصة لوحدها لأنها بتقيس الحضور والكلام مش الأداء.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A selection tool, but incomplete on its own because it measures presence and talk, not performance."
+ },
+ {
+  "ar": "مواصفات شاغل الوظيفة",
+  "en": "Job specification",
+  "definition": "المؤهلات والخبرات والمهارات والصفات المطلوبة في الشخص؛ والفرق بينها وبين الوصف الوظيفي إن الوصف بيتكلم عن الوظيفة والمواصفات عن الشخص.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The qualifications, experience, skills and qualities required in the person; the difference between it and the job description is that the description speaks of the post and the specification of the person."
+ },
+ {
+  "ar": "علاقات عمالية",
+  "en": "Labor relations",
+  "definition": "العلاقة بين الإدارة والعاملين وإدارة النزاعات بينهم؛ والوقاية فيها وصف وظيفي واضح واجتماعات قصيرة دورية وقنوات إبلاغ معروفة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The relation between the management and the workers and the managing of disputes between them; prevention lies in a clear job description, short periodic meetings and known reporting channels."
+ },
+ {
+  "ar": "قيادة",
+  "en": "Leadership",
+  "definition": "القدرة على التأثير في الآخرين عشان يقبلوا هدف ويعملوا من أجله؛ وليست منصبًا، لأن فيه مين بيدير بمنصبه وما بيقودش.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The ability to influence others so that they accept a goal and work for it; it is not a position, because some manage by their position and do not lead."
+ },
+ {
+  "ar": "أقل صلاحية ممكنة",
+  "en": "Least privilege",
+  "definition": "مبدأ إن المستخدم ياخد أقل قدر من الوصول يكفي شغله وبس.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The principle that the user takes the least access that is enough for his work, and no more."
+ },
+ {
+  "ar": "نظام معلومات المعمل",
+  "en": "LIS",
+  "definition": "نظام بيستقبل طلبات التحاليل ويسجل النتائج ويربطها بملف المريض.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A system that receives test requests, records the results and links them to the patient's file."
+ },
+ {
+  "ar": "إدارة",
+  "en": "Management",
+  "definition": "عملية تحقيق أهداف منظمة من خلال الآخرين وباستخدام الموارد المتاحة، عن طريق أربع وظائف: التخطيط والتنظيم والتوجيه والرقابة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The process of achieving an organisation's goals through others and using the available resources, through four functions: planning, organising, directing and controlling."
+ },
+ {
+  "ar": "الوظائف الإدارية",
+  "en": "Management functions",
+  "definition": "الأربع وظائف اللي بتتبني عليها الإدارة: التخطيط والتنظيم والتوجيه والرقابة.",
+  "chapters": [
+   1,
+   2
+  ],
+  "definitionEn": "The four functions on which management is built: planning, organising, directing and controlling."
+ },
+ {
+  "ar": "تقرير إداري",
+  "en": "Management report",
+  "definition": "تقرير بيجاوب سؤال محدد (عدد المرضى، معدل الإلغاء، وقت الانتظار) وبيغذي قرار؛ والتقرير اللي بيعرض كل حاجة بلا هدف مش بيفيد.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A report answering a specific question (the number of patients, the cancellation rate, the waiting time) and feeding a decision; a report showing everything with no aim is of no use."
+ },
+ {
+  "ar": "قرار إداري",
+  "en": "Managerial decision",
+  "definition": "اختيار بين بدائل متاحة لتحقيق هدف محدد، في ضوء معلومات متاحة وموارد محدودة ووقت متاح؛ وعناصره: مشكلة وبدائل ومعايير ومعلومات وصاحب صلاحية بيتحمل نتيجته.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Choosing between the available alternatives to reach a defined goal, in the light of available information, limited resources and available time; its elements are a problem, alternatives, criteria, information and a holder of authority who bears its result."
+ },
+ {
+  "ar": "أولوية طبية",
+  "en": "Medical priority",
+  "definition": "ترتيب الحالات حسب شدة حاجتها الطبية، وهو الأساس الأخلاقي في قوايم الانتظار.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Ordering the cases by the severity of their medical need, and it is the ethical basis of the waiting lists."
+ },
+ {
+  "ar": "خطأ دوائي",
+  "en": "Medication error",
+  "definition": "خطأ في الدواء أو الجرعة أو الطريق، أو إغفال حساسية مسجلة؛ ووقايته سؤال الحساسية في كل زيارة ومراجعة الوصفة وتوثيق واضح.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An error in the medicine, the dose or the route, or ignoring a recorded allergy; its prevention is asking about the allergy at every visit, reviewing the prescription and clear documentation."
+ },
+ {
+  "ar": "إدارة وسطى",
+  "en": "Middle management",
+  "definition": "المستوى اللي بيترجم السياسة لبرامج وخطط، وبيوصل القرار الأعلى بالتنفيذ اليومي.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The level that turns policy into programmes and plans, and connects the top decision with daily execution."
+ },
+ {
+  "ar": "رسالة المنظمة",
+  "en": "Mission",
+  "definition": "إجابة سؤالين: طبيعة خدمتنا إيه، ومين بنخدم؛ وهي اللي بتحدد اتجاه التخطيط الاستراتيجي.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The answer to two questions: what is the nature of our service, and whom do we serve; it is what fixes the direction of strategic planning."
+ },
+ {
+  "ar": "متابعة",
+  "en": "Monitoring",
+  "definition": "تتبع مستمر أو دوري للتنفيذ والأداء، سؤاله: إحنا على الطريق صح؟ وبيبيّن الانحراف بدري.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Continuous or periodic tracking of implementation and performance, asking: are we on the right road? and it shows the deviation early."
+ },
+ {
+  "ar": "تحفيز",
+  "en": "Motivation",
+  "definition": "اللي بيدفع الشخص يبذل الجهد ويستمر فيه. مش مكافأة مالية بس؛ بيشمل التقدير والاستقلالية في الشغل وفرص التعلم والأمان.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "What drives a person to make the effort and keep at it. It is not only a financial reward; it includes appreciation, independence at work, chances to learn and security."
+ },
+ {
+  "ar": "فريق متعدد التخصصات",
+  "en": "Multidisciplinary team",
+  "definition": "فريق من تخصصات مختلفة بيشتغل على نفس الحالة، زي فريق التأهيل: علاج طبيعي ووظيفي وتخاطب وتغذية؛ وغياب القيادة فيه بيظهر كتوتر وتأخير مش كخطأ فني.",
+  "chapters": [
+   2,
+   5
+  ],
+  "definitionEn": "A team from different specialties working on the same case, such as the rehabilitation team: physiotherapy, occupational therapy, speech and nutrition; the absence of leadership in it shows as tension and delay, not as a technical error."
+ },
+ {
+  "ar": "شبه حادث",
+  "en": "Near miss",
+  "definition": "حدث غير مخطط ما وصلش للمريض بسبب تدخل في الوقت المناسب أو حظ، لكن كان ممكن يسبب ضرر.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An unplanned event that did not reach the patient because of a timely intervention or luck, but could have caused harm."
+ },
+ {
+  "ar": "إصابة الوخز بالإبرة",
+  "en": "Needlestick injury",
+  "definition": "إصابة العامل بإبرة أو أداة حادة مستخدمة؛ وحمايتها حاويات مخصصة للحدود الحادة وإجراء واضح عند الإصابة.",
+  "chapters": [
+   5,
+   7
+  ],
+  "definitionEn": "The worker being injured by a used needle or sharp; its prevention is containers made for sharps and a clear procedure when an injury happens."
+ },
+ {
+  "ar": "قرار غير مبرمج",
+  "en": "Non-programmed decision",
+  "definition": "قرار جديد أو نادر أو معقد، زي شراء جهاز كبير أو تغيير نظام التعقيم، وبيحتاج تحليل ومشاركة أعلى.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A new, rare or complex decision, such as buying a large machine or changing the sterilisation system, and it needs analysis and higher involvement."
+ },
+ {
+  "ar": "هدف",
+  "en": "Objective",
+  "definition": "النتيجة المحددة اللي عايزين نوصلها في وقت معين؛ ولو مش محددة وقابلة للقياس ومربوطة بزمن ومسؤول، مش هدف.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The specific result we want to reach in a given time; if it is not specific, measurable, tied to a time and to a responsible person, it is not an objective."
+ },
+ {
+  "ar": "معدل الإشغال",
+  "en": "Occupancy rate",
+  "definition": "مؤشر بيوضح نسبة استخدام الطاقة الاستيعابية، وهل فيه ضغط على الأسرّة ولا فراغ فيها.",
+  "chapters": [
+   1,
+   3
+  ],
+  "definitionEn": "An indicator showing the proportion of the capacity in use, and whether there is pressure on the beds or emptiness in them."
+ },
+ {
+  "ar": "السلامة المهنية",
+  "en": "Occupational safety",
+  "definition": "وقاية العاملين من إصابات الوخز والعدوى والمواد الكيميائية، بإجراءات مكتوبة وتدريب وأدوات حماية وإبلاغ عن الحوادث بلا خوف.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Protecting the workers from needlestick injuries, infection and chemical materials, with written procedures, training, protective equipment and reporting accidents without fear."
+ },
+ {
+  "ar": "تخطيط تشغيلي",
+  "en": "Operational planning",
+  "definition": "تخطيط يومي بيحدد المهام والجداول، وهو أقصر أنواع التخطيط مدى.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "Day-to-day planning fixing the tasks and the schedules, and it is the shortest kind of planning in range."
+ },
+ {
+  "ar": "الفرص",
+  "en": "Opportunities",
+  "definition": "الظروف الخارجية اللي ممكن تُستغل لصالح المنظمة، زي تغير الطلب.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "External conditions that can be used for the organisation's benefit, such as a change in demand."
+ },
+ {
+  "ar": "الهيكل التنظيمي",
+  "en": "Organizational structure",
+  "definition": "أداة من أدوات التنظيم بتحدد تقسيم العمل والمسؤوليات والصلاحيات والعلاقات بين الوحدات، عشان كل واحد يعرف يعمل إيه ويرجع لمين.",
+  "chapters": [
+   1,
+   2
+  ],
+  "definitionEn": "One of the tools of organising that fixes the division of work, the responsibilities, the powers and the relations between the units, so that each person knows what he does and to whom he reports."
+ },
+ {
+  "ar": "تنظيم",
+  "en": "Organizing",
+  "definition": "تقسيم العمل وتحديد المسؤوليات والصلاحيات والعلاقات بين الوحدات، عشان كل واحد يعرف يعمل إيه ويرجع لمين. التنظيم الكويس بيمنع تكرار العمل وإسقاط المهام.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Dividing the work and fixing the responsibilities, powers and relations between the units, so that each person knows what he does and to whom he reports. Good organising prevents duplicated work and dropped tasks."
+ },
+ {
+  "ar": "تأهيل أولي",
+  "en": "Orientation",
+  "definition": "تعريف الموظف الجديد بالمكان والفريق والسياسات ومسار الإبلاغ وبروتوكولات السلامة؛ والموظف اللي بيتساب يتعلم لوحده بيغلط في أول أسبوع بما قد يكلف المريض.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Introducing the new employee to the place, the team, the policies, the reporting route and the safety protocols; an employee left to learn alone makes mistakes in his first week that may cost the patient."
+ },
+ {
+  "ar": "النتيجة",
+  "en": "Outcome",
+  "definition": "اللي بيحصل للمريض: الشفاء والمضاعفات والرضا والعودة للعلاج؛ وهي المقياس النهائي، بس ما بتفسرش لوحدها سبب النجاح أو الفشل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "What happens to the patient: recovery, complications, satisfaction and return for treatment; it is the final measure, but on its own it does not explain the cause of success or failure."
+ },
+ {
+  "ar": "تقييم النتائج",
+  "en": "Outcome evaluation",
+  "definition": "مقارنة نتيجة القرار بالهدف بعد التنفيذ عشان نعرف الخطأ كان في القرار نفسه ولا في التنفيذ؛ والنتيجة هي المعلومة الوحيدة اللي بتحكم على القرار.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Comparing the result of the decision with the goal after implementation, to know whether the error was in the decision itself or in the execution; the result is the only information that judges the decision."
+ },
+ {
+  "ar": "مريض خارجي",
+  "en": "Outpatient",
+  "definition": "المريض اللي بيتابع أو بيتعالج في العيادات الخارجية من غير مبيت؛ والعيادة الخارجية بوابة كثير من المرضى للمستشفى.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The patient who is followed up or treated in the outpatient clinics without staying overnight; the outpatient clinic is the gateway of many patients to the hospital."
+ },
+ {
+  "ar": "مؤشر مخرجات",
+  "en": "Output indicator",
+  "definition": "مؤشر بيقيس الناتج المباشر للعمل، زي عدد العاملين اللي اتدربوا.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "An indicator measuring the direct output of the work, such as the number of workers trained."
+ },
+ {
+  "ar": "مخرجات",
+  "en": "Outputs",
+  "definition": "اللي بيطلع من المنظمة: نتائج العلاج ورضا المريض والمؤشرات، وبترجع كتغذية راجعة لتصحيح المدخلات والعمليات.",
+  "chapters": [
+   2,
+   6
+  ],
+  "definitionEn": "What comes out of the organisation: the treatment results, the patient satisfaction and the indicators, and they come back as feedback to correct the inputs and the processes."
+ },
+ {
+  "ar": "مسؤول التنفيذ",
+  "en": "Owner of implementation",
+  "definition": "الشخص المحدد المسؤول عن خطوة معينة في الخطة؛ ومن غير مسؤول الخطوة بتفضل نية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The specific person responsible for a particular step in the plan; without a step owner the step stays an intention."
+ },
+ {
+  "ar": "ملف طبي ورقي",
+  "en": "Paper medical record",
+  "definition": "ملف متاح بلا كهرباء وبسيط في البداية، بس بطيء في البحث وبيشغل مساحة وصعب يتلخص وبيضيع أو يتلف، وما بيدعمش أكتر من قارئ في نفس الوقت.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A file available without electricity and simple at the start, but slow to search, it takes space, it is hard to summarise, it gets lost or damaged, and it does not support more than one reader at the same time."
+ },
+ {
+  "ar": "مبدأ باريتو",
+  "en": "Pareto principle",
+  "definition": "جزء صغير من الأسباب بينتج معظم الأثر؛ فإصلاح سببين أو تلاتة ممكن يحل معظم التأخير بدل محاولة إصلاح كل حاجة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A small part of the causes produces most of the effect; fixing two or three causes can remove most of the delay instead of trying to fix everything."
+ },
+ {
+  "ar": "مشاركة في القرار",
+  "en": "Participative decision",
+  "definition": "إن اللي هينفّذ القرار يشارك فيه؛ بتجيب معلومات مش عند المدير وبتزود قبول التنفيذ، بس مش معناها تصويت في كل حاجة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "That the one who will carry out the decision takes part in it; it brings information the manager does not have and increases acceptance of implementation, but it does not mean voting on everything."
+ },
+ {
+  "ar": "سلامة المريض",
+  "en": "Patient safety",
+  "definition": "الوجه الأخطر للجودة: الخطأ في الرعاية الصحية مش خسارة مالية، ده ضرر محتمل على صحة المريض أو حياته.",
+  "chapters": [
+   1,
+   4,
+   7
+  ],
+  "definitionEn": "The most dangerous face of quality: an error in health care is not a financial loss, it is a potential harm to the patient's health or life."
+ },
+ {
+  "ar": "رضا المريض",
+  "en": "Patient satisfaction",
+  "definition": "مؤشر بيقيس التواصل والوضوح والانتظار والتعامل والألم والنتيجة؛ وهو مهم بس مش الوحيد، لأن مريض ممكن يرضى عن تعامل لطيف مع نتيجة ضعيفة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An indicator measuring communication, clarity, waiting, treatment, pain and the result; it is important but not the only one, because a patient may be satisfied with kind treatment and a weak result."
+ },
+ {
+  "ar": "محورية المريض",
+  "en": "Patient-centeredness",
+  "definition": "إن قيم المريض وتفضيلاته تتحترم في الخدمة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "That the patient's values and preferences are respected in the service."
+ },
+ {
+  "ar": "تقييم الأداء",
+  "en": "Performance appraisal",
+  "definition": "قياس أداء العامل مقابل معايير معلنة مقدمًا، لتحديد نقاط القوة والاحتياج التدريبي وقرارات الترقية والحوافز.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Measuring the worker's performance against standards announced in advance, to identify strengths, training needs, and promotion and incentive decisions."
+ },
+ {
+  "ar": "مؤشر أداء",
+  "en": "Performance indicator",
+  "definition": "رقم متفق عليه بيتقاس بمنهج لا بانطباع، وبيتحول لقرار؛ المؤشر الحسن بيقود لقرار، والسيئ بيفضل رقم في تقرير.",
+  "chapters": [
+   2,
+   3,
+   6
+  ],
+  "definitionEn": "An agreed number measured by method, not by impression, and turned into a decision; a good indicator leads to a decision, and a bad one stays a number in a report."
+ },
+ {
+  "ar": "تدريب دوري",
+  "en": "Periodic drill",
+  "definition": "اختبار متكرر لخطة الطوارئ؛ والخطة اللي ما اتجربتش مش معروف هتشتغل ولا لأ، والتدريب بيكشف الثغرات قبل الحدث مش بعده.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A repeated test of the emergency plan; a plan that has not been tried is not known to work, and the drill reveals the gaps before the event, not after."
+ },
+ {
+  "ar": "مراجعة دورية",
+  "en": "Periodic review",
+  "definition": "وقفة متكررة في مواعيد معروفة مقدمًا لمقارنة المؤشرات بالهدف وتعديل اللي محتاج تعديل، بدل ما نستنى آخر السنة.",
+  "chapters": [
+   3,
+   7
+  ],
+  "definitionEn": "A repeated stop at known times announced in advance, to compare the indicators with the target and adjust what needs adjusting, instead of waiting for the end of the year."
+ },
+ {
+  "ar": "خطة",
+  "en": "Plan",
+  "definition": "الوثيقة اللي بتحدد إيه اللي هنعمله وفترة وموارد ومسؤول لكل خطوة ومعيار قياس، واللي من غيرها مفيش مساءلة على نتائج.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The document fixing what we will do, the period, the resources, the responsible person for each step and the measure; without it there is no accountability for results."
+ },
+ {
+  "ar": "مرونة الخطة",
+  "en": "Plan flexibility",
+  "definition": "إن الخطة تقبل التعديل لما تظهر معطيات جديدة؛ والخطة المقدسة اللي ما بتتعدلش بتفشل بصمت.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "That the plan accepts change when new data appears; a sacred plan that is never amended fails quietly."
+ },
+ {
+  "ar": "تخطيط",
+  "en": "Planning",
+  "definition": "تحديد إيه اللي عايزين نوصله وإزاي وإمتى وبمين وبأي موارد، قبل التنفيذ؛ وهو أول وظيفة إدارية لأن باقي الوظائف بتتبني عليه.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "Defining what we want to reach, how, when, by whom and with what resources, before execution; it is the first management function because the other functions are built on it."
+ },
+ {
+  "ar": "تأجيل",
+  "en": "Postponement",
+  "definition": "تأخير القرار مش موقف محايد، ده قرار بعدم الفعل وله نتائج كمان.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Delaying the decision is not a neutral position; it is a decision not to act and it has results too."
+ },
+ {
+  "ar": "اختبار عملي",
+  "en": "Practical test",
+  "definition": "اختبار بيقيس المهارة بالفعل؛ والاكتفاء بالشهادة من غيره بيجيب موظف في المكان الغلط بيكلف أكتر من فراغ الوظيفة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A test that measures the skill in practice; settling for a certificate without it brings an employee into the wrong place who costs more than the vacancy."
+ },
+ {
+  "ar": "رعاية أولية",
+  "en": "Primary care",
+  "definition": "أول مستوى في الخدمة: خدمات أساسية وتحويل الحالات الأعقد، وبيتعمل غالبًا في مستشفى ابتدائي أو مركز صحي جوه شبكة صحية، وهو بوابة المريض للمستويات الأعلى. مستوى أو مركز يمثل بوابة كثير من المرضى، وقد يحيل مريض الأسنان إلى المستشفى بسبب واضح.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The first level of the service: basic services and referral of the more complex cases, usually delivered in a primary hospital or a health centre inside a health network, and it is the patient's gateway to the higher levels. A level or centre that represents the gateway of many patients, and it may refer a dental patient to the hospital for a clear reason."
+ },
+ {
+  "ar": "أولوية",
+  "en": "Priority",
+  "definition": "ترتيب الأنشطة حسب اللي يهم أكتر؛ وغياب الأولوية معناه قايمة طويلة من الأنشطة مش خطة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Ordering the activities by what matters more; the absence of priority means a long list of activities, not a plan."
+ },
+ {
+  "ar": "مستشفى خاص",
+  "en": "Private hospital",
+  "definition": "مملوك لأفراد أو شركات وبيموّل من الإيرادات مقابل الخدمة أو من التأمين. مرونته الإدارية أكبر وقراره أسرع، بس قراراته بتخضع للجدوى الاقتصادية، فالتوسّع في خدمة غير مربحة محتاج قرار واعي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Owned by individuals or companies and funded from revenue in return for the service or from insurance. Its administrative flexibility is greater and its decision faster, but its decisions are subject to economic feasibility, so expanding an unprofitable service needs a conscious decision."
+ },
+ {
+  "ar": "مشكلة",
+  "en": "Problem",
+  "definition": "اللي بنشوفه بالعين: شكوى أو تأخير أو خطأ؛ والعلاج اللي ما بيوصلش للسبب بترجع المشكلة بعده.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "What we see with the eye: a complaint, a delay or an error; treatment that does not reach the cause brings the problem back after it."
+ },
+ {
+  "ar": "خطأ إجرائي",
+  "en": "Procedural error",
+  "definition": "خطأ في الإجراء نفسه، زي غلط في تحديد هوية المريض أو إجراء على السن الغلط؛ ووقايته التحقق المزدوج والتأشير المسبق.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An error in the procedure itself, such as a mistake in identifying the patient or a procedure on the wrong tooth; its prevention is double checking and pre-marking."
+ },
+ {
+  "ar": "عمليات",
+  "en": "Processes",
+  "definition": "اللي بيحصل جوه المنظمة: الفحص والتشخيص والعلاج والتعقيم والتوثيق.",
+  "chapters": [
+   2,
+   7
+  ],
+  "definitionEn": "What happens inside the organisation: examination, diagnosis, treatment, sterilisation and documentation."
+ },
+ {
+  "ar": "قرار مبرمج",
+  "en": "Programmed decision",
+  "definition": "قرار متكرر له إجراء ثابت مكتوب، زي ترتيب موعد مريض أو طلب مادة وصلت لحد إعادة الطلب، وبيتساب للإجراء بدل ما يتفكر فيه من الأول كل مرة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A recurring decision with a fixed written procedure, such as arranging a patient's appointment or ordering a material that has reached the reorder level, and it is left to the procedure instead of being thought through from the start every time."
+ },
+ {
+  "ar": "مستشفى حكومي",
+  "en": "Public hospital",
+  "definition": "مملوك للدولة وبيموّل من الميزانية العامة، وبيقدّم خدمة لجمهور واسع، وغالبًا ملزم باستقبال الحالات الطارئة. سعته كبيرة وتخصصاته متنوعة، وتحدياته الضغط على الموارد وقوايم الانتظار.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Owned by the state and funded from the general budget, it delivers a service to a wide public and is often obliged to receive emergency cases. Its capacity is large and its specialties varied, and its challenges are pressure on resources and waiting lists."
+ },
+ {
+  "ar": "بُعد الجودة",
+  "en": "Quality dimension",
+  "definition": "واحد من ستة أبعاد: السلامة والفعالية والتوقيت والكفاءة والعدالة ومحورية المريض؛ والجودة الحقيقية توازن بينهم، لأن التفوق في واحد على حساب التاني مش جودة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "One of six dimensions: safety, effectiveness, timeliness, efficiency, equity and patient-centredness; real quality balances between them, because excellence in one at the expense of another is not quality."
+ },
+ {
+  "ar": "مؤشر جودة",
+  "en": "Quality indicator",
+  "definition": "مؤشر بيراقب حاجة زي معدل العدوى أو الأخطاء الدوائية أو الالتزام بنظافة الأيدي؛ ولازم يكون قابل للتأثير بقرار إداري وبيتبعه إجراء.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An indicator monitoring something like the infection rate, medication errors or hand hygiene compliance; it must be open to influence by an administrative decision and it is followed by an action."
+ },
+ {
+  "ar": "جودة الرعاية",
+  "en": "Quality of care",
+  "definition": "درجة مطابقة الخدمة لمعايير مهنية معتمدة ولتوقعات المريض، مع تقليل الأخطاء والهدر لأقل حد ممكن.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "The degree to which the service matches approved professional standards and the patient's expectations, while reducing errors and waste to the least possible."
+ },
+ {
+  "ar": "تقدير",
+  "en": "Recognition",
+  "definition": "الاعتراف بجهد العامل قدام الفريق؛ وهو من عوامل التحفيز اللي بتصنع رضا فعليًا، مش بس بتمنع السخط.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Recognising the worker's effort in front of the team; it is one of the motivating factors that actually create satisfaction, not only prevent discontent."
+ },
+ {
+  "ar": "استقطاب",
+  "en": "Recruitment",
+  "definition": "جذب المتقدمين المناسبين من جوه المنظمة أو من برا؛ والداخلي بيرفع الروح المعنوية والخارجي بيجيب خبرات جديدة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Attracting suitable applicants from inside the organisation or from outside; the internal one raises morale and the external one brings new experience."
+ },
+ {
+  "ar": "مشكلة متكررة",
+  "en": "Recurring problem",
+  "definition": "مشكلة بترجع بنفس الشكل؛ والتكرار نفسه هو اللي بيكشف إن الخلل في النظام مش في شخص.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A problem that comes back in the same shape; the repetition itself is what reveals that the defect is in the system, not in a person."
+ },
+ {
+  "ar": "الإحالة",
+  "en": "Referral",
+  "definition": "نقل المريض من مستوى أو قسم لمستوى أعقد؛ وهي عملية إدارية لها نموذج ومسار معروف، مش مكالمة هاتفية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Moving the patient from one level or department to a more complex one; it is an administrative process with a form and a known route, not a phone call."
+ },
+ {
+  "ar": "ورقة التحويل",
+  "en": "Referral form",
+  "definition": "الورقة اللي بتروح مع المريض المحوّل وفيها المعلومات الأساسية اللي الطرف التاني محتاجها عشان يبدأ من غير ما يعيد كل حاجة.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The paper that travels with the referred patient and holds the basic information the other side needs to start without repeating everything."
+ },
+ {
+  "ar": "إعادة التأهيل",
+  "en": "Rehabilitation",
+  "definition": "مساعدة المريض على استعادة وظيفته بعد المرض أو الجراحة أو الإصابة، وبتكمل بعد الخروج من المستشفى، ومحورها فريق متعدد التخصصات.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Helping the patient regain his function after illness, surgery or injury; it continues after discharge from hospital, and its centre is a multidisciplinary team."
+ },
+ {
+  "ar": "مقاومة التغيير",
+  "en": "Resistance to change",
+  "definition": "رفض الفريق للنظام الجديد، خصوصًا لو الإدخال بياخد وقت جوه الجلسة؛ وبيروح بمشاركة الفريق في الاختيار وتدريب كافي وبدء تدريجي ودعم فني سريع.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The team's rejection of the new system, especially if data entry takes time inside the session; it goes away with the team's participation in the choice, enough training, a gradual start and fast technical support."
+ },
+ {
+  "ar": "عدالة توزيع الموارد",
+  "en": "Resource allocation fairness",
+  "definition": "إن الموارد تتوزع على أساس الحاجة الطبية والمعايير المعلنة، مش على أساس المعرفة الشخصية.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "That resources are distributed on the basis of medical need and announced criteria, not on the basis of personal acquaintance."
+ },
+ {
+  "ar": "مسؤولية",
+  "en": "Responsibility",
+  "definition": "المهام اللي بيُوكَّل بها الشخص في موقعه؛ بتتوكّل عليه وبيبقى مطالب بتنفيذها.",
+  "chapters": [
+   2,
+   4,
+   5
+  ],
+  "definitionEn": "The tasks assigned to the person in his position; they are entrusted to him and he is required to carry them out."
+ },
+ {
+  "ar": "الاحتفاظ بالكفاءات",
+  "en": "Retention",
+  "definition": "الحفاظ على العاملين الكفء بالتحفيز والتطوير والعدالة والاستماع ووضوح المسار الوظيفي؛ وهو أرخص من البحث عن بديل وتدريبه.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Keeping competent workers through motivation, development, fairness, listening and a clear career path; it is cheaper than searching for a replacement and training him."
+ },
+ {
+  "ar": "نظام معلومات الأشعة",
+  "en": "RIS",
+  "definition": "نظام بيحجز الفحوص ويسجل التقارير الإشعاعية ويربطها بالصور.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A system that books examinations, records the radiology reports and links them to the images."
+ },
+ {
+  "ar": "إدارة المخاطر",
+  "en": "Risk management",
+  "definition": "تحديد اللي ممكن يمنع تحقيق الهدف، وتقييم احتمال حدوثه وحجم أثره، وإجراء يمنعه أو يقلله قبل وقوعه.",
+  "chapters": [
+   3,
+   7
+  ],
+  "definitionEn": "Identifying what could prevent the goal from being reached, assessing the probability of its happening and the size of its effect, and an action that prevents or reduces it before it occurs."
+ },
+ {
+  "ar": "السبب الجذري",
+  "en": "Root cause",
+  "definition": "اللي بينتج المشكلة فعلًا، مش اللي بيظهر منها؛ والوصول له بتكرار سؤال «ليه» لغاية ما نوصل للأصل.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "What actually produces the problem, not what shows of it; reaching it is by repeating the question \"why\" until we reach the origin."
+ },
+ {
+  "ar": "تحليل السبب الجذري",
+  "en": "Root cause analysis",
+  "definition": "أداة استرجاعية بتُستخدم بعد حدث ضار أو جسيم، هدفها الوصول للخلل النظامي الأساسي مش معاقبة شخص.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A retrospective tool used after a harmful or serious event; its aim is reaching the basic system defect, not punishing a person."
+ },
+ {
+  "ar": "السلامة",
+  "en": "Safety",
+  "definition": "ألا يسبب العلاج ضرر يمكن تجنبه.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "That the treatment does not cause harm that could be avoided."
+ },
+ {
+  "ar": "ثقافة السلامة",
+  "en": "Safety culture",
+  "definition": "بيئة بيحس فيها الفريق إن الإبلاغ عن خطأ أو شبه خطأ مقبول، وإن الهدف إصلاح النظام مش معاقبة الشخص؛ وبتتقاس بما يحصل لمن يبلّغ مش بما مكتوب في اللوائح.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An environment in which the team feels that reporting an error or a near miss is acceptable, and that the aim is fixing the system, not punishing the person; it is measured by what happens to the one who reports, not by what is written in the regulations."
+ },
+ {
+  "ar": "رعاية ثانوية",
+  "en": "Secondary care",
+  "definition": "المستوى اللي بيضم تخصصات أساسية زي الجراحة العامة والباطنة والأطفال والنساء، وبيستقبل التحويل من المستوى الأدنى.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The level that includes basic specialties such as general surgery, internal medicine, paediatrics and obstetrics and gynaecology, and it receives referral from the lower level."
+ },
+ {
+  "ar": "إتلاف آمن",
+  "en": "Secure disposal",
+  "definition": "التخلص من البيانات بعد مدة الاحتفاظ بطريقة تحفظ سرية المريض؛ والإتلاف العشوائي خطر قانوني وأخلاقي.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Disposing of the data after the retention period in a way that preserves the patient's confidentiality; random destruction is a legal and ethical risk."
+ },
+ {
+  "ar": "اختيار",
+  "en": "Selection",
+  "definition": "مقارنة المتقدمين بمواصفات الوظيفة عن طريق السيرة والمقابلة والاختبارات العملية والتحقق من المراجع.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Comparing the applicants with the job specification through the CV, the interview, practical tests and reference checking."
+ },
+ {
+  "ar": "الحدث الجسيم",
+  "en": "Sentinel event",
+  "definition": "حادث غير متوقع فيه وفاة أو إصابة جسدية أو نفسية خطيرة (أو خطرها)، وبيتطلب تحقيق فوري.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An unexpected incident involving death or serious physical or psychological injury (or its risk), and it requires immediate investigation."
+ },
+ {
+  "ar": "نفايات حادة",
+  "en": "Sharps waste",
+  "definition": "الإبر والحدود الحادة بعد الاستخدام؛ والتخلص الآمن منها بحاويات مخصصة بيحمي الفريق والمرضى.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Needles and sharp edges after use; their safe disposal in dedicated containers protects the team and the patients."
+ },
+ {
+  "ar": "تحليل الوضع",
+  "en": "Situation analysis",
+  "definition": "أول خطوة في التخطيط: نعرف إحنا فين دلوقتي من طاقة استيعابية وعدد مرضى وأداء وموارد ومشكلات متكررة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The first step in planning: we know where we are now in capacity, number of patients, performance, resources and recurring problems."
+ },
+ {
+  "ar": "هدف ذكي",
+  "en": "SMART objective",
+  "definition": "هدف بخمس صفات: محدد، وقابل للقياس، وقابل للتحقيق بالموارد المتاحة، ومرتبط بالهدف العام، ومحدد بزمن.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "An objective with five qualities: specific, measurable, achievable with the available resources, relevant to the overall goal, and time-bound."
+ },
+ {
+  "ar": "برمجية",
+  "en": "Software",
+  "definition": "الجزء اللي بيعالج البيانات ويعرضها، زي شاشة التشخيص؛ والبرنامج لوحده مش نظام معلومات.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The part that processes the data and displays it, such as the diagnosis screen; software alone is not an information system."
+ },
+ {
+  "ar": "مستشفى تخصصي",
+  "en": "Specialized hospital",
+  "definition": "بيخدم مجال واحد زي الأطفال أو العيون أو الأسنان أو القلب أو الأورام. تخصصه بيسمح بتركيز الأجهزة والكفاءات، بس الحالات المركبة بتخرج منه بالإحالة لأنه أقل استقلالية فيها.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "It serves one field such as paediatrics, ophthalmology, dentistry, cardiology or oncology. Its specialisation allows concentration of equipment and competences, but complex cases leave it by referral because it is less independent in them."
+ },
+ {
+  "ar": "دوران العمل",
+  "en": "Staff turnover",
+  "definition": "نسبة اللي بيسيبوا الشغل وبيتستبدلوا في فترة؛ والارتفاع معناه تكلفة تدريب متكررة وفقدان خبرة وعلاقة غير مستقرة مع المرضى.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The proportion who leave the work and are replaced in a period; a rise means repeated training cost, loss of experience and an unstable relationship with patients."
+ },
+ {
+  "ar": "تعقيم",
+  "en": "Sterilization",
+  "definition": "قتل الميكروبات على الأدوات ببروتوكول مكتوب، بفصل بين الأدوات النظيفة والمستخدمة ومراقبة دورية وتوثيق لكل دورة؛ والتعقيم غير الموثق غير مضمون.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Killing microbes on instruments with a written protocol, with separation between clean and used instruments, periodic monitoring and documentation of every cycle; sterilisation that is not documented is not guaranteed."
+ },
+ {
+  "ar": "التخطيط الاستراتيجي",
+  "en": "Strategic planning",
+  "definition": "تخطيط طويل المدى بيحدد الاتجاه العام للمنظمة، وبتبنى عليه باقي أنواع التخطيط.",
+  "chapters": [
+   1,
+   2,
+   3
+  ],
+  "definitionEn": "Long-range planning that fixes the general direction of the organisation, and the other kinds of planning are built on it."
+ },
+ {
+  "ar": "نقاط القوة",
+  "en": "Strengths",
+  "definition": "اللي المنظمة بتجيده فعلًا في وضعها الداخلي، زي كفاءة الفريق.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "What the organisation actually does well in its internal situation, such as the efficiency of the team."
+ },
+ {
+  "ar": "البنية",
+  "en": "Structure",
+  "definition": "الموارد المتاحة: المبنى والأجهزة والكوادر والتدريب والسياسات؛ وهي شرط لازم للجودة لكن مش كافية لوحدها.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "The available resources: the building, the equipment, the staff, the training and the policies; it is a necessary condition for quality but not sufficient on its own."
+ },
+ {
+  "ar": "إدارة إشرافية",
+  "en": "Supervisory management",
+  "definition": "المستوى اللي بينفّذ يوميًا مع الفريق اللي بيقدّم الخدمة فعلًا.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The level that implements daily with the team that actually delivers the service."
+ },
+ {
+  "ar": "عَرَض",
+  "en": "Symptom",
+  "definition": "اللي بيظهر من المشكلة، زي تأخير المواعيد؛ والسبب ممكن يكون الجدولة أو نقص الفريق أو تعطل التعقيم، فمن يعالج العَرَض بيرجع له بعد أسبوع.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "What shows of the problem, such as appointment delay; the cause may be scheduling, shortage of staff or a sterilisation breakdown, so whoever treats the symptom has it back after a week."
+ },
+ {
+  "ar": "تكامل النظم",
+  "en": "System integration",
+  "definition": "إن النظم تتكلم مع بعضها، فنتيجة المعمل تظهر جوه ملف المريض من غير ما حد يحملها بيده؛ والنظم المنفصلة بتنتج جزر معلومات.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "That the systems talk to each other, so the laboratory result appears inside the patient's file without anyone carrying it by hand; separate systems produce information islands."
+ },
+ {
+  "ar": "تخطيط تكتيكي",
+  "en": "Tactical planning",
+  "definition": "تخطيط متوسط المدى بتشارك فيه الإدارة الوسطى، وبيترجم الاستراتيجية لبرامج وموارد وجداول زمنية، زي خطة تطوير قسم الأسنان خلال سنة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Medium-range planning in which middle management takes part, and it translates the strategy into programmes, resources and time schedules, such as a plan to develop the dental department within a year."
+ },
+ {
+  "ar": "مستشفى جامعي",
+  "en": "Teaching hospital",
+  "definition": "مرتبط بكلية طب أو جامعة، وبيجمع الخدمة والتعليم والبحث مع بعض. قراراته بتتأثر بتلات أهداف في نفس الوقت، وده اللي بيخليه أعقد إداريًا من مستشفى هدفه الخدمة لوحدها.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Linked to a medical school or a university, and it combines service, teaching and research together. Its decisions are affected by three goals at the same time, and that is what makes it administratively more complex than a hospital whose aim is service alone."
+ },
+ {
+  "ar": "مشاركة الفريق",
+  "en": "Team participation",
+  "definition": "إن الفريق يشارك في صياغة الخطة، لأن اللي شارك فيها بيتحمل مسؤولية تنفيذها.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "That the team takes part in formulating the plan, because whoever took part in it carries responsibility for carrying it out."
+ },
+ {
+  "ar": "عمل جماعي",
+  "en": "Teamwork",
+  "definition": "مجموعة مهارات مختلفة بتشتغل على هدف واحد وتتكامل مش تتنافس؛ وشروطه هدف واضح وأدوار معروفة وتواصل منتظم وثقة وقيادة تنسيقية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A group of different skills working on one goal and complementing each other rather than competing; its conditions are a clear goal, known roles, regular communication, trust and coordinating leadership."
+ },
+ {
+  "ar": "مهارة فنية",
+  "en": "Technical skill",
+  "definition": "المهارة في العمل التخصصي نفسه؛ الحاجة ليها بتقل كل ما المستوى الإداري يعلى.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The skill in the specialised work itself; the need for it falls as the administrative level rises."
+ },
+ {
+  "ar": "رعاية ثالثية",
+  "en": "Tertiary care",
+  "definition": "المستوى اللي بيضم تخصصات دقيقة ووحدات متقدمة زي جراحة القلب والعناية المركزة والزرع، وبيستقبل أصعب الحالات في نطاق جغرافي واسع.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The level that includes precise specialties and advanced units such as cardiac surgery, intensive care and transplantation, and it receives the hardest cases in a wide geographical area."
+ },
+ {
+  "ar": "التهديدات",
+  "en": "Threats",
+  "definition": "الظروف الخارجية اللي ممكن تضر، زي سياسة تمويل جديدة أو تقنية أحدث بتغيّر قواعد العمل.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "External conditions that could cause harm, such as a new funding policy or newer technology that changes the rules of work."
+ },
+ {
+  "ar": "التوقيت",
+  "en": "Timeliness (care)",
+  "definition": "إن الخدمة تتقدم في الوقت المناسب.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "That the service is delivered at the appropriate time."
+ },
+ {
+  "ar": "توقيت المعلومة",
+  "en": "Timeliness (data)",
+  "definition": "إن المعلومة تكون متاحة وقت الحاجة؛ والصحيحة اللي توصل بعد القرار مش بتفيد.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "That the information is available at the time of need; correct information that arrives after the decision is of no use."
+ },
+ {
+  "ar": "إدارة عليا",
+  "en": "Top management",
+  "definition": "المستوى اللي بيضع السياسة والاتجاه العام للمنظمة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The level that sets the policy and the general direction of the organisation."
+ },
+ {
+  "ar": "تدريب",
+  "en": "Training",
+  "definition": "تحسين أداء المهمة الحالية، وبيتقاس بالأثر على الأداء مش بعدد الساعات.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Improving performance of the current task, and it is measured by the effect on performance, not by the number of hours."
+ },
+ {
+  "ar": "تدريب المستخدمين",
+  "en": "User training",
+  "definition": "تدريب كل من بيستخدم النظام على مهامه اليومية مش على قوايم البرنامج، وبيتقاس بدقة الإدخال وسرعة المهمة والاستفسارات المتكررة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Training everyone who uses the system on his daily tasks, not on the software's menus, and it is measured by the accuracy of entry, the speed of the task and repeated enquiries."
+ },
+ {
+  "ar": "رؤية",
+  "en": "Vision",
+  "definition": "الصورة اللي المنظمة عايزة توصلها في السنوات الجاية، وبتتكتب في التخطيط الاستراتيجي جنب الرسالة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The picture the organisation wants to reach in the coming years, and it is written in strategic planning next to the mission."
+ },
+ {
+  "ar": "مستشفى خيري",
+  "en": "Voluntary hospital",
+  "definition": "مملوك لجمعية أو مؤسسة غير ربحية، وبعتَمد على التبرعات والإيرادات، وهدفه خدمة فئات أو مناطق محددة. تحدّيه الأساسي استمرارية التمويل.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Owned by a non-profit association or foundation, it relies on donations and revenue, and its aim is serving specific groups or areas. Its main challenge is continuity of funding."
+ },
+ {
+  "ar": "هدر",
+  "en": "Waste",
+  "definition": "خطوات ما بتضيفش قيمة: انتظار بلا سبب، بحث عن أداة، إعادة تسجيل معلومة موجودة، تكرار سؤال المريض؛ وإزالته محتاجة ملاحظة وتنظيم مش ميزانية.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Steps that add no value: waiting with no reason, searching for an instrument, re-recording information that exists, repeating a question to the patient; removing it needs observation and organising, not a budget."
+ },
+ {
+  "ar": "نقاط الضعف",
+  "en": "Weaknesses",
+  "definition": "اللي المنظمة بتعاني منه في وضعها الداخلي، زي قدم الأجهزة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "What the organisation suffers from in its internal situation, such as old equipment."
+ },
+ {
+  "ar": "بيئة العمل",
+  "en": "Work environment",
+  "definition": "المساحة والإضاءة والتهوية وترتيب الأدوات وتوفر المستلزمات؛ وكلها بتأثر في أداء الفريق وفي سلامتهم.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Space, lighting, ventilation, the arrangement of instruments and the availability of supplies; all of them affect the team's performance and their safety."
+ },
+ {
+  "ar": "تخطيط القوى العاملة",
+  "en": "Workforce planning",
+  "definition": "تحديد عدد العاملين وتخصصاتهم وتوزيعهم على الفترات بما يكفي الطلب المتوقع، من غير إفراط في التكلفة ولا نقص في الخدمة.",
+  "chapters": [
+   3,
+   5
+  ],
+  "definitionEn": "Defining the number of workers, their specialties and their distribution over the shifts so as to match the expected demand, without excess cost or shortfall in the service."
+ },
+ {
+  "ar": "نزاع عمل",
+  "en": "Workplace conflict",
+  "definition": "خلاف بين العاملين أو مع الإدارة، مصدره غالبًا غموض المهام أو توزيع غير عادل للعمل أو ضعف التواصل؛ وحله بالاستماع للطرفين والرجوع للوصف الوظيفي والسياسات.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A disagreement between workers or with the management, whose source is often unclear tasks, an unfair distribution of work or weak communication; it is settled by listening to both sides and returning to the job description and the policies."
+ },
+ {
+  "ar": "الرعاية المقيمة",
+  "definition": "رعاية صحية تشمل إقامة المريض داخل المنشأة، وتُعد عنصرًا أساسيًا في المستشفى.",
+  "chapters": [
+   1
+  ],
+  "en": "Inpatient care",
+  "definitionEn": "Health care that includes the patient's stay inside the facility, and it is considered a basic element of the hospital."
+ },
+ {
+  "ar": "التنظيم الإداري",
+  "definition": "ترتيب إداري لازم لعمل المنشأة، ويشمل تنظيم الموارد والعمل واستمرارية الخدمة.",
+  "chapters": [
+   1
+  ],
+  "en": "Administrative organisation",
+  "definitionEn": "An administrative arrangement necessary for the facility's work, and it includes organising the resources, the work and the continuity of the service."
+ },
+ {
+  "ar": "قائمة انتظار",
+  "definition": "قوائم تتراكم بسبب الضغط على موارد المستشفى وتؤثر في زمن حصول المرضى على الخدمة. قايمة للحالات المستنية، وبتوضح أثر الطاقة اللي أقل من الطلب في إن الانتظار بيحصل.",
+  "chapters": [
+   1,
+   3
+  ],
+  "en": "Waiting lists",
+  "syn": [
+   "Waiting list"
+  ],
+  "definitionEn": "Lists that accumulate because of pressure on the hospital's resources and affect the time patients take to get the service. A list of waiting cases, and it shows the effect of capacity below demand in that waiting occurs."
+ },
+ {
+  "ar": "العناية المركزة",
+  "definition": "وحدة متقدمة تستقبل الحالات الأشد تعقيدًا، وتُذكر ضمن تخصصات المستشفى الثالثي والرباعي وضغط المستشفى الحاد.",
+  "chapters": [
+   1
+  ],
+  "en": "Intensive care",
+  "definitionEn": "An advanced unit that receives the most complex cases, and it is mentioned among the specialties of the tertiary and quaternary hospital and the pressure of the acute hospital."
+ },
+ {
+  "ar": "موافقة مستنيرة",
+  "definition": "موافقة يشترطها النص لإجراء البحث العلمي ضمن الضوابط الأخلاقية.",
+  "chapters": [
+   1,
+   6
+  ],
+  "en": "Informed consent",
+  "definitionEn": "A consent the text requires for carrying out scientific research within the ethical controls."
+ },
+ {
+  "ar": "الوقاية والصحة العامة",
+  "definition": "وظيفة تشمل التطعيم والتوعية والكشف المبكر ومكافحة العدوى داخل المستشفى وخارجه.",
+  "chapters": [
+   1
+  ],
+  "en": "Prevention and public health",
+  "definitionEn": "A function that includes vaccination, awareness, early detection and infection control inside the hospital and outside it."
+ },
+ {
+  "ar": "مجلس طبي",
+  "definition": "جهة في قمة هرم المستشفى تمثل الأطباء ضمن مستويات القيادة.",
+  "chapters": [
+   1
+  ],
+  "en": "Medical board",
+  "definitionEn": "A body at the top of the hospital's pyramid representing the doctors within the levels of leadership."
+ },
+ {
+  "ar": "مدير تنفيذي",
+  "definition": "المسؤول الذي يدير العمل اليومي في المستشفى.",
+  "chapters": [
+   1
+  ],
+  "en": "Chief executive officer",
+  "definitionEn": "The official who manages the daily work in the hospital."
+ },
+ {
+  "ar": "معدل العدوى المرتبطة بالرعاية",
+  "definition": "مؤشر من مؤشرات الجودة والسلامة يقيس العدوى المرتبطة بتقديم الرعاية.",
+  "chapters": [
+   1
+  ],
+  "en": "Healthcare-associated infection rate",
+  "definitionEn": "One of the quality and safety indicators; it measures infection linked to the delivery of care."
+ },
+ {
+  "ar": "إعادة الدخول",
+  "definition": "عودة المريض إلى المستشفى بعد خروجه، وتُستخدم مؤشرًا للجودة والسلامة.",
+  "chapters": [
+   1
+  ],
+  "en": "Readmission",
+  "definitionEn": "The patient's return to the hospital after discharge, and it is used as an indicator of quality and safety."
+ },
+ {
+  "ar": "متوسط مدة الإقامة",
+  "definition": "مؤشر يوضح مع معدل الإشغال كيفية استخدام الطاقة الاستيعابية للأسرة.",
+  "chapters": [
+   1
+  ],
+  "en": "Average length of stay",
+  "definitionEn": "An indicator that shows, together with the occupancy rate, how the bed capacity is used."
+ },
+ {
+  "ar": "المسؤولية المجتمعية",
+  "definition": "مسؤولية المستشفى عن أثره في محيطه من خلال فرص العمل والتوعية والاستجابة للطوارئ والكوارث.",
+  "chapters": [
+   1
+  ],
+  "en": "Corporate social responsibility",
+  "definitionEn": "The hospital's responsibility for its effect on its surroundings, through job opportunities, awareness and response to emergencies and disasters."
+ },
+ {
+  "ar": "النفايات الطبية",
+  "definition": "مخلفات تتطلب التخلص منها إداريًا بطريقة تؤثر في صحة العاملين والمرضى والمجتمع.",
+  "chapters": [
+   1
+  ],
+  "en": "Medical waste",
+  "definitionEn": "Waste that must be disposed of administratively in a way that affects the health of workers, patients and the community."
+ },
+ {
+  "ar": "المستشفى الحاد",
+  "definition": "مستشفى يستقبل الحالات السريعة التي تحتاج تدخلًا عاجلًا ثم خروجًا أو تحويلًا، وتكون الإقامة فيه قصيرة غالبًا.",
+  "chapters": [
+   1
+  ],
+  "en": "Acute hospital",
+  "definitionEn": "A hospital that receives rapid cases needing urgent intervention and then discharge or referral, and the stay in it is often short."
+ },
+ {
+  "ar": "المستشفى المزمن وطويل الإقامة",
+  "definition": "مستشفى يستقبل حالات تحتاج رعاية ممتدة، مثل بعض حالات التأهيل أو الرعاية التمريضية المستمرة.",
+  "chapters": [
+   1
+  ],
+  "en": "Chronic and long-stay hospital",
+  "definitionEn": "A hospital that receives cases needing extended care, such as some rehabilitation cases or continuous nursing care."
+ },
+ {
+  "ar": "الرعاية التمريضية المستمرة",
+  "definition": "رعاية ممتدة تندرج ضمن احتياجات بعض الحالات في المستشفى المزمن وطويل الإقامة.",
+  "chapters": [
+   1
+  ],
+  "en": "Continuous nursing care",
+  "definitionEn": "Extended care that falls within the needs of some cases in the chronic and long-stay hospital."
+ },
+ {
+  "ar": "العيادات الخارجية",
+  "definition": "وحدات تقدم متابعة وعلاجًا لا يحتاج إلى إقامة، وتعد بوابة كثير من المرضى إلى المستشفى.",
+  "chapters": [
+   1
+  ],
+  "en": "Outpatient clinics",
+  "definitionEn": "Units that provide follow-up and treatment that does not need a stay, and they are the gateway of many patients to the hospital."
+ },
+ {
+  "ar": "نظام مواعيد",
+  "definition": "نظام تحتاجه العيادات الخارجية لتنظيم المواعيد مع السجلات والانتظار والتنسيق بين الأقسام.",
+  "chapters": [
+   1
+  ],
+  "en": "Appointment system",
+  "definitionEn": "A system the outpatient clinics need to organise appointments along with records, waiting and coordination between departments."
+ },
+ {
+  "ar": "مستشفى اليوم الواحد",
+  "definition": "منشأة تجري إجراءات لا تحتاج مبيتًا، فيدخل المريض ويخرج في اليوم نفسه.",
+  "chapters": [
+   1
+  ],
+  "en": "Day hospital",
+  "definitionEn": "A facility where procedures that do not need an overnight stay are carried out, so the patient comes in and leaves the same day."
+ },
+ {
+  "ar": "وحدة إفاقة",
+  "definition": "وحدة مطلوبة في مستشفى اليوم الواحد ضمن متطلبات الإجراء الآمن وخطة التعامل مع الطوارئ.",
+  "chapters": [
+   1
+  ],
+  "en": "Recovery unit",
+  "definitionEn": "A unit required in the day hospital among the requirements of safe procedure and the emergency plan."
+ },
+ {
+  "ar": "التخدير العام",
+  "definition": "نوع من التخدير يتطلب مستشفى به قسم تخدير وعناية وتقييمًا مسبقًا وحجزًا وتنسيقًا.",
+  "chapters": [
+   1
+  ],
+  "en": "General anaesthesia",
+  "definitionEn": "A kind of anaesthesia that requires a hospital with an anaesthesia department and intensive care, plus prior assessment, booking and coordination."
+ },
+ {
+  "ar": "قسم التخدير",
+  "definition": "قسم يدير حالات التخدير العام ويتطلب التنسيق معه قبل علاج الأسنان.",
+  "chapters": [
+   1
+  ],
+  "en": "Anaesthesia department",
+  "definitionEn": "A department that manages general anaesthesia cases and requires coordination with it before dental treatment."
+ },
+ {
+  "ar": "بنك دم",
+  "definition": "مورد صحي تحتاجه المنشأة للتعامل مع بعض الحالات الحرجة مثل النزف الشديد.",
+  "chapters": [
+   1
+  ],
+  "en": "Blood bank",
+  "definitionEn": "A health resource the facility needs to deal with some critical cases such as severe bleeding."
+ },
+ {
+  "ar": "خطة فرز",
+  "definition": "خطة واضحة تحدد أولويات العلاج عند استقبال أعداد كبيرة من المصابين.",
+  "chapters": [
+   1
+  ],
+  "en": "Triage plan",
+  "definitionEn": "A clear plan fixing the priorities of treatment when receiving large numbers of casualties."
+ },
+ {
+  "ar": "الجدولة",
+  "definition": "تنظيم المواعيد والمهام زمنيًا؛ ويؤدي سوءها إلى تأخر العلاج.",
+  "chapters": [
+   2
+  ],
+  "en": "Scheduling",
+  "definitionEn": "Organising appointments and tasks in time; its bad management leads to delayed treatment."
+ },
+ {
+  "ar": "المخزون",
+  "definition": "المواد والاحتياجات الموجودة التي ينبغي معرفتها وإدارتها حتى لا يتعطل العلاج.",
+  "chapters": [
+   2
+  ],
+  "en": "Inventory",
+  "definitionEn": "The materials and needs that exist, which should be known and managed so that treatment does not stop."
+ },
+ {
+  "ar": "القوة",
+  "en": "Power",
+  "definition": "القدرة على التأثير.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The ability to influence."
+ },
+ {
+  "ar": "الواجب",
+  "en": "Duty",
+  "definition": "ما يفرضه المنصب على شاغله من التزام.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "What the position imposes on its holder as an obligation."
+ },
+ {
+  "ar": "مؤشرات أداء أساسية",
+  "en": "KPIs",
+  "definition": "مؤشرات تُستخدم لمعرفة ما إذا كان العمل قد وصل إلى الهدف المحدد.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Indicators used to know whether the work has reached the defined goal."
+ },
+ {
+  "ar": "البيئة الداخلية",
+  "definition": "الثقافة السائدة وعلاقات الفريق والموارد وأنظمة العمل التي تستطيع الإدارة تغييرها.",
+  "chapters": [
+   2
+  ],
+  "en": "Internal environment",
+  "definitionEn": "The prevailing culture, the team's relations, the resources and the work systems that the management can change."
+ },
+ {
+  "ar": "الثقافة التنظيمية",
+  "definition": "طريقة العمل السائدة في المنظمة، بما في ذلك كيفية الحديث والتعامل مع الخطأ وتشجيع الإبلاغ عنه أو معاقبته.",
+  "chapters": [
+   2
+  ],
+  "en": "Organisational culture",
+  "definitionEn": "The prevailing way of working in the organisation, including how people talk, how error is dealt with, and whether reporting it is encouraged or punished."
+ },
+ {
+  "ar": "ثقافة لوم",
+  "definition": "نمط ثقافي تُخفى فيه الأخطاء عندما تُعاقب المنظمة من يبلّغ عنها.",
+  "chapters": [
+   2
+  ],
+  "en": "Blame culture",
+  "definitionEn": "A cultural pattern in which errors are hidden when the organisation punishes those who report them."
+ },
+ {
+  "ar": "الدور المعلوماتي",
+  "definition": "دور المدير في جمع المعلومات ونقلها إلى من يحتاجها والتحدث باسم وحدته.",
+  "chapters": [
+   2
+  ],
+  "en": "Informational role",
+  "definitionEn": "The manager's role in gathering information, passing it to those who need it and speaking on behalf of his unit."
+ },
+ {
+  "ar": "دور اتخاذ القرار",
+  "definition": "دور المدير في توزيع الموارد ومعالجة المشكلات الطارئة وتحديد ما يُفعل وما يُؤجل.",
+  "chapters": [
+   2
+  ],
+  "en": "Decisional role",
+  "definitionEn": "The manager's role in distributing resources, handling emergency problems and deciding what is done and what is postponed."
+ },
+ {
+  "ar": "إدارة الوقت",
+  "definition": "إدارة الوقت بوصفه موردًا لا يُخزن ولا يُشترى، بحيث يُمنع ضياعه الذي يسبب انتظار المرضى وإرهاق الفريق.",
+  "chapters": [
+   2
+  ],
+  "en": "Time management",
+  "definitionEn": "Managing time as a resource that is neither stored nor bought, so that its loss is prevented, since that loss causes patient waiting and team exhaustion."
+ },
+ {
+  "ar": "المركزية",
+  "definition": "جمع القرار في مستوى واحد بما يوحد السياسة.",
+  "chapters": [
+   2
+  ],
+  "en": "Centralisation",
+  "definitionEn": "Gathering the decision at one level so that the policy is unified."
+ },
+ {
+  "ar": "اللامركزية",
+  "definition": "منح الوحدات صلاحية أوسع لتسريع القرار.",
+  "chapters": [
+   2
+  ],
+  "en": "Decentralisation",
+  "definitionEn": "Giving the units wider authority to speed up the decision."
+ },
+ {
+  "ar": "نطاق الإشراف",
+  "definition": "عدد المرؤوسين الذين يستطيع مدير واحد متابعتهم بفاعلية.",
+  "chapters": [
+   2
+  ],
+  "en": "Span of control",
+  "definitionEn": "The number of subordinates one manager can follow up effectively."
+ },
+ {
+  "ar": "وحدة الأمر",
+  "definition": "أن يتلقى العامل تعليماته من مسؤول واحد في المسار الطبيعي.",
+  "chapters": [
+   2
+  ],
+  "en": "Unity of command",
+  "definitionEn": "That the worker receives his instructions from one official along the natural line."
+ },
+ {
+  "ar": "التخصص وتقسيم العمل",
+  "definition": "تقسيم العمل بطريقة تزيد الإتقان والسرعة، مع احتمال أن يفقد العامل رؤية النتيجة الكاملة عند الإفراط فيه.",
+  "chapters": [
+   2
+  ],
+  "en": "Specialisation and division of work",
+  "definitionEn": "Dividing the work in a way that increases mastery and speed, with the possibility that the worker loses sight of the complete result if it is overdone."
+ },
+ {
+  "ar": "التنسيق",
+  "definition": "تنظيم العمل بين الأقسام حتى تعمل الحدود بينها ويزول التأخير المتجمع عندها.",
+  "chapters": [
+   2
+  ],
+  "en": "Coordination",
+  "definitionEn": "Organising the work between departments so that the boundaries between them work and the delay that collects at them disappears."
+ },
+ {
+  "ar": "البروتوكولات المكتوبة",
+  "definition": "إحدى أدوات التنسيق التي تحدد المسارات والإجراءات كتابةً بين الأقسام.",
+  "chapters": [
+   2
+  ],
+  "en": "Written protocols",
+  "definitionEn": "One of the coordination tools that defines the routes and the procedures in writing between departments."
+ },
+ {
+  "ar": "أخلاقيات الإدارة الصحية",
+  "definition": "مبادئ تجعل القرار الإداري في الرعاية الصحية عادلًا وشفافًا، لا قانونيًا أو مربحًا فقط.",
+  "chapters": [
+   2
+  ],
+  "en": "Healthcare management ethics",
+  "definitionEn": "Principles that make the administrative decision in health care fair and transparent, not only legal or profitable."
+ },
+ {
+  "ar": "وقت احتياطي",
+  "definition": "وقت يُدرج في جدول العيادة للتعامل مع الحالات الطارئة.",
+  "chapters": [
+   2
+  ],
+  "en": "Buffer time",
+  "definitionEn": "Time inserted into the clinic's schedule to deal with emergency cases."
+ },
+ {
+  "ar": "سياسة الإلغاء",
+  "definition": "قاعدة إدارية ينبغي توضيحها ومتابعة أثرها ضمن إدارة المواعيد.",
+  "chapters": [
+   2
+  ],
+  "en": "Cancellation policy",
+  "definitionEn": "An administrative rule that should be clarified and its effect followed up within appointment management."
+ },
+ {
+  "ar": "التعقيم المركزي",
+  "definition": "جهة أو وظيفة تعقيم مركزية تنسق معها عيادة الأسنان داخل المستشفى.",
+  "chapters": [
+   2
+  ],
+  "en": "Central sterilisation",
+  "definitionEn": "A central sterilisation body or function that the dental clinic inside the hospital coordinates with."
+ },
+ {
+  "ar": "تحليل نقاط القوة والضعف",
+  "definition": "تحليل يقيّم الوضع الداخلي للمنظمة من خلال ما تجيده وما تعاني منه.",
+  "chapters": [
+   3
+  ],
+  "en": "Strengths and weaknesses analysis",
+  "definitionEn": "An analysis assessing the organisation's internal situation through what it does well and what it suffers from."
+ },
+ {
+  "ar": "تحليل الفرص والتهديدات",
+  "definition": "تحليل يقيّم الوضع الخارجي للمنظمة من حيث ما يمكن استغلاله وما يمكن أن يضرها.",
+  "chapters": [
+   3
+  ],
+  "en": "Opportunities and threats analysis",
+  "definitionEn": "An analysis assessing the organisation's external situation in terms of what can be used and what could harm it."
+ },
+ {
+  "en": "Goal",
+  "definition": "نتيجة عامة مرغوبة، مثل تحسين وصول المريض.",
+  "chapters": [
+   3
+  ],
+  "ar": "الهدف",
+  "definitionEn": "A general desired result, such as improving the patient's access."
+ },
+ {
+  "ar": "الاستراتيجية",
+  "definition": "الطريقة المختارة لتحقيق الهدف، مثل إعادة تصميم مسار المريض والمواعيد.",
+  "chapters": [
+   3
+  ],
+  "en": "Strategy",
+  "definitionEn": "The chosen way of achieving the goal, such as redesigning the patient's route and the appointments."
+ },
+ {
+  "en": "Specific",
+  "definition": "صفة تعني أن الهدف محدد، وتسأل عما يقوله الهدف بالضبط.",
+  "chapters": [
+   3
+  ],
+  "ar": "محدد",
+  "definitionEn": "A quality meaning that the objective is defined, and it asks what exactly the objective says."
+ },
+ {
+  "en": "Measurable",
+  "definition": "صفة تعني أن الهدف قابل للقياس.",
+  "chapters": [
+   3
+  ],
+  "ar": "قابل للقياس",
+  "definitionEn": "A quality meaning that the objective can be measured."
+ },
+ {
+  "en": "Achievable",
+  "definition": "صفة تعني أن الهدف قابل للتحقيق بالموارد المتاحة.",
+  "chapters": [
+   3
+  ],
+  "ar": "قابل للتحقيق",
+  "definitionEn": "A quality meaning that the objective can be achieved with the available resources."
+ },
+ {
+  "en": "Relevant",
+  "definition": "صفة تعني أن الهدف مرتبط بالهدف العام.",
+  "chapters": [
+   3
+  ],
+  "ar": "مرتبط",
+  "definitionEn": "A quality meaning that the objective is linked to the overall goal."
+ },
+ {
+  "en": "Time-bound",
+  "definition": "صفة تعني أن الهدف محدد بزمن، أي أن له وقت تحقق معلومًا.",
+  "chapters": [
+   3
+  ],
+  "ar": "محدد بزمن",
+  "definitionEn": "A quality meaning that the objective is time-bound, that is, it has a known time of achievement."
+ },
+ {
+  "en": "Impact",
+  "definition": "نوع من المؤشرات يصف الأثر طويل المدى على السكان.",
+  "chapters": [
+   3
+  ],
+  "ar": "أثر",
+  "definitionEn": "A kind of indicator that describes the long-term effect on the population."
+ },
+ {
+  "ar": "متوسط وقت الانتظار",
+  "definition": "مؤشر من مؤشرات الطاقة الاستيعابية يعبّر عن متوسط الزمن الذي ينتظره المستفيدون.",
+  "chapters": [
+   3
+  ],
+  "en": "Average waiting time",
+  "definitionEn": "One of the capacity indicators; it expresses the average time the beneficiaries wait."
+ },
+ {
+  "ar": "التسوس المتكرر",
+  "definition": "مشكلة صحية يذكر الفصل أن خفض نسبتها يحتاج إلى تخطيط للوقاية وتعليم المريض والمتابعة.",
+  "chapters": [
+   3
+  ],
+  "en": "Recurrent caries",
+  "definitionEn": "A health problem that the chapter says reducing its rate needs planning for prevention, patient education and follow-up."
+ },
+ {
+  "ar": "الوقاية",
+  "definition": "إجراء يخطط له الفريق لتقليل التسوس المتكرر، مع تعليم المريض والمتابعة.",
+  "chapters": [
+   3
+  ],
+  "en": "Prevention",
+  "definitionEn": "An action the team plans to reduce recurrent caries, together with patient education and follow-up."
+ },
+ {
+  "ar": "تعليم المريض",
+  "definition": "نشاط يُستخدم ضمن خطة التعامل مع التسوس المتكرر إلى جانب الوقاية والمتابعة.",
+  "chapters": [
+   3
+  ],
+  "en": "Patient education",
+  "definitionEn": "An activity used within the plan for dealing with recurrent caries alongside prevention and follow-up."
+ },
+ {
+  "ar": "التخطيط بالسيناريوهات",
+  "definition": "أسلوب يكتب ثلاث صور للمستقبل، متفائلة ومتوسطة وسيئة، مع قرار جاهز لكل صورة.",
+  "chapters": [
+   3
+  ],
+  "en": "Scenario planning",
+  "definitionEn": "A method in which three pictures of the future are written, optimistic, middle and bad, with a ready decision for each picture."
+ },
+ {
+  "ar": "سيناريو",
+  "definition": "صورة محتملة للمستقبل ترتبط بقرار جاهز في الخطة.",
+  "chapters": [
+   3
+  ],
+  "en": "Scenario",
+  "definitionEn": "A possible picture of the future linked to a ready decision in the plan."
+ },
+ {
+  "ar": "المشاركة المجتمعية",
+  "definition": "إشراك فئات المجتمع وبياناته وملاحظات المرضى في إعداد الخطة الصحية.",
+  "chapters": [
+   3
+  ],
+  "en": "Community participation",
+  "definitionEn": "Involving groups of the community, its data and the patients' comments in preparing the health plan."
+ },
+ {
+  "ar": "بناء القدرات",
+  "definition": "بناء قدرة المنظمة على تنفيذ خططها عبر مهارات الفريق وأنظمة العمل والبنية التقنية والشراكات.",
+  "chapters": [
+   3
+  ],
+  "en": "Capacity building",
+  "definitionEn": "Building the organisation's ability to carry out its plans through the team's skills, the work systems, the technical structure and the partnerships."
+ },
+ {
+  "ar": "طب الأسنان",
+  "definition": "المجال الذي تُتخذ فيه قرارات متكررة بشأن الأسنان والمرضى والمواد والأجهزة.",
+  "chapters": [
+   4
+  ],
+  "en": "Dentistry",
+  "definitionEn": "The field in which recurring decisions are taken about teeth, patients, materials and equipment."
+ },
+ {
+  "ar": "حشو",
+  "definition": "إجراء يُعاد في الحالة السريرية المذكورة لعلاج ألم السن، لكنه قد لا يحسن الحالة إذا لم يُبحث السبب.",
+  "chapters": [
+   4
+  ],
+  "en": "Filling",
+  "definitionEn": "A procedure repeated in the clinical situation mentioned to treat toothache, but it may not improve the condition if the cause is not investigated."
+ },
+ {
+  "ar": "علاج عصب",
+  "definition": "خيار علاجي يُقيَّم عند مراجعة حالة ألم السن المتكرر بعد الحشو.",
+  "chapters": [
+   4
+  ],
+  "en": "Root canal treatment",
+  "definitionEn": "A treatment option assessed when reviewing the case of toothache recurring after a filling."
+ },
+ {
+  "ar": "مادة الحشو",
+  "definition": "مادة تُستخدم في العيادة ويُتخذ قرار شرائها أو تغييرها وفق الحاجة والأدلة والتكلفة.",
+  "chapters": [
+   4
+  ],
+  "en": "Filling material",
+  "definitionEn": "A material used in the clinic, and the decision to buy it or change it is taken according to need, evidence and cost."
+ },
+ {
+  "ar": "جهاز التعقيم",
+  "definition": "جهاز قد يؤدي تعطله إلى إيقاف العمل إلى أن تُستعاد عملية التعقيم.",
+  "chapters": [
+   4
+  ],
+  "en": "Steriliser",
+  "definitionEn": "A device whose breakdown may stop work until the sterilisation process is restored."
+ },
+ {
+  "ar": "تكلفة الفرصة البديلة",
+  "definition": "ما يُخسر بسبب اختيار بديل وترك البديل الآخر الذي لم يُختر.",
+  "chapters": [
+   4
+  ],
+  "en": "Opportunity cost",
+  "definitionEn": "What is lost because one alternative was chosen and the other, unchosen alternative was left."
+ },
+ {
+  "ar": "قابلية التنفيذ",
+  "definition": "مدى إمكانية تطبيق البديل عمليًا، وهي أحد المعايير المعلنة لتقييم البدائل.",
+  "chapters": [
+   4
+  ],
+  "en": "Feasibility",
+  "definitionEn": "The extent to which the alternative can be applied in practice, and it is one of the announced criteria for evaluating alternatives."
+ },
+ {
+  "ar": "مخطط السبب والأثر",
+  "definition": "أداة ترتب الأسباب المحتملة في مجموعات مثل الأشخاص والأجهزة والمواد وطريقة العمل والبيئة.",
+  "chapters": [
+   4
+  ],
+  "en": "Cause and effect diagram",
+  "definitionEn": "A tool that arranges the possible causes in groups such as people, equipment, materials, method of work and environment."
+ },
+ {
+  "ar": "القرار المبني على البيانات",
+  "definition": "قرار يستخدم البيانات لتوحيد النقاش ومنع الدوران في التجارب الشخصية، مع بقاء تفسير القرار مسؤولية بشرية.",
+  "chapters": [
+   4
+  ],
+  "en": "Data-driven decision",
+  "definitionEn": "A decision that uses data to unify the discussion and prevent going round in personal experiences, while the interpretation of the decision stays a human responsibility."
+ },
+ {
+  "ar": "التشخيص الإداري",
+  "definition": "استخدام التفكير الجماعي لفهم المشكلة الإدارية قبل التنفيذ السريع الفردي عند وضوح المسؤولية.",
+  "chapters": [
+   4
+  ],
+  "en": "Organisational diagnosis",
+  "definitionEn": "Using collective thinking to understand the administrative problem before fast individual execution when responsibility is clear."
+ },
+ {
+  "ar": "الأشعة",
+  "definition": "فحص مناسب يُطلب عند مراجعة حالة ألم السن للمساعدة في تقييم السبب والحاجة إلى علاج آخر.",
+  "chapters": [
+   4
+  ],
+  "en": "Radiography",
+  "definitionEn": "An appropriate examination requested when reviewing the case of toothache to help assess the cause and the need for other treatment."
+ },
+ {
+  "ar": "شرخ",
+  "definition": "سبب محتمل لألم السن قد لا يظهر في الأشعة، ولذلك ينبغي أخذه في الحسبان عند تحليل الحالة.",
+  "chapters": [
+   4
+  ],
+  "en": "Crack",
+  "definitionEn": "A possible cause of toothache that may not appear on the radiograph, and therefore should be taken into account when analysing the case."
+ },
+ {
+  "en": "Health systems",
+  "definition": "سياق يربط القرار بالنظام الصحي ضمن موضوعات القراءة الإضافية.",
+  "chapters": [
+   4
+  ],
+  "ar": "النظم الصحية",
+  "definitionEn": "A context that links the decision to the health system within the additional reading topics."
+ },
+ {
+  "ar": "فني تعقيم",
+  "definition": "عضو في فريق عيادة الأسنان، يرد ضمن الفريق إلى جانب الطبيب والمساعد وموظف الاستقبال.",
+  "chapters": [
+   5
+  ],
+  "en": "Sterilisation technician",
+  "definitionEn": "A member of the dental clinic team, mentioned within the team alongside the doctor, the assistant and the reception employee."
+ },
+ {
+  "ar": "التعليم المستمر",
+  "definition": "برامج تعليمية تُنفذ ضمن تحديد احتياجات التدريب للعاملين.",
+  "chapters": [
+   5
+  ],
+  "en": "Continuing education",
+  "definitionEn": "Educational programmes carried out within defining the training needs of the workers."
+ },
+ {
+  "ar": "مسؤولية مشتركة",
+  "definition": "ترتيب تشارك فيه الموارد البشرية ورؤساء الأقسام في تحديد احتياجات العاملين وتقييم الكفاءة والأداء.",
+  "chapters": [
+   5
+  ],
+  "en": "Shared responsibility",
+  "definitionEn": "An arrangement in which human resources and the heads of departments share in defining the workers' needs and assessing competence and performance."
+ },
+ {
+  "ar": "المزيج المهني",
+  "definition": "تركيب الفئات المهنية المختلفة اللازمة لتقديم خدمة معينة.",
+  "chapters": [
+   5
+  ],
+  "en": "Skill mix",
+  "definitionEn": "The composition of the different professional categories needed to deliver a particular service."
+ },
+ {
+  "ar": "خدمة إكلينيكية",
+  "definition": "نوع من الخدمات المقدمة له فئات ومزيج مهني محددان ضمن احتياج المستشفى من العاملين.",
+  "chapters": [
+   5
+  ],
+  "en": "Clinical service",
+  "definitionEn": "A kind of service for which specific categories and a specific professional mix are defined within the hospital's need for workers."
+ },
+ {
+  "ar": "توصيات الممارسة المهنية",
+  "definition": "توصيات تُستخدم ضمن العوامل التي تحدد احتياج العاملين للخدمة الآمنة.",
+  "chapters": [
+   5
+  ],
+  "en": "Professional practice recommendations",
+  "definitionEn": "Recommendations used among the factors that define the workers' need for a safe service."
+ },
+ {
+  "ar": "الاشتراطات المهنية",
+  "definition": "لوائح ومتطلبات مهنية مرتبطة بالكفاءات اللازمة لتقديم خدمة آمنة.",
+  "chapters": [
+   5
+  ],
+  "en": "Professional requirements",
+  "definitionEn": "Professional regulations and requirements linked to the competences needed to deliver a safe service."
+ },
+ {
+  "ar": "التبعية الإدارية",
+  "definition": "العلاقة الإدارية التي يحددها الوصف الوظيفي للوظيفة.",
+  "chapters": [
+   5
+  ],
+  "en": "Line of reporting",
+  "definitionEn": "The administrative relation that the job description defines for the post."
+ },
+ {
+  "ar": "الاستقلالية",
+  "definition": "قدر من حرية العمل يُعد من العوامل التي تؤثر في التحفيز، ويؤدي نقصه إلى زيادة أسباب الاحتراق الوظيفي.",
+  "chapters": [
+   5
+  ],
+  "en": "Autonomy",
+  "definitionEn": "An amount of freedom at work that is counted among the factors affecting motivation, and its shortage increases the causes of burnout."
+ },
+ {
+  "ar": "مسار الإبلاغ",
+  "definition": "الطريقة التي يُعرَّف بها الموظف الجديد للإبلاغ ضمن تأهيله الأولي.",
+  "chapters": [
+   5
+  ],
+  "en": "Reporting line",
+  "definitionEn": "The way in which the new employee is told about reporting within his initial induction."
+ },
+ {
+  "ar": "بروتوكولات السلامة",
+  "definition": "إجراءات السلامة التي يتعرف إليها الموظف الجديد أثناء التأهيل.",
+  "chapters": [
+   5
+  ],
+  "en": "Safety protocols",
+  "definitionEn": "The safety procedures the new employee is introduced to during induction."
+ },
+ {
+  "ar": "المحاكاة",
+  "definition": "أسلوب تدريب يُستخدم للحالات النادرة.",
+  "chapters": [
+   5
+  ],
+  "en": "Simulation",
+  "definitionEn": "A training method used for rare cases."
+ },
+ {
+  "ar": "الإنهاك",
+  "en": "Exhaustion",
+  "definition": "الإنهاك: عنصر من عناصر الاحتراق الوظيفي، وهو إرهاق جسدي وانفعالي مستمر وفقدان الحماس للشغل.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Exhaustion: one of the elements of burnout; it is continuous physical and emotional fatigue and loss of enthusiasm for work."
+ },
+ {
+  "ar": "التهكم",
+  "en": "Cynicism",
+  "definition": "التبلد أو التهكم: عنصر من عناصر الاحتراق الوظيفي، وبيظهر كانفصال عن المريض وفقدان الاهتمام بيه.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Cynicism: one of the elements of burnout; it shows as detachment from the patient and loss of interest in him."
+ },
+ {
+  "ar": "التمكين",
+  "definition": "منح العامل صلاحية اتخاذ قرارات في نطاق عمله دون الرجوع في كل تفصيل.",
+  "chapters": [
+   5
+  ],
+  "en": "Empowerment",
+  "definitionEn": "Giving the worker the authority to take decisions within the scope of his work without going back on every detail."
+ },
+ {
+  "en": "Reduced sense of professional effectiveness",
+  "definition": "التسمية الإنجليزية لنقص الإحساس بالفاعلية المهنية، وهو أحد عناصر الاحتراق الوظيفي.",
+  "chapters": [
+   5
+  ],
+  "ar": "نقص الإحساس بالفاعلية المهنية",
+  "definitionEn": "The English name for the reduced sense of professional effectiveness, which is one of the elements of burnout."
+ },
+ {
+  "ar": "الأخطاء الطبية",
+  "definition": "أخطاء يربط النص الاحتراق الوظيفي بزيادة خطر وقوعها لدى المرضى.",
+  "chapters": [
+   5
+  ],
+  "en": "Medical errors",
+  "definitionEn": "Errors that the text links burnout to an increased risk of their occurring in patients."
+ },
+ {
+  "ar": "انخفاض الفاعلية المهنية",
+  "definition": "أثر يربطه النص بالاحتراق الوظيفي ضمن النتائج الواقعة على المريض.",
+  "chapters": [
+   5
+  ],
+  "en": "Reduced professional effectiveness",
+  "definitionEn": "An effect that the text links to burnout among the results falling on the patient."
+ },
+ {
+  "ar": "المضاعفات",
+  "definition": "نتائج صحية قد يزداد خطرها مع الاحتراق الوظيفي وفق النص.",
+  "chapters": [
+   5,
+   7
+  ],
+  "en": "Complications",
+  "definitionEn": "Health outcomes whose risk may rise with burnout according to the text."
+ },
+ {
+  "ar": "الغياب المفاجئ",
+  "definition": "غياب غير متوقع يعطل جدول يوم كامل في العيادة الصغيرة.",
+  "chapters": [
+   5
+  ],
+  "en": "Unplanned absence",
+  "definitionEn": "Unexpected absence that disrupts a whole day's schedule in the small clinic."
+ },
+ {
+  "ar": "الإبلاغ المبكر",
+  "definition": "إبلاغ مبكر يُطلب ضمن سياسة التعامل مع الغياب.",
+  "chapters": [
+   5
+  ],
+  "en": "Early reporting",
+  "definitionEn": "Early reporting that is required within the policy for dealing with absence."
+ },
+ {
+  "ar": "نظم معلومات الرعاية الصحية",
+  "definition": "أنظمة تجعل المعلومات متاحة في الوقت المناسب لمن يحتاجها وتربط أجزاء المستشفى، وتشمل جمع البيانات وتخزينها ومعالجتها واستخراج المعلومات لدعم الخدمة والإدارة والقرار.",
+  "chapters": [
+   6
+  ],
+  "en": "HCIS",
+  "definitionEn": "Systems that make information available at the right time to those who need it and link the parts of the hospital, and they include collecting the data, storing it, processing it and extracting information to support the service, the management and the decision."
+ },
+ {
+  "ar": "الملف الطبي",
+  "definition": "ذاكرة العيادة التي تجمع الأشعة وخطة العلاج والحساسية والأدوية والموافقة والملاحظات.",
+  "chapters": [
+   1,
+   6
+  ],
+  "en": "Medical record",
+  "syn": [
+   "Medical records",
+   "السجلات الطبية"
+  ],
+  "definitionEn": "The clinic's memory: the radiographs, the treatment plan, the allergy, the medicines, the consent and the notes."
+ },
+ {
+  "ar": "الفريق السريري",
+  "definition": "الفريق الذي يحتاج إلى سرعة الوصول إلى المعلومات، وقد يؤدي خطأ المعلومة إلى ضرر مباشر.",
+  "chapters": [
+   6
+  ],
+  "en": "Clinical team",
+  "definitionEn": "The team that needs fast access to information, and an error in the information may lead to direct harm."
+ },
+ {
+  "ar": "التاريخ المرضي",
+  "definition": "جزء من المعلومات الصحية التي يتضمنها السجل السريري للمريض.",
+  "chapters": [
+   6
+  ],
+  "en": "Medical history",
+  "definitionEn": "Part of the health information that the patient's clinical record contains."
+ },
+ {
+  "ar": "التشخيص",
+  "definition": "معلومة سريرية تُدرج في الملف وتدخل في الخطة والقرار، ويجري عدّها ضمن البيانات اللازمة للقرار.",
+  "chapters": [
+   6
+  ],
+  "en": "Diagnosis",
+  "definitionEn": "Clinical information entered in the file and used in the plan and the decision, and it is counted among the data needed for the decision."
+ },
+ {
+  "ar": "الخطة العلاجية",
+  "definition": "بيان علاجي يندرج ضمن بيانات المريض إلى جانب التاريخ والتشخيص والأدوية والنتائج.",
+  "chapters": [
+   6
+  ],
+  "en": "Treatment plan",
+  "definitionEn": "A treatment statement falling within the patient's data alongside the history, the diagnosis, the medicines and the results."
+ },
+ {
+  "ar": "الملاحظات التمريضية",
+  "definition": "ملاحظات تُحفظ ضمن بيانات النظام إلى جانب بيانات المريض السريرية.",
+  "chapters": [
+   6
+  ],
+  "en": "Nursing notes",
+  "definitionEn": "Notes kept within the system's data alongside the patient's clinical data."
+ },
+ {
+  "ar": "النظام السريري",
+  "definition": "نظام يشمل الملف الطبي والتاريخ المرضي والتشخيص والخطة والملاحظات والوصفات، ويعد مهمًا لسلامة المريض.",
+  "chapters": [
+   6
+  ],
+  "en": "Clinical system",
+  "definitionEn": "A system that includes the medical record, the medical history, the diagnosis, the plan, the notes and the prescriptions, and it is considered important for patient safety."
+ },
+ {
+  "ar": "النظم المساندة",
+  "definition": "نظم تشمل نظام المعمل والأشعة والصيدلية، وتكاملها مع الملف السريري يمنع تكرار العمل وضياع النتائج.",
+  "chapters": [
+   6
+  ],
+  "en": "Support systems",
+  "definitionEn": "Systems that include the laboratory system, radiology and the pharmacy, and their integration with the clinical record prevents repeated work and lost results."
+ },
+ {
+  "ar": "العتاد",
+  "en": "Hardware",
+  "definition": "الأجهزة المادية اللي بيتكون منها النظام، زي الحواسب والخوادم ووحدات التخزين؛ والنظام الإداري بيغطيه مع التسجيل والمواعيد والمخزون والموارد.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The physical devices the system consists of, such as computers, servers and storage units; and the administrative system covers it along with registration, appointments, inventory and resources."
+ },
+ {
+  "ar": "المستخدمون والمديرون والصيانة",
+  "en": "People",
+  "definition": "الناس اللي بيشتغلوا على النظام، ومنهم الأطباء والتمريض والصيادلة وأخصائيو تقنية المعلومات، وبيعملوا إجراءات حماية بيانات الملف.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The people who work on the system, including the doctors, the nursing, the pharmacists and the information technology specialists, and they carry out the procedures protecting the record's data."
+ },
+ {
+  "ar": "شبكة",
+  "en": "Networks",
+  "definition": "شبكات بتربط أجزاء نظام المعلومات وبتدعم تداول البيانات جوه المنشأة. مكوّن من مكونات نظام المعلومات بيربط عناصره وبيدعم تداول البيانات جوه المنشأة.",
+  "chapters": [
+   6
+  ],
+  "syn": [
+   "Network"
+  ],
+  "definitionEn": "Networks that link the parts of the information system and support the exchange of data inside the facility. One of the components of the information system that links its elements and supports the exchange of data inside the facility."
+ },
+ {
+  "ar": "الاختراق البشري",
+  "definition": "مشكلات أمان تبدأ من سلوك المستخدم، مثل مشاركة كلمة المرور أو ترك الشاشة مفتوحة أو إرسال ملف بالخطأ.",
+  "chapters": [
+   6
+  ],
+  "en": "Human breach",
+  "definitionEn": "Security problems that start from the user's behaviour, such as sharing the password, leaving the screen open or sending a file by mistake."
+ },
+ {
+  "ar": "ملخص الخروج",
+  "definition": "جزء من السجل الصحي الإلكتروني إلى جانب التاريخ والتشخيص والحساسية والأدوية والنتائج وخطة العلاج.",
+  "chapters": [
+   6
+  ],
+  "en": "Discharge summary",
+  "definitionEn": "Part of the electronic health record alongside the history, the diagnosis, the allergy, the medicines, the results and the treatment plan."
+ },
+ {
+  "ar": "التداخلات الدوائية",
+  "definition": "تعارضات بين الأدوية ينبه النظام إليها ضمن دعم القرار السريري.",
+  "chapters": [
+   6
+  ],
+  "en": "Drug interactions",
+  "definitionEn": "Conflicts between medicines that the system alerts to within clinical decision support."
+ },
+ {
+  "ar": "الرعاية الوقائية",
+  "definition": "رعاية يذكّر بها نظام دعم القرار السريري ضمن المعلومات الخاصة بالمريض أو الموقف.",
+  "chapters": [
+   6
+  ],
+  "en": "Preventive care",
+  "definitionEn": "Care that the clinical decision support system reminds of within the information specific to the patient or the situation."
+ },
+ {
+  "ar": "إجهاد التنبيهات",
+  "definition": "انخفاض استجابة المستخدم للتحذيرات بسبب تكرار التنبيهات سيئة التصميم.",
+  "chapters": [
+   6
+  ],
+  "en": "Alert fatigue",
+  "definitionEn": "A fall in the user's response to the warnings because of repeated, badly designed alerts."
+ },
+ {
+  "ar": "معدل العدوى",
+  "definition": "مؤشر يورده التقرير الإداري ضمن عدد المرضى ونوع الخدمات ومتوسط الانتظار واستهلاك المواد.",
+  "chapters": [
+   6
+  ],
+  "en": "Infection rate",
+  "definitionEn": "An indicator that the management report lists among the number of patients, the type of services, the average waiting and the consumption of materials."
+ },
+ {
+  "ar": "التطبيق التدريجي",
+  "definition": "بدء تطبيق النظام في قسم أو خدمة واحدة ثم التوسع بعد نجاحها.",
+  "chapters": [
+   6
+  ],
+  "en": "Phased implementation",
+  "definitionEn": "Starting the system's application in one department or one service, then expanding after its success."
+ },
+ {
+  "ar": "وضع الطوارئ",
+  "definition": "طريقة عمل يتدرب عليها الفريق لاستخدام النظام عند التعطل أو انقطاع الكهرباء أو الشبكة.",
+  "chapters": [
+   6
+  ],
+  "en": "Downtime mode",
+  "definitionEn": "A way of working the team is trained on for using the system when it breaks down or the electricity or the network is cut."
+ },
+ {
+  "ar": "التوثيق الموحد",
+  "definition": "أسلوب يجعل الملف قابلًا للقراءة من أي عضو في الفريق باستخدام صيغة ثابتة للسجل.",
+  "chapters": [
+   6
+  ],
+  "en": "Standardised documentation",
+  "definitionEn": "A method that makes the file readable by any member of the team by using a fixed format for the record."
+ },
+ {
+  "ar": "الملاحظة السريرية",
+  "definition": "ملاحظة تعبّر عن حالة المريض، ولا تستبدلها القوالب الجاهزة حتى مع توحيد التوثيق.",
+  "chapters": [
+   6
+  ],
+  "en": "Clinical note",
+  "definitionEn": "A note expressing the patient's condition, and ready-made templates do not replace it even with standardised documentation."
+ },
+ {
+  "ar": "لوحة المؤشرات",
+  "definition": "عرض مختصر لأهم المؤشرات في صفحة واحدة لمساعدة الإدارة على رؤية الصورة بسرعة.",
+  "chapters": [
+   6
+  ],
+  "en": "Dashboard",
+  "definitionEn": "A brief display of the most important indicators on one page to help the management see the picture quickly."
+ },
+ {
+  "ar": "الأشعة الرقمية",
+  "definition": "صور أشعة تُحفظ مع الملف، ويؤدي ضياعها إلى تعريض المريض لجرعة جديدة بلا داعٍ.",
+  "chapters": [
+   6
+  ],
+  "en": "Digital radiography",
+  "definitionEn": "Radiographic images kept with the file, and their loss exposes the patient to a new dose without need."
+ },
+ {
+  "ar": "الترميز المعياري",
+  "definition": "تحويل الوصف إلى رمز واحد مفهوم حتى يستطيع النظام تجميع الصيغ المختلفة في تقرير واحد.",
+  "chapters": [
+   6
+  ],
+  "en": "Standardised coding",
+  "definitionEn": "Turning the description into one understood code so that the system can gather the different forms into one report."
+ },
+ {
+  "ar": "خصوصية المريض",
+  "definition": "حماية ملف المريض من اطلاع غير المصرح لهم، وهي شرط للثقة والمعلومة الصحيحة.",
+  "chapters": [
+   6
+  ],
+  "en": "Patient privacy",
+  "definitionEn": "Protecting the patient's file from unauthorised viewing, and it is a condition for trust and for correct information."
+ },
+ {
+  "ar": "جودة",
+  "definition": "درجة مطابقة الخدمة لمعايير مهنية معتمدة ولتوقعات المريض، مع تقليل الأخطاء والهدر إلى أقل حد ممكن.",
+  "chapters": [
+   2,
+   7
+  ],
+  "en": "Quality",
+  "definitionEn": "The degree to which the service matches accredited professional standards and the patient's expectations, while reducing errors and waste to the lowest possible level."
+ },
+ {
+  "ar": "الجراحة",
+  "definition": "إجراء سريري يجب أن يُجرى للمكان والإجراء والمريض الصحيحين مع الالتزام بالتوقيت الوقائي المحدد.",
+  "chapters": [
+   7
+  ],
+  "en": "Surgery",
+  "definitionEn": "A clinical procedure that must be carried out on the correct place, procedure and patient, with commitment to the defined prophylactic timing."
+ },
+ {
+  "ar": "المضاد الحيوي الوقائي",
+  "definition": "مضاد حيوي يُعطى قبل شق الجراحة بوقت محدد ضمن عملية تقديم الرعاية.",
+  "chapters": [
+   7
+  ],
+  "en": "Prophylactic antibiotic",
+  "definitionEn": "An antibiotic given a defined time before the surgical incision within the process of delivering care."
+ },
+ {
+  "ar": "شق الجراحة",
+  "definition": "الشق الجراحي الذي يُحدد بالنسبة إليه توقيت إعطاء المضاد الحيوي الوقائي.",
+  "chapters": [
+   7
+  ],
+  "en": "Surgical incision",
+  "definitionEn": "The surgical incision against which the timing of giving the prophylactic antibiotic is defined."
+ },
+ {
+  "ar": "إعادة قراءة",
+  "en": "Read-back",
+  "definition": "إعادة قراءة الأوامر الشفهية والتليفونية ونتائج التحاليل الحرجة للتحقق من التواصل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Reading back verbal and telephone orders and critical test results to verify communication."
+ },
+ {
+  "ar": "الأدوية عالية الخطورة",
+  "definition": "أدوية أو محاليل مركزة تتطلب توحيد الملصقات والتخزين والتحقق المزدوج.",
+  "chapters": [
+   7
+  ],
+  "en": "High-alert medications",
+  "definitionEn": "Medicines or concentrated solutions that require standardised labels, storage and double checking."
+ },
+ {
+  "ar": "التحقق المزدوج",
+  "definition": "مراجعة الدواء أو الإجراء من أكثر من شخص أو مصدر لتقليل احتمال الخطأ.",
+  "chapters": [
+   7
+  ],
+  "en": "Double check",
+  "definitionEn": "Reviewing the medicine or the procedure by more than one person or source to reduce the probability of error."
+ },
+ {
+  "ar": "قائمة منظمة الصحة العالمية للسلامة الجراحية",
+  "definition": "قائمة منظمة تُستخدم قبل كل جراحة عبر مراحل Sign In وTime Out وSign Out.",
+  "chapters": [
+   7
+  ],
+  "en": "WHO Surgical Safety Checklist",
+  "definitionEn": "An organised list used before every surgery through the Sign In, Time Out and Sign Out stages."
+ },
+ {
+  "ar": "اللحظات الخمس لمنظمة الصحة العالمية",
+  "definition": "قاعدة أو لحظات محددة لنظافة اليدين يُطلب الالتزام بها للحد من العدوى المرتبطة بالرعاية.",
+  "chapters": [
+   7
+  ],
+  "en": "WHO Five Moments",
+  "definitionEn": "A rule or defined moments for hand hygiene that must be complied with to limit care-associated infection."
+ },
+ {
+  "ar": "خطر السقوط",
+  "definition": "احتمال سقوط المريض الداخلي، ويُقيّم بانتظام مع تطبيق إجراءات وقائية للحالات عالية الخطورة.",
+  "chapters": [
+   7
+  ],
+  "en": "Fall risk",
+  "definitionEn": "The probability of the inpatient falling, and it is assessed regularly with preventive procedures applied for high-risk cases."
+ },
+ {
+  "en": "JCI",
+  "definition": "مرجع عالمي لجودة وسلامة الرعاية كما يذكره الفصل ضمن أدوات الاعتماد.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A global reference for the quality and safety of care as the chapter mentions it among the accreditation tools.",
+  "ar": "اللجنة الدولية المشتركة للاعتماد"
+ },
+ {
+  "en": "GAHAR",
+  "definition": "الجهة المصرية الرسمية لاعتماد المنشآت الصحية تحت منظومة التأمين الصحي الشامل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "The official Egyptian body for accrediting health facilities under the comprehensive health insurance system.",
+  "ar": "الهيئة العامة للاعتماد والرقابة الصحية"
+ },
+ {
+  "ar": "رعاية رباعية",
+  "definition": "مستوى رعاية فيه تخصصات دقيقة ووحدات متقدمة، وبيستقبل أصعب الحالات في نطاق جغرافي واسع.",
+  "chapters": [
+   1
+  ],
+  "en": "Quaternary care",
+  "definitionEn": "A level of care with precise specialties and advanced units, and it receives the hardest cases in a wide geographical area."
+ },
+ {
+  "ar": "قسم الطوارئ",
+  "definition": "قسم بيتقدم فيه رعاية الحالات الطارئة ضمن الرعاية العلاجية في المستشفى.",
+  "chapters": [
+   1
+  ],
+  "en": "Emergency department",
+  "definitionEn": "A department where emergency case care is delivered within the curative care in the hospital."
+ },
+ {
+  "ar": "إدارة الجودة",
+  "definition": "قسم مساند للجودة بيراقب شغل الأقسام أفقيًا، ومعاه مكافحة العدوى وسلامة المرضى.",
+  "chapters": [
+   1
+  ],
+  "en": "Quality management",
+  "definitionEn": "A department supporting quality that monitors the work of the departments horizontally, and with it infection control and patient safety."
+ },
+ {
+  "ar": "الجدوى الاقتصادية",
+  "definition": "اعتبار اقتصادي بيقيّد قرارات المستشفى الخاص، وعشان كده التوسع في خدمة مش مربحة محتاج قرار واعي.",
+  "chapters": [
+   1
+  ],
+  "en": "Economic feasibility",
+  "definitionEn": "An economic consideration that restricts the private hospital's decisions, and that is why expanding an unprofitable service needs a conscious decision."
+ },
+ {
+  "ar": "مركز صحي",
+  "definition": "منشأة صحية قسم الأسنان بيشتغل معاها أو بيحوّل ليها، والإحالة منها للمستشفى محتاجة سبب واضح في النموذج.",
+  "chapters": [
+   1
+  ],
+  "en": "Health center",
+  "definitionEn": "A health facility that the dental department works with or refers to, and referral from it to the hospital needs a clear reason on the form."
+ },
+ {
+  "ar": "إدارة المخزون",
+  "definition": "تنظيم المخزون عشان العلاج ما يتأخرش بسبب إن محدش عارف إيه اللي خلص.",
+  "chapters": [
+   2
+  ],
+  "en": "Inventory management",
+  "definitionEn": "Organising the inventory so that treatment is not delayed because nobody knows what has run out."
+ },
+ {
+  "ar": "طاقة استيعابية",
+  "definition": "عدد الخدمات اللي تنفع تتقدم في وقت محدد، مش مجرد عدد الغرف.",
+  "chapters": [
+   3
+  ],
+  "en": "Capacity",
+  "definitionEn": "The number of services that can be delivered in a defined time, not merely the number of rooms."
+ },
+ {
+  "ar": "مخزون احتياطي",
+  "definition": "مخزون مخطط له ضمن استعداد الطوارئ والكوارث عشان الإمداد ما يتقطعش لما الطلب يزيد.",
+  "chapters": [
+   3
+  ],
+  "en": "Buffer stock",
+  "definitionEn": "Planned stock within emergency and disaster preparedness so that supply is not cut off when demand rises."
+ },
+ {
+  "ar": "جدول زمني",
+  "definition": "أداة تخطيط بتحدد امتى الأنشطة تتنفذ وتتراجع، بدل ما الخطة تفضل بلا مواعيد.",
+  "chapters": [
+   3
+  ],
+  "en": "Timeline",
+  "definitionEn": "A planning tool that defines when the activities are carried out and reviewed, instead of the plan staying without dates."
+ },
+ {
+  "ar": "تنفيذ",
+  "definition": "تحويل البديل المختار لعمل بتوزيع المهام والبدء، وبعدها متابعة نتايجه.",
+  "chapters": [
+   4
+  ],
+  "en": "Implementation",
+  "definitionEn": "Turning the chosen alternative into action by distributing the tasks and starting, then following up its results."
+ },
+ {
+  "ar": "مخاطر",
+  "definition": "احتمالات ضرر أو عايق لازم تتدرج وقت مقارنة البدائل واتخاذ القرار.",
+  "chapters": [
+   4
+  ],
+  "en": "Risks",
+  "definitionEn": "Probabilities of harm or obstacles that must be graded when comparing the alternatives and taking the decision."
+ },
+ {
+  "ar": "إجماع الفريق",
+  "definition": "اتفاق الفريق على القرار بعد المشاركة، وهو واحد من مخرجات القرار الجماعي.",
+  "chapters": [
+   4
+  ],
+  "en": "Team consensus",
+  "definitionEn": "The team's agreement on the decision after participation, and it is one of the outputs of collective decision."
+ },
+ {
+  "ar": "إجراء تصحيحي",
+  "definition": "تعديل بيتاخد بعد مراجعة النتائج لمعالجة الانحراف أو منع تكراره.",
+  "chapters": [
+   4
+  ],
+  "en": "Corrective action",
+  "definitionEn": "An adjustment taken after reviewing the results to address the deviation or prevent its repetition."
+ },
+ {
+  "ar": "جودة القرار",
+  "definition": "جودة مبنية على معلومات كفاية ومقارنة بدائل وقياس نتايج القرار.",
+  "chapters": [
+   4
+  ],
+  "en": "Decision quality",
+  "definitionEn": "Quality built on enough information, comparison of alternatives and measuring the decision's results."
+ },
+ {
+  "ar": "سياسة المنظمة",
+  "definition": "قواعد المنظمة اللي العامل بيلتزم بيها، والأداء بيتقاس من بينها بالالتزام بالسياسات.",
+  "chapters": [
+   5
+  ],
+  "en": "Organizational policy",
+  "definitionEn": "The organisation's rules that the worker commits to, and performance is measured among them by compliance with the policies."
+ },
+ {
+  "ar": "السرية المهنية",
+  "definition": "التزام بحفظ ملفات العاملين كاملة ودقيقة ومحدثة وسرية.",
+  "chapters": [
+   5
+  ],
+  "en": "Professional confidentiality",
+  "definitionEn": "A commitment to keeping the workers' files complete, accurate, up to date and confidential."
+ },
+ {
+  "ar": "إدارة الأداء",
+  "definition": "إدارة بتحوّل تقييم الأداء والتغذية الراجعة لمتابعة وتحسين مستمرين لأداء العامل.",
+  "chapters": [
+   5
+  ],
+  "en": "Performance management",
+  "definitionEn": "Management that turns performance appraisal and feedback into continuous follow-up and improvement of the worker's performance."
+ },
+ {
+  "ar": "خطة تدريب سنوية",
+  "definition": "خطة بتحدد تدريب العاملين على مدار السنة، بدل ما التدريب يفضل غير منظم.",
+  "chapters": [
+   5
+  ],
+  "en": "Annual training plan",
+  "definitionEn": "A plan that defines the training of the workers over the year, instead of the training staying unorganised."
+ },
+ {
+  "ar": "نظرة الحاجات (ماسلو)",
+  "definition": "تصور للحاجات اللي بتأثر في تحفيز العاملين، وبيتفهم ضمن إدارة التحفيز.",
+  "chapters": [
+   5
+  ],
+  "en": "Maslow's hierarchy of needs",
+  "definitionEn": "A conception of the needs that affect the workers' motivation, and it is understood within managing motivation."
+ },
+ {
+  "ar": "عوامل الوقاية والتحفيز (هيرزبرج)",
+  "definition": "تصور بيفرّق بين عوامل بتمنع عدم الرضا وعوامل بتحفز العاملين.",
+  "chapters": [
+   5
+  ],
+  "en": "Herzberg's two-factor theory",
+  "definitionEn": "A conception that distinguishes between factors that prevent dissatisfaction and factors that motivate the workers."
+ },
+ {
+  "ar": "ملف طبي إلكتروني",
+  "definition": "سجل طبي رقمي بيمثل الملف جوه جهة الرعاية، وبيختلف عن الملف الورقي.",
+  "chapters": [
+   6
+  ],
+  "en": "Electronic medical record",
+  "definitionEn": "A digital medical record representing the file inside the care body, and it differs from the paper file."
+ },
+ {
+  "ar": "الصحة الرقمية",
+  "definition": "استخدام النظم والتقنية الرقمية لدعم المعلومات والخدمة الصحية.",
+  "chapters": [
+   6
+  ],
+  "en": "Digital health",
+  "definitionEn": "Using digital systems and technology to support information and the health service."
+ },
+ {
+  "ar": "العملية",
+  "definition": "الطريقة الفعلية لتقديم الخدمة، زي التعقيم والتحقق من الحساسية والتوثيق والتواصل مع المريض.",
+  "chapters": [
+   7
+  ],
+  "en": "Process",
+  "definitionEn": "The actual way of delivering the service, such as sterilisation, checking the allergy, documentation and communicating with the patient."
+ }
+]

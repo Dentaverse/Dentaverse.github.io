@@ -1,0 +1,836 @@
+[
+  {
+    "ar": "أقسام الكلام",
+    "en": "Parts of speech",
+    "definition": "أقسام الكلام: الفئات التي تُصنَّف بها الكلمات حسب وظيفتها في الجملة؛ تسع فئات منها الأسماء والأفعال والصفات.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "Parts of speech: the classes words are sorted into by the job they do in the sentence; nine classes, among them nouns, verbs and adjectives."
+  },
+  {
+    "ar": "فئات الكلمات",
+    "en": "Word classes",
+    "definition": "فئات الكلمات: اسم آخر لأقسام الكلام؛ تقسيم الكلمات حسب الوظيفة التي تؤديها في الجملة، وهي لبنات النحو.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "Word classes: another name for parts of speech; dividing words by the job they do in the sentence, and they are the building blocks of grammar."
+  },
+  {
+    "ar": "الاسم",
+    "en": "Noun",
+    "definition": "الاسم كلمة بتدل على شخص أو مكان أو شيء أو فكرة، وممكن تكون فاعل أو مفعول في الجملة.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A noun is a word that names a person, a place, a thing or an idea, and it can be the subject or the object of the sentence."
+  },
+  {
+    "ar": "الضمير",
+    "en": "Pronoun",
+    "definition": "الضمير بيقف مكان الاسم، وصيغته بتتحدد بدوره: فاعل ولا مفعول.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A pronoun stands in place of a noun, and its form is set by its role: subject or object."
+  },
+  {
+    "ar": "الفعل",
+    "en": "Verb",
+    "definition": "الفعل: الكلمة اللي بتعبّر عن الحدث في الجملة، وبيبقى ليه فاعل، وممكن ياخد مفعول (object).",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A verb: the word that expresses the action in the sentence, and it has a subject and may take an object."
+  },
+  {
+    "ar": "الصفة",
+    "en": "Adjective",
+    "definition": "الصفة: كلمة بتوصف اسم.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "An adjective: a word that describes a noun."
+  },
+  {
+    "ar": "الظرف",
+    "en": "Adverb",
+    "definition": "الظرف: كلمة بتوصف فعل أو صفة أو ظرف تاني.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "An adverb: a word that describes a verb, an adjective or another adverb."
+  },
+  {
+    "ar": "حرف الجر",
+    "en": "Preposition",
+    "definition": "حرف الجر بيربط اسم بعلاقة مكان أو زمان أو دور، وبيبدأ العبارة الجرية.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A preposition links a noun to a relation of place, time or role, and it opens the prepositional phrase."
+  },
+  {
+    "ar": "حرف الربط",
+    "en": "Conjunction",
+    "definition": "حرف الربط: كلمة تربط كلمات أو عبارات أو جملًا في جملة واحدة، وله أنواع تنسيقية وتبعية وارتباطية.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A conjunction: a word that joins words, phrases or clauses into one sentence, and it has coordinating, subordinating and correlative types."
+  },
+  {
+    "ar": "أداة التعريف والتنكير",
+    "en": "Article / determiner",
+    "definition": "أداة التعريف والتنكير: كلمة مثل a وan وthe تُوضّح هل الاسم نكرة أم معروف، ولا تُعدّ صفة.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "Article and determiner: a word such as a, an and the that shows whether the noun is indefinite or known, and it is not counted as an adjective."
+  },
+  {
+    "ar": "التعجب",
+    "en": "Interjection",
+    "definition": "التعجب: كلمة أو تعبير يمكن أن يقف وحده أو داخل جملة، ويحمل غالبًا مشاعر قوية.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "An interjection: a word or expression that can stand alone or sit inside a sentence, and it usually carries strong feeling."
+  },
+  {
+    "ar": "الفئات المفتوحة",
+    "en": "Open classes",
+    "definition": "الفئات المفتوحة: أقسام كلام (أسماء وأفعال وصفات وظروف) تقبل دخول كلمات جديدة إلى اللغة.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "Open classes: parts of speech (nouns, verbs, adjectives and adverbs) that accept new words entering the language."
+  },
+  {
+    "ar": "الفئات المقفولة",
+    "en": "Closed classes",
+    "definition": "الفئات المقفولة: أقسام كلام مثل الضمائر وحروف الجر والربط وأدوات التعريف، قائمتها محدودة ولا تزيد بكلمات جديدة.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "Closed classes: parts of speech such as pronouns, prepositions, conjunctions and articles, whose list is limited and does not grow with new words."
+  },
+  {
+    "ar": "ضمير الفاعل",
+    "en": "Subject pronoun",
+    "definition": "ضمير الفاعل: ضمير يحل محل الاسم الذي يقوم بالفعل، مثل I وhe وthey.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A subject pronoun: a pronoun that stands in place of the noun doing the action, such as I, he and they."
+  },
+  {
+    "ar": "ضمير المفعول",
+    "en": "Object pronoun",
+    "definition": "ضمير المفعول: صيغة الضمير التي تتلقى الفعل، مثل me وhim وthem، ولا تكون فاعلًا.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "An object pronoun: the form of the pronoun that receives the verb, such as me, him and them, and it is not a subject."
+  },
+  {
+    "ar": "الاسم اللي بيُشار إليه",
+    "en": "Antecedent",
+    "definition": "الاسم اللي بيُشار إليه: الاسم الذي يعود إليه الضمير في الجملة، مثل the young rascal مقابل him.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "The antecedent: the noun the pronoun refers back to in the sentence, such as the young rascal versus him."
+  },
+  {
+    "ar": "العبارة الجرية",
+    "en": "Prepositional phrase",
+    "definition": "العبارة الجرية: عبارة بتتكون من حرف جر ومفعوله.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A prepositional phrase: a phrase made of a preposition and its object."
+  },
+  {
+    "ar": "الجملة (clause)",
+    "en": "Clause",
+    "definition": "مجموعة كلمات فيها فاعل وفعل، وممكن تكون جملة كاملة أو جزء من جملة أطول.",
+    "chapters": [
+      1
+    ],
+    "definitionEn": "A group of words with a subject and a verb that can be a full sentence or part of a longer one."
+  },
+  {
+    "ar": "العدوى المتبادلة",
+    "en": "Cross-infection",
+    "definition": "العدوى المتبادلة: انتقال العدوى بين المريض والطبيب أو بين مريضين، عن طريق الأدوات أو الدم أو الرشاش.",
+    "chapters": [
+      3
+    ],
+    "aliases": [
+      "انتقال العدوى"
+    ],
+    "definitionEn": "Cross-infection: infection passing between patient and dentist, or between two patients, through instruments, blood or spray."
+  },
+  {
+    "ar": "الأدوات الحادة",
+    "en": "Sharps",
+    "definition": "الأدوات الحادة: إبر ومشارط وأي أداة بتخترق الجلد؛ تُستخدم مرة واحدة وتُتلف في حاوية مخصصة للتخلص الآمن، وممنوع إعادة استخدامها.",
+    "chapters": [
+      3
+    ],
+    "aliases": [
+      "النفايات الحادة"
+    ],
+    "definitionEn": "Sharps: needles, blades and any instrument that cuts the skin; they are used once and destroyed in a container made for safe disposal, and reuse is forbidden."
+  },
+  {
+    "ar": "السكريات القابلة للتخمير",
+    "definition": "السكريات اللي بكتيريا البلاك بتخمّرها، فبتطلع أحماض بتذيب مينا السن.",
+    "chapters": [
+      2
+    ],
+    "en": "Fermentable carbohydrates",
+    "definitionEn": "The sugars that the plaque bacteria ferment, so acids come out that dissolve the tooth enamel."
+  },
+  {
+    "ar": "البلاك",
+    "definition": "طبقة فيها بكتيريا بتخمّر السكريات وتطلع الأحماض اللي بتعمل التسوس.",
+    "chapters": [
+      2
+    ],
+    "en": "Dental plaque",
+    "definitionEn": "A layer holding bacteria that ferment sugars and give out the acids that cause caries."
+  },
+  {
+    "ar": "التسوس",
+    "definition": "نتيجة حمض بيتكوّن من تخمير السكريات على سطح السن بواسطة بكتيريا البلاك.",
+    "chapters": [
+      2
+    ],
+    "en": "Dental caries",
+    "definitionEn": "The result of an acid formed by fermenting sugars on the tooth surface by the plaque bacteria."
+  },
+  {
+    "ar": "التآكل الكيميائي",
+    "definition": "ذوبان المينا بحمض جاي من برّه السن، من غير بكتيريا.",
+    "chapters": [
+      2
+    ],
+    "en": "Erosion",
+    "definitionEn": "Dissolving of the enamel by acid coming from outside the tooth, with no bacteria."
+  },
+  {
+    "ar": "الفلورايد",
+    "definition": "مادة بتقلل ذوبان المينا في الحمض، وبتسهّل إعادة التمعدن، وبتقلل قدرة البكتيريا على إنتاج الحمض.",
+    "chapters": [
+      2
+    ],
+    "en": "Fluoride",
+    "definitionEn": "A substance that reduces how far enamel dissolves in acid, makes remineralisation easier, and reduces the bacteria's ability to make acid."
+  },
+  {
+    "ar": "اللعاب",
+    "definition": "سايل بيغسل السكر وبيساعد حموضة الفم ترجع طبيعية.",
+    "chapters": [
+      2
+    ],
+    "en": "Saliva",
+    "definitionEn": "A fluid that washes the sugar away and helps the mouth's acidity return to normal."
+  },
+  {
+    "ar": "الزمن",
+    "definition": "الزاوية في نظام الفعل اللي بتحدد امتى الفعل حصل.",
+    "chapters": [
+      2
+    ],
+    "en": "Tense",
+    "definitionEn": "The dimension in the verb system that sets when the action happened."
+  },
+  {
+    "ar": "الجهة",
+    "definition": "الزاوية اللي بتوضح إزاي الفعل بيمتد في الوقت.",
+    "chapters": [
+      2
+    ],
+    "en": "Aspect",
+    "definitionEn": "The dimension that shows how the action extends over time."
+  },
+  {
+    "ar": "الصيغة",
+    "definition": "الزاوية اللي بتوضح موقف المتكلم من الفعل.",
+    "chapters": [
+      2
+    ],
+    "en": "Mood",
+    "definitionEn": "The dimension that shows the speaker's stance towards the action."
+  },
+  {
+    "ar": "فعل رابط",
+    "definition": "فعل بيربط المبتدأ بوصف أو حالة.",
+    "chapters": [
+      2
+    ],
+    "en": "Linking verb",
+    "definitionEn": "A verb that links the subject to a description or a state."
+  },
+  {
+    "ar": "فعل متعدي",
+    "definition": "فعل بياخد مفعول به.",
+    "chapters": [
+      2
+    ],
+    "en": "Transitive verb",
+    "definitionEn": "A verb that takes an object."
+  },
+  {
+    "ar": "فعل لازم",
+    "definition": "فعل ما بياخدش مفعول به.",
+    "chapters": [
+      2
+    ],
+    "en": "Intransitive verb",
+    "definitionEn": "A verb that takes no object."
+  },
+  {
+    "ar": "فعل مساعد",
+    "definition": "فعل بيساعد الفعل الأساسي زي is وhas وdo.",
+    "chapters": [
+      2
+    ],
+    "en": "Auxiliary verb",
+    "definitionEn": "A verb that helps the main verb, such as is, has and do."
+  },
+  {
+    "ar": "فعل ناقص",
+    "definition": "فعل بيضيف معنى الإمكانية أو الوجوب زي can وmust وshould.",
+    "chapters": [
+      2
+    ],
+    "en": "Modal verb",
+    "definitionEn": "A verb that adds the meaning of possibility or obligation, such as can, must and should."
+  },
+  {
+    "ar": "فيروس الهربس البسيط",
+    "definition": "فيروس النوع الأول مسؤول عن القروح الباردة حوالين الفم، والنوع التاني غالبًا بيصيب الأعضاء التناسلية، والاتنين ينفع يصيبوا الفم.",
+    "chapters": [
+      3
+    ],
+    "en": "Herpes simplex virus",
+    "definitionEn": "The type 1 virus is responsible for cold sores around the mouth, and type 2 mostly affects the genital organs, and both can affect the mouth."
+  },
+  {
+    "ar": "كامن",
+    "definition": "وصف للفيروس اللي بيفضل نايم في العقدة العصبية.",
+    "chapters": [
+      3
+    ],
+    "en": "Latent",
+    "definitionEn": "A description of a virus that stays asleep in the nerve ganglion."
+  },
+  {
+    "ar": "النكس",
+    "definition": "رجوع القروح في نفس المكان تقريبًا، بسبب إن الفيروس بيصحى من العقدة، مش عدوى جديدة.",
+    "chapters": [
+      3
+    ],
+    "en": "Recurrence",
+    "definitionEn": "The sores coming back in nearly the same place, because the virus wakes from the ganglion, not because of a new infection."
+  },
+  {
+    "ar": "التهاب الكبد B",
+    "definition": "فيروس بينتقل بالدم وسوايل الجسم، وله تطعيم فعّال.",
+    "chapters": [
+      3
+    ],
+    "en": "Hepatitis B",
+    "definitionEn": "A virus passed by blood and body fluids, and it has an effective vaccine."
+  },
+  {
+    "ar": "التهاب الكبد C",
+    "definition": "فيروس بينتقل بالدم أساسًا، ومفيش له تطعيم لحد دلوقتي.",
+    "chapters": [
+      3
+    ],
+    "en": "Hepatitis C",
+    "definitionEn": "A virus passed mainly by blood, and it has no vaccine so far."
+  },
+  {
+    "ar": "فيروس نقص المناعة البشري",
+    "definition": "فيروس بينتقل بالدم وسوايل الجسم، وخطر انتقاله في العيادة قليل جدًا لو الإجراءات الوقائية اتبعت.",
+    "chapters": [
+      3
+    ],
+    "en": "Human immunodeficiency virus (HIV)",
+    "definitionEn": "A virus passed by blood and body fluids, and the risk of passing it in the clinic is very small if the precautionary measures are followed."
+  },
+  {
+    "ar": "الاحتياطات القياسية",
+    "definition": "إجراءات بتتعامل مع كل مريض على إنه مصدر عدوى محتمل، وفيها نظافة اليدين ووسايل الوقاية والتعامل الآمن مع الأدوات الحادة وتعقيم الأدوات وتغطية الأسطح.",
+    "chapters": [
+      3
+    ],
+    "en": "Standard precautions",
+    "definitionEn": "Measures that treat every patient as a possible source of infection, and they include hand hygiene, protective equipment, safe handling of sharps, sterilising instruments and covering surfaces."
+  },
+  {
+    "ar": "التعقيم",
+    "definition": "إجراء وقائي للأدوات اللي بتخترق الجلد وللأدوات اللي بتستخدم مع المرضى.",
+    "chapters": [
+      3
+    ],
+    "en": "Sterilisation",
+    "definitionEn": "A precautionary measure for instruments that cut the skin and for instruments used with patients."
+  },
+  {
+    "ar": "الحاضر البسيط",
+    "definition": "زمن بيوصف حقيقة أو عادة أو جدول، والكتابة العلمية بتستخدمه افتراضيًا للحقايق.",
+    "chapters": [
+      3
+    ],
+    "en": "Present simple",
+    "definitionEn": "A tense that describes a fact, a habit or a timetable, and scientific writing uses it by default for facts."
+  },
+  {
+    "ar": "الحاضر المستمر",
+    "definition": "زمن بيوصف حاجة بتحصل دلوقتي أو في الفترة دي، وصيغته am/is/are مع الفعل وing.",
+    "chapters": [
+      3
+    ],
+    "en": "Present continuous",
+    "definitionEn": "A tense that describes something happening now or in this period, and its form is am/is/are with the verb and ing."
+  },
+  {
+    "ar": "المضارع التام",
+    "definition": "زمن بيربط الماضي بالحاضر، وبيتستخدم لحدث حصل في وقت مش محدد ونتيجته لسه موجودة دلوقتي.",
+    "chapters": [
+      3
+    ],
+    "en": "Present perfect",
+    "definitionEn": "A tense that links the past to the present, and it is used for an action that happened at an unspecified time and whose result is still there now."
+  },
+  {
+    "ar": "فعل حالة",
+    "definition": "فعل زي know وcontain، وعادةً ما بيجيش في الصيغة المستمرة.",
+    "chapters": [
+      3
+    ],
+    "en": "State verb",
+    "definitionEn": "A verb such as know and contain, and it usually does not come in the continuous form."
+  },
+  {
+    "ar": "رشاش",
+    "definition": "رشاش محتمل وجوده في العيادة، وعشان كده بتستخدم معاه القفازات والنظارة لما يكون متوقع.",
+    "chapters": [
+      3
+    ],
+    "en": "Splatter",
+    "definitionEn": "Splatter that may be present in the clinic, which is why gloves and goggles are used with it when it is expected."
+  },
+  {
+    "ar": "طب الأسنان التجميلي",
+    "definition": "مجال هدفه يغيّر شكل الأسنان أو لونها أو ترتيبها أو خط الابتسامة.",
+    "chapters": [
+      4
+    ],
+    "en": "Cosmetic dentistry",
+    "definitionEn": "A field whose aim is to change the shape, colour or arrangement of the teeth or the smile line."
+  },
+  {
+    "ar": "طب الأسنان الترميمي",
+    "definition": "مجال هدفه إرجاع الوظيفة والصحة، زي حشو ضرس متسوس أو تاج على سن مكسور.",
+    "chapters": [
+      4
+    ],
+    "en": "Restorative dentistry",
+    "definitionEn": "A field whose aim is to bring back function and health, such as filling a decayed molar or a crown on a broken tooth."
+  },
+  {
+    "ar": "تغيّر اللون",
+    "definition": "تغير في لون السن، ممكن يكون خارجي على السطح أو داخلي جوه السن.",
+    "chapters": [
+      4
+    ],
+    "en": "Discoloration",
+    "definitionEn": "A change in the colour of the tooth, which may be external on the surface or internal inside the tooth."
+  },
+  {
+    "ar": "تصبغ",
+    "definition": "تغير لون خارجي على سطح السن، بسببه حاجات زي الشاي والقهوة والدخان.",
+    "chapters": [
+      4
+    ],
+    "en": "Staining",
+    "definitionEn": "An external colour change on the tooth surface, caused by things such as tea, coffee and smoking."
+  },
+  {
+    "ar": "تبييض الأسنان",
+    "definition": "إجراء بيشتغل على الصبغة، ونتيجته أسرع في التصبغ الخارجي من الداخلي.",
+    "chapters": [
+      4
+    ],
+    "en": "Teeth whitening (bleaching)",
+    "definitionEn": "A procedure that works on the stain, and its result is faster in external staining than in internal."
+  },
+  {
+    "ar": "قشرة الأسنان",
+    "definition": "قشرة رقيقة بتتلزق على وش السن الأمامي عشان تغيّر لونه أو شكله.",
+    "chapters": [
+      4
+    ],
+    "en": "Veneer",
+    "definitionEn": "A thin shell glued to the front face of the tooth to change its colour or its shape."
+  },
+  {
+    "ar": "مادة مركبة",
+    "definition": "مادة بلون السن بتتحط جوه السن أو عليه عشان تملأ جزء ناقص.",
+    "chapters": [
+      4
+    ],
+    "en": "Composite material",
+    "definitionEn": "A tooth-coloured material placed in or on the tooth to fill a missing part."
+  },
+  {
+    "ar": "زراعة الأسنان",
+    "definition": "وضع جذر صناعي من التيتانيوم في عظم الفك، وبعدها تاج عليه.",
+    "chapters": [
+      4
+    ],
+    "en": "Dental implant",
+    "definitionEn": "Placing an artificial titanium root in the jawbone, and after it a crown on top."
+  },
+  {
+    "ar": "تيتانيوم",
+    "definition": "مادة بيتصنع منها الجذر الصناعي، والعظم بيتقبلها، وده اللي بيساعد الزرع يثبت.",
+    "chapters": [
+      4
+    ],
+    "en": "Titanium",
+    "definitionEn": "The material the artificial root is made from, and the bone accepts it, which is what helps the implant settle."
+  },
+  {
+    "ar": "عظم الفك",
+    "definition": "العظم اللي بيتحط فيه جذر الزرع الصناعي.",
+    "chapters": [
+      4
+    ],
+    "en": "Jawbone",
+    "definitionEn": "The bone the artificial implant root is placed in."
+  },
+  {
+    "ar": "تاج",
+    "definition": "غطاء كامل بيغطي السن المتبقي.",
+    "chapters": [
+      4
+    ],
+    "en": "Dental crown (cap)",
+    "definitionEn": "A full cover that covers the remaining tooth."
+  },
+  {
+    "ar": "طقم أسنان",
+    "definition": "تعويض بيقعد على اللثة، وبيختلف عن الزرع اللي بيحل محل جذر مخلوع.",
+    "chapters": [
+      4
+    ],
+    "en": "Denture",
+    "definitionEn": "A replacement that sits on the gum, and it differs from the implant, which stands in for an extracted root."
+  },
+  {
+    "ar": "تجميل السن بالحشو",
+    "definition": "إصلاح سن مكسور بالحشو المركب أو بالفينير على حسب حجم الكسر.",
+    "chapters": [
+      4
+    ],
+    "en": "Tooth bonding",
+    "definitionEn": "Repairing a broken tooth with composite filling or with a veneer, depending on the size of the break."
+  },
+  {
+    "ar": "تشكيل المينا",
+    "definition": "إجراء بيغيّر حدود السن نفسه من غير ما يحرّك السن.",
+    "chapters": [
+      4
+    ],
+    "en": "Enamel shaping",
+    "definitionEn": "A procedure that changes the borders of the tooth itself without moving the tooth."
+  },
+  {
+    "ar": "تقويم الأسنان",
+    "definition": "إجراء بيحرّك الأسنان لترتيبها وإصلاح التراكب أو الفراغات.",
+    "chapters": [
+      4
+    ],
+    "en": "Orthodontics",
+    "definitionEn": "A procedure that moves the teeth to arrange them and correct the overlap or the spaces."
+  },
+  {
+    "ar": "ترتيب الأسنان",
+    "definition": "تنظيم مواضع الأسنان اللي التقويم بيحققه بتحريكها.",
+    "chapters": [
+      4
+    ],
+    "en": "Alignment",
+    "definitionEn": "Arranging the positions of the teeth, which orthodontics achieves by moving them."
+  },
+  {
+    "ar": "الماضي البسيط",
+    "definition": "زمن بيوصف فعل بدأ وخلص في وقت ماضي معروف.",
+    "chapters": [
+      4
+    ],
+    "en": "Simple past",
+    "definitionEn": "A tense that describes an action that started and finished at a known past time."
+  },
+  {
+    "ar": "الماضي المستمر",
+    "definition": "زمن بيوصف فعل كان جاري في لحظة معينة في الماضي، وصيغته was/were مع الفعل وing.",
+    "chapters": [
+      4
+    ],
+    "en": "Past continuous",
+    "definitionEn": "A tense that describes an action that was going on at a particular moment in the past, and its form is was/were with the verb and ing."
+  },
+  {
+    "ar": "الماضي التام",
+    "definition": "زمن بيوصف فعل خلص قبل فعل تاني في الماضي، وصيغته had مع التصريف الثالث.",
+    "chapters": [
+      4
+    ],
+    "en": "Past perfect",
+    "definitionEn": "A tense that describes an action that finished before another action in the past, and its form is had with the third form of the verb."
+  },
+  {
+    "ar": "حسي رع",
+    "definition": "موظف مصري كبير بيتحسب غالبًا أقدم طبيب أسنان معروف، وعاش تقريبًا في عصر الأسرة التالتة.",
+    "chapters": [
+      5
+    ],
+    "en": "Hesy-Re",
+    "definitionEn": "A senior Egyptian official usually counted as the oldest known dentist, and he lived roughly in the time of the third dynasty."
+  },
+  {
+    "ar": "النقوش الهيروغليفية",
+    "definition": "نقوش في المقابر اترجمت، وكانت من مصادر الدليل على طب الأسنان المصري القديم.",
+    "chapters": [
+      5
+    ],
+    "en": "Hieroglyphic inscriptions",
+    "definitionEn": "Inscriptions in the tombs that were translated, and they were among the sources of evidence for ancient Egyptian dentistry."
+  },
+  {
+    "ar": "جسر الأسنان",
+    "definition": "تعويض بيعوّض الأسنان اللي بتضيع، وبيتعد من أقدم أشكال التعويض.",
+    "chapters": [
+      5
+    ],
+    "en": "Dental bridge",
+    "definitionEn": "A replacement that makes up for the teeth that are lost, and it is counted among the oldest forms of replacement."
+  },
+  {
+    "ar": "أسنان بديلة",
+    "definition": "أسنان استخدمت بدل الأسنان المفقودة في مصر القديمة.",
+    "chapters": [
+      5
+    ],
+    "en": "Replacement teeth",
+    "definitionEn": "Teeth used in place of the missing teeth in ancient Egypt."
+  },
+  {
+    "ar": "التآكل الميكانيكي",
+    "definition": "في نص الشابتر: تآكل ميكانيكي للأسنان سببه احتكاك الأكل الخشن اللي فيه حبيبات رملية ومواد صلبة. وبالمصطلح الإكلينيكي الحديث التآكل باحتكاك سن بسن هو attrition، والتآكل بجسم غريب (زي فرشاة أو رمل) هو abrasion.",
+    "chapters": [
+      5
+    ],
+    "en": "Attrition",
+    "definitionEn": "In the chapter text: mechanical wear of the teeth caused by coarse food containing sandy grains and hard substances. In modern clinical terms, tooth-to-tooth wear is attrition, while wear by a foreign body (such as a brush or sand) is abrasion."
+  },
+  {
+    "ar": "أكل خشن",
+    "definition": "أكل فيه حبيبات رمل ومواد صلبة، وبيسبب التآكل الميكانيكي للأسنان.",
+    "chapters": [
+      5
+    ],
+    "en": "Abrasive diet",
+    "definitionEn": "Food with sand grains and hard substances in it, and it causes the mechanical wear of the teeth."
+  },
+  {
+    "ar": "المستقبل البسيط",
+    "definition": "زمن صيغته will مع الفعل الأساسي، وبيوصف قرار أو توقع أو وعد.",
+    "chapters": [
+      5
+    ],
+    "en": "Simple future",
+    "definitionEn": "A tense whose form is will with the base verb, and it describes a decision, a prediction or a promise."
+  },
+  {
+    "ar": "المستقبل المستمر",
+    "definition": "زمن صيغته will be مع الفعل وing، وبيوصف فعل هيفضل جاري في لحظة مستقبلية.",
+    "chapters": [
+      5
+    ],
+    "en": "Future continuous",
+    "definitionEn": "A tense whose form is will be with the verb and ing, and it describes an action that will be going on at a future moment."
+  },
+  {
+    "ar": "المستقبل التام",
+    "definition": "زمن صيغته will have مع التصريف الثالث، وبيوصف فعل هينتهي قبل نقطة في المستقبل.",
+    "chapters": [
+      5
+    ],
+    "en": "Future perfect",
+    "definitionEn": "A tense whose form is will have with the third form of the verb, and it describes an action that will be finished before a point in the future."
+  },
+  {
+    "ar": "المستقبل التام المستمر",
+    "definition": "زمن صيغته will have been مع الفعل وing، وبيوصف فعل هيفضل جاري لفترة لحد نقطة في المستقبل.",
+    "chapters": [
+      5
+    ],
+    "en": "Future perfect continuous",
+    "definitionEn": "A tense whose form is will have been with the verb and ing, and it describes an action that will have been going on for a period up to a point in the future."
+  },
+  {
+    "ar": "جملة الشرط",
+    "definition": "جملة بعد if بتاخد حاضر بسيط، والجملة التانية بتاخد will.",
+    "chapters": [
+      5
+    ],
+    "en": "If clause",
+    "definitionEn": "The clause after if takes the present simple, and the other clause takes will."
+  },
+  {
+    "ar": "جملة زمنية",
+    "definition": "جملة بعد when أو until بتاخد حاضر بدل المستقبل.",
+    "chapters": [
+      5
+    ],
+    "en": "Time clause",
+    "definitionEn": "The clause after when or until takes the present instead of the future."
+  },
+  {
+    "ar": "علاقة زمنية",
+    "definition": "صلة الزمن بيعبّر عنها بين الحدث ونقطة الكلام أو بين حدثين.",
+    "chapters": [
+      6
+    ],
+    "en": "Time relationship",
+    "definitionEn": "The link of time is expressed between the event and the moment of speaking, or between two events."
+  },
+  {
+    "ar": "الترتيب",
+    "definition": "علاقة زمنية بتوضح أنهي حدث أسبق من التاني.",
+    "chapters": [
+      6
+    ],
+    "en": "Sequence",
+    "definitionEn": "A time relation that shows which event is earlier than the other."
+  },
+  {
+    "ar": "المدة",
+    "definition": "علاقة زمنية بتوضح طول استمرار الحدث، وممكن يحملها التام أو التام المستمر لحد الوقت الحاضر.",
+    "chapters": [
+      6
+    ],
+    "en": "Duration",
+    "definitionEn": "A time relation that shows how long the action continues, and the perfect or the perfect continuous up to the present can carry it."
+  },
+  {
+    "ar": "الاكتمال",
+    "definition": "علاقة زمنية بتوضح إن الحدث خلص.",
+    "chapters": [
+      6
+    ],
+    "en": "Completion",
+    "definitionEn": "A time relation that shows that the action has finished."
+  },
+  {
+    "ar": "التكرار",
+    "definition": "علاقة زمنية بتوضح إن الحدث حصل أكتر من مرة.",
+    "chapters": [
+      6
+    ],
+    "en": "Repetition",
+    "definitionEn": "A time relation that shows that the action happened more than once."
+  },
+  {
+    "ar": "الخطاب المهني",
+    "definition": "خطاب في التواصل الصحي بيمشي على ترتيب ثابت بيضمن تواصل دقيق وبيزود الوضوح والمهنية وبيقلل سوء الفهم.",
+    "chapters": [
+      6
+    ],
+    "en": "Business letter",
+    "definitionEn": "A letter in health communication that follows a fixed order which secures accurate communication, adds clarity and professionalism, and reduces misunderstanding."
+  },
+  {
+    "ar": "البريد الإلكتروني",
+    "definition": "وسيلة تواصل مهني مكتوب في القطاع الصحي، وممكن يكون سجل رسمي وتوثيق.",
+    "chapters": [
+      6
+    ],
+    "en": "Email",
+    "definitionEn": "A written professional means of communication in the health sector, and it can be an official record and documentation."
+  },
+  {
+    "ar": "طلب استشارة",
+    "definition": "رسالة طبيب عام بيطلب فيها من أخصائي استشارة لحالة معقدة.",
+    "chapters": [
+      6
+    ],
+    "en": "Consultation request",
+    "definitionEn": "A message in which a general practitioner asks a specialist for a consultation on a complex case."
+  },
+  {
+    "ar": "ملخص خروج",
+    "definition": "معلومة المستشفى بتبعتها لطبيب المريض الأساسي عشان استمرارية الرعاية.",
+    "chapters": [
+      6
+    ],
+    "en": "Discharge summary",
+    "definitionEn": "Information the hospital sends to the patient's main doctor for continuity of care."
+  },
+  {
+    "ar": "سجل رسمي",
+    "definition": "دليل مكتوب من الخطابات والأيميلات الطبية، ينفع يستخدم لأغراض قانونية أو أخلاقية أو إدارية.",
+    "chapters": [
+      6
+    ],
+    "en": "Official record",
+    "definitionEn": "Written evidence from medical letters and emails that can be used for legal, ethical or administrative purposes."
+  },
+  {
+    "ar": "الافتتاحية",
+    "definition": "جزء من الخطاب بيوضح مين بيكتب ولمين وبخصوص إيه.",
+    "chapters": [
+      6
+    ],
+    "en": "Salutation / opening",
+    "definitionEn": "The part of the letter that shows who is writing, to whom, and about what."
+  },
+  {
+    "ar": "الخاتمة",
+    "definition": "جزء من الخطاب بيوضح الخطوة الجاية ومين هيعملها.",
+    "chapters": [
+      6
+    ],
+    "en": "Closing",
+    "definitionEn": "The part of the letter that shows the next step and who will take it."
+  },
+  {
+    "ar": "اختصار",
+    "definition": "شكل مختصر من كلمة أو عبارة بيتستخدم بدل الكلمة الكاملة.",
+    "chapters": [
+      7
+    ],
+    "en": "Abbreviation",
+    "definitionEn": "A shortened form of a word or phrase used instead of the full word."
+  },
+  {
+    "ar": "أكرونيم",
+    "definition": "اختصار بيتكوّن من الحروف الأولى لعبارة أو مصطلح مركب، وبيتنطق كلمة واحدة.",
+    "chapters": [
+      7
+    ],
+    "en": "Acronym",
+    "definitionEn": "An abbreviation made from the first letters of a phrase or compound term, and it is pronounced as one word."
+  }
+]

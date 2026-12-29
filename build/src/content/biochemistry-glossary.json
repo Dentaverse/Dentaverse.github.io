@@ -1,0 +1,5636 @@
+[
+ {
+  "ar": "كربوهيدرات",
+  "en": "Carbohydrates",
+  "definition": "الكربوهيدرات هي المصدر الأول للطاقة في الجسم، وهي في نفس الوقت المادة اللي بتغذي بكتيريا الفم وتسبب التسوس.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Carbohydrates are the body's primary energy source and also nourish oral bacteria that cause dental caries"
+ },
+ {
+  "ar": "سكر أحادي",
+  "en": "Monosaccharides",
+  "definition": "سكريات أحادية: أبسط وحدة سكرية، لا تتحلل إلى مكونات أبسط، ومنها الجلوكوز والفركتوز.",
+  "chapters": [
+   1
+  ],
+  "syn": [
+   "Monosaccharide"
+  ],
+  "definitionEn": "Monosaccharides are the simplest sugar units and cannot be hydrolyzed into smaller sugar components; examples include glucose and fructose"
+ },
+ {
+  "ar": "سكر ثنائي",
+  "en": "Disaccharides",
+  "definition": "سكريات ثنائية: اتحاد سكرين أحاديين برابطة جليكوسيدية مع فقد جزيء ماء. سكر من وحدتين أحاديتين مرتبطتين برابطة جليكوسيدية مع فقد جزيء ماء، مثل السكروز واللاكتوز والمالتوز.",
+  "chapters": [
+   1
+  ],
+  "syn": [
+   "Disaccharide"
+  ],
+  "definitionEn": "Disaccharides consist of two monosaccharides joined by a glycosidic bond with the loss of one water molecule, as in sucrose, lactose, and maltose"
+ },
+ {
+  "ar": "سكر عديد",
+  "en": "Polysaccharides",
+  "definition": "السكروز هو السكر الأكثر ارتباطًا بالتسوس، لأن بكتيريا الفم تحوله إلى أحماض وإلى سكريات عديدة لزجة تساهم في تكوين اللويحة. سكر عديد: سلسلة طويلة من وحدات سكرية، كالنشا والجليكوجين والسليلوز.",
+  "chapters": [
+   1
+  ],
+  "syn": [
+   "Polysaccharide"
+  ],
+  "definitionEn": "Polysaccharides are long chains of sugar units, such as starch, glycogen, and cellulose"
+ },
+ {
+  "ar": "ألدوز",
+  "en": "Aldose",
+  "definition": "ألدوز: سكر أحادي به مجموعة ألدهيد (CHO) في طرف السلسلة.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "An aldose is a monosaccharide with an aldehyde group (CHO) at the end of its carbon chain"
+ },
+ {
+  "ar": "كيتوز",
+  "en": "Ketose",
+  "definition": "كيتوز (ketose): به مجموعة كيتون (C=O) في الموضع الثاني.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A ketose is a monosaccharide with a ketone group (C=O) at the second carbon position"
+ },
+ {
+  "ar": "رابطة جليكوسيدية",
+  "en": "Glycosidic bond",
+  "definition": "اتحاد سكرين أحاديين برابطة جليكوسيدية (glycosidic bond) مع فقد جزيء ماء:",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A glycosidic bond joins two monosaccharides with the loss of one water molecule"
+ },
+ {
+  "ar": "سكر مختزل",
+  "en": "Reducing sugar",
+  "definition": "سكر مختزل: سكر عنده كربون أنومري حر، فيقدر يختزل كواشف مثل محلول بندكت.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A reducing sugar has a free anomeric carbon and can reduce reagents such as Benedict's solution"
+ },
+ {
+  "ar": "جلوكوز",
+  "en": "Glucose",
+  "definition": "الألياف (fiber) بتساعد على تقليل جلوكوز الدم والكوليسترول، وبتمنع الإمساك.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Glucose is a blood sugar whose level can be reduced by dietary fiber"
+ },
+ {
+  "ar": "فركتوز",
+  "en": "Fructose",
+  "definition": "سكر أحادي سداسي كيتوني، وهو أحد مكوني السكروز مع الجلوكوز.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Fructose is a ketohexose monosaccharide and one of the two components of sucrose, together with glucose"
+ },
+ {
+  "ar": "سكروز",
+  "en": "Sucrose",
+  "definition": "سكر ثنائي من جلوكوز وفركتوز (سكر المائدة)، وغير مختزل لأن الكربون الأنومري مشغول في الرابطة الجليكوسيدية.",
+  "chapters": [
+   1,
+   4
+  ],
+  "definitionEn": "Sucrose is a non-reducing disaccharide composed of glucose and fructose, known as table sugar; its anomeric carbons are involved in the glycosidic bond"
+ },
+ {
+  "ar": "لاكتوز",
+  "en": "Lactose",
+  "definition": "اللاكتوز (lactose) = جلوكوز + جالاكتوز (سكر اللبن) — مختزل.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Lactose is the reducing milk sugar composed of glucose and galactose"
+ },
+ {
+  "ar": "مالتوز",
+  "en": "Maltose",
+  "definition": "المالتوز (maltose) = جلوكوز + جلوكوز (من تكسر النشا) — مختزل.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Maltose is a reducing disaccharide composed of two glucose units and formed during starch breakdown"
+ },
+ {
+  "ar": "نشا",
+  "en": "Starch",
+  "definition": "سكر عديد، مخزن الطاقة في النبات، ونوعاه الأميلوز (سلسلة مستقيمة) والأميلوبكتين (متفرعة).",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Starch is the plant energy-storage polysaccharide, consisting of amylose and amylopectin"
+ },
+ {
+  "ar": "جليكوجين",
+  "en": "Glycogen",
+  "definition": "صورة تخزين للطاقة: النشا في النبات والجليكوجين في الحيوان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Glycogen is the energy-storage polysaccharide in animals"
+ },
+ {
+  "ar": "سليلوز",
+  "en": "Cellulose",
+  "definition": "سكر عديد من جلوكوز بروابط β-1,4، وهو مكوّن جدار خلية النبات وغير قابل للهضم في الإنسان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Cellulose is a polysaccharide of glucose linked by β-1,4 bonds; it forms plant cell walls and is indigestible in humans"
+ },
+ {
+  "ar": "أميليز",
+  "en": "Amylase",
+  "definition": "التكسير: الهضم بيبدأ في الفم بـ أميليز اللعاب (اللي بيكسر النشا إلى مالتوز)، ثم البنكرياس، ثم إنزيمات الأمعاء (مالتيز، سكريز، لاكتيز) اللي بتكسر الثنائيات لأحاديات.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Amylase is an enzyme that begins starch digestion in the mouth by breaking starch into maltose; pancreatic amylase also contributes to digestion"
+ },
+ {
+  "ar": "كحول سكري",
+  "en": "Sugar alcohol",
+  "definition": "كحول سكري: سكر تحوّلت فيه مجموعة الكربونيل إلى كحول، كالزيليتول والسوربيتول، ويُخمَّر بصعوبة فيقل ضرره للأسنان. حسب الطاقة: محلّيات مغذية (nutritive/caloric) وبتشمل السكريات وكحوليات السكر، ومحلّيات غير مغذية (nonnutritive) وبتدي طعم حلو بلا طاقة وبحجم صغير.",
+  "chapters": [
+   1,
+   9
+  ],
+  "syn": [
+   "Sugar alcohols",
+   "كحوليات السكر"
+  ],
+  "definitionEn": "A sugar alcohol is a sugar in which the carbonyl group has been converted to an alcohol group; examples include xylitol and sorbitol, which are fermented with difficulty and are less harmful to teeth"
+ },
+ {
+  "ar": "زيليتول",
+  "en": "Xylitol",
+  "definition": "بدائل مثل الزيليتول لا تُخمَّر بسهولة بواسطة بكتيريا التسوس، ولهذا تُستخدم في العلكة والحلويات الوقائية.",
+  "chapters": [
+   1,
+   9
+  ],
+  "definitionEn": "Xylitol is a sugar substitute that caries-causing bacteria do not readily ferment and is used in preventive chewing gum and sweets"
+ },
+ {
+  "ar": "جليكوز أمينوجليكان",
+  "en": "Glycosaminoglycan (GAG)",
+  "definition": "الجليكوز أمينوجليكان (GAGs): في الغضاريف والمخاط والزلالي، مهمة في الدعامة والترطيب.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Glycosaminoglycans are found in cartilage, mucus, and synovial fluid, where they support tissues and help retain moisture"
+ },
+ {
+  "ar": "كربون أنومري",
+  "en": "Anomeric carbon",
+  "definition": "الكربون الذي يتحدد به شكل ألفا أو بيتا عند تكوين الحلقة، ووجودُه حرًّا هو سبب قدرة السكر على اختزال الكواشف.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The anomeric carbon determines whether a cyclic sugar is in the alpha or beta form; when free, it enables the sugar to reduce reagents"
+ },
+ {
+  "ar": "ألفا وبيتا",
+  "en": "Alpha and beta",
+  "definition": "شكلا الحلقة السكرية، والفرق بينهما في اتجاه مجموعة الهيدروكسيل على كربون الأنومر: ألفا لأسفل وبيتا لأعلى في تمثيل هوورث.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Alpha and beta are cyclic sugar forms that differ in the direction of the hydroxyl group on the anomeric carbon: down for alpha and up for beta in a Haworth projection"
+ },
+ {
+  "ar": "دوران ضوئي متغير",
+  "en": "Mutarotation",
+  "definition": "دوران ضوئي متغير: تغير الدوران الضوئي مع تغير نسبة ألفا وبيتا في المحلول.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Mutarotation is the change in optical rotation as the proportions of the alpha and beta forms change in solution"
+ },
+ {
+  "ar": "ألياف غذائية",
+  "en": "Dietary fiber",
+  "definition": "الكربوهيدرات غير القابلة للهضم في الإنسان، مثل السليلوز ذي روابط β-1,4 في جدار خلية النبات.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Dietary fiber consists of carbohydrates that humans cannot digest, such as cellulose with β-1,4 bonds in plant cell walls"
+ },
+ {
+  "ar": "حمض الجلوكورونيك",
+  "en": "Glucuronic acid",
+  "definition": "الجلوكوز لما تتأكسد مجموعته الكحولية رقم 6 بيتحول إلى حمض الجلوكورونيك (glucuronic acid).",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Glucuronic acid is formed when glucose is oxidized at its carbon-6 alcohol group"
+ },
+ {
+  "ar": "سكر منقوص الأكسجين",
+  "en": "Deoxy sugar",
+  "definition": "لو اتشالت ذرة أكسجين من السكر بيتسمى سكر منقوص الأكسجين (deoxy sugar).",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A deoxy sugar is a sugar from which an oxygen atom has been removed"
+ },
+ {
+  "ar": "سكر أميني",
+  "en": "Amino sugar",
+  "definition": "لما تتحل مجموعة الهيدروكسيل بمجموعة أمين بيبقى عندنا سكر أميني، زي الجلوكوز أمين والجلاكتوز أمين، وكلاهما يدخل في تركيب الجليكوز أمينوجليكان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "An amino sugar has an amino group in place of a hydroxyl group; examples include glucosamine and galactosamine, components of glycosaminoglycans"
+ },
+ {
+  "ar": "حمض السياليك",
+  "en": "Sialic acid",
+  "definition": "وحمض السياليك (sialic acid) سكر أميني حمضي بيدخل في البروتينات السكرية على سطح الخلايا، وهو المسؤول عن الشحنة السالبة على سطح كرات الدم الحمراء.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Sialic acid is an acidic amino sugar in cell-surface glycoproteins and is responsible for the negative charge on the surface of red blood cells"
+ },
+ {
+  "ar": "جليكوسيد",
+  "en": "Glycoside",
+  "definition": "الجليكوسيد (glycoside) جزيء فيه سكر مرتبط بجزء غير سكري اسمه الأجليكون.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A glycoside is a molecule in which a sugar is linked to a non-sugar component called an aglycone"
+ },
+ {
+  "ar": "جليكوسيدات القلب",
+  "en": "Cardiac glycosides",
+  "definition": "جليكوسيدات القلب (cardiac glycosides) زي الديجيتاليس: بترتبط بمضخة الصوديوم والبوتاسيوم في عضلة القلب فتقوّي الانقباض، ونافذتها العلاجية ضيقة جدًا، فمستواها في الدم لازم يتقاس باستمرار.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Cardiac glycosides, such as digitalis, bind to the sodium-potassium pump in cardiac muscle and strengthen contraction; their therapeutic window is very narrow, so blood levels require ongoing monitoring"
+ },
+ {
+  "ar": "ستيفيول جليكوسيد",
+  "en": "Steviol glycoside",
+  "definition": "ستيفيول جليكوسيد: محلي طبيعي من نبات الستيفيا بلا سعرات، ويُستخدم بديلًا للسكر في طب الأسنان.",
+  "chapters": [
+   1,
+   9
+  ],
+  "definitionEn": "Steviol glycoside is a calorie-free natural sweetener from the stevia plant, used as a sugar substitute in dentistry"
+ },
+ {
+  "ar": "كيتين",
+  "en": "Chitin",
+  "definition": "سكر عديد من مكونات الهياكل الخارجية في الحيوان.",
+  "chapters": [
+   1,
+   9
+  ],
+  "definitionEn": "Chitin is a polysaccharide that is a component of animal exoskeletons"
+ },
+ {
+  "ar": "أجار",
+  "en": "Agar",
+  "definition": "الأجار بوليمر جالاكتوز من الطحالب البحرية، بيدوب في الماء الساخن ويجلد عند التبريد، وده اللي يخليه أساس بيئات الزرع في الميكروبيولوجي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Agar is a galactose polymer from marine algae that dissolves in hot water and gels on cooling, making it a base for microbiological culture media"
+ },
+ {
+  "ar": "بكتين",
+  "en": "Pectin",
+  "definition": "بوليمر حمض الجالاكتورونيك في قشور الفاكهة، وهو اللي بيجمّد المربى، وله دور في خفض الكوليسترول لما يؤخذ كألياف.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Pectin is a galacturonic acid polymer in fruit peels that gels jam and can help lower cholesterol when consumed as fiber"
+ },
+ {
+  "ar": "إنولين",
+  "en": "Inulin",
+  "definition": "الإنولين بوليمر فركتوز من الشيكوريا والبصل، ما يتهضمش في الأمعاء الدقيقة ويوصل للقولون كغذاء للبكتيريا النافعة، ويُستخدم أيضًا في تقييم وظيفة الكلى لأنه يُطرح بالترشيح بدون إفراز.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Inulin is a fructose polymer found in chicory and onion that is not digested in the small intestine and reaches the colon as food for beneficial bacteria; it is also used to assess kidney function because it is filtered without secretion"
+ },
+ {
+  "ar": "لاكتيولوز",
+  "en": "Lactulose",
+  "definition": "سكر ثنائي صناعي من فركتوز وجالاكتوز، لا يُهضم ولا يُمتص، فيشد الماء للأمعاء ويعمل ملينًا، ويقلل امتصاص الأمونيا فيُستخدم في اعتلال الدماغ الكبدي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Lactulose is a synthetic disaccharide of fructose and galactose that is neither digested nor absorbed; it draws water into the intestine as a laxative and reduces ammonia absorption in hepatic encephalopathy"
+ },
+ {
+  "ar": "أميلوز",
+  "en": "Amylose",
+  "definition": "أحد نوعي النشا، سلسلة جلوكوز مستقيمة.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Amylose is the straight-chain glucose polymer component of starch"
+ },
+ {
+  "ar": "أميلوبكتين",
+  "en": "Amylopectin",
+  "definition": "أحد نوعي النشا، سلسلة جلوكوز متفرعة.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Amylopectin is the branched-chain glucose polymer component of starch"
+ },
+ {
+  "ar": "حمض الهيالورونيك",
+  "en": "Hyaluronic acid",
+  "definition": "حمض الهيالورونيك: عديد سكاريد يكوّن هلامًا يملأ الفراغات بين الخلايا ويقاوم الضغط، ولا يرتبط ببروتين مركزي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Hyaluronic acid is a polysaccharide that forms a gel filling spaces between cells and resisting pressure; it does not bind to a core protein"
+ },
+ {
+  "ar": "كوندرويتين سلفات",
+  "en": "Chondroitin sulfate",
+  "definition": "كوندرويتين سلفات: في الغضروف، بيرتبط بالكولاجين ويقاوم الضغط.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Chondroitin sulfate is found in cartilage, binds to collagen, and resists pressure"
+ },
+ {
+  "ar": "كيراتان سلفات",
+  "en": "Keratan sulfate",
+  "definition": "كيراتان سلفات: في القرنية والغضروف، وفيه جالاكتوز بدل حمض الأورونيك، وله دور في شفافية القرنية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Keratan sulfate is found in the cornea and cartilage; it contains galactose instead of a uronic acid and contributes to corneal transparency"
+ },
+ {
+  "ar": "ديرماتان سلفات",
+  "en": "Dermatan sulfate",
+  "definition": "ديرماتان سلفات: عديد سكاريد في الجلد والأوعية، يعطي مرونة.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Dermatan sulfate is a polysaccharide in skin and blood vessels that provides elasticity"
+ },
+ {
+  "ar": "هيباران سلفات",
+  "en": "Heparan sulfate",
+  "definition": "هيباران سلفات: على سطح الخلايا، وبيدخل في مستقبلات الخلية وعوامل النمو.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Heparan sulfate is found on cell surfaces and is involved in cell receptors and growth factors"
+ },
+ {
+  "ar": "هيبارين",
+  "en": "Heparin",
+  "definition": "الهيبارين: في حبيبات الخلايا البدينة والرئتين، مضاد للتجلط بيشتغل مع مضاد الثرومبين.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Heparin is an anticoagulant found in mast-cell granules and the lungs that acts with antithrombin"
+ },
+ {
+  "ar": "بروتيوجليكان",
+  "en": "Proteoglycan",
+  "definition": "وما عدا الهيالورونيك، كلها ترتبط ببروتين مركزي وتسمى بروتيوجليكان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "A proteoglycan is formed when a glycosaminoglycan binds to a core protein; hyaluronic acid is the exception described here"
+ },
+ {
+  "ar": "مزلّق المفاصل",
+  "en": "Joint lubricant",
+  "definition": "مزلّق المفاصل: دور حمض الهيالورونيك في المفاصل، فهو هلام يملأ الفراغات بين الخلايا ويقاوم الضغط.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Hyaluronic acid acts as a joint lubricant by forming a gel that fills spaces between cells and resists pressure"
+ },
+ {
+  "ar": "دهون",
+  "en": "Lipids",
+  "definition": "الدهون ليست مجرد دهون مخزنة، بل أغشية خلايا وهرمونات وفيتامينات مذابة في الدهن ووسط لنقل الطاقة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Lipids form cell membranes and include hormones and fat-soluble vitamins; they also provide a medium for energy transport"
+ },
+ {
+  "ar": "دهون ثلاثية",
+  "en": "Triglyceride",
+  "definition": "الدهون عائلة واسعة: أحماض دهنية تبني الأغشية، ودهون ثلاثية تخزن الطاقة، وكوليسترول يصنع الهرمونات والصفراء، وليبوبروتينات تنقلها في الدم.",
+  "chapters": [
+   2
+  ],
+  "aliases": [
+   "تراي جليسريد"
+  ],
+  "definitionEn": "A triglyceride is a lipid form used to store energy"
+ },
+ {
+  "ar": "حمض دهني مشبع",
+  "en": "Saturated fatty acid",
+  "definition": "حمض دهني مشبع: حمض دهني بلا روابط مزدوجة في سلسلته، صلب في درجة حرارة الغرفة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A saturated fatty acid has no double bonds in its chain and is solid at room temperature"
+ },
+ {
+  "ar": "حمض دهني غير مشبع",
+  "en": "Unsaturated fatty acid",
+  "definition": "حمض دهني غير مشبع: حمض دهني فيه رابطة مزدوجة أو أكثر، سائل في درجة حرارة الغرفة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "An unsaturated fatty acid has one or more double bonds and is liquid at room temperature"
+ },
+ {
+  "ar": "دهون ترانس",
+  "en": "Trans fat",
+  "definition": "دهون ترانس: دهون متحولة صناعيًا ترتبط بزيادة خطر أمراض القلب، وتدعو منظمة الصحة العالمية إلى إزالتها.",
+  "chapters": [
+   2
+  ],
+  "aliases": [
+   "دهون متحولة"
+  ],
+  "definitionEn": "Trans fat is industrially modified fat associated with an increased risk of heart disease; the World Health Organization calls for its elimination"
+ },
+ {
+  "ar": "حمض دهني أساسي",
+  "en": "Essential fatty acids",
+  "definition": "أحماض دهنية أساسية: لا يصنعها الجسم فلازم من الغذاء، وهي لينوليك (أوميجا 6) وألفا-لينولينيك (أوميجا 3). حمض دهني أساسي: حمض لا يصنعه الجسم فلازم من الغذاء، مثل لينوليك وألفا-لينولينيك.",
+  "chapters": [
+   2
+  ],
+  "syn": [
+   "Essential fatty acid"
+  ],
+  "definitionEn": "Essential fatty acids cannot be synthesized by the body and must come from the diet; they include linoleic acid (omega-6) and alpha-linolenic acid (omega-3)"
+ },
+ {
+  "ar": "فوسفوليبيد",
+  "en": "Phospholipid",
+  "definition": "ثلاثية للتخزين، فوسفوليبيد للغشاء، كوليسترول للتنظيم، وكيتونات للطوارئ.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A phospholipid is a lipid that forms part of cell membranes"
+ },
+ {
+  "ar": "أمفيفيليك",
+  "en": "Amphipathic",
+  "definition": "أمفيفيليك (رأس محب للماء وذيل كاره له) ⇒ أساس الأغشية الخلوية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Amphipathic molecules have a water-loving head and a water-repelling tail, a property underlying cell membranes"
+ },
+ {
+  "ar": "كوليسترول",
+  "en": "Cholesterol",
+  "definition": "الكوليسترول موجود في الأغشية، وهو سلف للأحماض الصفراوية وهرمونات الستيرويد وفيتامين D.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Cholesterol is present in membranes and is a precursor of bile acids, steroid hormones, and vitamin D"
+ },
+ {
+  "ar": "ستيرويد",
+  "en": "Steroid",
+  "definition": "الستيرويدات بتشمل الكوليسترول الموجود في الأغشية، وهو سلف للأحماض الصفراوية وهرمونات الستيرويد وفيتامين D.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Steroids include cholesterol, which is present in membranes and serves as a precursor of bile acids, steroid hormones, and vitamin D"
+ },
+ {
+  "ar": "ليبوبروتين",
+  "en": "Lipoprotein",
+  "definition": "ليبوبروتين: مركب من دهون وبروتين، وظيفته نقل الدهون في الدم.",
+  "chapters": [
+   2,
+   3
+  ],
+  "aliases": [
+   "بروتين دهني"
+  ],
+  "definitionEn": "A lipoprotein is a complex of lipid and protein that transports lipids in the blood"
+ },
+ {
+  "ar": "شيلوميكرون",
+  "en": "Chylomicron",
+  "definition": "الكيلوميكرون ينقل الدهون الغذائية من الأمعاء، والـVLDL ينقل الدهون المصنعة في الكبد، والـLDL ينقل الكوليسترول إلى الأنسجة، والـHDL يعيد الكوليسترول الزائد إلى الكبد.",
+  "chapters": [
+   2
+  ],
+  "aliases": [
+   "كيلوميكرون"
+  ],
+  "definitionEn": "A chylomicron transports dietary lipids from the intestine"
+ },
+ {
+  "ar": "أملاح صفراوية",
+  "en": "Bile salts",
+  "definition": "أملاح صفراوية: أملاح تساعد إنزيم الليباز على استحلاب الدهون في الأمعاء.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Bile salts help lipase emulsify fats in the intestine"
+ },
+ {
+  "ar": "إيكوزانويد",
+  "en": "Eicosanoid",
+  "definition": "إيكوزانويد: عائلة جزيئات تُصنع من حمض الأراكيدونيك عند الحاجة، ومنها البروستاجلاندين والثرومبوكسان واللوكوترين.",
+  "chapters": [
+   2
+  ],
+  "aliases": [
+   "إيكوسانويد"
+  ],
+  "definitionEn": "Eicosanoids are molecules made from arachidonic acid as needed; they include prostaglandins, thromboxanes, and leukotrienes"
+ },
+ {
+  "ar": "بروستاجلاندين",
+  "en": "Prostaglandin",
+  "definition": "مجموعة مركبات بيصنعها الجسم من حمض الأراكيدونيك بإنزيم COX، وبتنظّم وظائف كتير في الجسم. (المصدر: NCBI Bookshelf, StatPearls — Prostaglandins)",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Prostaglandins are compounds made from arachidonic acid by the COX enzyme and regulate many body functions"
+ },
+ {
+  "ar": "حمض الأراكيدونيك",
+  "en": "Arachidonic acid",
+  "definition": "الحمض الدهني الذي تُشتق منه الإيكوزانويدات: البروستاجلاندين والثرومبوكسان والليكوترين.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Arachidonic acid is the fatty acid from which eicosanoids, including prostaglandins, thromboxanes, and leukotrienes, are derived"
+ },
+ {
+  "ar": "شمع",
+  "en": "Wax",
+  "definition": "إستر من كحول طويل السلسلة وحمض دهني، ووظيفته الحماية مثل شمع الأذن وطبقة الكيوتين في النبات.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A wax is an ester of a long-chain alcohol and a fatty acid that provides protection, as in earwax and the plant cuticle"
+ },
+ {
+  "ar": "نسيج دهني",
+  "en": "Adipose tissue",
+  "definition": "نسيج دهني: نسيج يخزّن الدهون كمصدر طاقة طويل المدى.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Adipose tissue stores fat as a long-term energy source"
+ },
+ {
+  "ar": "حمض دهني",
+  "en": "Fatty acid",
+  "definition": "الشموع (waxes): كحول طويل السلسلة + حمض دهني، وظيفتها الحماية (شمع الأذن، طبقة الكيوتين في النبات).",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A fatty acid is a component of waxes, which are esters of long-chain alcohols and fatty acids that provide protection"
+ },
+ {
+  "ar": "مشبع",
+  "en": "Saturated",
+  "definition": "الحمض المشبع لا يحتوي روابط مزدوجة، ويكون عادة صلبًا في درجة حرارة الغرفة، والحمض غير المشبع يحتوي روابط مزدوجة تجعل السلسلة منحنية فيكون سائلًا.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Saturated fatty acids have no double bonds and are usually solid at room temperature"
+ },
+ {
+  "ar": "غير مشبع",
+  "en": "Unsaturated",
+  "definition": "غير مشبع: وصف للدهون السائلة (الزيوت) التي فيها روابط مزدوجة أكثر من المشبعة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Unsaturated fats are lipids with double bonds and are typically liquid oils"
+ },
+ {
+  "ar": "جلسرول",
+  "en": "Glycerol",
+  "definition": "ثلاثة أحماض دهنية مرتبطة بجلسرول، وهي الصورة الأساسية لتخزين الطاقة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Glycerol is the backbone to which three fatty acids are linked in the main form of energy storage"
+ },
+ {
+  "ar": "أحماض الصفراء",
+  "en": "Bile acids",
+  "definition": "أحماض الصفراء تُصنع من الكوليسترول في الكبد وتُفرز في الصفراء، ووظيفتها استحلاب الدهون.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Bile acids are made from cholesterol in the liver and secreted into bile, where they emulsify fats"
+ },
+ {
+  "ar": "استحلاب",
+  "en": "Emulsification",
+  "definition": "الهضم: الليباز اللساني يبدأ في الفم، ثم الليباز البنكرياسي في الأمعاء بمساعدة الأملاح الصفراوية (استحلاب).",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Emulsification is the action of bile salts that assists fat digestion by lipase in the intestine"
+ },
+ {
+  "ar": "كيتونات",
+  "en": "Ketone bodies",
+  "definition": "تشمل الأحماض الدهنية الحرة والجليسرول والكيتونات والبروستاجلاندين.",
+  "chapters": [
+   2,
+   8
+  ],
+  "definitionEn": "Ketone bodies are included in the chapter's list of lipid-related substances, alongside free fatty acids, glycerol, and prostaglandin"
+ },
+ {
+  "ar": "أوميغا 3",
+  "en": "Omega-3",
+  "definition": "هناك أحماض لا يستطيع الجسم تصنيعها ولا بد من الحصول عليها من الغذاء، وأهمها حمض اللينوليك من عائلة أوميغا 6 وحمض اللينولينيك من عائلة أوميغا 3.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Omega-3 fatty acids, including alpha-linolenic acid, must be obtained from the diet because the body cannot synthesize them"
+ },
+ {
+  "ar": "فوسفاتيديل إينوزيتول",
+  "en": "Phosphatidyl inositol",
+  "definition": "فوسفاتيديل إينوزيتول: فوسفوليبيد في الغشاء الداخلي للخلية، يُفسفر إلى PIP2.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Phosphatidyl inositol is a phospholipid in the inner cell membrane that can be phosphorylated to form PIP2"
+ },
+ {
+  "ar": "سفنجوميلين",
+  "en": "Sphingomyelin",
+  "definition": "فوسفوليبيد مش جليسرولي، وهو الغلاف (الميالين) اللي حوالين العصب.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Sphingomyelin is a non-glycerol phospholipid that forms the myelin sheath around nerves"
+ },
+ {
+  "ar": "سفنجوزين",
+  "en": "Sphingosine",
+  "definition": "كحول أميني طويل السلسلة، وبيتكوّن منه السيراميد لما يرتبط برابطة أميد بحمض دهني. (المصدر: NCBI Bookshelf, Essentials of Glycobiology)",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Sphingosine is a long-chain amino alcohol that forms ceramide when linked to a fatty acid by an amide bond"
+ },
+ {
+  "ar": "نيمان-بيك",
+  "en": "Niemann-Pick disease",
+  "definition": "مرض يتراكم فيه السفنجوميلين في الطحال والكبد والرئة والمخ، بسبب نقص إنزيم السفنجوميليناز.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Niemann-Pick disease involves sphingomyelin accumulation in the spleen, liver, lungs, and brain due to sphingomyelinase deficiency"
+ },
+ {
+  "ar": "فوسفوليبيز سي",
+  "en": "Phospholipase C",
+  "definition": "فوسفوليبيز سي: إنزيم يكسر PIP2 إلى IP3 الذي يحرر الكالسيوم، وإلى DAG.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Phospholipase C is an enzyme that cleaves PIP2 into IP3, which releases calcium, and DAG"
+ },
+ {
+  "ar": "ثرومبوكسان",
+  "en": "Thromboxane",
+  "definition": "من عيلة الإيكوسانويدات المشتقة من حمض الأراكيدونيك، بيطلع من الصفائح، وبيحفّز تجمّعها وبيضيّق الأوعية. (المصدر: NCBI Bookshelf, StatPearls — Physiology, Thromboxane A2)",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Thromboxane is an eicosanoid derived from arachidonic acid and released by platelets; it promotes platelet aggregation and vasoconstriction"
+ },
+ {
+  "ar": "لوكوترين",
+  "en": "Leukotriene",
+  "definition": "لوكوترين: إيكوزانويد يُصنع من حمض الأراكيدونيك عند الحاجة، وله أثر موضعي لحظي.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A leukotriene is an eicosanoid made from arachidonic acid as needed and has a short-lived local effect"
+ },
+ {
+  "ar": "أكسدة حلقية",
+  "en": "Cyclooxygenase (COX)",
+  "definition": "أكسدة حلقية: إنزيم (COX) يحوّل حمض الأراكيدونيك إلى بروستاجلاندين، وتثبيطه يقلل الألم والالتهاب.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Cyclooxygenase (COX) is an enzyme that converts arachidonic acid into prostaglandins; inhibiting it reduces pain and inflammation"
+ },
+ {
+  "ar": "حمض أميني",
+  "en": "Amino acid",
+  "definition": "وحدة بناء البروتين، وله مجموعة أمينية ومجموعة كربوكسيلية وسلسلة جانبية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "An amino acid is a protein building block with an amino group, a carboxyl group, and a side chain"
+ },
+ {
+  "ar": "سلسلة جانبية",
+  "en": "Side chain",
+  "definition": "الجزء المرتبط بكربون الألفا في الحمض الأميني، ويختلف من حمض أميني لآخر.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The side chain is the group attached to an amino acid's alpha carbon that varies among amino acids"
+ },
+ {
+  "ar": "حمض أميني أساسي",
+  "en": "Essential amino acid",
+  "definition": "حمض أميني أساسي: حمض لا يصنعه الجسم فلازم من الغذاء، ونقصه يؤثر في بناء البروتينات كلها.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "An essential amino acid cannot be synthesized by the body and must be obtained from food; its deficiency affects protein synthesis"
+ },
+ {
+  "ar": "حمض أميني غير أساسي",
+  "en": "Non-essential amino acid",
+  "definition": "حمض أميني غير أساسي: حمض أميني يصنعه الجسم، فلا حاجة لوجوده في الغذاء.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A non-essential amino acid can be synthesized by the body and therefore need not be supplied in the diet"
+ },
+ {
+  "ar": "رابطة ببتيدية",
+  "en": "Peptide bond",
+  "definition": "رابطة ببتيدية: رابطة بين كربوكسيل حمض أميني ومجموعة الأمين للحمض التالي، ويُطرد جزيء ماء.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A peptide bond links the carboxyl group of one amino acid to the amino group of the next, with the loss of a water molecule"
+ },
+ {
+  "ar": "ببتيد",
+  "en": "Peptide",
+  "definition": "الببتيد سلسلة من الأحماض الأمينية أقل من 50 حمضًا، والبروتين 50 أو أكثر.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A peptide is a chain of fewer than 50 amino acids; a protein has 50 or more"
+ },
+ {
+  "ar": "تركيب أولي",
+  "en": "Primary structure",
+  "definition": "تركيب أولي: الترتيب المتسلسل للأحماض الأمينية في سلسلة البروتين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The primary structure of a protein is the sequence of amino acids in its chain"
+ },
+ {
+  "ar": "حلزون ألفا",
+  "en": "Alpha helix",
+  "definition": "أحد شكلي المستوى الثاني للبروتين، وفيه ينثني الشريط حلزونيًا بروابط هيدروجينية بين ذرات السلسلة الرئيسية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "An alpha helix is a protein secondary structure in which the chain coils into a helix, stabilized by hydrogen bonds between backbone atoms"
+ },
+ {
+  "ar": "صفيحة بيتا",
+  "en": "Beta sheet",
+  "definition": "أحد شكلي المستوى الثاني للبروتين، وفيه ينثني الشريط صفيحةً بروابط هيدروجينية بين ذرات السلسلة الرئيسية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A beta sheet is a protein secondary structure in which the chain folds into a sheet, stabilized by hydrogen bonds between backbone atoms"
+ },
+ {
+  "ar": "تركيب ثانوي",
+  "en": "Secondary structure",
+  "definition": "تركيب ثانوي: انثناء السلسلة إلى حلزون ألفا أو صفيحة بيتا بروابط هيدروجينية بين ذرات السلسلة الرئيسية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The secondary structure of a protein is the folding of its chain into an alpha helix or beta sheet through hydrogen bonds between backbone atoms"
+ },
+ {
+  "ar": "تركيب ثالثي",
+  "en": "Tertiary structure",
+  "definition": "تركيب ثالثي: انطواء الشكل كله في ثلاثة أبعاد بتفاعلات السلاسل الجانبية، وهو المسؤول عن الوظيفة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The tertiary structure is the overall three-dimensional folding of a protein, formed by side-chain interactions and responsible for its function"
+ },
+ {
+  "ar": "تركيب رابع",
+  "en": "Quaternary structure",
+  "definition": "يحمل الأكسجين، وهو مثال على تركيب رابع من أربع سلاسل.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Quaternary structure is the arrangement of multiple protein chains together; hemoglobin is an example with four chains"
+ },
+ {
+  "ar": "جسر كبريتي",
+  "en": "Disulfide bond",
+  "definition": "جسر كبريتي: رابطة بين ذرتي كبريت في حمضين أمينيين، تثبّت التركيب الثالثي للبروتين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A disulfide bond links the sulfur atoms of two amino acids and stabilizes a protein's tertiary structure"
+ },
+ {
+  "ar": "تمسخ",
+  "en": "Denaturation",
+  "definition": "التمسخ هو فقدان التركيب الثلاثي والوظيفة بفعل حرارة أو حموضة أو مادة كيميائية، دون كسر الروابط الببتيدية.",
+  "chapters": [
+   3,
+   4
+  ],
+  "definitionEn": "Denaturation is the loss of a protein's tertiary structure and function due to heat, acidity, or chemicals, without breaking peptide bonds"
+ },
+ {
+  "ar": "بروتين ليفي",
+  "en": "Fibrous protein",
+  "definition": "الكولاجين بروتين ليفي طويل، سلسلته الأساسية تتكون من تكرار ثلاثة أحماض أمينية أهمها الجليسين، وتتجمع هذه السلاسل في حزمة قوية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A fibrous protein is an elongated protein; collagen is an example, with chains built from repeating groups of three amino acids, especially glycine, assembled into strong bundles"
+ },
+ {
+  "ar": "بروتين كروي",
+  "en": "Globular protein",
+  "definition": "بروتين كروي: بروتين شكله كروي، مثل الألبومين والهيموجلوبين، بخلاف البروتينات الليفية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A globular protein is a roughly spherical protein, such as albumin or hemoglobin, unlike fibrous proteins"
+ },
+ {
+  "ar": "كولاجين",
+  "en": "Collagen",
+  "definition": "بروتين ليفي موجود في اللثة والعظم، وفي الغضروف يرتبط به ويقاوم الضغط.",
+  "chapters": [
+   3,
+   4,
+   5
+  ],
+  "aliases": [
+   "الكولاجين"
+  ],
+  "definitionEn": "Collagen is a fibrous protein found in the gingiva and bone; in cartilage it binds and helps resist pressure"
+ },
+ {
+  "ar": "كيراتين",
+  "en": "Keratin",
+  "definition": "بروتين الظهارة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Keratin is an epithelial protein"
+ },
+ {
+  "ar": "ألبومين",
+  "en": "Albumin",
+  "definition": "بروتينات كروية مثل الألبومين والهيموجلوبين، وبروتينات ليفية مثل الكولاجين والكيراتين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Albumin is a globular protein"
+ },
+ {
+  "ar": "جلوبيولين",
+  "en": "Globulin",
+  "definition": "الجلوبيولين ألفا وبيتا ناقلان للدهون والحديد وبعض الهرمونات، وجاما جلوبيولين هي الأجسام المضادة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Alpha and beta globulins transport lipids, iron, and some hormones, while gamma globulins are antibodies"
+ },
+ {
+  "ar": "فيبرينوجين",
+  "en": "Fibrinogen",
+  "definition": "فيبرينوجين: بروتين التجلط الذي يتحول إلى فيبرين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Fibrinogen is a clotting protein that is converted into fibrin"
+ },
+ {
+  "ar": "هيموجلوبين",
+  "en": "Hemoglobin",
+  "definition": "بعض البروتينات تتكون من أكثر من سلسلة، وترتيب هذه السلاسل معًا هو التركيب الرابع، ومثاله الهيموجلوبين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Hemoglobin is an example of a protein with multiple chains arranged in a quaternary structure"
+ },
+ {
+  "ar": "بروتين سكري",
+  "en": "Glycoprotein",
+  "definition": "بروتين سكري: بروتين متصلة به كربوهيدرات بارزة للخارج، وله دور في التعرف الخلوي.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A glycoprotein is a protein with attached carbohydrates that project outward and contribute to cell recognition"
+ },
+ {
+  "ar": "نقطة التعادل الكهربي",
+  "en": "Isoelectric point",
+  "definition": "لكل بروتين درجة حموضة تكون فيها شحناته موجبة وسالبة متساوية، وتسمى نقطة التعادل الكهربي.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The isoelectric point is the pH at which a protein's positive and negative charges are equal"
+ },
+ {
+  "ar": "الرحلان الكهربي",
+  "en": "Electrophoresis",
+  "definition": "الرحلان الكهربي: فصل البروتينات في مجال كهربائي حسب شحنتها، والشحنة تتغير مع الحموضة.",
+  "chapters": [
+   3,
+   6,
+   10
+  ],
+  "aliases": [
+   "التهجير الكهربي"
+  ],
+  "definitionEn": "Electrophoresis separates proteins in an electric field according to their charge, which changes with pH"
+ },
+ {
+  "ar": "إنزيم",
+  "en": "Enzyme",
+  "definition": "الإنزيم: محفّز بيولوجي، غالبًا بروتيني، يسرّع تفاعلًا كيميائيًا بخفض طاقة التنشيط من غير ما يُستهلك في التفاعل.",
+  "chapters": [
+   3,
+   4
+  ],
+  "definitionEn": "An enzyme is a biological catalyst, usually a protein, that speeds a chemical reaction by lowering activation energy without being consumed"
+ },
+ {
+  "ar": "جسم مضاد",
+  "en": "Antibody",
+  "definition": "جسم مضاد: بروتين من الجلوبيولينات يدافع عن الجسم ويرتبط بمولد الضد.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "An antibody is a globulin protein that defends the body by binding to an antigen"
+ },
+ {
+  "ar": "هرمون ببتيدي",
+  "en": "Peptide hormone",
+  "definition": "هرمون ببتيدي: هرمون من سلسلة أحماض أمينية يحمل الرسائل، مثل ACTH والفازوبريسين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A peptide hormone is a hormone made of an amino-acid chain that carries messages; examples include ACTH and vasopressin"
+ },
+ {
+  "ar": "ضغط جرمي",
+  "en": "Oncotic pressure",
+  "definition": "ضغط جرمي: الضغط الذي يحفظه الألبومين، أكثر بروتينات البلازما، ويمنع تسرب الماء من الأوعية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Oncotic pressure is the pressure maintained by albumin, the main plasma protein, that helps prevent water from leaking out of blood vessels"
+ },
+ {
+  "ar": "تثبيت الأنسجة",
+  "en": "Tissue fixation",
+  "definition": "تثبيت الأنسجة: معالجة العينة كيميائيًا لحفظ تركيبها ومنع تحللها قبل الفحص.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Tissue fixation is the chemical treatment of a specimen to preserve its structure and prevent degradation before examination"
+ },
+ {
+  "ar": "خزعة",
+  "en": "Biopsy",
+  "definition": "الأنسجة المأخوذة للفحص تُحفظ في مادة مثبتة تحفظ البروتينات من التمسخ، وهذا يفسر لماذا تُوضع الخزعة في المحلول فورًا.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A biopsy is a tissue sample taken for examination and placed promptly in a fixative to preserve its proteins"
+ },
+ {
+  "ar": "سوء تغذية بروتيني",
+  "en": "Protein malnutrition",
+  "definition": "سوء تغذية بروتيني: نقص البروتين في الغذاء، فيتأثر بناء البروتينات والنمو.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Protein malnutrition is inadequate dietary protein, which impairs protein synthesis and growth"
+ },
+ {
+  "ar": "التئام الجروح",
+  "en": "Wound healing",
+  "definition": "إذا نقص فيتامين C توقف إضافة الهيدروكسيل بشكل كافٍ، فتخرج حزم الكولاجين غير مستقرة، وتصبح جدر الأوعية الدموية ضعيفة، فتظهر نزوف اللثة وسهولة التكدم وبطء التئام الجروح.",
+  "chapters": [
+   3,
+   5
+  ],
+  "definitionEn": "Wound healing is slowed when vitamin C deficiency impairs collagen hydroxylation, producing unstable collagen bundles and weak blood-vessel walls"
+ },
+ {
+  "ar": "نسيج ضام",
+  "en": "Connective tissue",
+  "definition": "نسيج ضام: نسيج يدعم الأنسجة الأخرى ويتحمل الإجهاد الميكانيكي، ومنه الكولاجين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Connective tissue supports other tissues and withstands mechanical stress; collagen is one of its components"
+ },
+ {
+  "ar": "طية بروتينية",
+  "en": "Protein folding",
+  "definition": "طية بروتينية: انثناء السلسلة الببتيدية إلى شكلها الثلاثي الأبعاد، وهو الذي يحدد وظيفتها.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Protein folding is the bending of a polypeptide chain into its three-dimensional shape, which determines its function"
+ },
+ {
+  "ar": "جلوتاثيون",
+  "en": "Glutathione",
+  "definition": "الجلوتاثيون (glutathione) ثلاثي الببتيد (tripeptide)، من الجلوتامات والسيستين والجليسين، ووظيفته مضاد أكسدة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Glutathione is an antioxidant tripeptide composed of glutamate, cysteine, and glycine"
+ },
+ {
+  "ar": "حمض أميني نصف أساسي",
+  "en": "Semi-essential amino acid",
+  "definition": "حمض أميني نصف أساسي: حمض لا يصنعه الجسم بكمية كافية في مراحل النمو، فيحتاج من الغذاء.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A semi-essential amino acid may not be synthesized in sufficient amounts during growth and must then be obtained from food"
+ },
+ {
+  "ar": "حمض أميني غير ألفا",
+  "en": "Non-alpha amino acid",
+  "definition": "والثيروكسين حالة مختلفة: مش حمض أميني غير ألفا، هو هرمون مشتق من التيروزين ومش بيدخل في بناء البروتينات.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A non-alpha amino acid is not used to build proteins; examples described here include beta-alanine, taurine, GABA, ornithine, and citrulline"
+ },
+ {
+  "ar": "بيتا-ألانين",
+  "en": "Beta-alanine",
+  "definition": "حمض أميني غير ألفا، بيدخل في تركيب الكارنوزين ومرافق الإنزيم A.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Beta-alanine is a non-alpha amino acid found in carnosine and coenzyme A"
+ },
+ {
+  "ar": "تورين",
+  "en": "Taurine",
+  "definition": "حمض أميني غير ألفا، بيدخل في أملاح الصفراء.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Taurine is a non-alpha amino acid that is incorporated into bile salts"
+ },
+ {
+  "ar": "جابا",
+  "en": "GABA",
+  "definition": "حمض أميني غير ألفا، ووظيفته ناقل عصبي مثبط.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "GABA is a non-alpha amino acid that functions as an inhibitory neurotransmitter"
+ },
+ {
+  "ar": "أورنيثين",
+  "en": "Ornithine",
+  "definition": "أورنيثين: حمض أميني غير ألفا، بيدخل في دورة اليوريا.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Ornithine is a non-alpha amino acid involved in the urea cycle"
+ },
+ {
+  "ar": "سيترولين",
+  "en": "Citrulline",
+  "definition": "سيترولين: حمض أميني غير ألفا، بيدخل في دورة اليوريا.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Citrulline is a non-alpha amino acid involved in the urea cycle"
+ },
+ {
+  "ar": "فازوبريسين",
+  "en": "Vasopressin",
+  "definition": "فازوبريسين: هرمون ببتيدي من الفص الخلفي للغدة النخامية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Vasopressin is a peptide hormone released from the posterior pituitary gland"
+ },
+ {
+  "ar": "أوكسيتوسين",
+  "en": "Oxytocin",
+  "definition": "أوكسيتوسين: هرمون ببتيدي من الفص الخلفي للغدة النخامية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Oxytocin is a peptide hormone released from the posterior pituitary gland"
+ },
+ {
+  "ar": "ركيزة",
+  "en": "Substrate",
+  "definition": "الموقع النشط هو منطقة صغيرة على سطح الإنزيم لها شكل يناسب الركيزة، وفيها تتفاعل مجموعات كيميائية محددة معها.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A substrate is a molecule that binds to an enzyme's active site and is converted into a product"
+ },
+ {
+  "ar": "ناتج",
+  "en": "Product",
+  "definition": "ترتبط الركيزة بالموقع النشط وتكوّن معقدًا لحظيًا، ثم يحدث التفاعل ويتحول الركيزة إلى ناتج، وينفصل الناتج ويبقى الإنزيم كما هو ليعمل من جديد.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A product is the substance formed when an enzyme-catalyzed reaction converts its substrate"
+ },
+ {
+  "ar": "موقع نشط",
+  "en": "Active site",
+  "definition": "موقع نشط: منطقة صغيرة على سطح الإنزيم شكلها يناسب الركيزة، وفيها تتم التفاعلات.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The active site is a small region on an enzyme whose shape fits the substrate and where the reaction occurs"
+ },
+ {
+  "ar": "موقع تنظيمي",
+  "en": "Allosteric site",
+  "definition": "موقع تنظيمي: موقع آخر غير الموقع النشط، يرتبط به جزيء فيغيّر شكل الإنزيم ونشاطه.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "An allosteric site is a regulatory site separate from the active site; binding there changes the enzyme's shape and activity"
+ },
+ {
+  "ar": "عامل مساعد",
+  "en": "Cofactor",
+  "definition": "إنزيم بلا عامل مساعد قد يكون معطلًا، وكثير من العوامل المساعدة يأتي من الفيتامينات.",
+  "chapters": [
+   4,
+   5
+  ],
+  "definitionEn": "A cofactor is a non-protein component required for enzyme activity; many cofactors come from vitamins"
+ },
+ {
+  "ar": "إنزيم مساعد",
+  "en": "Coenzyme",
+  "definition": "إنزيم مساعد: جزء غير بروتيني تحتاجه كثير من الإنزيمات لتساعدها على العمل.",
+  "chapters": [
+   4,
+   5
+  ],
+  "definitionEn": "A coenzyme is a non-protein component required by many enzymes to function"
+ },
+ {
+  "ar": "أبوإنزيم",
+  "en": "Apoenzyme",
+  "definition": "الجزء البروتيني وحده يسمى أبوإنزيم، ولا يعمل إلا مع عامله المساعد.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "An apoenzyme is the protein portion of an enzyme and is inactive without its cofactor"
+ },
+ {
+  "ar": "طاقة التنشيط",
+  "en": "Activation energy",
+  "definition": "لكي يحدث تفاعل لابد من طاقة تبدأه، وتسمى طاقة التنشيط.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Activation energy is the energy required to initiate a chemical reaction"
+ },
+ {
+  "ar": "معقد إنزيم وركيزة",
+  "en": "Enzyme-substrate complex",
+  "definition": "معقد إنزيم وركيزة: مركب لحظي يتكوّن حين ترتبط الركيزة بالموقع النشط قبل التفاعل.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "An enzyme-substrate complex is the temporary complex formed when a substrate binds to an enzyme's active site before the reaction"
+ },
+ {
+  "ar": "النوعية",
+  "en": "Specificity",
+  "definition": "كل إنزيم يعمل على ركيزة محددة أو مجموعة صغيرة من الركائز المتشابهة، وهذا ما يسمى النوعية.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Enzyme specificity is the ability of an enzyme to act on a particular substrate or a small group of similar substrates"
+ },
+ {
+  "ar": "تثبيط تنافسي",
+  "en": "Competitive inhibition",
+  "definition": "تثبيط تنافسي: مثبط ينافس المادة على الموقع النشط، فيزيد Km ولا يتغير Vmax.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Competitive inhibition occurs when an inhibitor competes with the substrate for the active site, increasing Km without changing Vmax"
+ },
+ {
+  "ar": "تثبيط غير تنافسي",
+  "en": "Non-competitive inhibition",
+  "definition": "تثبيط غير تنافسي: مثبط يرتبط بموقع آخر فيغيّر شكل الإنزيم، فيقل Vmax ولا يتغير Km.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Non-competitive inhibition occurs when an inhibitor binds elsewhere and changes the enzyme's shape, lowering Vmax without changing Km"
+ },
+ {
+  "ar": "تثبيط رجعي",
+  "en": "Feedback inhibition",
+  "definition": "تثبيط رجعي: ناتج نهاية المسار يثبط إنزيمًا في بدايته، فيمنع تراكم مواد لا يحتاجها الجسم.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Feedback inhibition occurs when the end product of a pathway inhibits an early enzyme, preventing buildup of unneeded substances"
+ },
+ {
+  "ar": "منشط",
+  "en": "Activator",
+  "definition": "منشط: مادة أو أيون يزيد نشاط الإنزيم.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "An activator is a substance or ion that increases enzyme activity"
+ },
+ {
+  "ar": "مثبط",
+  "en": "Inhibitor",
+  "definition": "والتمييز بين الاثنين مهم لأن نقص الإنزيم يخفض Vmax، أما وجود مثبط تنافسي فيغيّر Km الظاهر.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "An inhibitor reduces enzyme activity; competitive inhibition changes the apparent Km, whereas enzyme deficiency lowers Vmax"
+ },
+ {
+  "ar": "تشبع",
+  "en": "Saturation",
+  "definition": "تشبع: أن تُشغل كل المواقع النشطة، فيثبت نشاط الإنزيم مهما زادت الركيزة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Saturation occurs when all active sites are occupied, so enzyme activity no longer increases as substrate concentration rises"
+ },
+ {
+  "ar": "درجة الحموضة المثالية",
+  "en": "Optimum pH",
+  "definition": "درجة الحموضة المثالية: درجة الحموضة التي يعمل عندها الإنزيم بأقصى نشاط، ويقل النشاط بعيدًا عنها.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The optimum pH is the pH at which an enzyme has its greatest activity; activity falls away from this pH"
+ },
+ {
+  "ar": "طليعة إنزيم",
+  "en": "Zymogen",
+  "definition": "طليعة إنزيم: صورة غير نشطة يُصنع بها الإنزيم، وتنشط في المكان الصحيح فتحمي النسيج من التحلل الذاتي.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A zymogen is an inactive enzyme precursor that is activated at the proper site, helping protect tissue from autodigestion"
+ },
+ {
+  "ar": "تنشيط بالفسفرة",
+  "en": "Phosphorylation",
+  "definition": "تنشيط بالفسفرة: إضافة مجموعة فوسفات لإنزيم أو إزالتها تغيّر نشاطه، وهي طريقة سريعة للتحكم.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Phosphorylation is the addition or removal of a phosphate group on an enzyme to change its activity and rapidly regulate it"
+ },
+ {
+  "ar": "نشاط إنزيمي",
+  "en": "Enzyme activity",
+  "definition": "نشاط الإنزيم: قدرة الإنزيم على تحفيز تفاعله، ويُقاس بمعدل تحويل المادة المتفاعلة إلى ناتج في وحدة الزمن.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Enzyme activity is the ability of an enzyme to catalyze a reaction, measured by the amount of substrate converted to product per unit time"
+ },
+ {
+  "ar": "وحدة دولية",
+  "en": "International unit",
+  "definition": "وحدة دولية: مقياس لنشاط الإنزيم بعدد مولات الركيزة المتحولة في وحدة زمن.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "An international unit measures enzyme activity by the amount of substrate converted per unit time"
+ },
+ {
+  "ar": "أميليز اللعاب",
+  "en": "Salivary amylase",
+  "definition": "أميليز اللعاب: إنزيم في اللعاب يكسر النشا إلى مالتوز، والهضم يبدأ به في الفم.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Salivary amylase is an enzyme in saliva that begins starch digestion in the mouth by breaking starch into maltose"
+ },
+ {
+  "ar": "مصفوفة اللويحة",
+  "en": "Plaque matrix",
+  "definition": "مصفوفة اللويحة: سكريات معقدة تبنيها إنزيمات بكتيرية، تلتصق بالسن وتحمي البكتيريا.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "The plaque matrix consists of complex sugars made by bacterial enzymes that adhere to the tooth and protect bacteria"
+ },
+ {
+  "ar": "تحلل بروتيني",
+  "en": "Proteolysis",
+  "definition": "تحلل بروتيني: تكسير البروتينات بواسطة إنزيمات، كتحلل الكولاجين في التهاب اللثة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Proteolysis is the breakdown of proteins by enzymes, such as collagen breakdown in gingivitis"
+ },
+ {
+  "ar": "إنزيمات تحلل المصفوفة",
+  "en": "Matrix metalloproteinases",
+  "definition": "إنزيمات تحلل المصفوفة: إنزيمات تفرزها الخلايا الالتهابية فتكسر بروتينات النسيج الضام كالكولاجين، وهي هدف علاجي.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Matrix metalloproteinases are enzymes released by inflammatory cells that break down connective-tissue proteins such as collagen and are studied as therapeutic targets"
+ },
+ {
+  "ar": "التهاب لثة",
+  "en": "Gingivitis",
+  "definition": "مريض عنده التهاب لثة مزمن، ولاحظ الطبيب أن اللثة بدأت تفقد شكلها الطبيعي مع انحسار بسيط.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Gingivitis is inflammation of the gingiva"
+ },
+ {
+  "ar": "التهاب دواعم السن",
+  "en": "Periodontitis",
+  "definition": "التهاب دواعم السن: التهاب تفرز فيه الخلايا الالتهابية إنزيمات تحلل بروتينات النسيج الضام، فيتحلل الكولاجين.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Periodontitis is inflammation of the periodontal tissues in which inflammatory cells release enzymes that break down connective-tissue proteins, including collagen"
+ },
+ {
+  "ar": "جيب لثوي",
+  "en": "Periodontal pocket",
+  "definition": "جيب لثوي: تجويف بين اللثة والسن، وتُؤخذ منه عينة للتحليل الجزيئي.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A periodontal pocket is a space between the gingiva and tooth from which a sample can be collected for molecular analysis"
+ },
+ {
+  "ar": "علامة حيوية",
+  "en": "Biomarker",
+  "definition": "علامة حيوية: قياس في الجسم يدل على مرض أو تلف نسيج، كإنزيم يرتفع في الدم.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A biomarker is a measurable feature in the body that indicates disease or tissue damage, such as an enzyme elevated in blood"
+ },
+ {
+  "ar": "سائل اللثة",
+  "en": "Gingival crevicular fluid",
+  "definition": "بعض الإنزيمات ترتفع في الدم أو في سائل اللثة عند وجود التهاب أو تلف نسيجي، وتُدرس كعلامات مساعدة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Gingival crevicular fluid is fluid from the gingival crevice in which some enzymes may rise during inflammation or tissue damage and be studied as markers"
+ },
+ {
+  "ar": "مثبت نسيجي",
+  "en": "Fixative",
+  "definition": "مثبت نسيجي: مادة تُوضع فيها العينة فورًا لحفظ تركيبها قبل الفحص.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A fixative is a substance in which a tissue sample is promptly placed to preserve its structure before examination"
+ },
+ {
+  "ar": "عينة نسيجية",
+  "en": "Tissue specimen",
+  "definition": "عينة نسيجية أُرسلت للفحص بعد تأخر في النقل، وظهرت النتيجة غير واضحة، وطلب المعمل عينة جديدة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "A tissue specimen is a tissue sample submitted for examination"
+ },
+ {
+  "ar": "إنزيم متشابه",
+  "en": "Isoenzyme",
+  "definition": "إنزيم متشابه: إنزيم بنفس الوظيفة بتركيب أو توزيع نسيجي مختلف، وتوزيعه يقول مكان الضرر. إنزيمات تحفز التفاعل نفسه لكن تختلف في تركيبها وتسلسل أحماضها الأمينية، وقد تتوزع بحسب الأنسجة.",
+  "chapters": [
+   4
+  ],
+  "syn": [
+   "Isoenzymes",
+   "الإنزيمات المتشابهة"
+  ],
+  "definitionEn": "Isoenzymes catalyze the same reaction but differ in structure and amino-acid sequence and may have different tissue distributions"
+ },
+ {
+  "ar": "لاكتات ديهيدروجيناز",
+  "en": "Lactate dehydrogenase (LDH)",
+  "definition": "لاكتات ديهيدروجيناز: إنزيم يحوّل اللاكتات إلى بيروفات، ويُقاس في الدم كمؤشر على تلف الأنسجة.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Lactate dehydrogenase (LDH) converts lactate to pyruvate and is measured in blood as an indicator of tissue damage"
+ },
+ {
+  "ar": "كرياتين كيناز",
+  "en": "Creatine kinase (CK)",
+  "definition": "كرياتين كيناز: إنزيم له ثلاثة أشكال: CK-MM في العضلة الهيكلية، وCK-MB في القلب، وCK-BB في المخ.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Creatine kinase (CK) has three forms: CK-MM in skeletal muscle, CK-MB in the heart, and CK-BB in the brain"
+ },
+ {
+  "ar": "فوسفاتاز قلوي",
+  "en": "Alkaline phosphatase",
+  "definition": "فوسفاتاز قلوي: إنزيم له أشكال عظمي وكبدي ومعوي ومشيمي، والتمييز بينها يفسر ارتفاعه.",
+  "chapters": [
+   4,
+   10
+  ],
+  "aliases": [
+   "ALP"
+  ],
+  "definitionEn": "Alkaline phosphatase has bone, liver, intestinal, and placental forms; distinguishing them helps explain an elevated level"
+ },
+ {
+  "ar": "فيتامين",
+  "en": "Vitamin",
+  "definition": "الفيتامين مادة يحتاجها الجسم بكميات صغيرة جدًا، ولا يستطيع تصنيعها بكمية كافية، أو لا يستطيع تصنيعها أصلًا، ولذلك تُؤخذ من الغذاء.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A vitamin is a substance needed by the body in very small amounts that the body cannot make, or cannot make in sufficient amounts, and must obtain from food"
+ },
+ {
+  "ar": "فيتامين ذائب في الدهون",
+  "en": "Fat-soluble vitamin",
+  "definition": "فيتامين ذائب في الدهون: فيتامينات A وD وE وK، تُخزَّن في الكبد والدهون، وقد تصل لمستويات ضارة بزيادة المكملات.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Fat-soluble vitamins are vitamins A, D, E, and K; they are stored in the liver and fat and can reach harmful levels when supplements are taken in excess"
+ },
+ {
+  "ar": "فيتامين ذائب في الماء",
+  "en": "Water-soluble vitamin",
+  "definition": "فيتامين ذائب في الماء: فيتامين C ومجموعة B، الزائد يخرج في البول، والنقص يظهر أسرع لأن المخزون محدود.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Water-soluble vitamins include vitamin C and the B vitamins; excess is excreted in urine, and deficiency can appear sooner because stores are limited"
+ },
+ {
+  "ar": "فيتامين أ",
+  "en": "Vitamin A",
+  "definition": "فيتامين أ: يدخل في تكوين الصبغة البصرية في الشبكية وسلامة الخلايا الطلائية، ونقصه يظهر كضعف في الرؤية الليلية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Vitamin A contributes to the visual pigment in the retina and to epithelial-cell integrity; deficiency can cause poor night vision"
+ },
+ {
+  "ar": "فيتامين د",
+  "en": "Vitamin D",
+  "definition": "فيتامين د: ينظم امتصاص الكالسيوم والفوسفات من الأمعاء، ويُصنع في الجلد بالشمس، ونقصه يلين العظام عند الأطفال.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Vitamin D regulates intestinal absorption of calcium and phosphate and is produced in the skin with sunlight exposure; deficiency can cause soft bones in children"
+ },
+ {
+  "ar": "فيتامين هـ",
+  "en": "Vitamin E",
+  "definition": "فيتامين هـ: مضاد أكسدة يحمي دهون أغشية الخلايا من التلف التأكسدي، ومصادره الزيوت النباتية والمكسرات.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Vitamin E is an antioxidant that protects cell-membrane lipids from oxidative damage; sources include vegetable oils and nuts"
+ },
+ {
+  "ar": "فيتامين ك",
+  "en": "Vitamin K",
+  "definition": "فيتامين ك: ضروري لتصنيع عوامل التجلط في الكبد، ونقصه يسبب نزفًا.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Vitamin K is required for the liver to produce clotting factors; deficiency can cause bleeding"
+ },
+ {
+  "ar": "فيتامين ج",
+  "en": "Vitamin C",
+  "definition": "فيتامين ج: ضروري لتصنيع الكولاجين، ونقصه يسبب الإسقربوط: نزف لثة وتكدم وبطء التئام الجروح.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Vitamin C is required for collagen synthesis; deficiency causes scurvy, with gingival bleeding, easy bruising, and delayed wound healing"
+ },
+ {
+  "ar": "الثيامين",
+  "en": "Thiamine",
+  "definition": "الثيامين: فيتامين B1 يدخل في تفاعلات تحرير الطاقة من الكربوهيدرات، ونقصه يسبب البري بري.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Thiamine (vitamin B1) participates in reactions that release energy from carbohydrates; deficiency causes beriberi"
+ },
+ {
+  "ar": "الريبوفلافين",
+  "en": "Riboflavin",
+  "definition": "الريبوفلافين: فيتامين B2 يدخل في تحرير الطاقة، ونقصه يسبب تشقق الشفاه واللسان.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Riboflavin (vitamin B2) participates in energy-releasing reactions; deficiency can cause cracking of the lips and tongue"
+ },
+ {
+  "ar": "النياسين",
+  "en": "Niacin",
+  "definition": "تدخل في تفاعلات تحرير الطاقة من الكربوهيدرات، ونقصها يظهر بتعب واضطراب عصبي أو جلدي، والنقص الشديد في النياسين يظهر بمرض جلدي وهضمي وعصبي معروف.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Niacin participates in reactions that release energy from carbohydrates; severe deficiency causes pellagra, with skin, digestive, and nervous-system manifestations"
+ },
+ {
+  "ar": "حمض الفوليك",
+  "en": "Folic acid",
+  "definition": "وحمض الفوليك مهم قبل الحمل للوقاية من تشوهات الأنبوب العصبي في الجنين، وهذه نقطة صحة عامة معتمدة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Folic acid is important before pregnancy for preventing neural-tube defects in the fetus"
+ },
+ {
+  "ar": "كوبالامين",
+  "en": "Cobalamin",
+  "definition": "كوبالامين: فيتامين B12 يدخل في تصنيع الحمض النووي، ونقصه يسبب أنيميا ضخمة الأرومات واعتلالًا عصبيًا.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Cobalamin (vitamin B12) participates in DNA synthesis; deficiency can cause megaloblastic anemia and neuropathy"
+ },
+ {
+  "ar": "مضاد أكسدة",
+  "en": "Antioxidant",
+  "definition": "يعمل كمضاد أكسدة يحمي الدهون في أغشية الخلايا من التلف التأكسدي، ويحمي خلايا الدم الحمراء من التكسر.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "An antioxidant protects cell-membrane lipids from oxidative damage and can protect red blood cells from breakdown"
+ },
+ {
+  "ar": "نقص الفيتامين",
+  "en": "Vitamin deficiency",
+  "definition": "ولهذا فإن مرض الكلى المزمن يسبب نقص الفيتامين النشط حتى مع تعرض كافٍ للشمس، ويظهر ذلك في صورة لين عظمي.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Vitamin deficiency is an inadequate supply of a vitamin; chronic kidney disease can cause deficiency of the active form of vitamin D even with adequate sun exposure"
+ },
+ {
+  "ar": "تسمم فيتاميني",
+  "en": "Vitamin toxicity",
+  "definition": "تسمم فيتاميني: ارتفاع الفيتامينات الذائبة في الدهون لمستويات ضارة بسبب جرعات المكملات، لا الغذاء المتوازن.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Vitamin toxicity is a harmful increase in fat-soluble vitamin levels due to excessive supplements rather than a balanced diet"
+ },
+ {
+  "ar": "سوء امتصاص",
+  "en": "Malabsorption",
+  "definition": "نادر عند البالغين الأصحاء، وقد يظهر عند وجود سوء امتصاص للدهون أو أمراض معينة، ويظهر كتحلل في خلايا الدم الحمراء وضعف عصبي في حالات نادرة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Malabsorption is impaired absorption of nutrients; fat malabsorption or certain diseases can be associated with red-cell breakdown and, rarely, neurologic weakness"
+ },
+ {
+  "ar": "الإسقربوط",
+  "en": "Scurvy",
+  "definition": "يسبب مرض الإسقربوط: نزف لثة، وسهولة تكدم، وبطء التئام الجروح، وألم في الأطراف، وضعف عام.",
+  "chapters": [
+   5
+  ],
+  "aliases": [
+   "إسقربوط"
+  ],
+  "definitionEn": "Scurvy is vitamin C deficiency, which can cause gingival bleeding, easy bruising, delayed wound healing, limb pain, and general weakness"
+ },
+ {
+  "ar": "لين العظام",
+  "en": "Rickets",
+  "definition": "عند الأطفال يسبب لين العظام وتشوهها، وعند الكبار يسبب ضعف العظم وزيادة الكسور.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Rickets is a childhood disorder that causes soft, deformed bones; in adults, vitamin D deficiency can cause weak bones and increased fractures"
+ },
+ {
+  "ar": "جفاف الملتحمة",
+  "en": "Xerophthalmia",
+  "definition": "يسبب جفاف الملتحمة والقرنية وتقرحاتها في الحالات الشديدة، ويسبب جفاف الأغشية المخاطية وتأخر النمو، ويزيد خطر العدوى.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Xerophthalmia is dryness of the conjunctiva and cornea that can progress to corneal ulceration; it may also involve dry mucous membranes, delayed growth, and increased infection risk"
+ },
+ {
+  "ar": "العشى الليلي",
+  "en": "Night blindness",
+  "definition": "العشى الليلي: ضعف الرؤية في الضوء الخافت، ومن أعراض نقص فيتامين A.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Night blindness is difficulty seeing in dim light and can be a symptom of vitamin A deficiency"
+ },
+ {
+  "ar": "فقر الدم كبير الخلايا",
+  "en": "Megaloblastic anemia",
+  "definition": "فقر الدم كبير الخلايا: أنيميا يسببها نقص B12 أو الفولات، لأن كليهما يدخل في تصنيع الحمض النووي.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Megaloblastic anemia is anemia caused by vitamin B12 or folate deficiency, since both are involved in DNA synthesis"
+ },
+ {
+  "ar": "عوامل التجلط",
+  "en": "Clotting factors",
+  "definition": "ضروري لتصنيع بعض عوامل التجلط في الكبد، ولهذا فإن نقصه يسبب نزفًا.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Clotting factors are proteins whose production in the liver depends in part on vitamin K; deficiency can cause bleeding"
+ },
+ {
+  "ar": "تمعدن العظم",
+  "en": "Bone mineralization",
+  "definition": "وفي طب الأسنان، الفيتامينات ليست موضوعًا نظريًا بعيدًا: نقص فيتامين C يظهر كنزف لثة، ونقص فيتامين D يؤثر على تمعدن العظم والأسنان، ونقص بعض فيتامينات B يظهر كالتهاب في اللسان والأغشية، ونقص فيتامين K يظهر كنزف.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Bone mineralization is the process affected by vitamin D deficiency, which can also affect mineralization of teeth"
+ },
+ {
+  "ar": "الهيدروكسيل",
+  "en": "Hydroxylation",
+  "definition": "ضروري لتصنيع الكولاجين، لأنه يساعد في إضافة مجموعات الهيدروكسيل إلى الأحماض الأمينية في سلسلة الكولاجين.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Hydroxylation is the addition of hydroxyl groups to amino acids in the collagen chain, a process requiring vitamin C"
+ },
+ {
+  "ar": "الظهارة الفموية",
+  "en": "Oral epithelium",
+  "definition": "نقصه يضعف سلامة الظهارة الفموية وقد يؤثر على نمو الأسنان، ولهذا يُسأل عن النظام الغذائي في حالات جفاف الفم وتقرحاته المتكررة.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "The oral epithelium is the epithelial lining of the mouth, whose integrity can be weakened by vitamin deficiency"
+ },
+ {
+  "ar": "التهاب اللسان",
+  "en": "Glossitis",
+  "definition": "نزف اللثة التلقائي، والتهاب اللسان، وتشقق زوايا الفم، وتأخر التئام الأنسجة بعد الخلع، كلها علامات قد تكون أول ما يراه طبيب الأسنان قبل أي طبيب آخر.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Glossitis is inflammation of the tongue"
+ },
+ {
+  "ar": "حرقة الفم",
+  "en": "Burning mouth",
+  "definition": "حرقة الفم: إحساس حارق متكرر في اللسان أو الفم بلا سبب موضعي، ويُسأل فيه عن B12 والفولات وأمراض الدم.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Burning mouth is a recurrent burning sensation in the tongue or mouth without a local cause; evaluation may include questions about vitamin B12, folate, and blood disorders"
+ },
+ {
+  "ar": "تقرح فموي",
+  "en": "Oral ulcer",
+  "definition": "تقرح فموي: تقرحات متكررة في الفم، تُقيَّم فيها التغذية ويُسأل عن الحديد والفيتامينات.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "An oral ulcer is an open sore in the mouth; recurrent ulcers may prompt assessment of nutrition, iron, and vitamin intake"
+ },
+ {
+  "ar": "نزف اللثة",
+  "en": "Gingival bleeding",
+  "definition": "نزف اللثة عند نقص فيتامين C ليس بسبب الجير، ولهذا فإن مريضًا عنده نزف لثة مع سهولة تكدم وتغذية سيئة يحتاج سؤالًا غذائيًا وتحويلًا طبيًا، لا مجرد تنظيف.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Gingival bleeding due to vitamin C deficiency is not caused by calculus; bleeding with easy bruising and poor nutrition warrants dietary assessment and medical referral"
+ },
+ {
+  "ar": "المكملات الغذائية",
+  "en": "Dietary supplements",
+  "definition": "المكملات الغذائية: منتجات تُؤخذ لتعويض نقص، ولا تُقرر إلا بعد تقييم طبي عند وجود دليل على النقص.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Dietary supplements are products taken to address a deficiency and should be decided on after medical assessment when there is evidence of deficiency"
+ },
+ {
+  "ar": "الأغذية المدعمة",
+  "en": "Fortified foods",
+  "definition": "يوجد في الأسماك الدهنية وصفار البيض والزبد والأغذية المدعمة، ويُصنع في الجلد عند التعرض لأشعة الشمس فوق البنفسجية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Fortified foods are listed among sources of vitamin D, alongside fatty fish, egg yolk, and butter"
+ },
+ {
+  "ar": "بري بري",
+  "en": "Beriberi",
+  "definition": "بري بري: مرض نقص الثيامين (B1)، ويظهر بتعب واضطراب عصبي.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Beriberi is a thiamine (vitamin B1) deficiency disease that can cause fatigue and neurologic disturbance"
+ },
+ {
+  "ar": "بلاجرا",
+  "en": "Pellagra",
+  "definition": "بلاجرا: مرض نقص النياسين (B3)، ويظهر بأعراض جلدية وهضمية وعصبية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Pellagra is a niacin (vitamin B3) deficiency disease with skin, digestive, and nervous-system manifestations"
+ },
+ {
+  "ar": "تلين العظام",
+  "en": "Osteomalacia",
+  "definition": "تلين العظام: نقص تمعدن العظم في الكبار، وسببه نقص فيتامين D.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Osteomalacia is impaired bone mineralization in adults caused by vitamin D deficiency"
+ },
+ {
+  "ar": "بيريدوكسين",
+  "en": "Pyridoxine",
+  "definition": "بيريدوكسين: فيتامين B6 يدخل في نقل المجموعات الأمينية وتصنيع بعض الناقلات العصبية.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Pyridoxine (vitamin B6) participates in amino-group transfer and the synthesis of some neurotransmitters"
+ },
+ {
+  "ar": "العامل الداخلي",
+  "en": "Intrinsic factor",
+  "definition": "فيتامين B12 يحتاج العامل الداخلي الذي تفرزه خلايا المعدة، وبدونه لا يمتص مهما كان المأخوذ في الغذاء.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "Intrinsic factor is secreted by stomach cells and is required for vitamin B12 absorption"
+ },
+ {
+  "ar": "مضاد فيتامين ك",
+  "en": "Vitamin K antagonist",
+  "definition": "مضاد فيتامين ك: دواء مضاد للتجلط يعمل بتقليل تفعيل عوامل التجلط التي يعتمد عليها فيتامين ك.",
+  "chapters": [
+   5
+  ],
+  "definitionEn": "A vitamin K antagonist is an anticoagulant drug that reduces activation of vitamin K-dependent clotting factors"
+ },
+ {
+  "ar": "حمض نووي ديؤكسي ريبوزي",
+  "en": "DNA",
+  "definition": "حمض نووي ديؤكسي ريبوزي: الجزيء الذي يخزن المعلومات الوراثية في الخلية، لولب مزدوج من نيوكليوتيدات.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "DNA is the cell's hereditary-information storage molecule, a double helix made of nucleotides"
+ },
+ {
+  "ar": "حمض نووي ريبوزي",
+  "en": "RNA",
+  "definition": "حمض نووي ريبوزي (RNA): الجزيء الذي ينقل المعلومات من DNA إلى البروتين.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "RNA carries information from DNA toward protein synthesis"
+ },
+ {
+  "ar": "نيوكليوتيدة",
+  "en": "Nucleotide",
+  "definition": "وحدة بناء DNA: سكر خمسي الكربون (ديؤكسي ريبوز) وفوسفات وقاعدة نيتروجينية.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A nucleotide, the building block of DNA, consists of a five-carbon sugar (deoxyribose), a phosphate group, and a nitrogenous base"
+ },
+ {
+  "ar": "قاعدة نيتروجينية",
+  "en": "Nitrogenous base",
+  "definition": "جزء من النيوكليوتيدة؛ في DNA أربع قواعد: أدينين وجوانين بحلقتين، وثايمين وسيتوزين بحلقة واحدة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A nitrogenous base is part of a nucleotide; DNA contains adenine and guanine, which have two rings, and thymine and cytosine, which have one ring"
+ },
+ {
+  "ar": "أدينين",
+  "en": "Adenine",
+  "definition": "قاعدة بيورين بحلقتين، وبترتبط بالثايمين في DNA.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Adenine is a two-ring purine base that pairs with thymine in DNA"
+ },
+ {
+  "ar": "ثايمين",
+  "en": "Thymine",
+  "definition": "قاعدة بيريميدين بحلقة واحدة، وبترتبط بالأدينين في DNA، ويقابلها اليوراسيل في RNA.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Thymine is a one-ring pyrimidine base that pairs with adenine in DNA; uracil takes its place in RNA"
+ },
+ {
+  "ar": "جوانين",
+  "en": "Guanine",
+  "definition": "قاعدة بيورين بحلقتين، وبترتبط بالسيتوزين.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Guanine is a two-ring purine base that pairs with cytosine"
+ },
+ {
+  "ar": "سيتوزين",
+  "en": "Cytosine",
+  "definition": "قاعدة بيريميدين بحلقة واحدة، وبترتبط بالجوانين.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Cytosine is a one-ring pyrimidine base that pairs with guanine"
+ },
+ {
+  "ar": "يوراسيل",
+  "en": "Uracil",
+  "definition": "القاعدة اللي بتقابل الثايمين في RNA.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Uracil is the RNA base that corresponds to thymine in DNA"
+ },
+ {
+  "ar": "ازدواج قاعدي",
+  "en": "Base pairing",
+  "definition": "ازدواج قاعدي: ارتباط ثابت بين القواعد: الأدينين مع الثايمين برابطتين، والجوانين مع السيتوزين بثلاث.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Base pairing is the specific association of bases: adenine with thymine through two bonds and guanine with cytosine through three"
+ },
+ {
+  "ar": "حلزون مزدوج",
+  "en": "Double helix",
+  "definition": "الشريطان يلتفان حول محور مشترك في شكل حلزون مزدوج، واتجاه الشريطين متضاد.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The DNA strands wind around a common axis in a double helix and run in opposite directions"
+ },
+ {
+  "ar": "تضاعف",
+  "en": "Replication",
+  "definition": "تضاعف DNA: الشريطان بينفصلوا وكل شريط بيبقى قالب لشريط جديد مكمل، فالناتج جزيئتان كل واحدة فيها شريط قديم وشريط جديد.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "DNA replication separates the two strands, each of which serves as a template for a complementary strand, producing two molecules with one old and one new strand each"
+ },
+ {
+  "ar": "نصف محافظ",
+  "en": "Semiconservative",
+  "definition": "القول بأن التضاعف محافظ تمامًا بدلًا من نصف محافظ.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Semiconservative replication produces DNA molecules, each containing one parental strand and one newly synthesized strand"
+ },
+ {
+  "ar": "إنزيم فك الالتفاف",
+  "en": "Helicase",
+  "definition": "إنزيم فك الالتفاف: إنزيم يفصل سلسلتي الحمض النووي ويفتح شوكة التضاعف.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Helicase is an enzyme that separates the two nucleic-acid strands and opens the replication fork"
+ },
+ {
+  "ar": "بادئ",
+  "en": "Primer",
+  "definition": "إنزيم يفك الالتفاف ويفصل الشريطين، وإنزيم يبني بادئًا قصيرًا، وإنزيم يضيف النيوكليوتيدات في اتجاه محدد، وإنزيم يلحم القطع المتقطعة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A primer is a short sequence made to provide a starting point for DNA synthesis"
+ },
+ {
+  "ar": "إنزيم البلمرة",
+  "en": "Polymerase",
+  "definition": "إنزيم البلمرة: إنزيم يبني سلسلة جديدة بإضافة نيوكليوتيدات على قالب، ويُستخدم في التضاعف والنسخ وPCR.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A polymerase is an enzyme that builds a new chain by adding nucleotides using a template; polymerases are used in replication, transcription, and PCR"
+ },
+ {
+  "ar": "ليجاز",
+  "en": "Ligase",
+  "definition": "ليجاز: إنزيم يلحم القطع المتقطعة في الحمض النووي، كإغلاق الفجوات أثناء التضاعف. فئة من الإنزيمات تصنف بحسب تحفيزها تكوين الروابط.",
+  "chapters": [
+   4,
+   6
+  ],
+  "aliases": [
+   "إنزيم الربط"
+  ],
+  "syn": [
+   "Ligases",
+   "إنزيمات تكوين الروابط"
+  ],
+  "definitionEn": "A ligase is an enzyme that joins discontinuous DNA fragments, such as by sealing gaps during replication"
+ },
+ {
+  "ar": "نسخ",
+  "en": "Transcription",
+  "definition": "نسخ تسلسل DNA إلى RNA.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Transcription is the copying of a DNA sequence into RNA"
+ },
+ {
+  "ar": "ترجمة",
+  "en": "Translation",
+  "definition": "ترجمة: قراءة الريبوسوم لرسالة RNA في صورة ثلاثيات، فيبني سلسلة من الأحماض الأمينية.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Translation is the ribosome's reading of RNA in three-base units to build an amino-acid chain"
+ },
+ {
+  "ar": "شفرة وراثية",
+  "en": "Genetic code",
+  "definition": "شفرة وراثية: ثلاثيات القواعد التي تدل كل واحدة على حمض أميني أو إشارة توقف، وهي واحدة في الكائنات تقريبًا.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The genetic code is the set of base triplets, each specifying an amino acid or a stop signal, and is nearly universal among organisms"
+ },
+ {
+  "ar": "كودون",
+  "en": "Codon",
+  "definition": "كودون: ثلاثية من القواعد في الحمض النووي الريبوزي تدل على حمض أميني أو إشارة توقف.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A codon is a three-base sequence in RNA that specifies an amino acid or a stop signal"
+ },
+ {
+  "ar": "ريبوسوم",
+  "en": "Ribosome",
+  "definition": "تخرج الرسالة إلى السيتوبلازم حيث يقرأها الريبوسوم في صورة ثلاثيات من القواعد، وكل ثلاثية تدل على حمض أميني معين أو على إشارة توقف.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A ribosome reads the RNA message in the cytoplasm as base triplets, each of which specifies an amino acid or a stop signal"
+ },
+ {
+  "ar": "تداخل RNA",
+  "en": "RNA splicing",
+  "definition": "تداخل RNA: قطع الأجزاء غير المشفرة من الرسالة ولحم المشفرة قبل خروجها من النواة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "RNA splicing removes non-coding segments from a message and joins the coding segments before it leaves the nucleus"
+ },
+ {
+  "ar": "طفرة",
+  "en": "Mutation",
+  "definition": "الطفرة تغير في تسلسل القواعد، وقد تكون تبديلًا لقاعدة واحدة أو حذفًا أو إضافة. تغير في شكل الموقع النشط للإنزيم البكتيري قد يمنع ارتباط الدواء به.",
+  "chapters": [
+   4,
+   6
+  ],
+  "definitionEn": "A mutation is a change in the sequence of bases, such as a substitution, deletion, or insertion"
+ },
+ {
+  "ar": "طفرة صامتة",
+  "en": "Silent mutation",
+  "definition": "طفرة ما بتغيّرش الحمض الأميني، فما بيظهرش لها أثر في البروتين.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A silent mutation does not change the amino acid and therefore has no apparent effect on the protein"
+ },
+ {
+  "ar": "حذف",
+  "en": "Deletion",
+  "definition": "حذف قاعدة أو أكتر من التسلسل؛ ولو مش من مضاعفات ثلاثة بتزيح إطار القراءة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A deletion removes one or more bases from a sequence; if the number is not a multiple of three, it shifts the reading frame"
+ },
+ {
+  "ar": "إصلاح الحمض النووي",
+  "en": "DNA repair",
+  "definition": "إصلاح الحمض النووي: إنزيمات تكتشف الخطأ في الحمض النووي وتصلحه قبل أن يثبت كطفرة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "DNA repair is the correction of errors in DNA by enzymes before they become fixed as mutations"
+ },
+ {
+  "ar": "تفاعل البلمرة المتسلسل",
+  "en": "PCR",
+  "definition": "تفاعل البلمرة المتسلسل: تقنية تضاعف قطعة معينة من DNA ملايين المرات بتسخين وتبريد متكرر.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "PCR is a technique that amplifies a selected DNA segment millions of times through repeated heating and cooling"
+ },
+ {
+  "ar": "هلام أجاروز",
+  "en": "Agarose gel",
+  "definition": "هلام أجاروز: هلام يوضع فيه الحمض النووي ويُسلَّط عليه مجال كهربي، فتتحرك القطع بحسب حجمها.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "An agarose gel is a gel used to separate DNA in an electric field, with DNA fragments moving according to size"
+ },
+ {
+  "ar": "جين",
+  "en": "Gene",
+  "definition": "وهذا المسار من الجين إلى البروتين هو أساس فهم الوراثة والأمراض والتحاليل الحديثة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A gene is a unit of hereditary information whose expression can lead from DNA to protein"
+ },
+ {
+  "ar": "جينوم",
+  "en": "Genome",
+  "definition": "والاختلافات بين الأفراد تنتج عن اختلاف في قواعد قليلة موزعة في الجينوم، وهي التي تُستخدم في البصمة الوراثية.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A genome is an organism's complete genetic material; differences in a few of its bases can be used in genetic fingerprinting"
+ },
+ {
+  "ar": "مقاومة المضادات الحيوية",
+  "en": "Antibiotic resistance",
+  "definition": "مقاومة المضادات الحيوية تنتج عن طفرات في جينات البكتيريا أو عن انتقال جينات المقاومة بينها، ولهذا فإن وصف المضاد بلا دليل يسرّع المشكلة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Antibiotic resistance can result from mutations in bacterial genes or transfer of resistance genes between bacteria"
+ },
+ {
+  "ar": "بكتيريا الجيوب اللثوية",
+  "en": "Periodontal pathogens",
+  "definition": "بكتيريا الجيوب اللثوية: ميكروبات تُكشف في جيوب اللثة بالتقنية الجزيئية.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Periodontal pathogens are microorganisms detected in periodontal pockets by molecular techniques"
+ },
+ {
+  "ar": "خلل تكوّن المينا",
+  "en": "Amelogenesis imperfecta",
+  "definition": "فهم الطفرات يفسر بعض الأمراض الوراثية التي تظهر في الفم، مثل خلل تكوّن المينا وبعض اضطرابات النسيج الضام.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Amelogenesis imperfecta is an inherited disorder of enamel formation that can be understood through genetic mutations"
+ },
+ {
+  "ar": "تحليل جيني",
+  "en": "Genetic testing",
+  "definition": "طبيب الأسنان يلاحظ ويحوّل، ولا يطلب تحليلًا جينيًا من تلقاء نفسه، ولا يفسر نتيجة تحليل جيني لمريض، لأن ذلك تخصص آخر ومسؤولية أخرى.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Genetic testing analyzes genetic material; the chapter notes that dentists observe and refer rather than independently order or interpret such testing"
+ },
+ {
+  "ar": "نقرس",
+  "en": "Gout",
+  "definition": "والنقرس هو التهاب المفاصل الناتج عن الترسيب ده، وأشهر مكان فيه مفصل الإصبع الكبير، والأزمة بتتأجج بأكل اللحوم الحمراء والأحشاء والكحول.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Gout is inflammation of joints caused by deposition of urate crystals, commonly affecting the joint of the big toe"
+ },
+ {
+  "ar": "حمض اليوريك",
+  "en": "Uric acid",
+  "definition": "ناتج هدم البيورين في الجسم، ضعيف الذوبان، ولما يزيد تركيزه بيترسب بلورات يورات في المفاصل والكلى.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Uric acid is a product of purine breakdown that is poorly soluble and can form urate crystals in joints and kidneys when its concentration rises"
+ },
+ {
+  "ar": "بيورين",
+  "en": "Purine",
+  "definition": "قاعدة بحلقتين (أدينين وجوانين)، والجسم بيهدمها إلى حمض اليوريك.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A purine is a two-ring nitrogenous base; adenine and guanine are purines that the body breaks down to uric acid"
+ },
+ {
+  "ar": "بيريميدين",
+  "en": "Pyrimidine",
+  "definition": "بيريميدين: قاعدة نيتروجينية بحلقة واحدة، وهي السيتوزين والثايمين واليوراسيل.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "A pyrimidine is a one-ring nitrogenous base; cytosine, thymine, and uracil are pyrimidines"
+ },
+ {
+  "ar": "مسار الإنقاذ",
+  "en": "Salvage pathway",
+  "definition": "إعادة استخدام قواعد جاهزة لبناء النيوكليوتيدات، وبيعتمد على إنزيم HGPRT، وهو أوفر للطاقة من البناء من الصفر.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "The salvage pathway reuses preformed bases to build nucleotides through the HGPRT enzyme and uses less energy than synthesis from scratch"
+ },
+ {
+  "ar": "متلازمة ليش-نيهان",
+  "en": "Lesch-Nyhan syndrome",
+  "definition": "وأسبابه الوراثية نقص إفراز اليوريك من الكلى أو زيادة إنتاجه، ومن الأمراض الوراثية الشهيرة متلازمة ليش-نيهان الناتجة عن نقص إنزيم HGPRT.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Lesch-Nyhan syndrome is an inherited disorder caused by deficiency of the HGPRT enzyme"
+ },
+ {
+  "ar": "ألوبيورينول",
+  "en": "Allopurinol",
+  "definition": "دواء بيقلل إنتاج حمض اليوريك بتثبيط إنزيم الزانثين أوكسيديز.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Allopurinol is a drug that reduces uric acid production by inhibiting xanthine oxidase"
+ },
+ {
+  "ar": "كولشيسين",
+  "en": "Colchicine",
+  "definition": "دواء بيقلل الالتهاب أثناء أزمة النقرس.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Colchicine is a drug that reduces inflammation during an acute gout attack"
+ },
+ {
+  "ar": "درجة الانصهار",
+  "en": "Melting temperature (Tm)",
+  "definition": "درجة الانصهار بتقيس محتوى الجوانين والسيتوزين، والإصلاح بأنواعه هو اللي بيحفظ النص.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Melting temperature (Tm) is a measure related to the guanine-cytosine content of DNA"
+ },
+ {
+  "ar": "إصلاح عدم التطابق",
+  "en": "Mismatch repair",
+  "definition": "إصلاح عدم التطابق: بيمسك الخطأ اللي فات من البلمرة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Mismatch repair detects and corrects errors left behind during DNA polymerization"
+ },
+ {
+  "ar": "إصلاح النيوكليوتيد",
+  "en": "Nucleotide excision repair",
+  "definition": "نظام إصلاح بيمسك التلف الكبير زي دايمرات الأشعة فوق البنفسجية، ونقصه بيسبب جفاف الجلد المصطبغ.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Nucleotide excision repair removes bulky DNA damage such as ultraviolet-induced dimers; deficiency causes xeroderma pigmentosum"
+ },
+ {
+  "ar": "جفاف الجلد المصطبغ",
+  "en": "Xeroderma pigmentosum",
+  "definition": "مرض وراثي ناتج عن نقص إصلاح النيوكليوتيد، وبيزود خطر سرطان الجلد.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "Xeroderma pigmentosum is an inherited disorder caused by deficient nucleotide-excision repair and associated with increased skin-cancer risk"
+ },
+ {
+  "ar": "سلامة المعمل",
+  "en": "Laboratory safety",
+  "definition": "سلامة المعمل: قواعد تمنع الإصابة والعدوى والتعرض للمواد الخطرة داخل المعمل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Laboratory safety consists of rules that prevent injury, infection, and exposure to hazardous materials in the laboratory"
+ },
+ {
+  "ar": "ماصة أوتوماتيك",
+  "en": "Automatic pipet",
+  "definition": "الجهاز الأكتر دقة لنقل الأحجام الصغيرة وعمل التخفيفات الدقيقة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "An automatic pipet is a highly precise device for transferring small volumes and making accurate dilutions"
+ },
+ {
+  "ar": "دورق معياري",
+  "en": "Volumetric flask",
+  "definition": "يُستخدم لعمل تخفيفات دقيقة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A volumetric flask is used to prepare accurate dilutions"
+ },
+ {
+  "ar": "أسطوانة مدرجة",
+  "en": "Graduated cylinder",
+  "definition": "يُستخدم لقياس أحجام مختلفة من السوائل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A graduated cylinder is used to measure different volumes of liquid"
+ },
+ {
+  "ar": "يورينوميتر",
+  "en": "Urinometer",
+  "definition": "الخلاصة في سطر: اليورينوميتر مالوش علاقة بالدم، ده بتاع البول والكثافة النوعية.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A urinometer is used to measure urine specific gravity, not blood"
+ },
+ {
+  "ar": "حمام مائي",
+  "en": "Water bath",
+  "definition": "حمام مائي: جهاز يوفّر درجة حرارة ثابتة للتفاعل.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A water bath is a device that maintains a constant temperature for a reaction"
+ },
+ {
+  "ar": "سنترة",
+  "en": "Centrifuge",
+  "definition": "سنترة: تدوير العينات بسرعات عالية لفصل مكوناتها.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A centrifuge spins samples at high speed to separate their components"
+ },
+ {
+  "ar": "اختبار مسح",
+  "en": "Screening test",
+  "definition": "اختبار مسح: اختبار لمرض شائع أو مهدد للحياة، يكون حساسًا ونوعيًا وسهلًا ومقبولًا، وفيه متابعة متاحة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "A screening test is used for a common or life-threatening disease and should be sensitive, specific, simple, acceptable, and supported by follow-up"
+ },
+ {
+  "ar": "أخطاء ما قبل التحليل",
+  "en": "Pre-analytical errors",
+  "definition": "والأسئلة دي بتتكرر بنفس صياغتها في الامتحان العملي: «الجهاز الأكتر دقة لنقل الأحجام الدقيقة هو…»، «اذكر سببين لأخطاء ما قبل التحليل»، «اختبار المسح الجيد لازم يكون…».",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Pre-analytical errors are errors that occur before laboratory analysis"
+ },
+ {
+  "ar": "تباين بيولوجي",
+  "en": "Biological variation",
+  "definition": "تباين بيولوجي: اختلاف طبيعي في نتيجة التحليل بين شخص وآخر أو من وقت لآخر.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Biological variation is the natural variation in a test result between people or at different times"
+ },
+ {
+  "ar": "بندكت",
+  "en": "Benedict’s test",
+  "definition": "اختبار بندكت (Benedict’s test) غير نوعي: الفركتوز والجالاكتوز واللاكتوز والبنتوزات وحتى فيتامين C بيدوا نتيجة إيجابية.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Benedict’s test is non-specific; fructose, galactose, lactose, pentoses, and even vitamin C can give a positive result"
+ },
+ {
+  "ar": "جلوكوزيوريا",
+  "en": "Glycosuria",
+  "definition": "ظهور الجلوكوز في البول اسمه جلوكوزيوريا (glycosuria).",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Glycosuria is the presence of glucose in urine"
+ },
+ {
+  "ar": "بروتينيوريا",
+  "en": "Proteinuria",
+  "definition": "البروتينيوريا الحميدة (benign proteinuria): مؤقت ومش مرتبط بمرض كلوي، وبيحصل بعد مجهود شديد أو حمام بارد.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Benign proteinuria is temporary and not associated with kidney disease; it can occur after strenuous exercise or a cold bath"
+ },
+ {
+  "ar": "هيماتيوريا",
+  "en": "Hematuria",
+  "definition": "وجود الدم معناه هيماتيوريا (كريات حمراء سليمة) أو هيموجلوبينيوريا (هيموجلوبين في البول).",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Hematuria is the presence of intact red blood cells in urine, whereas hemoglobinuria is the presence of hemoglobin in urine"
+ },
+ {
+  "ar": "الكثافة النوعية",
+  "en": "Specific gravity",
+  "definition": "والشابتر ده هو اللي بيفسّر أسئلة الامتحان العملي عن أنواع العينات والحجم واللون والرائحة والكثافة النوعية والجلوكوز والبروتين والكيتونات والدم.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Specific gravity is a urine property assessed in urinalysis"
+ },
+ {
+  "ar": "قلة البول",
+  "en": "Oliguria",
+  "definition": "قلة البول (oliguria): أسبابها انخفاض ضغط الدم، الصدمة، النزيف، والحرمان من السوائل.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Oliguria is reduced urine output; causes listed include low blood pressure, shock, bleeding, and fluid deprivation"
+ },
+ {
+  "ar": "كثرة البول",
+  "en": "Polyuria",
+  "definition": "كثرة البول (polyuria): أسبابها داء السكري، شرب سوائل زيادة، مدرات البول، ونقص الهرمون المضاد للإدرار (ADH).",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Polyuria is increased urine output; causes listed include diabetes mellitus, excess fluid intake, diuretics, and deficiency of antidiuretic hormone"
+ },
+ {
+  "ar": "عكارة البول",
+  "en": "Cloudy urine",
+  "definition": "عكارة البول: مظهر عكر بدل الصافي، وأسبابه خلايا صديدية أو بكتيريا وفطريات أو دهن.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Cloudy urine has a turbid rather than clear appearance; causes include pus cells, bacteria, fungi, or fat"
+ },
+ {
+  "ar": "عتبة الكلية",
+  "en": "Renal threshold",
+  "definition": "عتبة الكلية: مستوى الجلوكوز في الدم الذي يبدأ بعده ظهوره في البول، حوالي 180 مجم/دل.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "The renal threshold is the blood glucose level above which glucose begins to appear in urine, approximately 180 mg/dL"
+ },
+ {
+  "ar": "محلّي",
+  "en": "Sweetener",
+  "definition": "الخلاصة في سطر: سكر بيسبب تسوس، ومحلّي مش بيتخمر، وبوليمر بحري بيتحول لمادة طبعات.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "A sweetener is a substance used to provide sweetness; the chapter contrasts cariogenic sugar with a non-fermentable sweetener"
+ },
+ {
+  "ar": "محلّي مغذٍ",
+  "en": "Nutritive sweetener",
+  "definition": "محلّي مغذٍ: محلٍّ يعطي طاقة، ويشمل السكريات والكحوليات السكرية.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "A nutritive sweetener provides energy and includes sugars and sugar alcohols"
+ },
+ {
+  "ar": "محلّي غير مغذٍ",
+  "en": "Nonnutritive sweetener",
+  "definition": "محلّي غير مغذٍ: محلٍّ يعطي طعمًا حلوًا بلا طاقة وبكمية صغيرة.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "A nonnutritive sweetener provides a sweet taste without energy and is used in a small amount"
+ },
+ {
+  "ar": "ألجينات",
+  "en": "Alginate",
+  "definition": "المحلّيات والألجينات والكيتوزان هي الجزء اللي بيربط الكيمياء الحيوية بطب الأسنان مباشرة: إيه اللي بيسبب التسوس من السكر، وإيه البديل اللي مش بيتخمر، وإيه المادة اللي بتتاخد بيها طبعات الفم.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Alginate is a material used to take oral impressions"
+ },
+ {
+  "ar": "كيتوزان",
+  "en": "Chitosan",
+  "definition": "مشتق من الكيتين، وله سبعة تطبيقات سنية مذكورة في الفصل.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Chitosan is derived from chitin and has seven dental applications described in the chapter"
+ },
+ {
+  "ar": "حمض المانورونيك",
+  "en": "Mannuronic acid",
+  "definition": "مكون من حمض الجيولورونيك (guluronic) وحمض المانورونيك (mannuronic).",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Mannuronic acid is one of the two components of alginate, together with guluronic acid"
+ },
+ {
+  "ar": "إنزيم وظيفي",
+  "en": "Functional plasma enzyme",
+  "definition": "إنزيم وظيفي: إنزيم موجود في البلازما طول الوقت ومادته موجودة فيها، كإنزيمات التجلط.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "A functional plasma enzyme is normally present in plasma along with its substrate, as are clotting enzymes"
+ },
+ {
+  "ar": "إنزيم غير وظيفي",
+  "en": "Non-functional plasma enzyme",
+  "definition": "إنزيم غير وظيفي: إنزيم تركيزه في البلازما منخفض جدًا مقارنة بالأنسجة، ويرتفع عند تلف الخلايا فيُستخدم للتشخيص.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "A non-functional plasma enzyme is normally present at a much lower concentration in plasma than in tissues and can rise after cell damage, making it useful diagnostically"
+ },
+ {
+  "ar": "كروماتوغرافيا",
+  "en": "Chromatography",
+  "definition": "الكروماتوغرافيا السائلة: تحليل الأحماض الأمينية والببتيدات والبروتينات والهرمونات والفيتامينات والأدوية.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Liquid chromatography is used to analyze amino acids, peptides, proteins, hormones, vitamins, and drugs"
+ },
+ {
+  "ar": "ELISA",
+  "en": "Enzyme-linked immunosorbent assay",
+  "definition": "ELISA اختصار enzyme-linked immunosorbent assay، وبيستخدم لقياس الهرمونات، وعلامات الأورام، والمستضدات البكتيرية والفيروسية، والأجسام المضادة للميكروبات.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Enzyme-linked immunosorbent assay (ELISA) measures hormones, tumor markers, bacterial and viral antigens, and antibodies to microbes"
+ },
+ {
+  "ar": "سبكتروفوتوميتر",
+  "en": "Spectrophotometer",
+  "definition": "السبكتروفوتوميتر (spectrophotometer): تحليل نوعي وكمي في المعمل، زي الجلوكوز والبروتين والكوليسترول والـDNA.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "A spectrophotometer is used for qualitative and quantitative laboratory analysis, including glucose, protein, cholesterol, and DNA"
+ },
+ {
+  "ar": "PCR",
+  "en": "Polymerase chain reaction",
+  "definition": "والامتحان العملي بيسأل عن الإنزيمات اللي بتزيد في احتشاء القلب وأمراض الكبد، وعن الاستخدامات العلاجية للإنزيمات، وعن تقنيات المعمل من الرحلان الكهربي لـPCR.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Polymerase chain reaction is a laboratory technique discussed alongside electrophoresis for molecular analysis"
+ },
+ {
+  "ar": "RFLP",
+  "en": "Restriction fragment length polymorphism",
+  "definition": "RFLP هضم الـDNA بإنزيمات نوعية وفصل القطع بالرحلان.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Restriction fragment length polymorphism (RFLP) involves digesting DNA with specific enzymes and separating the fragments by electrophoresis"
+ },
+ {
+  "ar": "CK-MB",
+  "en": "Creatine kinase MB",
+  "definition": "CK-MB: الشكل القلبي من كرياتين كيناز، يرتفع في احتشاء عضلة القلب ويظهر في الدم قبل AST وLDH.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Creatine kinase MB (CK-MB) is the cardiac form of creatine kinase; it rises in myocardial infarction and appears in blood before AST and LDH"
+ },
+ {
+  "ar": "يوريكاز",
+  "en": "Uricase",
+  "definition": "الخلاصة في سطر: ستة إنزيمات بستة استخدامات علاجية، والنقرس لليوريكاز.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Uricase is an enzyme used therapeutically in gout"
+ },
+ {
+  "ar": "مركبات عضوية",
+  "definition": "مركبات تتكون منها الكربوهيدرات مع الكربون والهيدروجين والأكسجين.",
+  "chapters": [
+   1
+  ],
+  "en": "Organic compounds",
+  "definitionEn": "Organic compounds are compounds made of carbon, hydrogen, and oxygen, including carbohydrates"
+ },
+ {
+  "ar": "التحلل المائي",
+  "en": "hydrolysis",
+  "definition": "عملية تنتج فيها الكربوهيدرات أو مركباتها عند التحلل بالماء.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Hydrolysis is the breakdown of carbohydrates or their compounds by water"
+ },
+ {
+  "ar": "التمثيل الضوئي",
+  "en": "photosynthesis",
+  "definition": "العملية التي تتكون فيها الكربوهيدرات في النبات من ثاني أكسيد الكربون والماء.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Photosynthesis is the process by which plants form carbohydrates from carbon dioxide and water"
+ },
+ {
+  "ar": "رايبوز",
+  "definition": "سكر خماسي من نوع الألدوز يدخل في تركيب RNA.",
+  "chapters": [
+   1
+  ],
+  "en": "Ribose",
+  "definitionEn": "Ribose is a five-carbon aldose sugar found in RNA"
+ },
+ {
+  "ar": "ديوكسي رايبوز",
+  "definition": "سكر خماسي من نوع الألدوز يدخل في تركيب DNA.",
+  "chapters": [
+   1,
+   6
+  ],
+  "en": "Deoxyribose",
+  "definitionEn": "Deoxyribose is a five-carbon aldose sugar found in DNA"
+ },
+ {
+  "ar": "جالاكتوز",
+  "definition": "سكر أحادي سداسي من نوع الألدوز، ويدخل مع الجلوكوز في تكوين اللاكتوز.",
+  "chapters": [
+   1,
+   8
+  ],
+  "en": "Galactose",
+  "definitionEn": "Galactose is an aldohexose monosaccharide that combines with glucose to form lactose"
+ },
+ {
+  "ar": "السكريات القليلة التعدد",
+  "en": "Oligosaccharides",
+  "definition": "سكريات تتكون من 3 إلى 10 وحدات سكرية وتشارك في البروتينات السكرية والجليكوليبيدات والتعرف الخلوي والالتصاق.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Oligosaccharides contain 3 to 10 sugar units and participate in glycoproteins, glycolipids, cell recognition, and adhesion"
+ },
+ {
+  "ar": "جليكوليبيدات",
+  "definition": "مركبات تدخل السكريات القليلة التعدد في تركيبها، وترتبط بالتعرف الخلوي والالتصاق.",
+  "chapters": [
+   1
+  ],
+  "en": "Glycolipids",
+  "definitionEn": "Glycolipids are compounds containing oligosaccharides and are associated with cell recognition and adhesion"
+ },
+ {
+  "ar": "بايرانوز",
+  "definition": "شكل حلقي سداسي توجد فيه السكريات السداسية في المحلول.",
+  "chapters": [
+   1
+  ],
+  "en": "Pyranose",
+  "definitionEn": "A pyranose is a six-membered cyclic form in which hexoses occur in solution"
+ },
+ {
+  "ar": "فيورانوز",
+  "definition": "شكل حلقي خماسي توجد فيه السكريات السداسية في المحلول.",
+  "chapters": [
+   1
+  ],
+  "en": "Furanose",
+  "definitionEn": "A furanose is a five-membered cyclic form in which hexoses occur in solution"
+ },
+ {
+  "en": "glycogenesis",
+  "definition": "تصنيع الجليكوجين من الجلوكوز في الإنسان.",
+  "chapters": [
+   1
+  ],
+  "ar": "تصنيع الجليكوجين",
+  "definitionEn": "Glycogenesis is the synthesis of glycogen from glucose in humans"
+ },
+ {
+  "en": "gluconeogenesis",
+  "definition": "تكوين جلوكوز جديد من مواد ليست سكريات.",
+  "chapters": [
+   1
+  ],
+  "ar": "تكوين الجلوكوز الجديد",
+  "definitionEn": "Gluconeogenesis is the formation of new glucose from non-carbohydrate substances"
+ },
+ {
+  "ar": "الانتشار المُسهَّل",
+  "definition": "طريقة انتقال الفركتوز عبر الأمعاء كما يصفها الفصل.",
+  "chapters": [
+   1
+  ],
+  "en": "Facilitated diffusion",
+  "definitionEn": "Facilitated diffusion is the transport mechanism used by fructose to cross the intestine, as described in the chapter"
+ },
+ {
+  "ar": "الانتشار البسيط",
+  "definition": "طريقة نقل ينفي الفصل انتقال الجلوكوز بها في الأمعاء.",
+  "chapters": [
+   1
+  ],
+  "en": "Simple diffusion",
+  "definitionEn": "Simple diffusion is not the mechanism by which glucose crosses the intestine, according to the chapter"
+ },
+ {
+  "ar": "الأنسولين",
+  "definition": "هرمون يخفض سكر الدم ويساعد دخول الجلوكوز إلى الخلايا.",
+  "chapters": [
+   1
+  ],
+  "en": "Insulin",
+  "definitionEn": "Insulin is a hormone that lowers blood glucose and helps glucose enter cells"
+ },
+ {
+  "ar": "الجلوكاجون",
+  "definition": "هرمون يرفع سكر الدم بتحليل الجليكوجين.",
+  "chapters": [
+   1
+  ],
+  "en": "Glucagon",
+  "definitionEn": "Glucagon is a hormone that raises blood glucose by breaking down glycogen"
+ },
+ {
+  "ar": "تسوس",
+  "definition": "مشكلة تصيب الأسنان يرتبط خطرها في الفصل بنوع السكر وتكرار التعرض له.",
+  "chapters": [
+   1,
+   3
+  ],
+  "en": "Caries",
+  "definitionEn": "Caries is a disease of the teeth whose risk is associated with the type of sugar and the frequency of exposure"
+ },
+ {
+  "ar": "اللويحة",
+  "definition": "تجمع بكتيري تساهم السكريات العديدة اللزجة في تكوينه، وتنتج اللويحة أحماضًا تهاجم معادن المينا.",
+  "chapters": [
+   1
+  ],
+  "en": "Plaque",
+  "definitionEn": "Dental plaque is a bacterial accumulation supported by sticky polysaccharides; it produces acids that attack enamel minerals"
+ },
+ {
+  "ar": "فلوريد",
+  "definition": "وسيلة وقاية موضعية يذكرها الفصل ضمن التعامل مع خطر السكر والتسوس.",
+  "chapters": [
+   1,
+   5
+  ],
+  "en": "Fluoride",
+  "definitionEn": "Fluoride is a topical preventive measure discussed in relation to sugar-related caries risk"
+ },
+ {
+  "en": "Streptococcus mutans",
+  "definition": "بكتيريا يذكرها الفصل بوصفها من البكتيريا التي تحول السكروز إلى أحماض وعديد سكاريد خارج الخلية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Streptococcus mutans is an oral bacterium that converts sucrose into acids and extracellular polysaccharides",
+  "ar": "المكورة العقدية الطافرة (Streptococcus mutans)"
+ },
+ {
+  "ar": "عديد السكاريد خارج الخلية",
+  "definition": "عديد سكاريد تبنيه بكتيريا الفم من السكروز ويلتصق بالبلاك.",
+  "chapters": [
+   1
+  ],
+  "en": "Extracellular polysaccharide",
+  "definitionEn": "An extracellular polysaccharide is a polysaccharide made by oral bacteria from sucrose that adheres to plaque"
+ },
+ {
+  "ar": "عدم تحمل اللاكتوز",
+  "definition": "حالة مرتبطة بنقص اللاكتيز وتسبب انتفاخًا وإسهالًا بعد تناول الألبان.",
+  "chapters": [
+   1
+  ],
+  "en": "Lactose intolerance",
+  "definitionEn": "Lactose intolerance is associated with lactase deficiency and can cause bloating and diarrhea after consuming dairy products"
+ },
+ {
+  "ar": "نقص اللاكتيز",
+  "definition": "نقص الإنزيم المرتبط بظهور الانتفاخ والإسهال بعد الألبان في حالة عدم تحمل اللاكتوز.",
+  "chapters": [
+   1
+  ],
+  "en": "Lactase deficiency",
+  "definitionEn": "Lactase deficiency is a lack of the enzyme associated with bloating and diarrhea after dairy consumption in lactose intolerance"
+ },
+ {
+  "ar": "مرض تخزين الجليكوجين",
+  "definition": "مرض يؤثر في الطاقة والنمو.",
+  "chapters": [
+   1
+  ],
+  "en": "Glycogen storage disease",
+  "definitionEn": "Glycogen storage disease is a disorder that affects energy and growth"
+ },
+ {
+  "ar": "الاقتران",
+  "definition": "عملية ارتباط حمض الجلوكورونيك بالسموم والأدوية والبيليروبين لتحويلها إلى مواد ذائبة في الماء تُطرح في البول.",
+  "chapters": [
+   1
+  ],
+  "en": "Conjugation",
+  "definitionEn": "Conjugation links glucuronic acid to toxins, drugs, or bilirubin to make them water-soluble for excretion in urine"
+ },
+ {
+  "ar": "البيليروبين",
+  "definition": "مادة يرتبط بها حمض الجلوكورونيك في الكبد لتحويلها إلى مادة ذائبة في الماء تُطرح في البول.",
+  "chapters": [
+   1
+  ],
+  "en": "Bilirubin",
+  "definitionEn": "Bilirubin is a substance to which glucuronic acid is linked in the liver to make it water-soluble for urinary excretion"
+ },
+ {
+  "ar": "البنتوسيوريا",
+  "definition": "مرض وراثي حميد يظهر عند نقص إنزيم في مسار حمض الجلوكورونيك.",
+  "chapters": [
+   1
+  ],
+  "en": "Pentosuria",
+  "definitionEn": "Pentosuria is a benign inherited disorder associated with deficiency of an enzyme in the glucuronic-acid pathway"
+ },
+ {
+  "ar": "فيوكوز",
+  "definition": "سكر منقوص الأكسجين يدخل في سكريات سطح الخلية وفي تركيب فصائل الدم.",
+  "chapters": [
+   1
+  ],
+  "en": "Fucose",
+  "definitionEn": "Fucose is a deoxy sugar found in cell-surface sugars and in blood-group structures"
+ },
+ {
+  "ar": "جلوكوز أمين",
+  "definition": "سكر أميني يدخل مع الجالاكتوز أمين في تركيب الجليكوز أمينوجليكان.",
+  "chapters": [
+   1
+  ],
+  "en": "Glucosamine",
+  "definitionEn": "Glucosamine is an amino sugar that, with galactosamine, is a component of glycosaminoglycans"
+ },
+ {
+  "ar": "الأجليكون",
+  "definition": "الجزء غير السكري المرتبط بالسكر في جزيء الجليكوسيد.",
+  "chapters": [
+   1
+  ],
+  "en": "Aglycone",
+  "definitionEn": "An aglycone is the non-sugar component linked to the sugar in a glycoside"
+ },
+ {
+  "ar": "ديجيتاليس",
+  "definition": "مثال على جليكوسيدات القلب التي ترتبط بمضخة الصوديوم والبوتاسيوم في عضلة القلب فتقوي الانقباض.",
+  "chapters": [
+   1
+  ],
+  "en": "Digitalis",
+  "definitionEn": "Digitalis is an example of a cardiac glycoside that binds to the sodium-potassium pump in cardiac muscle and strengthens contraction"
+ },
+ {
+  "ar": "مضخة الصوديوم والبوتاسيوم",
+  "definition": "مضخة ترتبط بها جليكوسيدات القلب في عضلة القلب فتقوي الانقباض.",
+  "chapters": [
+   1
+  ],
+  "en": "Sodium-potassium pump",
+  "definitionEn": "The sodium-potassium pump is a cardiac-muscle target of cardiac glycosides, whose binding strengthens contraction"
+ },
+ {
+  "ar": "جلوكوفانيلين",
+  "definition": "مقدمة الفانيلين في حبوب الفانيليا وتتحول إلى فانيلين بالإنزيمات بعد الحصاد.",
+  "chapters": [
+   1
+  ],
+  "en": "Glucovanillin",
+  "definitionEn": "Glucovanillin is the vanillin precursor in vanilla beans and is converted to vanillin by enzymes after harvest"
+ },
+ {
+  "ar": "فانيلين",
+  "definition": "مادة يتكون منها الجلوكوفانيلين بعد تحوله بالإنزيمات عقب الحصاد.",
+  "chapters": [
+   1
+  ],
+  "en": "Vanillin",
+  "definitionEn": "Vanillin is formed from glucovanillin through enzymatic conversion after harvest"
+ },
+ {
+  "ar": "ستربتوميسين",
+  "definition": "مضاد حيوي أمينوجليكوسيدي يدخل الجزء السكري منه في فعاليته.",
+  "chapters": [
+   1
+  ],
+  "en": "Streptomycin",
+  "definitionEn": "Streptomycin is an aminoglycoside antibiotic whose sugar component contributes to its activity"
+ },
+ {
+  "ar": "N-أستيل جلوكوز أمين",
+  "definition": "وحدة سكرية تكوّن بوليمر الكيتين.",
+  "chapters": [
+   1,
+   9
+  ],
+  "en": "N-acetylglucosamine",
+  "definitionEn": "N-acetylglucosamine is a sugar unit that forms the chitin polymer"
+ },
+ {
+  "ar": "ميكروبيولوجي",
+  "definition": "المجال الذي تُستخدم فيه بيئات الزرع القائمة على الأجار.",
+  "chapters": [
+   1
+  ],
+  "en": "Microbiology",
+  "definitionEn": "Microbiology is the field in which agar-based culture media are used"
+ },
+ {
+  "ar": "حمض الجالاكتورونيك",
+  "definition": "حمض يكوّن بوليمر البكتين الموجود في قشور الفاكهة، ويسهم في تجميد المربى وخفض الكوليسترول كألياف.",
+  "chapters": [
+   1
+  ],
+  "en": "Galacturonic acid",
+  "definitionEn": "Galacturonic acid forms the pectin polymer found in fruit peels, which helps gel jam and can help lower cholesterol as fiber"
+ },
+ {
+  "ar": "اعتلال الدماغ الكبدي",
+  "definition": "حالة يذكر الفصل أن اللاكتيولوز يُستخدم فيها لأنه يقلل امتصاص الأمونيا.",
+  "chapters": [
+   1
+  ],
+  "en": "Hepatic encephalopathy",
+  "definitionEn": "Hepatic encephalopathy is a condition in which lactulose is used because it reduces ammonia absorption"
+ },
+ {
+  "ar": "حمض أورونيك",
+  "definition": "مكوّن يرتبط بالسكر الأميني المتكرر لتكوين الجليكوز أمينوجليكان.",
+  "chapters": [
+   1
+  ],
+  "en": "Uronic acid",
+  "definitionEn": "A uronic acid is a component associated with the repeating amino-sugar unit of a glycosaminoglycan"
+ },
+ {
+  "ar": "الرباط اللثوي",
+  "definition": "نسيج يحتوي مع اللثة على بروتيوجليكان وجليكوز أمينوجليكان يملآن المادة الأرضية.",
+  "chapters": [
+   1
+  ],
+  "en": "Periodontal ligament",
+  "definitionEn": "The periodontal ligament contains proteoglycans and glycosaminoglycans that fill its ground substance, as do the gums"
+ },
+ {
+  "ar": "الخلايا البدينة",
+  "definition": "خلايا تفرز الهيبارين في اللثة، ويدخل الهيبارين في الالتهاب.",
+  "chapters": [
+   1
+  ],
+  "en": "Mast cells",
+  "definitionEn": "Mast cells release heparin in the gingiva, where heparin participates in inflammation"
+ },
+ {
+  "ar": "المينا",
+  "definition": "معدن في الأسنان تهاجمه الأحماض الناتجة من اللويحة البكتيرية.",
+  "chapters": [
+   1
+  ],
+  "en": "Enamel",
+  "definitionEn": "Enamel is a mineralized tooth tissue attacked by acids produced by bacterial plaque"
+ },
+ {
+  "ar": "استقلابها",
+  "definition": "العمليات المرتبطة بتعامل الجسم مع الدهون، ويؤدي الخلل فيها إلى ظهور أمراض ونقص فيتامينات.",
+  "chapters": [
+   2
+  ],
+  "en": "Metabolism",
+  "definitionEn": "Metabolism comprises processes by which the body handles lipids; disturbances can lead to disease and vitamin deficiency"
+ },
+ {
+  "ar": "كبد دهني",
+  "definition": "حالة مرضية يذكر الفصل أنها قد تظهر مع خلل استقلاب الدهون.",
+  "chapters": [
+   2
+  ],
+  "en": "Fatty liver",
+  "definitionEn": "Fatty liver is a disease state that may occur with disordered lipid metabolism"
+ },
+ {
+  "ar": "غير قابلة للذوبان في الماء",
+  "definition": "خاصية للدهون تعني أنها لا تذوب في الماء، مع قابليتها للذوبان في المذيبات العضوية.",
+  "chapters": [
+   2
+  ],
+  "en": "Insoluble in water",
+  "definitionEn": "Insoluble in water describes the property of lipids that do not dissolve in water but do dissolve in organic solvents"
+ },
+ {
+  "ar": "المذيبات العضوية",
+  "definition": "سوائل يذوب فيها الدهن، وقد ذكر الفصل منها الإيثر والكلوروفورم والبنزين.",
+  "chapters": [
+   2
+  ],
+  "en": "Organic solvents",
+  "definitionEn": "Organic solvents are liquids in which lipids dissolve; examples listed are ether, chloroform, and benzene"
+ },
+ {
+  "ar": "كارهة للماء",
+  "definition": "وصف للدهون يفسر تكوينها للأغشية واحتجازها الطاقة في صورة مركزة.",
+  "chapters": [
+   2
+  ],
+  "en": "Hydrophobic",
+  "definitionEn": "Hydrophobic describes lipids' water-repelling property, which underlies membrane formation and concentrated energy storage"
+ },
+ {
+  "ar": "بوليمرات منتظمة",
+  "definition": "سلاسل منتظمة شُبّهت بها البروتينات، بينما الدهون مجموعة مركبات مختلفة تشترك في صفة الذوبان.",
+  "chapters": [
+   2
+  ],
+  "en": "Regular polymers",
+  "definitionEn": "Regular polymers are ordered chains used as a comparison for proteins; lipids are instead a diverse group sharing a solubility property"
+ },
+ {
+  "ar": "دهون بسيطة",
+  "definition": "فئة تصنيفية من الدهون تشمل الجليسريدات والشموع.",
+  "chapters": [
+   2
+  ],
+  "en": "Simple lipids",
+  "definitionEn": "Simple lipids are a classification that includes glycerides and waxes"
+ },
+ {
+  "ar": "الجليسريدات",
+  "definition": "مركبات مكوّنة من جليسرول وثلاثة أحماض دهنية، وتكوّن تراي جليسريد.",
+  "chapters": [
+   2
+  ],
+  "en": "Glycerides",
+  "definitionEn": "Glycerides are compounds of glycerol and three fatty acids that form triglycerides"
+ },
+ {
+  "ar": "دهون مركبة",
+  "definition": "فئة من الدهون تضم الفوسفوليبيدات والجليكوليبيدات والليبوبروتينات.",
+  "chapters": [
+   2
+  ],
+  "en": "Compound lipids",
+  "definitionEn": "Compound lipids are a classification that includes phospholipids, glycolipids, and lipoproteins"
+ },
+ {
+  "ar": "دهون مشتقة",
+  "definition": "فئة تصنيفية تشمل الأحماض الدهنية الحرة والكوليسترول والستيرويدات والإيكوزانويدات.",
+  "chapters": [
+   2
+  ],
+  "en": "Derived lipids",
+  "definitionEn": "Derived lipids are a classification that includes free fatty acids, cholesterol, steroids, and eicosanoids"
+ },
+ {
+  "ar": "الأحماض الدهنية الحرة",
+  "definition": "نوع من الدهون المشتقة ذكره الفصل ضمن تصنيف الدهون.",
+  "chapters": [
+   2
+  ],
+  "en": "Free fatty acids",
+  "definitionEn": "Free fatty acids are a class of derived lipids"
+ },
+ {
+  "ar": "فيتوستيرولات",
+  "definition": "مركبات موجودة في النبات بدل وجود الكوليسترول فيه.",
+  "chapters": [
+   2
+  ],
+  "en": "Phytosterols",
+  "definitionEn": "Phytosterols are plant compounds present in place of cholesterol"
+ },
+ {
+  "ar": "لينوليك",
+  "definition": "حمض دهني أساسي من أوميجا 6 لا يصنعه الجسم ويجب الحصول عليه من الغذاء.",
+  "chapters": [
+   2
+  ],
+  "en": "Linoleic acid",
+  "definitionEn": "Linoleic acid is an essential omega-6 fatty acid that the body cannot make and must obtain from food"
+ },
+ {
+  "ar": "أوميجا 6",
+  "definition": "تسمية مرتبطة باللينوليك، ويحددها موضع أول رابطة مزدوجة من نهاية الميثيل.",
+  "chapters": [
+   2
+  ],
+  "en": "Omega-6",
+  "definitionEn": "Omega-6 is a fatty-acid family designation associated with linoleic acid, determined by the position of the first double bond from the methyl end"
+ },
+ {
+  "ar": "ألفا-لينولينيك",
+  "definition": "حمض دهني أساسي من أوميجا 3 لا يصنعه الجسم ويؤخذ من الغذاء.",
+  "chapters": [
+   2
+  ],
+  "en": "Alpha-linolenic acid",
+  "definitionEn": "Alpha-linolenic acid is an essential omega-3 fatty acid that the body cannot make and must obtain from food"
+ },
+ {
+  "ar": "الأحماض الدهنية قصيرة السلسلة",
+  "definition": "أحماض دهنية تُمتص مباشرة إلى الوريد البابي، بخلاف الأحماض الطويلة التي تتحول إلى شيلوميكرونات في الأمعاء.",
+  "chapters": [
+   2
+  ],
+  "en": "Short-chain fatty acids",
+  "definitionEn": "Short-chain fatty acids are absorbed directly into the portal vein, unlike long-chain fatty acids that become chylomicrons in the intestine"
+ },
+ {
+  "ar": "البيوتريك",
+  "definition": "مثال على حمض دهني قصير السلسلة يوجد في الزبد.",
+  "chapters": [
+   2
+  ],
+  "en": "Butyric acid",
+  "definitionEn": "Butyric acid is an example of a short-chain fatty acid found in butter"
+ },
+ {
+  "en": "VLDL",
+  "definition": "جزيء بروتيني دهني ينقل الدهون المصنّعة في الكبد، وهو سلف LDL.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "VLDL transports lipids made in the liver and is a precursor of LDL",
+  "ar": "البروتين الدهني منخفض الكثافة جدًا (VLDL)"
+ },
+ {
+  "en": "LDL",
+  "definition": "جزيء ينقل الكوليسترول إلى الأنسجة، ويرتبط ارتفاعه بزيادة خطر تصلب الشرايين.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "LDL transports cholesterol to tissues; elevated levels are associated with increased atherosclerosis risk",
+  "ar": "البروتين الدهني منخفض الكثافة (LDL)"
+ },
+ {
+  "en": "HDL",
+  "definition": "جزيء ينقل الكوليسترول من الأنسجة إلى الكبد، ويُعد ارتفاعه عاملًا واقيًا نسبيًا.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "HDL transports cholesterol from tissues to the liver, and a higher level is considered relatively protective",
+  "ar": "البروتين الدهني عالي الكثافة (HDL)"
+ },
+ {
+  "ar": "أسيتيل CoA",
+  "definition": "مادة يبدأ منها تصنيع الأحماض الدهنية في الكبد والأنسجة الدهنية.",
+  "chapters": [
+   2
+  ],
+  "en": "Acetyl CoA",
+  "definitionEn": "Acetyl CoA is a starting material for fatty-acid synthesis in the liver and adipose tissue"
+ },
+ {
+  "ar": "ليباز اللساني",
+  "definition": "إنزيم يبدأ هضم الدهون في الفم.",
+  "chapters": [
+   2
+  ],
+  "en": "Lingual lipase",
+  "definitionEn": "Lingual lipase is an enzyme that begins fat digestion in the mouth"
+ },
+ {
+  "ar": "الليباز البنكرياسي",
+  "definition": "إنزيم يواصل هضم الدهون في الأمعاء بمساعدة الأملاح الصفراوية.",
+  "chapters": [
+   2
+  ],
+  "en": "Pancreatic lipase",
+  "definitionEn": "Pancreatic lipase continues fat digestion in the intestine with the help of bile salts"
+ },
+ {
+  "ar": "ليمف",
+  "definition": "مرحلة من مسار نقل الدهون من الأمعاء إلى الدم ثم الأنسجة.",
+  "chapters": [
+   2
+  ],
+  "en": "Lymph",
+  "definitionEn": "Lymph is part of the route by which lipids travel from the intestine to the blood and then to tissues"
+ },
+ {
+  "ar": "حُماض الدم",
+  "definition": "حالة تؤدي إليها الزيادة المفرطة في الكيتونات.",
+  "chapters": [
+   2
+  ],
+  "en": "Acidosis",
+  "definitionEn": "Acidosis is a condition that can result from an excessive increase in ketones"
+ },
+ {
+  "ar": "أحادي عدم التشبع",
+  "definition": "نوع من الأحماض الدهنية غير المشبعة، ومن أمثلته الأوليك.",
+  "chapters": [
+   2
+  ],
+  "en": "Monounsaturated",
+  "definitionEn": "Monounsaturated describes a fatty acid with one double bond; oleic acid is an example"
+ },
+ {
+  "ar": "متعدد عدم التشبع",
+  "definition": "نوع من الأحماض الدهنية غير المشبعة، ومن أمثلته اللينوليك واللينولينيك.",
+  "chapters": [
+   2
+  ],
+  "en": "Polyunsaturated",
+  "definitionEn": "Polyunsaturated describes a fatty acid with multiple double bonds; linoleic and linolenic acids are examples"
+ },
+ {
+  "ar": "الأوليك",
+  "definition": "مثال على حمض دهني أحادي عدم التشبع.",
+  "chapters": [
+   2
+  ],
+  "en": "Oleic acid",
+  "definitionEn": "Oleic acid is an example of a monounsaturated fatty acid"
+ },
+ {
+  "ar": "الزيوت المهدرجة جزئيًا",
+  "definition": "مصدر صناعي رئيسي للدهون المتحولة، بحسب الفصل.",
+  "chapters": [
+   2
+  ],
+  "en": "Partially hydrogenated oils",
+  "definitionEn": "Partially hydrogenated oils are a major industrial source of trans fats, according to the chapter"
+ },
+ {
+  "en": "PIP2",
+  "definition": "مركب يتكسر بإنزيم الفوسفوليبيز C إلى IP3 وDAG في مسار نقل الإشارة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "PIP2 is cleaved by phospholipase C into IP3 and DAG in a signaling pathway",
+  "ar": "فوسفاتيديل إينوزيتول ثنائي الفوسفات (PIP2)"
+ },
+ {
+  "en": "IP3",
+  "definition": "ناتج من تكسير PIP2 يحرر الكالسيوم من الشبكة الإندوبلازمية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "IP3 is produced by PIP2 breakdown and releases calcium from the endoplasmic reticulum",
+  "ar": "إينوزيتول ثلاثي الفوسفات (IP3)"
+ },
+ {
+  "en": "DAG",
+  "definition": "ناتج من تكسير PIP2 ينشّط بروتين كيناز C.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "DAG is produced by PIP2 breakdown and activates protein kinase C",
+  "ar": "ثنائي الأسيل جليسرول (DAG)"
+ },
+ {
+  "ar": "بروتين كيناز C",
+  "definition": "بروتين يُنشّطه DAG ضمن مسار نقل إشارة أساسي.",
+  "chapters": [
+   2
+  ],
+  "en": "Protein kinase C",
+  "definitionEn": "Protein kinase C is activated by DAG in a major signaling pathway"
+ },
+ {
+  "ar": "الشبكة الإندوبلازمية",
+  "definition": "بنية خلوية يحرر منها IP3 الكالسيوم.",
+  "chapters": [
+   2
+  ],
+  "en": "Endoplasmic reticulum",
+  "definitionEn": "The endoplasmic reticulum is a cellular structure from which IP3 releases calcium"
+ },
+ {
+  "ar": "غمد الميالين",
+  "definition": "غلاف حول الأعصاب يتكون فيه السفنجوميلين بوصفه مكوّنًا أساسيًا.",
+  "chapters": [
+   2
+  ],
+  "en": "Myelin sheath",
+  "definitionEn": "The myelin sheath surrounds nerves and contains sphingomyelin as a major component"
+ },
+ {
+  "ar": "السفنجوميليناز",
+  "definition": "إنزيم يؤدي نقصه إلى مرض نيمان-بيك وتراكم السفنجوميلين في أعضاء متعددة.",
+  "chapters": [
+   2
+  ],
+  "en": "Sphingomyelinase",
+  "definitionEn": "Sphingomyelinase is an enzyme whose deficiency causes Niemann-Pick disease and sphingomyelin accumulation in multiple organs"
+ },
+ {
+  "ar": "نفاذية الأوعية",
+  "definition": "خاصية تزيدها اللوكوترينات وتجذب معها الخلايا المناعية ضمن تأثير الإيكوسانويدات.",
+  "chapters": [
+   2
+  ],
+  "en": "Vascular permeability",
+  "definitionEn": "Vascular permeability is increased by leukotrienes, which also attract immune cells as part of eicosanoid effects"
+ },
+ {
+  "ar": "الصفائح",
+  "definition": "عناصر يجمعها الثرومبوكسان مع تضييق الأوعية.",
+  "chapters": [
+   2
+  ],
+  "en": "Platelets",
+  "definitionEn": "Platelets are blood components whose aggregation is promoted by thromboxane, along with vasoconstriction"
+ },
+ {
+  "ar": "الإرقاء",
+  "definition": "عملية يساعد عليها انقباض الأوعية، وقد يقل مع الأدوية المضادة للالتهاب غير الستيرويدية.",
+  "chapters": [
+   2
+  ],
+  "en": "Haemostasis",
+  "definitionEn": "Haemostasis is the process supported by vasoconstriction and may be reduced by non-steroidal anti-inflammatory drugs"
+ },
+ {
+  "ar": "ستاتين",
+  "definition": "دواء خافض للدهون قد يرتبط بعض تأثيراته بتأثيرات عضلية ويُذكر في التاريخ الدوائي.",
+  "chapters": [
+   2
+  ],
+  "en": "Statin",
+  "definitionEn": "A statin is a lipid-lowering drug that may be associated with muscle effects and is noted in the medication history"
+ },
+ {
+  "ar": "التخدير العام",
+  "definition": "إجراء قد يجعل تناول وجبة دهنية قبله مشكلة لأنها تؤخر إفراغ المعدة وتزيد خطر الشفط.",
+  "chapters": [
+   2
+  ],
+  "en": "General anaesthesia",
+  "definitionEn": "General anaesthesia is a procedure for which a preceding fatty meal can be a concern because it delays gastric emptying and increases aspiration risk"
+ },
+ {
+  "ar": "إفراغ المعدة",
+  "definition": "عملية تتأخر بعد الوجبة الدهنية قبل التخدير العام.",
+  "chapters": [
+   2
+  ],
+  "en": "Gastric emptying",
+  "definitionEn": "Gastric emptying is delayed after a fatty meal taken before general anaesthesia"
+ },
+ {
+  "ar": "شفط",
+  "definition": "خطر قد ينتج عن تأخر إفراغ المعدة عند تناول وجبة دهنية قبل التخدير العام.",
+  "chapters": [
+   2
+  ],
+  "en": "Aspiration",
+  "definitionEn": "Aspiration is a risk that can result from delayed gastric emptying after a fatty meal before general anaesthesia"
+ },
+ {
+  "ar": "الالتهاب الجهازي",
+  "definition": "التهاب على مستوى الجسم يرتبط بالسمنة وارتفاع الدهون وقد يزيد خطر أمراض اللثة.",
+  "chapters": [
+   2
+  ],
+  "en": "Systemic inflammation",
+  "definitionEn": "Systemic inflammation is body-wide inflammation associated with obesity and elevated lipids that may increase periodontal-disease risk"
+ },
+ {
+  "ar": "بروتين",
+  "definition": "جزيء تؤدي بنيته ووظيفته المحددة أدوارًا مثل التحفيز والنقل والدفاع وبناء الهياكل. جزيء ينفذ المعلومات في المسار من الجين إلى البروتين.",
+  "chapters": [
+   3,
+   6
+  ],
+  "en": "Protein",
+  "definitionEn": "A protein is a molecule whose specific structure enables functions such as catalysis, transport, defense, and structural support"
+ },
+ {
+  "ar": "مجموعة أمينية",
+  "definition": "مجموعة كيميائية توجد في كل حمض أميني وترتبط في تكوين الرابطة الببتيدية. مجموعات تنقلها التفاعلات التي يدخل فيها فيتامين ب6.",
+  "chapters": [
+   3,
+   4
+  ],
+  "en": "Amino group",
+  "syn": [
+   "Amino groups",
+   "المجموعات الأمينية"
+  ],
+  "definitionEn": "An amino group is a chemical group present in every amino acid and involved in peptide-bond formation; amino groups are also transferred in reactions involving vitamin B6"
+ },
+ {
+  "ar": "مجموعة كربوكسيلية",
+  "definition": "مجموعة كيميائية في الحمض الأميني ترتبط بمجموعة الأمين للحمض التالي لتكوين جسر ببتيدي.",
+  "chapters": [
+   3
+  ],
+  "en": "Carboxyl group",
+  "definitionEn": "A carboxyl group is a chemical group in an amino acid that links to the next amino acid's amino group to form a peptide bond"
+ },
+ {
+  "ar": "روابط هيدروجينية",
+  "definition": "روابط بين ذرات السلسلة الرئيسية تساعد الشريط على تكوين الحلزون أو الصفيحة في التركيب الثانوي.",
+  "chapters": [
+   3
+  ],
+  "en": "Hydrogen bonds",
+  "definitionEn": "Hydrogen bonds between backbone atoms help a protein chain form an alpha helix or beta sheet in its secondary structure"
+ },
+ {
+  "ar": "السلسلة الرئيسية",
+  "definition": "الجزء الممتد من سلسلة البروتين الذي تتكون بين ذراته روابط هيدروجينية أثناء الانثناء الثانوي.",
+  "chapters": [
+   3
+  ],
+  "en": "Backbone",
+  "definitionEn": "The backbone is the extended part of a protein chain whose atoms form hydrogen bonds during secondary folding"
+ },
+ {
+  "en": "condensation",
+  "definition": "الاسم الإنجليزي لتفاعل التكاثف الذي يكوّن الرابطة الببتيدية ويطرد الماء.",
+  "chapters": [
+   3
+  ],
+  "ar": "تفاعل التكاثف",
+  "definitionEn": "Condensation is the reaction that forms a peptide bond with the loss of water"
+ },
+ {
+  "en": "N-terminal",
+  "definition": "طرف سلسلة الببتيد الذي توجد فيه مجموعة أمين حرة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The N-terminal is the end of a peptide chain with a free amino group",
+  "ar": "الطرف الأميني (N-terminal)"
+ },
+ {
+  "en": "C-terminal",
+  "definition": "طرف سلسلة الببتيد الذي توجد فيه مجموعة كربوكسيل حرة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The C-terminal is the end of a peptide chain with a free carboxyl group",
+  "ar": "الطرف الكربوكسيلي (C-terminal)"
+ },
+ {
+  "en": "ACTH",
+  "definition": "هرمون ببتيدي مصدره الفص الأمامي للغدة النخامية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "ACTH is a peptide hormone from the anterior pituitary gland",
+  "ar": "الهرمون المنشط لقشرة الكظر (ACTH)"
+ },
+ {
+  "ar": "ثلاثي الببتيد",
+  "en": "tripeptide",
+  "definition": "ببتيد مكوّن من ثلاث وحدات؛ يصف النص الجلوتاثيون بهذه الصفة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "A tripeptide is a peptide made of three units; glutathione is described as one"
+ },
+ {
+  "ar": "جلوتامات",
+  "definition": "أحد المكونات التي يتكون منها الجلوتاثيون الثلاثي الببتيد.",
+  "chapters": [
+   3
+  ],
+  "en": "Glutamate",
+  "definitionEn": "Glutamate is one of the components of the glutathione tripeptide"
+ },
+ {
+  "ar": "سيستين",
+  "definition": "حمض أميني يذكر النص أنه أحد مكونات الجلوتاثيون، وله مجموعة كبريتية في الجلوتاثيون.",
+  "chapters": [
+   3
+  ],
+  "en": "Cysteine",
+  "definitionEn": "Cysteine is an amino acid component of glutathione, which contains a sulfur group"
+ },
+ {
+  "ar": "جليسين",
+  "definition": "حمض أميني يذكر النص أنه أحد مكونات الجلوتاثيون والكولاجين.",
+  "chapters": [
+   3
+  ],
+  "en": "Glycine",
+  "definitionEn": "Glycine is an amino acid component of glutathione and collagen"
+ },
+ {
+  "ar": "جلوتاثيون بيروكسيداز",
+  "definition": "إنزيم يساعد الجلوتاثيون على إرجاع فوق أكسيد الهيدروجين إلى ماء.",
+  "chapters": [
+   3
+  ],
+  "en": "Glutathione peroxidase",
+  "definitionEn": "Glutathione peroxidase helps glutathione convert hydrogen peroxide to water"
+ },
+ {
+  "ar": "فوق أكسيد الهيدروجين",
+  "definition": "مادة يحولها الجلوتاثيون إلى ماء بمساعدة إنزيم الجلوتاثيون بيروكسيداز.",
+  "chapters": [
+   3
+  ],
+  "en": "Hydrogen peroxide",
+  "definitionEn": "Hydrogen peroxide is converted to water by glutathione with the help of glutathione peroxidase"
+ },
+ {
+  "ar": "التكسر",
+  "definition": "حالة يذكر النص أنها تحدث عند نقص الجلوتاثيون في كرات الدم الحمراء. تحلل خلايا الدم الحمراء، وقد يظهر مع نقص فيتامين E.",
+  "chapters": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "en": "Haemolysis",
+  "definitionEn": "Haemolysis is the breakdown of red blood cells; it can occur with glutathione deficiency and may also be seen with vitamin E deficiency"
+ },
+ {
+  "ar": "أرجينين",
+  "definition": "أرجينين: حمض أميني نصف أساسي، الجسم مش بيصنعه بكمية كافية في النمو أو المرض، فبياخده من الغذاء.",
+  "chapters": [
+   3
+  ],
+  "en": "Arginine",
+  "definitionEn": "Arginine is a semi-essential amino acid that may need to be obtained from food during growth or illness when the body cannot make enough"
+ },
+ {
+  "ar": "هستيدين",
+  "definition": "هستيدين: حمض أميني نصف أساسي، الجسم مش بيصنعه بكمية كافية في النمو أو المرض، فبياخده من الغذاء.",
+  "chapters": [
+   3
+  ],
+  "en": "Histidine",
+  "definitionEn": "Histidine is a semi-essential amino acid that may need to be obtained from food during growth or illness when the body cannot make enough"
+ },
+ {
+  "ar": "تيروزين",
+  "definition": "حمض أميني يدرجه النص ضمن الأحماض الأمينية نصف الأساسية، ويذكر أنه أصل للثيروكسين.",
+  "chapters": [
+   3
+  ],
+  "en": "Tyrosine",
+  "definitionEn": "Tyrosine is listed as a semi-essential amino acid and is a precursor of thyroxine"
+ },
+ {
+  "ar": "برولين",
+  "definition": "برولين: حمض أميني نصف أساسي، الجسم مش بيصنعه بكمية كافية في النمو أو المرض، فبياخده من الغذاء.",
+  "chapters": [
+   3
+  ],
+  "en": "Proline",
+  "definitionEn": "Proline is a semi-essential amino acid that may need to be obtained from food during growth or illness when the body cannot make enough"
+ },
+ {
+  "ar": "جلوتامين",
+  "definition": "جلوتامين: حمض أميني نصف أساسي، الجسم مش بيصنعه بكمية كافية في النمو أو المرض، فبياخده من الغذاء.",
+  "chapters": [
+   3
+  ],
+  "en": "Glutamine",
+  "definitionEn": "Glutamine is a semi-essential amino acid that may need to be obtained from food during growth or illness when the body cannot make enough"
+ },
+ {
+  "ar": "كربون الألفا",
+  "definition": "ذرة الكربون التي لا تقع عليها مجموعة الأمين في الأحماض الأمينية غير الألفا.",
+  "chapters": [
+   3
+  ],
+  "en": "Alpha carbon",
+  "definitionEn": "The alpha carbon is the carbon atom that does not carry the amino group in a non-alpha amino acid"
+ },
+ {
+  "ar": "كارنوزين",
+  "definition": "ببتيد بيدخل في تركيبه بيتا-ألانين.",
+  "chapters": [
+   3
+  ],
+  "en": "Carnosine",
+  "definitionEn": "Carnosine is a peptide that contains beta-alanine"
+ },
+ {
+  "ar": "مرافق الإنزيم A",
+  "definition": "مرافق إنزيم بيدخل في تركيبه بيتا-ألانين.",
+  "chapters": [
+   3
+  ],
+  "en": "Coenzyme A",
+  "definitionEn": "Coenzyme A contains beta-alanine as one of its components"
+ },
+ {
+  "ar": "ناقل عصبي",
+  "definition": "مادة يصف النص جابا بأنه ناقل عصبي مثبط. مواد يشارك في تصنيع بعضها فيتامين B6، ويرتبط نقصه بأعراض فموية مثل التهاب اللسان والأغشية.",
+  "chapters": [
+   3,
+   5
+  ],
+  "en": "Neurotransmitter",
+  "syn": [
+   "Neurotransmitters",
+   "الناقلات العصبية"
+  ],
+  "definitionEn": "A neurotransmitter is a signaling substance; GABA is described as an inhibitory neurotransmitter, and vitamin B6 contributes to synthesis of some neurotransmitters"
+ },
+ {
+  "ar": "دورة اليوريا",
+  "definition": "مسار يذكر النص أن الأورنيثين والسيترولين يدخلان فيه.",
+  "chapters": [
+   3
+  ],
+  "en": "Urea cycle",
+  "definitionEn": "The urea cycle is a pathway that includes ornithine and citrulline"
+ },
+ {
+  "ar": "الثيروكسين",
+  "definition": "هرمون مشتق من التيروزين ولا يدخل في بناء البروتينات.",
+  "chapters": [
+   3
+  ],
+  "en": "Thyroxine",
+  "definitionEn": "Thyroxine is a hormone derived from tyrosine and is not incorporated into proteins"
+ },
+ {
+  "ar": "بروتينات المرحلة الحادة",
+  "definition": "بروتينات الدم التي يتغير تركيبها أثناء الالتهاب؛ ترتفع بعض أنواعها وتنخفض أخرى.",
+  "chapters": [
+   3
+  ],
+  "en": "Acute phase proteins",
+  "definitionEn": "Acute phase proteins are blood proteins whose levels change during inflammation, with some increasing and others decreasing"
+ },
+ {
+  "ar": "وسائط التهابية بروتينية",
+  "definition": "مواد بروتينية يستعملها الجسم في استجابته للميكروبات أثناء التهاب اللثة المزمن.",
+  "chapters": [
+   3
+  ],
+  "en": "Protein inflammatory mediators",
+  "definitionEn": "Protein inflammatory mediators are proteins used by the body in its response to microbes during chronic gingivitis"
+ },
+ {
+  "ar": "الطبقة القرنية",
+  "definition": "طبقة من الجلد توجد فيها الكيراتين، وتشارك مع الظهارة الفموية في الحماية.",
+  "chapters": [
+   3
+  ],
+  "en": "Stratum corneum",
+  "definitionEn": "The stratum corneum is a skin layer containing keratin that, like the oral epithelium, contributes to protection"
+ },
+ {
+  "ar": "المناعة الموضعية",
+  "definition": "دور الأجسام المضادة في اللعاب في الارتباط بالميكروبات والمساعدة على إزالتها.",
+  "chapters": [
+   3
+  ],
+  "en": "Local immunity",
+  "definitionEn": "Local immunity includes salivary antibodies binding microbes and helping remove them"
+ },
+ {
+  "ar": "جفاف الفم",
+  "definition": "حالة يربط النص بها زيادة التسوس بسبب تأثر وظيفة الأجسام المضادة اللعابية.",
+  "chapters": [
+   3
+  ],
+  "en": "Dry mouth",
+  "definitionEn": "Dry mouth is associated with increased caries in the chapter because salivary antibody function is affected"
+ },
+ {
+  "ar": "جزيئات RNA",
+  "definition": "جزيئات يمكن لبعضها أن يمتلك نشاطًا إنزيميًا، مع أن الفصل يركز على الإنزيمات البروتينية.",
+  "chapters": [
+   4
+  ],
+  "en": "RNA molecules",
+  "definitionEn": "Some RNA molecules can have enzymatic activity, although the chapter focuses on protein enzymes"
+ },
+ {
+  "ar": "أيونًا معدنيًا",
+  "definition": "نوع من العوامل المساعدة غير البروتينية التي قد تحتاج إليها الإنزيمات لتعمل.",
+  "chapters": [
+   4
+  ],
+  "en": "Metal ion",
+  "definitionEn": "A metal ion is a type of non-protein cofactor that an enzyme may require to function"
+ },
+ {
+  "ar": "مجموعات كيميائية",
+  "definition": "مجموعات محددة تتفاعل مع الركيزة داخل الموقع النشط.",
+  "chapters": [
+   4
+  ],
+  "en": "Chemical groups",
+  "definitionEn": "Chemical groups are specific groups that interact with the substrate inside the active site"
+ },
+ {
+  "ar": "حالة التوازن",
+  "definition": "الحالة التي يسرّع الإنزيم الوصول إليها دون أن يغيّر موضع التوازن نفسه.",
+  "chapters": [
+   4
+  ],
+  "en": "Equilibrium state",
+  "definitionEn": "The equilibrium state is reached more quickly with an enzyme, although the enzyme does not change the equilibrium position"
+ },
+ {
+  "ar": "موضع التوازن",
+  "definition": "النتيجة الموضعية للتوازن التي لا يغيرها الإنزيم رغم تسريعه الوصول إليها.",
+  "chapters": [
+   4
+  ],
+  "en": "Position of equilibrium",
+  "definitionEn": "The position of equilibrium is the equilibrium outcome, which an enzyme does not change even though it speeds its attainment"
+ },
+ {
+  "ar": "نوعية مطلقة",
+  "definition": "نوعية يكون فيها الإنزيم مخصصًا لركيزة واحدة.",
+  "chapters": [
+   4
+  ],
+  "en": "Absolute specificity",
+  "definitionEn": "Absolute specificity means that an enzyme acts on a single substrate"
+ },
+ {
+  "ar": "نوعية نسبية",
+  "definition": "نوعية يعمل فيها الإنزيم على مجموعة من الركائز المتشابهة.",
+  "chapters": [
+   4
+  ],
+  "en": "Relative specificity",
+  "definitionEn": "Relative specificity means that an enzyme acts on a group of similar substrates"
+ },
+ {
+  "ar": "نوعية تجاه نوع التفاعل",
+  "definition": "نوعية يكون فيها الإنزيم مختصًا بنوع معين من الروابط أو التفاعلات.",
+  "chapters": [
+   4
+  ],
+  "en": "Reaction specificity",
+  "definitionEn": "Reaction specificity means that an enzyme is specific for a particular type of bond or reaction"
+ },
+ {
+  "ar": "التحلل الذاتي",
+  "definition": "تحلل النسيج بإنزيماته، ويحميه إفراز بعض الإنزيمات الهضمية في صورة غير نشطة.",
+  "chapters": [
+   4
+  ],
+  "en": "Autolysis",
+  "definitionEn": "Autolysis is the breakdown of tissue by its own enzymes; secretion of some digestive enzymes in inactive forms helps protect tissue"
+ },
+ {
+  "ar": "مجموعة فوسفات",
+  "definition": "مجموعة تضاف إلى الإنزيم أو تزال منه لتغيير نشاطه داخل الخلية.",
+  "chapters": [
+   4
+  ],
+  "en": "Phosphate group",
+  "definitionEn": "A phosphate group can be added to or removed from an enzyme to change its activity in the cell"
+ },
+ {
+  "ar": "الظروف القياسية",
+  "definition": "ضبط الحرارة والحموضة وتركيز الركيزة أثناء القياس حتى تصبح النتائج قابلة للمقارنة.",
+  "chapters": [
+   4
+  ],
+  "en": "Standard conditions",
+  "definitionEn": "Standard conditions control temperature, pH, and substrate concentration during measurement so results can be compared"
+ },
+ {
+  "ar": "إنزيمات الأكسدة والاختزال",
+  "definition": "فئة من الإنزيمات تصنف بحسب تحفيزها تفاعلات الأكسدة والاختزال.",
+  "chapters": [
+   4
+  ],
+  "en": "Oxidoreductases",
+  "definitionEn": "Oxidoreductases are enzymes classified by their catalysis of oxidation-reduction reactions"
+ },
+ {
+  "ar": "إنزيمات نقل المجموعات",
+  "definition": "فئة من الإنزيمات تصنف بحسب تحفيزها نقل المجموعات.",
+  "chapters": [
+   4
+  ],
+  "en": "Transferases",
+  "definitionEn": "Transferases are enzymes classified by their catalysis of group transfer"
+ },
+ {
+  "ar": "إنزيمات التحلل المائي",
+  "definition": "فئة من الإنزيمات تحفز التحلل المائي، ويعمل إنزيمها في الماء.",
+  "chapters": [
+   4
+  ],
+  "en": "Hydrolases",
+  "definitionEn": "Hydrolases are enzymes that catalyze hydrolysis reactions using water"
+ },
+ {
+  "ar": "كسر الروابط دون ماء",
+  "definition": "نوع من التفاعلات التي تصنف الإنزيمات بحسب تحفيزها كسر الروابط من دون ماء.",
+  "chapters": [
+   4
+  ],
+  "en": "Lyases",
+  "definitionEn": "Lyases are enzymes that catalyze bond cleavage without water"
+ },
+ {
+  "ar": "تحويل الجزيئات من شكل إلى آخر",
+  "definition": "نوع تفاعل تصنف ضمنه الإنزيمات التي تحول الجزيئات بين أشكالها.",
+  "chapters": [
+   4
+  ],
+  "en": "Isomerases",
+  "definitionEn": "Isomerases are enzymes that convert molecules between their isomeric forms"
+ },
+ {
+  "ar": "ناقل إلكترونات",
+  "definition": "مادة يحتاج إليها إنزيم الأكسدة غالبًا وفق فائدة التصنيف المذكورة.",
+  "chapters": [
+   4
+  ],
+  "en": "Electron carrier",
+  "definitionEn": "An electron carrier is a substance often required by an oxidizing enzyme, as described in the classification section"
+ },
+ {
+  "ar": "فيتامين ب1",
+  "definition": "فيتامين يدخل في إنزيمات تنتزع مجموعات من الجزيئات بعد تحوله إلى صورة نشطة.",
+  "chapters": [
+   4
+  ],
+  "en": "Vitamin B1",
+  "definitionEn": "Vitamin B1 is involved in enzymes that remove groups from molecules after it is converted to its active form"
+ },
+ {
+  "ar": "فيتامين ب2",
+  "definition": "فيتامين يدخل في ناقلات الإلكترونات بعد تحوله إلى صورة نشطة.",
+  "chapters": [
+   4
+  ],
+  "en": "Vitamin B2",
+  "definitionEn": "Vitamin B2 contributes to electron carriers after it is converted to its active form"
+ },
+ {
+  "ar": "فيتامين ب3",
+  "definition": "فيتامين يدخل في ناقلات الهيدروجين بعد تحوله إلى صورة نشطة.",
+  "chapters": [
+   4
+  ],
+  "en": "Vitamin B3",
+  "definitionEn": "Vitamin B3 contributes to hydrogen carriers after it is converted to its active form"
+ },
+ {
+  "ar": "فيتامين ب6",
+  "definition": "فيتامين يدخل في تفاعلات نقل المجموعات الأمينية بعد تحوله إلى صورة نشطة.",
+  "chapters": [
+   4
+  ],
+  "en": "Vitamin B6",
+  "definitionEn": "Vitamin B6 participates in amino-group transfer reactions after it is converted to its active form"
+ },
+ {
+  "ar": "ناقلات الهيدروجين",
+  "definition": "ناقلات يدخل فيها فيتامين ب3 وفق وصف الفصل.",
+  "chapters": [
+   4
+  ],
+  "en": "Hydrogen carriers",
+  "definitionEn": "Hydrogen carriers are molecules that contain vitamin B3-derived components, according to the chapter"
+ },
+ {
+  "ar": "نقص الإنزيم الوراثي",
+  "definition": "حالة يقل فيها نشاط الإنزيم أو يغيب بسبب تغير في الجين الذي يكتب تسلسله.",
+  "chapters": [
+   4
+  ],
+  "en": "Inherited enzyme deficiency",
+  "definitionEn": "Inherited enzyme deficiency is reduced or absent enzyme activity caused by a change in the gene encoding its sequence"
+ },
+ {
+  "ar": "خلايا الدم الحمراء",
+  "definition": "خلايا قد يجعلها نقص إنزيم معين أكثر عرضة للتكسر عند التعرض لبعض العوامل.",
+  "chapters": [
+   4
+  ],
+  "en": "Red blood cells",
+  "definitionEn": "Red blood cells may be more susceptible to breakdown when a particular enzyme is deficient and certain factors are encountered"
+ },
+ {
+  "ar": "التنفس الخلوي",
+  "definition": "مسار إنتاج الطاقة في الخلية، والسموم اللي بتثبط إنزيماته سريعة الأثر وشديدة.",
+  "chapters": [
+   4
+  ],
+  "en": "Cellular respiration",
+  "definitionEn": "Cellular respiration is a cellular energy-producing pathway whose enzyme inhibition by toxins can have rapid and severe effects"
+ },
+ {
+  "ar": "نقل الإشارات العصبية",
+  "definition": "نقل الإشارات العصبية، والسموم اللي بتثبط إنزيماته سريعة الأثر وشديدة.",
+  "chapters": [
+   4
+  ],
+  "en": "Nerve signal transmission",
+  "definitionEn": "Nerve signal transmission is a process whose enzyme inhibition by toxins can have rapid and severe effects"
+ },
+ {
+  "ar": "التفاعلات الدوائية",
+  "definition": "تغيرات تحدث عندما يؤثر دواء في إنزيم يفتت دواءً آخر، فتتغير سرعة بقاء الدواء الثاني في الجسم.",
+  "chapters": [
+   4
+  ],
+  "en": "Drug interactions",
+  "definitionEn": "Drug interactions can occur when one drug affects an enzyme that breaks down another drug, changing how long the second drug remains in the body"
+ },
+ {
+  "ar": "مضادات الميكروبات",
+  "definition": "أدوية تعمل أحيانًا على إنزيم لا يوجد في خلايا الإنسان، فيكون تأثيرها أكبر على البكتيريا.",
+  "chapters": [
+   4
+  ],
+  "en": "Antimicrobials",
+  "definitionEn": "Antimicrobials can target an enzyme absent from human cells, giving them a greater effect on bacteria"
+ },
+ {
+  "ar": "مقاومة للدواء",
+  "definition": "ظهور عدم ارتباط الدواء بالإنزيم البكتيري بعد تغير موقعه النشط بطفرة.",
+  "chapters": [
+   4
+  ],
+  "en": "Drug resistance",
+  "definitionEn": "Drug resistance can arise when a mutation changes a bacterial enzyme's active site so the drug no longer binds"
+ },
+ {
+  "ar": "السكريات المعقدة",
+  "definition": "سكريات تبنيها بكتيريا اللويحة من السكروز، وتكوّن أساس المصفوفة التي تلتصق بالسن.",
+  "chapters": [
+   4
+  ],
+  "en": "Complex carbohydrates",
+  "definitionEn": "Complex carbohydrates made by plaque bacteria from sucrose form the matrix that adheres to the tooth"
+ },
+ {
+  "ar": "الالتهاب المزمن",
+  "definition": "التهاب يؤدي تدريجيًا إلى فقدان النسيج، إذ تحلل إنزيماته بروتينات النسيج الضام.",
+  "chapters": [
+   4
+  ],
+  "en": "Chronic inflammation",
+  "definitionEn": "Chronic inflammation can gradually cause tissue loss as its enzymes break down connective-tissue proteins"
+ },
+ {
+  "en": "HHHH",
+  "definition": "أحد الأشكال الخمسة لإنزيم LDH، ويذكر الفصل وجوده في القلب والأوعية.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "HHHH is one of the five LDH forms and is found in the heart and blood vessels",
+  "ar": "شكل H4 من إنزيم LDH (HHHH)"
+ },
+ {
+  "en": "MMMM",
+  "definition": "أحد الأشكال الخمسة لإنزيم LDH، ويذكر الفصل وجوده في العضلة الهيكلية والكبد.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "MMMM is one of the five LDH forms and is found in skeletal muscle and the liver",
+  "ar": "شكل M4 من إنزيم LDH (MMMM)"
+ },
+ {
+  "ar": "احتشاء العضلة القلبية",
+  "definition": "حالة يرتفع فيها LDH في الدم وفق المثال الوارد في الفصل.",
+  "chapters": [
+   4
+  ],
+  "en": "Myocardial infarction",
+  "definitionEn": "Myocardial infarction is a condition in which LDH rises in the blood, as described in the chapter"
+ },
+ {
+  "ar": "ثابت ميخائيلس Km",
+  "definition": "ثابت ميكايليس (Km): تركيز الركيزة الذي يحقق نصف السرعة القصوى Vmax، ويشير صغره إلى ارتباط أقوى بين الإنزيم والركيزة.",
+  "chapters": [
+   4
+  ],
+  "en": "Michaelis constant Km",
+  "syn": [
+   "Km",
+   "Michaelis constant (Km)"
+  ],
+  "definitionEn": "The Michaelis constant (Km) is the substrate concentration at which the reaction rate is half of Vmax; a lower Km indicates stronger enzyme-substrate binding"
+ },
+ {
+  "ar": "السرعة القصوى Vmax",
+  "definition": "سرعة تعتمد على كمية الإنزيم، ويخفضها نقص الإنزيم أو المثبط غير التنافسي.",
+  "chapters": [
+   4
+  ],
+  "en": "Maximum velocity Vmax",
+  "definitionEn": "Maximum velocity (Vmax) depends on the amount of enzyme and is lowered by enzyme deficiency or non-competitive inhibition"
+ },
+ {
+  "en": "Vmax",
+  "definition": "مقدار السرعة القصوى المرتبط بكمية الإنزيم، ويخفضه نقص الإنزيم.",
+  "chapters": [
+   4
+  ],
+  "definitionEn": "Vmax is the maximum reaction rate associated with the amount of enzyme and is lowered by enzyme deficiency",
+  "ar": "السرعة القصوى للتفاعل (Vmax)"
+ },
+ {
+  "ar": "قوة ارتباط الإنزيم بالركيزة",
+  "definition": "مقدار يصفه Km؛ فكلما صغر Km كان الارتباط أقوى وفق النص.",
+  "chapters": [
+   4
+  ],
+  "en": "Enzyme-substrate affinity",
+  "definitionEn": "Enzyme-substrate affinity is reflected by Km; a lower Km indicates stronger binding, according to the text"
+ },
+ {
+  "ar": "امتصاص ضوء",
+  "definition": "تغير يمكن قراءته معمليًا لقياس نشاط الإنزيم.",
+  "chapters": [
+   4
+  ],
+  "en": "Light absorption",
+  "definitionEn": "Light absorption is a change that can be measured in the laboratory to assess enzyme activity"
+ },
+ {
+  "ar": "تفاعلات تحرير الطاقة",
+  "definition": "تفاعلات تدخل فيها الفيتامينات وتحرر الطاقة، من دون أن يكون الفيتامين نفسه مصدرًا للطاقة.",
+  "chapters": [
+   5
+  ],
+  "en": "Energy-releasing reactions",
+  "definitionEn": "Energy-releasing reactions involve vitamins but do not use the vitamin itself as an energy source"
+ },
+ {
+  "ar": "امتصاص",
+  "definition": "انتقال الفيتامين أو المعدن من الغذاء إلى الجسم؛ ويعتمد امتصاص الفيتامينات الذائبة في الدهون على الدهون وسلامة الأمعاء والكبد.",
+  "chapters": [
+   5
+  ],
+  "en": "Absorption",
+  "definitionEn": "Absorption is the movement of a vitamin or mineral from food into the body; absorption of fat-soluble vitamins depends on fat and the integrity of the intestine and liver"
+ },
+ {
+  "ar": "سوء التغذية",
+  "definition": "حالة غذائية قد تجعل نقص الفيتامينات الذائبة في الماء يظهر بسرعة.",
+  "chapters": [
+   5
+  ],
+  "en": "Malnutrition",
+  "definitionEn": "Malnutrition is an inadequate nutritional state in which deficiency of water-soluble vitamins can appear quickly"
+ },
+ {
+  "ar": "الظهارة",
+  "definition": "خلايا أو طبقة تغطي الأسطح، ويؤثر فيتامين A في سلامتها ونموها.",
+  "chapters": [
+   5
+  ],
+  "en": "Epithelium",
+  "definitionEn": "Epithelium is a layer of cells covering surfaces; vitamin A affects its integrity and growth"
+ },
+ {
+  "ar": "القرنية",
+  "definition": "جزء من العين قد يصيبه الجفاف والتقرح عند نقص فيتامين A الشديد.",
+  "chapters": [
+   5
+  ],
+  "en": "Cornea",
+  "definitionEn": "The cornea is part of the eye that can become dry and ulcerated in severe vitamin A deficiency"
+ },
+ {
+  "ar": "تشوهات الأنبوب العصبي",
+  "definition": "تشوهات في الجنين يذكر الفصل أن حمض الفوليك قبل الحمل يقي منها.",
+  "chapters": [
+   5
+  ],
+  "en": "Neural tube defects",
+  "definitionEn": "Neural tube defects are fetal abnormalities that folic acid taken before pregnancy helps prevent"
+ },
+ {
+  "ar": "الفولات",
+  "definition": "فيتامين يدخل مع فيتامين B12 في تصنيع الحمض النووي وانقسام الخلايا، ونقصه يسبب فقر دم كبير الخلايا.",
+  "chapters": [
+   5
+  ],
+  "en": "Folate",
+  "definitionEn": "Folate participates with vitamin B12 in DNA synthesis and cell division; deficiency can cause megaloblastic anemia"
+ },
+ {
+  "ar": "الفوسفات",
+  "definition": "مادة يُنظّم فيتامين D امتصاصها من الأمعاء مع الكالسيوم، وتلزم سلامة تمعدن العظم والأسنان.",
+  "chapters": [
+   5,
+   6
+  ],
+  "en": "Phosphate",
+  "definitionEn": "Phosphate absorption from the intestine is regulated by vitamin D together with calcium and is needed for normal bone and tooth mineralization"
+ },
+ {
+  "ar": "الكسور",
+  "definition": "انقطاعات أو تهشم في العظم قد تزداد عند الكبار مع نقص فيتامين D وضعف العظم.",
+  "chapters": [
+   5
+  ],
+  "en": "Fractures",
+  "definitionEn": "Fractures are breaks in bone that may become more frequent in adults with vitamin D deficiency and weakened bones"
+ },
+ {
+  "ar": "سهولة التكدم",
+  "definition": "ظهور التكدمات بسهولة، وهي علامة ترافق نزف اللثة ونقص فيتامين C في الحالة السريرية.",
+  "chapters": [
+   5
+  ],
+  "en": "Easy bruising",
+  "definitionEn": "Easy bruising is a sign that can accompany gingival bleeding and vitamin C deficiency"
+ },
+ {
+  "ar": "التاريخ المرضي",
+  "definition": "جزء من أسئلة التقييم الطبي يتضمن سؤال المريض عن كل ما يتناوله، بما في ذلك المكملات.",
+  "chapters": [
+   5
+  ],
+  "en": "Medical history",
+  "definitionEn": "A medical history includes asking the patient about everything they take, including supplements"
+ },
+ {
+  "ar": "التهاب المعدة الضموري",
+  "definition": "حالة يظهر فيها نقص فيتامين B12 وفق الفصل، لأن الفيتامين يحتاج العامل الداخلي الذي تفرزه خلايا المعدة.",
+  "chapters": [
+   5
+  ],
+  "en": "Atrophic gastritis",
+  "definitionEn": "Atrophic gastritis is associated with vitamin B12 deficiency because B12 requires intrinsic factor secreted by stomach cells for absorption"
+ },
+ {
+  "ar": "استئصال المعدة",
+  "definition": "إزالة المعدة جراحيًا، ويذكر الفصل أنها من الحالات التي يظهر بعدها نقص فيتامين B12.",
+  "chapters": [
+   5
+  ],
+  "en": "Gastrectomy",
+  "definitionEn": "Gastrectomy is surgical removal of the stomach and is listed as a condition after which vitamin B12 deficiency may occur"
+ },
+ {
+  "ar": "مرض الكلى المزمن",
+  "en": "CKD",
+  "definition": "حالة مزمنة ممكن تسبب نقص الفيتامين D النشط رغم التعرض الكافي للشمس، وبيثبت عندها كثافة البول عند حوالي 1010.",
+  "chapters": [
+   5,
+   8
+  ],
+  "definitionEn": "Chronic kidney disease can cause deficiency of active vitamin D despite adequate sun exposure and is associated here with urine specific gravity near 1.010"
+ },
+ {
+  "ar": "الفيتامين النشط",
+  "definition": "الشكل الذي يتكوّن بعد تصنيع فيتامين D في الجلد ثم تفعيله في الكبد والكلى.",
+  "chapters": [
+   5
+  ],
+  "en": "Active vitamin",
+  "definitionEn": "An active vitamin is the functional form produced after vitamin D is made in the skin and activated in the liver and kidneys"
+ },
+ {
+  "ar": "البيولوجيا الجزيئية",
+  "definition": "دراسة الجزيئات التي تحمل المعلومات الوراثية وتنفذها، مثل DNA وRNA والبروتين.",
+  "chapters": [
+   6
+  ],
+  "en": "Molecular biology",
+  "definitionEn": "Molecular biology studies molecules that carry and implement genetic information, such as DNA, RNA, and proteins"
+ },
+ {
+  "ar": "سكر خمسي الكربون",
+  "definition": "نوع السكر الذي يدخل مع الفوسفات والقاعدة النيتروجينية في تكوين النيوكليوتيدة.",
+  "chapters": [
+   6
+  ],
+  "en": "Pentose sugar",
+  "definitionEn": "A pentose sugar is the five-carbon sugar component of a nucleotide, together with phosphate and a nitrogenous base"
+ },
+ {
+  "ar": "شريط قالب",
+  "definition": "شريط من DNA يُستخدم لتحديد وبناء الشريط المقابل أو شريط RNA المكمل.",
+  "chapters": [
+   6
+  ],
+  "en": "Template strand",
+  "definitionEn": "A template strand is a DNA strand used to specify and build a complementary DNA strand or RNA strand"
+ },
+ {
+  "ar": "السيتوبلازم",
+  "definition": "المكان الذي تخرج إليه الرسالة ويقرأها الريبوسوم أثناء الترجمة.",
+  "chapters": [
+   6
+  ],
+  "en": "Cytoplasm",
+  "definitionEn": "The cytoplasm is where the RNA message goes to be read by the ribosome during translation"
+ },
+ {
+  "ar": "إشارة توقف",
+  "definition": "إشارة تدل عليها إحدى ثلاثيات القواعد أثناء الترجمة.",
+  "chapters": [
+   6
+  ],
+  "en": "Stop signal",
+  "definitionEn": "A stop signal is specified by a base triplet during translation"
+ },
+ {
+  "ar": "إضافة",
+  "definition": "تغير في تسلسل القواعد قد يؤدي، مع الحذف، إلى تغير قراءة الشفرة كلها.",
+  "chapters": [
+   6
+  ],
+  "en": "Insertion",
+  "definitionEn": "An insertion is a change in base sequence that, like a deletion, can alter the reading frame"
+ },
+ {
+  "ar": "طفرة كبيرة الأثر",
+  "definition": "طفرة تتغير فيها قراءة الشفرة كلها بعد الحذف أو الإضافة.",
+  "chapters": [
+   6
+  ],
+  "en": "Frameshift mutation",
+  "definitionEn": "A frameshift mutation changes the reading frame, typically after a deletion or insertion"
+ },
+ {
+  "ar": "عوامل خارجية",
+  "definition": "أسباب من خارج الخلية قد تُحدث طفرات، مثل الأشعة والمواد الكيميائية والفيروسات.",
+  "chapters": [
+   6
+  ],
+  "en": "External factors",
+  "definitionEn": "External factors that can cause mutations include radiation, chemicals, and viruses"
+ },
+ {
+  "ar": "مجال كهربي",
+  "definition": "مجال يُسلط على الهلام لتحريك القطع بحسب حجمها.",
+  "chapters": [
+   6
+  ],
+  "en": "Electric field",
+  "definitionEn": "An electric field is applied to a gel to move DNA fragments according to their size"
+ },
+ {
+  "ar": "عينة مرجعية",
+  "definition": "عينة تُستخدم للمقارنة عند قراءة خطوط القطع الناتجة.",
+  "chapters": [
+   6
+  ],
+  "en": "Reference sample",
+  "definitionEn": "A reference sample is used for comparison when reading the resulting fragment bands"
+ },
+ {
+  "ar": "ضوء فوق بنفسجي",
+  "definition": "ضوء تُقرأ تحته صورة الهلام بعد استخدام صبغة مناسبة.",
+  "chapters": [
+   6
+  ],
+  "en": "Ultraviolet light",
+  "definitionEn": "Ultraviolet light is used to view a gel image after an appropriate stain has been applied"
+ },
+ {
+  "ar": "تنظيم التعبير الجيني",
+  "definition": "تشغيل مجموعات مختلفة من الجينات وإيقاف غيرها بحسب نوع الخلية والعوامل المؤثرة.",
+  "chapters": [
+   6
+  ],
+  "en": "Regulation of gene expression",
+  "definitionEn": "Regulation of gene expression turns different groups of genes on or off according to cell type and influencing factors"
+ },
+ {
+  "ar": "علامات كيميائية",
+  "definition": "إضافات إلى DNA أو البروتينات المرتبطة به تغيّر إمكانية القراءة دون تغيير النص نفسه.",
+  "chapters": [
+   6
+  ],
+  "en": "Chemical marks",
+  "definitionEn": "Chemical marks are additions to DNA or its associated proteins that alter whether the genetic text can be read without changing the sequence itself"
+ },
+ {
+  "ar": "بلازميد",
+  "definition": "قطعة صغيرة دائرية من DNA خارج الكروموسوم البكتيري وتحمل جينات إضافية.",
+  "chapters": [
+   6
+  ],
+  "en": "Plasmid",
+  "definitionEn": "A plasmid is a small circular DNA molecule outside a bacterial chromosome that carries additional genes"
+ },
+ {
+  "ar": "البصمة الوراثية",
+  "definition": "مقارنة قطع DNA المفصولة لاستخدامها في الطب الشرعي وإثبات النسب.",
+  "chapters": [
+   6
+  ],
+  "en": "DNA fingerprinting",
+  "definitionEn": "DNA fingerprinting compares separated DNA fragments for forensic use or parentage testing"
+ },
+ {
+  "ar": "الطب الشرعي",
+  "definition": "مجال تُستخدم فيه البصمة الوراثية لتحديد الهوية أو إثبات النسب.",
+  "chapters": [
+   6
+  ],
+  "en": "Forensic medicine",
+  "definitionEn": "Forensic medicine uses genetic fingerprinting to identify individuals or establish parentage"
+ },
+ {
+  "ar": "العمود المرجعي",
+  "definition": "عمود يحتوي خليطًا من قطع بأحجام معروفة ويُستخدم كمسطرة للمقارنة.",
+  "chapters": [
+   6
+  ],
+  "en": "Marker column",
+  "definitionEn": "A marker column contains a mixture of fragments of known sizes and is used as a comparison ruler"
+ },
+ {
+  "ar": "يورَات",
+  "definition": "بلورات يتخذها حمض اليوريك عند ترسبه في المفاصل والكلى.",
+  "chapters": [
+   6
+  ],
+  "en": "Urates",
+  "definitionEn": "Urate crystals form when uric acid precipitates in joints and kidneys"
+ },
+ {
+  "ar": "الزانثين أوكسيديز",
+  "definition": "إنزيم يثبطه الألوبيورينول لتقليل إنتاج حمض اليوريك.",
+  "chapters": [
+   6
+  ],
+  "en": "Xanthine oxidase",
+  "definitionEn": "Xanthine oxidase is the enzyme inhibited by allopurinol to reduce uric acid production"
+ },
+ {
+  "ar": "إصلاح القاعدة",
+  "definition": "نوع من إصلاح DNA يتعامل مع تلف قاعدة واحدة.",
+  "chapters": [
+   6
+  ],
+  "en": "Base excision repair",
+  "definitionEn": "Base excision repair is a type of DNA repair that handles damage to a single base"
+ },
+ {
+  "ar": "إصلاح القطع المزدوج",
+  "definition": "نوع من الإصلاح يعالج كسر شريطي DNA معًا.",
+  "chapters": [
+   6
+  ],
+  "en": "Double-strand break repair",
+  "definitionEn": "Double-strand break repair is a repair process for breaks in both DNA strands"
+ },
+ {
+  "ar": "دايمرات",
+  "definition": "تلف كبير تمسكه آلية إصلاح النيوكليوتيد، وتسببه الأشعة فوق البنفسجية.",
+  "chapters": [
+   6
+  ],
+  "en": "Dimers",
+  "definitionEn": "Dimers are bulky DNA damage caused by ultraviolet radiation and handled by nucleotide-excision repair"
+ },
+ {
+  "ar": "ثلاثي فوسفات الأدينوزين",
+  "definition": "عملة الطاقة في الخلية، تتحول إلى ثنائي أو أحادي الفوسفات محررةً طاقة.",
+  "chapters": [
+   6
+  ],
+  "en": "Adenosine triphosphate",
+  "definitionEn": "Adenosine triphosphate is the cell's energy currency and releases energy when converted to adenosine diphosphate or monophosphate"
+ },
+ {
+  "ar": "الأدينوزين أحادي الفوسفات الحلقي",
+  "en": "cAMP",
+  "definition": "رسول ثان ينتقل من الغشاء إلى داخل الخلية ويحرك مسارات كاملة.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "cAMP is a second messenger that carries a signal from the cell membrane into the cell and activates pathways"
+ },
+ {
+  "ar": "رسول ثانٍ",
+  "definition": "جزيء ينتقل من الغشاء إلى داخل الخلية ويحرك مسارات خلوية كاملة.",
+  "chapters": [
+   6
+  ],
+  "en": "Second messenger",
+  "definitionEn": "A second messenger is a molecule that carries a signal from the membrane into the cell and activates cellular pathways"
+ },
+ {
+  "ar": "ثنائي نيوكليوتيد الأدينين والنيكوتيناميد",
+  "en": "NAD",
+  "definition": "NAD: ناقل إلكترونات في التنفس الخلوي، واشتقاقاته بتدخل في تفاعلات الأكسدة والاختزال.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "NAD is an electron carrier in cellular respiration and participates in oxidation-reduction reactions"
+ },
+ {
+  "ar": "ثنائي نيوكليوتيد الفلافين",
+  "en": "FAD",
+  "definition": "FAD: ناقل إلكترونات في التنفس الخلوي، واشتقاقاته بتدخل في تفاعلات الأكسدة والاختزال.",
+  "chapters": [
+   6
+  ],
+  "definitionEn": "FAD is an electron carrier in cellular respiration and participates in oxidation-reduction reactions"
+ },
+ {
+  "ar": "الأكسدة والاختزال",
+  "definition": "تفاعلات تدخل فيها اشتقاقات NAD وFAD.",
+  "chapters": [
+   6
+  ],
+  "en": "Oxidation and reduction",
+  "definitionEn": "Oxidation and reduction are reactions involving derivatives of NAD and FAD"
+ },
+ {
+  "ar": "التحليل الجزيئي",
+  "definition": "تحليل يكشف الحمض النووي للميكروب بدقة عالية، ويُقرأ مع الفحص السريري والأشعة.",
+  "chapters": [
+   6
+  ],
+  "en": "Molecular analysis",
+  "definitionEn": "Molecular analysis detects microbial DNA with high precision and is interpreted alongside clinical examination and radiographs"
+ },
+ {
+  "ar": "سلامة الأجهزة",
+  "definition": "قاعدة تمنع تشغيل الجهاز إلا بواسطة شخص مدرب لتجنب الإصابة والتلف.",
+  "chapters": [
+   7
+  ],
+  "en": "Equipment safety",
+  "definitionEn": "Equipment safety requires that only trained people operate equipment to prevent injury and damage"
+ },
+ {
+  "ar": "السلامة الكهربائية",
+  "definition": "إجراءات للتعامل الآمن مع الأسلاك والمقابس، منها إبعاد الأسلاك وتجفيف اليد وفصل القابس من الفيشة.",
+  "chapters": [
+   7
+  ],
+  "en": "Electrical safety",
+  "definitionEn": "Electrical safety includes keeping wires away, drying hands, and unplugging equipment by the plug"
+ },
+ {
+  "ar": "المخاطر البيولوجية",
+  "definition": "خطر مرتبط بعينات المرضى التي تُعامل على أنها معدية، مع تطهير الأسطح دوريًا وبعد الانسكاب.",
+  "chapters": [
+   7
+  ],
+  "en": "Biological hazards",
+  "definitionEn": "Biological hazards include patient specimens, which are treated as infectious, and require regular surface disinfection and cleanup after spills"
+ },
+ {
+  "ar": "السلامة الكيميائية",
+  "definition": "إجراءات للتعامل مع المواد السامة والأحماض والقلويات والانسكابات وتخزينها ونقلها بأمان.",
+  "chapters": [
+   7
+  ],
+  "en": "Chemical safety",
+  "definitionEn": "Chemical safety covers safe handling, spill response, storage, and transport of toxic substances, acids, and alkalis"
+ },
+ {
+  "ar": "المواد المسرطنة والملتهبة",
+  "definition": "مواد تتطلب ملابس واقية وتخزينًا صحيحًا للمواد الملتهبة وإبعادها عن اللهب المكشوف.",
+  "chapters": [
+   7
+  ],
+  "en": "Carcinogenic and flammable materials",
+  "definitionEn": "Carcinogenic and flammable materials require protective clothing, proper storage of flammables, and separation from open flames"
+ },
+ {
+  "ar": "السلامة من الإشعاع",
+  "definition": "إجراءات لتخزين المواد المشعة بأمان وتنظيف المكان بالماء والصابون.",
+  "chapters": [
+   7
+  ],
+  "en": "Radiation safety",
+  "definitionEn": "Radiation safety includes safe storage of radioactive materials and cleaning the area with soap and water"
+ },
+ {
+  "ar": "السلامة من الحريق",
+  "definition": "مجموعة إجراءات التعامل مع الحريق التي تُفصل خطواتها في القسم التالي.",
+  "chapters": [
+   7
+  ],
+  "en": "Fire safety",
+  "definitionEn": "Fire safety includes the response sequence of removing people, activating alarms, confining the fire, and evacuating safely"
+ },
+ {
+  "ar": "إخراج الأفراد",
+  "en": "Remove individuals",
+  "definition": "الخطوة الأولى في ترتيب الاستجابة للحريق، وتسبق تشغيل الإنذار وحصر الحريق والإخلاء.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Remove individuals is the first step in the described fire-response sequence, before activating alarms, confining the fire, and evacuation"
+ },
+ {
+  "ar": "تشغيل الإنذار",
+  "en": "Activate alarms",
+  "definition": "الخطوة الثانية في ترتيب الاستجابة للحريق بعد إخراج الأفراد.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Activate alarms is the second step in the described fire-response sequence, after removing individuals"
+ },
+ {
+  "ar": "حصر الحريق",
+  "en": "Confine fire",
+  "definition": "الخطوة الثالثة في ترتيب الاستجابة للحريق بعد تشغيل الإنذار.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Confine fire is the third step in the described fire-response sequence, after activating alarms"
+ },
+ {
+  "ar": "الإخلاء الآمن",
+  "en": "Evacuate safely",
+  "definition": "الخطوة الرابعة والأخيرة في ترتيب الاستجابة للحريق.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Evacuate safely is the fourth and final step in the described fire-response sequence"
+ },
+ {
+  "ar": "التشخيص",
+  "en": "diagnosis",
+  "definition": "استخدام نتيجة فحص في التعرف على المرض؛ والكتاب بيذكره كواحد من استخدامات الفحوص الكيميائية الحيوية، ومنها عينة البول.",
+  "chapters": [
+   7,
+   8
+  ],
+  "definitionEn": "Diagnosis is the use of test results to identify disease; biochemical tests, including urine testing, are used for diagnosis"
+ },
+ {
+  "ar": "توقع سير المرض",
+  "en": "prognosis",
+  "definition": "استخدام الفحوص لتقييم مآل المرض، مثل التهاب البنكرياس الحاد أو الفشل الكبدي.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Prognosis is the use of tests to assess the likely course of disease, such as acute pancreatitis or liver failure"
+ },
+ {
+  "ar": "تقييم الخطورة",
+  "en": "risk evaluation",
+  "definition": "استخدام الفحوص لتقييم خطورة أمراض القلب، مثلًا بالكوليسترول الكلي وHDL.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "Risk evaluation uses tests to assess the risk of conditions such as heart disease, for example with total cholesterol and HDL"
+ },
+ {
+  "ar": "تبديل ملصقات العناوين",
+  "definition": "خطأ من أخطاء ما قبل التحليل يحدث بتبديل ملصقات العناوين بين المرضى.",
+  "chapters": [
+   7
+  ],
+  "en": "crossover of address labels",
+  "definitionEn": "Crossover of address labels is a pre-analytical error in which patient labels are switched"
+ },
+ {
+  "ar": "خطأ في أنبوبة جمع العينة",
+  "definition": "خطأ من أخطاء ما قبل التحليل يتعلق بأنبوبة جمع العينة.",
+  "chapters": [
+   7
+  ],
+  "en": "sample collection tube error",
+  "definitionEn": "A sample collection tube error is a pre-analytical error involving the specimen-collection tube"
+ },
+ {
+  "ar": "خطأ في التوقيت",
+  "definition": "خطأ من أخطاء ما قبل التحليل يتعلق بتوقيت جمع العينة أو إجراء الفحص.",
+  "chapters": [
+   7
+  ],
+  "en": "timing error",
+  "definitionEn": "A timing error is a pre-analytical error involving the timing of sample collection or testing"
+ },
+ {
+  "en": "IV infusion",
+  "definition": "المحلول الوريدي المذكور بوصفه مصدرًا محتملًا لخطأ سحب العينة عند السحب من مكان قريب منه.",
+  "chapters": [
+   7
+  ],
+  "ar": "سحب العينة من مكان قريب من محلول وريدي",
+  "definitionEn": "An IV infusion is a possible source of sample-collection error when blood is drawn near the infusion site"
+ },
+ {
+  "ar": "ما بعد التحليل",
+  "definition": "المرحلة الثالثة من مراحل الاختبار الكيميائي الحيوي، بعد مرحلتي ما قبل التحليل والتحليل.",
+  "chapters": [
+   7
+  ],
+  "en": "post-analytical",
+  "definitionEn": "The post-analytical phase is the third stage of biochemical testing, after the pre-analytical and analytical phases"
+ },
+ {
+  "ar": "تعريف غلط للمريض",
+  "definition": "سبب لـ16% من أخطاء سحب الدم كما يذكر الفصل.",
+  "chapters": [
+   7
+  ],
+  "en": "Wrong patient identification",
+  "definitionEn": "Wrong patient identification is a cause of blood-drawing errors, reported in the chapter as 16%"
+ },
+ {
+  "ar": "ملصق غير صحيح",
+  "definition": "سبب لـ56% من أخطاء سحب الدم كما يذكر الفصل.",
+  "chapters": [
+   7
+  ],
+  "en": "Incorrect label",
+  "definitionEn": "An incorrect label is a cause of blood-drawing errors, reported in the chapter as 56%"
+ },
+ {
+  "ar": "تحليل البول",
+  "definition": "فحص البول المستخدم للتشخيص ومتابعة المرض والكشف عن الأدوية.",
+  "chapters": [
+   8
+  ],
+  "en": "Urinalysis",
+  "definitionEn": "Urinalysis is examination of urine for diagnosis, disease monitoring, and drug screening"
+ },
+ {
+  "ar": "البول",
+  "definition": "السائل اللي بتفرزه الكلى ويطلع من المثانة عبر الإحليل.",
+  "chapters": [
+   8
+  ],
+  "en": "Urine",
+  "definitionEn": "Urine is the fluid the kidneys produce and that leaves the bladder through the urethra."
+ },
+ {
+  "ar": "العينة",
+  "definition": "كمية البول المجموعة في وعاء لإجراء الفحص، ويؤدي جمعها بطريقة خاطئة إلى إلغاء النتيجة.",
+  "chapters": [
+   8
+  ],
+  "en": "Specimen",
+  "definitionEn": "A specimen is a quantity of urine collected in a container for testing; improper collection can invalidate the result"
+ },
+ {
+  "ar": "الفحص الظاهري",
+  "definition": "تقييم البول من حيث الحجم والمظهر والرائحة واللون قبل فحوص الكيمياء.",
+  "chapters": [
+   8
+  ],
+  "en": "Physical examination",
+  "definitionEn": "Physical examination of urine assesses its volume, appearance, odor, and color before chemical testing"
+ },
+ {
+  "ar": "كيمياء البول",
+  "definition": "فحوص مكونات البول الكيميائية مثل الجلوكوز والبروتين والكيتونات والدم.",
+  "chapters": [
+   8
+  ],
+  "en": "Urine chemistry",
+  "definitionEn": "Urine chemistry tests for components such as glucose, protein, ketones, and blood"
+ },
+ {
+  "ar": "الفحص الروتيني",
+  "definition": "فحص البول المعتاد الذي تناسبه عينة أول بول الصبح، وتُحلل العينة المبردة خلال ثماني ساعات.",
+  "chapters": [
+   8
+  ],
+  "en": "Routine examination",
+  "definitionEn": "Routine urine examination is suited to a first-morning specimen; a refrigerated sample should be analyzed within eight hours"
+ },
+ {
+  "ar": "مزرعة البول",
+  "definition": "فحص تُرسل له عينة منتصف التبول النظيفة.",
+  "chapters": [
+   8
+  ],
+  "en": "Urine culture",
+  "definitionEn": "Urine culture requires a clean-catch midstream specimen"
+ },
+ {
+  "ar": "أول بول الصبح",
+  "en": "first morning",
+  "definition": "عينة أكثر تركيزًا يظهر فيها الجلوكوز والبروتين والخلايا المترسبة ليلًا، وتناسب الفحص الروتيني.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "A first-morning urine specimen is more concentrated, with glucose, protein, and sediment cells accumulated overnight, and is suitable for routine examination"
+ },
+ {
+  "ar": "عينة عشوائية",
+  "en": "random",
+  "definition": "عينة بول بسيطة تُؤخذ في أي وقت للفحص السريع والكشف المبدئي.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "A random urine specimen is collected at any time for a simple, rapid, preliminary test"
+ },
+ {
+  "ar": "عينة منتصف التبول النظيفة",
+  "en": "midstream clean catch",
+  "definition": "عينة تُؤخذ بعد تعقيم المنطقة والتخلص من الجزء الأول من البول، وتُرسل لمزرعة البول.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "A midstream clean-catch specimen is collected after cleaning the area and discarding the initial urine, and is sent for culture"
+ },
+ {
+  "ar": "الصدمة",
+  "definition": "سبب مذكور لقلة البول إلى جانب انخفاض ضغط الدم والنزيف والحرمان من السوائل.",
+  "chapters": [
+   8
+  ],
+  "en": "Shock",
+  "definitionEn": "Shock is a cause of oliguria, along with low blood pressure, bleeding, and fluid deprivation"
+ },
+ {
+  "ar": "مدرات البول",
+  "definition": "أدوية أو عوامل ذُكرت ضمن أسباب كثرة البول ونقص الكثافة النوعية.",
+  "chapters": [
+   8
+  ],
+  "en": "Diuretics",
+  "definitionEn": "Diuretics are drugs or factors listed among causes of polyuria and low urine specific gravity"
+ },
+ {
+  "ar": "الهرمون المضاد للإدرار",
+  "en": "ADH",
+  "definition": "هرمون ذُكر أن نقصه قد يسبب كثرة البول.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "ADH is a hormone whose deficiency can cause polyuria"
+ },
+ {
+  "ar": "خلايا صديدية",
+  "definition": "خلايا، يوضح الفصل أنها كريات بيضاء، قد تسبب عكارة البول.",
+  "chapters": [
+   8
+  ],
+  "en": "Pus cells",
+  "definitionEn": "Pus cells, identified in the chapter as white blood cells, can make urine cloudy"
+ },
+ {
+  "ar": "كريات بيضاء",
+  "definition": "خلايا الدم البيضاء، وأهمها العدلات في البول، وزيادتها بتدل على التهاب.",
+  "chapters": [
+   8
+  ],
+  "en": "White blood cells",
+  "definitionEn": "White blood cells, mainly neutrophils in the urine; an increase points to inflammation."
+ },
+ {
+  "en": "chyluria",
+  "definition": "وجود دهن في البول، وقد يسبب عكارته.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Chyluria is the presence of fat in urine, which can make it cloudy",
+  "ar": "بيلة كيلوسية (chyluria)"
+ },
+ {
+  "ar": "التهاب المسالك البولية",
+  "definition": "حالة قد ترتبط برائحة الأمونيا في البول بعد تركه.",
+  "chapters": [
+   8
+  ],
+  "en": "Urinary tract infection",
+  "definitionEn": "A urinary tract infection may be associated with an ammonia odor in urine after it has been left standing"
+ },
+ {
+  "ar": "ميونجلوبين",
+  "definition": "مادة قد تعطي البول لونًا أحمر إلى جانب الكريات الحمراء والهيموجلوبين الحر.",
+  "chapters": [
+   8
+  ],
+  "en": "Myoglobin",
+  "definitionEn": "Myoglobin is a substance that can give urine a red color, along with red blood cells and free hemoglobin"
+ },
+ {
+  "ar": "اليرقان",
+  "definition": "حالة ترتبط بظهور لون أصفر بني للبول بسبب أصباغ الصفراء.",
+  "chapters": [
+   8
+  ],
+  "en": "Jaundice",
+  "definitionEn": "Jaundice is associated with yellow-brown urine due to bile pigments"
+ },
+ {
+  "ar": "الألكابتونيوريا",
+  "en": "alkaptonuria",
+  "definition": "حالة ذُكرت ضمن أسباب اللون الأسود للبول.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Alkaptonuria is a condition listed as a cause of black urine"
+ },
+ {
+  "ar": "الميلانين في البول",
+  "en": "melanuria",
+  "definition": "مادة ذُكرت مع الألكابتونيوريا ضمن أسباب اللون الأسود للبول.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Melanuria is listed with alkaptonuria as a cause of black urine"
+ },
+ {
+  "ar": "الأس الهيدروجيني",
+  "definition": "مقياس ذُكر أن قيمة البول الطبيعية فيه حمضية وقريبة من 6.0. الاختصار المستخدم في ملخص الفصل للأس الهيدروجيني الذي تبلغ قيمته الطبيعية نحو 6.0.",
+  "chapters": [
+   8
+  ],
+  "en": "pH",
+  "definitionEn": "Urine pH measures acidity or alkalinity; the normal value described is acidic and near 6.0"
+ },
+ {
+  "ar": "حصوات الكلى",
+  "en": "renal calculi",
+  "definition": "حالة يذكر الفصل أهمية الأس الهيدروجيني بالنسبة لتكوّنها.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Renal calculi are kidney stones whose formation is affected by urine pH"
+ },
+ {
+  "ar": "الرشيح الكبيبي",
+  "definition": "مرجع ذُكر للمقارنة مع الكثافة الثابتة للبول، التي تبلغ نحو 1010.",
+  "chapters": [
+   8
+  ],
+  "en": "Glomerular filtrate",
+  "definitionEn": "Glomerular filtrate is the reference for comparison with fixed urine specific gravity, which is about 1.010"
+ },
+ {
+  "ar": "البنتوزات",
+  "definition": "سكريات يذكر الفصل أنها قد تعطي نتيجة إيجابية في اختبار بندكت غير النوعي.",
+  "chapters": [
+   8
+  ],
+  "en": "Pentoses",
+  "definitionEn": "Pentoses are sugars that can give a positive result in the non-specific Benedict’s test"
+ },
+ {
+  "ar": "جلوكوز أوكسيديز",
+  "en": "glucose oxidase",
+  "definition": "إنزيم يُستخدم في اختبار نوعي لتأكيد وجود الجلوكوز.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Glucose oxidase is an enzyme used in a specific test to confirm the presence of glucose"
+ },
+ {
+  "en": "Clinistix",
+  "definition": "شريط سليلوز يتغير من الأحمر إلى البنفسجي، وهو أكثر حساسية من بندكت.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Clinistix is a cellulose strip that changes from red to violet and is more sensitive than Benedict’s test",
+  "ar": "شرائط كلينيستكس (Clinistix)"
+ },
+ {
+  "en": "renal",
+  "definition": "الصفة الإنجليزية للنوع المرتبط بانخفاض عتبة الكلية.",
+  "chapters": [
+   8
+  ],
+  "ar": "كلوي",
+  "definitionEn": "Renal describes the type associated with a low renal threshold"
+ },
+ {
+  "ar": "اختبار التخثر بالحرارة",
+  "en": "heat coagulation test",
+  "definition": "اختبار مذكور للكشف عن البروتين في البول.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "The heat coagulation test is a test for protein in urine"
+ },
+ {
+  "en": "Albustix",
+  "definition": "شريط سليلوز ذُكر أنه يتحول من الأصفر إلى الأخضر والأزرق عند وجود البروتين.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Albustix is a cellulose strip that changes from yellow to green and blue when protein is present",
+  "ar": "شرائط ألبوستيكس (Albustix)"
+ },
+ {
+  "ar": "البروتينيوريا الحميدة",
+  "en": "benign proteinuria",
+  "definition": "بروتينيوريا مؤقتة غير مرتبطة بمرض كلوي، وقد تحدث بعد مجهود شديد أو حمام بارد.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Benign proteinuria is temporary protein in urine not associated with kidney disease and may follow strenuous exercise or a cold bath"
+ },
+ {
+  "ar": "الألبيومينيوريا الوضعية",
+  "en": "orthostatic albuminuria",
+  "definition": "ظهور الألبيومين في البول بعد الوقوف الطويل.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Orthostatic albuminuria is the appearance of albumin in urine after prolonged standing"
+ },
+ {
+  "ar": "حمض أسيتوأسيتيك",
+  "definition": "أحد الأجسام الكيتونية الثلاثة (مع الأسيتون وحمض β-هيدروكسي بوتيريك)، وبيزيد في الصيام والسكري غير المنضبط.",
+  "chapters": [
+   8
+  ],
+  "en": "Acetoacetic acid",
+  "definitionEn": "Acetoacetic acid is one of three ketone bodies, with acetone and β-hydroxybutyric acid, and increases during fasting and uncontrolled diabetes"
+ },
+ {
+  "ar": "حمض β-هيدروكسي بوتيريك",
+  "definition": "أحد الأجسام الكيتونية الثلاثة (مع الأسيتون وحمض أسيتوأسيتيك)، وبيزيد في الصيام والسكري غير المنضبط.",
+  "chapters": [
+   8
+  ],
+  "en": "β-hydroxybutyric acid",
+  "definitionEn": "β-hydroxybutyric acid is one of three ketone bodies, with acetone and acetoacetic acid, and increases during fasting and uncontrolled diabetes"
+ },
+ {
+  "ar": "اختبار روثيرا",
+  "en": "Rothera’s test",
+  "definition": "اختبار للكشف عن الأجسام الكيتونية في البول.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Rothera’s test detects ketone bodies in urine"
+ },
+ {
+  "en": "Ketostix",
+  "definition": "اختبار مذكور للكشف عن الكيتونات، مع التنبيه إلى أن الجفاف قد يعطي نتيجة إيجابية كاذبة.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "Ketostix is a test for ketones; dehydration may cause a false-positive result",
+  "ar": "شرائط كيتوستيكس (Ketostix)"
+ },
+ {
+  "ar": "اختبار البنزيدين",
+  "en": "Benzidine test",
+  "definition": "اختبار مذكور للكشف عن الدم في البول.",
+  "chapters": [
+   8
+  ],
+  "definitionEn": "The benzidine test is used to detect blood in urine"
+ },
+ {
+  "ar": "هيموجلوبينيوريا",
+  "definition": "وجود الهيموجلوبين في البول، وهو أحد تفسيري وجود الدم فيه.",
+  "chapters": [
+   8
+  ],
+  "en": "Haemoglobinuria",
+  "definitionEn": "Haemoglobinuria is the presence of hemoglobin in urine and is one explanation for blood detected in urine"
+ },
+ {
+  "ar": "شريط الكشف عن الدم أو الهيم",
+  "definition": "شريط للكشف عن الدم أو الهيم، وتتداخل معه فيتامين C والنيتريتات.",
+  "chapters": [
+   8
+  ],
+  "en": "Blood or haem test strip",
+  "definitionEn": "A blood or haem test strip detects blood or heme and can be affected by vitamin C and nitrites"
+ },
+ {
+  "ar": "النيتريتات",
+  "definition": "مواد قد تتداخل مع شريط الكشف عن الدم أو الهيم.",
+  "chapters": [
+   8
+  ],
+  "en": "Nitrites",
+  "definitionEn": "Nitrites can interfere with a strip test for blood or heme"
+ },
+ {
+  "ar": "الفورمالين",
+  "definition": "حافظ للبول ذُكر أن استخدامه قد يعطي نتيجة سلبية كاذبة في شريط الكشف عن الدم أو الهيم.",
+  "chapters": [
+   8
+  ],
+  "en": "Formalin",
+  "definitionEn": "Formalin is a urine preservative that may cause a false-negative result on a blood or heme test strip"
+ },
+ {
+  "ar": "نتيجة إيجابية كاذبة",
+  "definition": "إشارة إيجابية غير صحيحة قد يسببها الجفاف في اختبار الكيتونات.",
+  "chapters": [
+   8
+  ],
+  "en": "False positive result",
+  "definitionEn": "A false positive result is an incorrect positive finding; dehydration may cause one in a ketone test"
+ },
+ {
+  "ar": "نتيجة سلبية كاذبة",
+  "definition": "إشارة سلبية غير صحيحة قد يسببها الفورمالين المستخدم حافظًا للبول في اختبار الدم أو الهيم.",
+  "chapters": [
+   8
+  ],
+  "en": "False negative result",
+  "definitionEn": "A false negative result is an incorrect negative finding; formalin preservative may cause one in a urine blood or heme test"
+ },
+ {
+  "ar": "محلّيات طبيعية",
+  "definition": "محلّيات تحتوي كربوهيدرات وتمنح طاقة، وتشمل السكريات الأحادية والثنائية وكحوليات السكر.",
+  "chapters": [
+   9
+  ],
+  "en": "Natural sweeteners",
+  "definitionEn": "Natural sweeteners contain carbohydrates and provide energy; they include monosaccharides, disaccharides, and sugar alcohols"
+ },
+ {
+  "ar": "محلّيات صناعية",
+  "definition": "محلّيات تُسمّى عالية الشدة لأنها تُحلّي بحجم صغير.",
+  "chapters": [
+   9
+  ],
+  "en": "Artificial sweeteners",
+  "definitionEn": "Artificial sweeteners are described as high-intensity sweeteners because they sweeten in small amounts"
+ },
+ {
+  "en": "artificial",
+  "definition": "وصف لفئة المحلّيات الصناعية في التقسيم حسب المصدر.",
+  "chapters": [
+   9
+  ],
+  "ar": "صناعية",
+  "definitionEn": "Artificial describes the sweetener category classified by source"
+ },
+ {
+  "ar": "محلّيات مغذية",
+  "en": "nutritive/caloric",
+  "definition": "محلّيات تشمل السكريات وكحوليات السكر وتُصنّف حسب الطاقة.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Nutritive or caloric sweeteners include sugars and sugar alcohols and are classified by their energy content"
+ },
+ {
+  "ar": "سوربيتول",
+  "definition": "أحد كحوليات السكر المذكورة مع الزيليتول والمانيتول.",
+  "chapters": [
+   9
+  ],
+  "en": "Sorbitol",
+  "definitionEn": "Sorbitol is a sugar alcohol listed with xylitol and mannitol"
+ },
+ {
+  "ar": "مانيتول",
+  "definition": "أحد كحوليات السكر المذكورة مع الزيليتول والسوربيتول.",
+  "chapters": [
+   9
+  ],
+  "en": "Mannitol",
+  "definitionEn": "Mannitol is a sugar alcohol listed with xylitol and sorbitol"
+ },
+ {
+  "ar": "مضاد للتسوس",
+  "en": "cariostatic",
+  "definition": "صفة للزيليتول مرتبطة بقدرته على مقاومة التسوس.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Cariostatic describes xylitol's caries-inhibiting property"
+ },
+ {
+  "ar": "مانعة للتسوس",
+  "en": "anticariogenic",
+  "definition": "خصائص للزيليتول تمنع التسوس.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Anticariogenic describes properties of xylitol that prevent caries"
+ },
+ {
+  "ar": "محلّيات عالية الشدة",
+  "en": "high-intensity",
+  "definition": "محلّيات تحلّي بحجم صغير.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "High-intensity sweeteners provide sweetness in a small amount"
+ },
+ {
+  "ar": "غير مسببة للتسوس",
+  "en": "non-cariogenic",
+  "definition": "صفة للمحلّيات الصناعية لأنها لا توفر مصدر طاقة لميكروبات اللويحة ولا تتكون منها أحماض أو عديدات سكريات ميكروبية.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Non-cariogenic describes artificial sweeteners that do not provide plaque microbes with an energy source or lead to acid and microbial polysaccharide production"
+ },
+ {
+  "ar": "سكارين",
+  "en": "saccharin",
+  "definition": "سكارين: محلٍّ صناعي عالي الشدة غير مسبب للتسوس، ومن الأمثلة المذكورة في الفصل.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Saccharin is an artificial, high-intensity, non-cariogenic sweetener listed as an example in the chapter"
+ },
+ {
+  "ar": "أسبارتام",
+  "en": "aspartame",
+  "definition": "محلٍّ صناعي وُصف بأنه ثنائي ببتيد له طعم حلو ويتحلل في الجسم لحمضين أمينيين.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Aspartame is an artificial sweetener described as a dipeptide with a sweet taste that is broken down into two amino acids in the body"
+ },
+ {
+  "ar": "سكرالوز",
+  "en": "sucralose",
+  "definition": "سكرالوز: محلٍّ صناعي عالي الشدة غير مسبب للتسوس، ومن الأمثلة المذكورة في الفصل.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Sucralose is an artificial, high-intensity, non-cariogenic sweetener listed as an example in the chapter"
+ },
+ {
+  "ar": "ثنائي ببتيد",
+  "definition": "وصف للأسبارتام، المكوّن من حمض أسبارتيك وفينيل ألانين ميثيل إستر.",
+  "chapters": [
+   9
+  ],
+  "en": "Dipeptide",
+  "definitionEn": "A dipeptide is a compound formed by two amino-acid components; aspartame contains aspartic acid and phenylalanine methyl ester"
+ },
+ {
+  "ar": "حمض أسبارتيك",
+  "definition": "أحد الحمضين الأمينيين اللي بيتكوّن منهم الأسبارتام.",
+  "chapters": [
+   9
+  ],
+  "en": "Aspartic acid",
+  "definitionEn": "Aspartic acid is one of the two components of aspartame"
+ },
+ {
+  "ar": "فينيل ألانين ميثيل إستر",
+  "definition": "أحد مكوني الأسبارتام (مع حمض الأسبارتيك).",
+  "chapters": [
+   9
+  ],
+  "en": "Phenylalanine methyl ester",
+  "definitionEn": "Phenylalanine methyl ester is one of the two components of aspartame, together with aspartic acid"
+ },
+ {
+  "ar": "الستيفيا",
+  "definition": "عشبة حلوة تحتوي أكثر من 30 جليكوسيد ستيفيولي مختلفًا وتتميز بثباتها في الحرارة العالية.",
+  "chapters": [
+   9
+  ],
+  "en": "Stevia",
+  "definitionEn": "Stevia is a sweet herb containing more than 30 different steviol glycosides and is stable at high temperatures"
+ },
+ {
+  "ar": "خافضة لسكر الدم",
+  "en": "antihyperglycemic",
+  "definition": "إحدى الخصائص الأربع الموصوفة لجليكوسيدات الستيفيا.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Antihyperglycemic is one of the four properties attributed to stevia glycosides"
+ },
+ {
+  "ar": "محفزة لإفراز الإنسولين",
+  "en": "insulinotropic",
+  "definition": "خاصية موصوفة لجليكوسيدات الستيفيا: بتحفّز إفراز الإنسولين.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Insulinotropic describes the property of stevia glycosides that stimulates insulin secretion"
+ },
+ {
+  "ar": "مثبطة للجلوكاجون",
+  "en": "glucagonostatic",
+  "definition": "خاصية موصوفة لجليكوسيدات الستيفيا: بتثبط الجلوكاجون.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Glucagonostatic describes the property of stevia glycosides that inhibits glucagon"
+ },
+ {
+  "ar": "خافضة لضغط الدم",
+  "en": "antihypertensive",
+  "definition": "خاصية موصوفة لجليكوسيدات الستيفيا: بتخفض ضغط الدم.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Antihypertensive describes the property of stevia glycosides that lowers blood pressure"
+ },
+ {
+  "ar": "حمض الجيولورونيك",
+  "en": "guluronic",
+  "definition": "أحد المكوّنين المذكورين للألجينات مع حمض المانورونيك.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Guluronic acid is one of the two components of alginate, together with mannuronic acid"
+ },
+ {
+  "ar": "متوافق حيويًا",
+  "en": "biocompatible",
+  "definition": "صفة من صفات الألجينات: متوافق حيويًا.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Biocompatible describes alginate as compatible with biological tissues"
+ },
+ {
+  "ar": "غير مولد للمناعة",
+  "definition": "صفة من صفات الألجينات: غير مولد للمناعة.",
+  "chapters": [
+   9
+  ],
+  "en": "Non-immunogenic",
+  "definitionEn": "Non-immunogenic describes alginate as not inducing an immune response"
+ },
+ {
+  "ar": "قابل للتحلل الحيوي",
+  "definition": "صفة من صفات الألجينات: قابل للتحلل الحيوي.",
+  "chapters": [
+   9
+  ],
+  "en": "Biodegradable",
+  "definitionEn": "Biodegradable describes alginate as capable of biological breakdown"
+ },
+ {
+  "ar": "ضمادات الجروح",
+  "definition": "ضمادات الجروح: من استخدامات الألجينات المذكورة في الفصل.",
+  "chapters": [
+   9
+  ],
+  "en": "Wound dressings",
+  "definitionEn": "Wound dressings are one application of alginate described in the chapter"
+ },
+ {
+  "ar": "مواد طبعات الأسنان",
+  "definition": "مواد تسجل التراكيب داخل الفم لعمل التركيبات والتعويضات، ويُذكر الألجينات ضمنها.",
+  "chapters": [
+   9
+  ],
+  "en": "Dental impression materials",
+  "definitionEn": "Dental impression materials record structures inside the mouth for restorations and prostheses; alginate is one such material"
+ },
+ {
+  "ar": "توصيل الأدوية",
+  "definition": "توصيل الأدوية: من استخدامات الألجينات المذكورة في الفصل.",
+  "chapters": [
+   9
+  ],
+  "en": "Drug delivery",
+  "definitionEn": "Drug delivery is one application of alginate described in the chapter"
+ },
+ {
+  "ar": "هندسة الأنسجة",
+  "definition": "أحد استخدامات الألجينات، واستُخدم جل ألجينات الكالسيوم في تجديد أنسجة متعددة ضمن هذا السياق.",
+  "chapters": [
+   9
+  ],
+  "en": "Tissue engineering",
+  "definitionEn": "Tissue engineering is an application of alginate; calcium alginate gel has been used in regeneration of several tissues"
+ },
+ {
+  "en": "hydrocolloid",
+  "definition": "وصف للأجار والألجينات بوصفهما نوعين مستخرجين من الطحالب ومستخدمين في الطبعات.",
+  "chapters": [
+   9
+  ],
+  "ar": "الهيدروكولويد",
+  "definitionEn": "A hydrocolloid is a material class that includes agar and alginate, both extracted from algae and used for impressions"
+ },
+ {
+  "ar": "جل ألجينات الكالسيوم",
+  "definition": "جل استُخدم في تجديد العظم والغضروف والنسيج العصبي.",
+  "chapters": [
+   9
+  ],
+  "en": "Calcium alginate gel",
+  "definitionEn": "Calcium alginate gel has been used in regeneration of bone, cartilage, and nervous tissue"
+ },
+ {
+  "en": "β(1→4)",
+  "definition": "نوع الارتباط الذي يربط وحدات N-أسيتيل جلوكوزامين في الكيتين.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "β(1→4) is the linkage joining N-acetylglucosamine units in chitin",
+  "ar": "رابطة بيتا 1→4 (β(1→4))"
+ },
+ {
+  "ar": "الذوبانية",
+  "definition": "الفرق الرئيسي المذكور بين الكيتين والكيتوزان.",
+  "chapters": [
+   9
+  ],
+  "en": "Solubility",
+  "definitionEn": "Solubility is the main difference between chitin and chitosan described in the chapter"
+ },
+ {
+  "ar": "الهيكل الخارجي الصلب للقشريات",
+  "definition": "الموضع الذي يوجد فيه الكيتين الذي يُحصل منه على الكيتوزان، مثل الكابوريا واللوبستر والجمبري.",
+  "chapters": [
+   9
+  ],
+  "en": "Hard exoskeleton of crustaceans",
+  "definitionEn": "The hard exoskeleton of crustaceans such as crab, lobster, and shrimp is a source of chitin used to obtain chitosan"
+ },
+ {
+  "ar": "مراجعة كوكرين",
+  "definition": "مراجعة شملت 15 تجربة و1219 مشاركًا ووجدت نقص وزن نحو 1.7 كجم مقابل الدواء الوهمي.",
+  "chapters": [
+   9
+  ],
+  "en": "Cochrane review",
+  "definitionEn": "A Cochrane review of 15 trials and 1,219 participants found about 1.7 kg of weight reduction compared with placebo"
+ },
+ {
+  "ar": "الدواء الوهمي",
+  "definition": "المقارنة التي قيس مقابلها نقص الوزن في مراجعة كوكرين على الكيتوزان.",
+  "chapters": [
+   9
+  ],
+  "en": "Placebo",
+  "definitionEn": "A placebo is the comparison used to assess weight reduction in the Cochrane review of chitosan"
+ },
+ {
+  "ar": "دلالة إكلينيكية",
+  "definition": "وصف للتأثير الذي كان ضئيلًا وغير ذي دلالة في التجارب الأعلى جودة.",
+  "chapters": [
+   9
+  ],
+  "en": "Clinical significance",
+  "definitionEn": "Clinical significance describes whether an effect is meaningful; the effect was small and not significant in higher-quality trials"
+ },
+ {
+  "ar": "أسكوربات",
+  "definition": "مكوّن في خليط كيتوزان/أسكوربات دُرس في تجربة كرون الصغيرة.",
+  "chapters": [
+   9
+  ],
+  "en": "Ascorbate",
+  "definitionEn": "Ascorbate is a component of a chitosan-ascorbate mixture studied in a small Crohn's disease trial"
+ },
+ {
+  "ar": "إصلاح المينا",
+  "definition": "إصلاح المينا: من تطبيقات الكيتوزان في طب الأسنان.",
+  "chapters": [
+   9
+  ],
+  "en": "enamel repair",
+  "definitionEn": "Enamel repair is one dental application of chitosan described in the chapter"
+ },
+ {
+  "ar": "التجديد الموجّه للأنسجة",
+  "en": "guided tissue regeneration",
+  "definition": "التجديد الموجّه للأنسجة: من تطبيقات الكيتوزان في طب الأسنان.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Guided tissue regeneration is one dental application of chitosan described in the chapter"
+ },
+ {
+  "ar": "معاجين الأسنان",
+  "en": "dentifrices",
+  "definition": "مواد تُذكر تعديلاتُها كأحد تطبيقات الكيتوزان في طب الأسنان.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Dentifrices are products whose modification with chitosan is listed as a dental application"
+ },
+ {
+  "ar": "الالتصاق وربط العاج",
+  "en": "adhesion and dentine bonding",
+  "definition": "الالتصاق وربط العاج: من تطبيقات الكيتوزان في طب الأسنان.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Adhesion and dentine bonding are listed dental applications of chitosan"
+ },
+ {
+  "ar": "مواد الحشو الترميمي",
+  "definition": "مواد يذكر الفصل أن الكيتوزان يمكن أن يُستخدم في تعديلها.",
+  "chapters": [
+   9
+  ],
+  "en": "Restorative filling materials",
+  "definitionEn": "Restorative filling materials are materials that the chapter says can be modified with chitosan"
+ },
+ {
+  "ar": "طلاء زرعات الأسنان",
+  "en": "coating dental implants",
+  "definition": "طلاء زرعات الأسنان: من تطبيقات الكيتوزان في طب الأسنان.",
+  "chapters": [
+   9
+  ],
+  "definitionEn": "Coating dental implants is one dental application of chitosan described in the chapter"
+ },
+ {
+  "ar": "إنزيمات البلازما",
+  "definition": "إنزيمات توجد في البلازما، ويشير نوعها إلى النسيج الذي جاءت منه.",
+  "chapters": [
+   10
+  ],
+  "en": "Plasma enzymes",
+  "definitionEn": "Plasma enzymes are enzymes found in plasma whose type can indicate the tissue from which they came"
+ },
+ {
+  "ar": "ليباز البروتين الشحمي",
+  "en": "lipoprotein lipase",
+  "definition": "إنزيم وظيفي مادته موجودة في البلازما ويحلل الكيلوميكرونات.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Lipoprotein lipase is a functional enzyme with its substrate in plasma and breaks down chylomicrons"
+ },
+ {
+  "ar": "تشخيص تفريقي",
+  "definition": "استخدام زيادة الإنزيمات لمعرفة طبيعة المرض والتمييز بين الحالات المرضية.",
+  "chapters": [
+   10
+  ],
+  "en": "Differential diagnosis",
+  "definitionEn": "Differential diagnosis uses enzyme increases to identify the nature of disease and distinguish among conditions"
+ },
+ {
+  "en": "AST",
+  "definition": "إنزيم يزداد بعد CK في احتشاء عضلة القلب ويعود طبيعيًا خلال أربعة إلى خمسة أيام.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "AST rises after CK in myocardial infarction and returns to normal within four to five days",
+  "ar": "ناقلة أمين الأسبارتات (AST)"
+ },
+ {
+  "ar": "التروبونين القلبي",
+  "definition": "مؤشر أول وأكثر نوعية لاحتشاء عضلة القلب في المعمل الحديث.",
+  "chapters": [
+   10
+  ],
+  "en": "Cardiac troponin",
+  "definitionEn": "Cardiac troponin is an early and more specific laboratory marker of myocardial infarction in modern practice"
+ },
+ {
+  "en": "HPLC",
+  "definition": "تقنية تُستخدم لفصل المواد البيولوجية، ومنها البروتينات والكربوهيدرات والدهون والأحماض النووية.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "HPLC is a technique used to separate biological substances, including proteins, carbohydrates, lipids, and nucleic acids",
+  "ar": "الكروماتوغرافيا السائلة عالية الأداء (HPLC)"
+ },
+ {
+  "ar": "الكروماتوغرافيا السائلة",
+  "definition": "تقنية لتحليل الأحماض الأمينية والببتيدات والبروتينات والهرمونات والفيتامينات والأدوية.",
+  "chapters": [
+   10
+  ],
+  "en": "Liquid chromatography",
+  "definitionEn": "Liquid chromatography is used to analyze amino acids, peptides, proteins, hormones, vitamins, and drugs"
+ },
+ {
+  "ar": "الكروماتوغرافيا الغازية",
+  "definition": "تقنية لمتابعة العلاج الدوائي والكشف عن الستيرويدات والبروستاجلاندينات والأحماض الدهنية.",
+  "chapters": [
+   10
+  ],
+  "en": "Gas chromatography",
+  "definitionEn": "Gas chromatography is used to monitor drug therapy and detect steroids, prostaglandins, and fatty acids"
+ },
+ {
+  "ar": "تبادل الأيونات",
+  "en": "ion exchange",
+  "definition": "تقنية تُستخدم لقياس HbA1c وتنقية الماء.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "Ion exchange is a technique used to measure HbA1c and purify water"
+ },
+ {
+  "en": "HbA1c",
+  "definition": "مؤشر يُقاس باستخدام تقنية تبادل الأيونات.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "HbA1c is a marker measured using ion-exchange chromatography",
+  "ar": "الهيموغلوبين السكري (HbA1c)"
+ },
+ {
+  "ar": "مقياس الأس الهيدروجيني",
+  "en": "pH meter",
+  "definition": "أداة تقيس نشاط أيون الهيدروجين في المحلول، أي حموضته أو قلويته، في صورة pH.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "A pH meter measures hydrogen-ion activity in a solution, indicating its acidity or alkalinity as pH"
+ },
+ {
+  "ar": "علامات الأورام",
+  "definition": "مواد يقيسها ELISA ضمن استخداماته المعملية.",
+  "chapters": [
+   10
+  ],
+  "en": "Tumour markers",
+  "definitionEn": "Tumour markers are substances measured by ELISA"
+ },
+ {
+  "ar": "المستضدات البكتيرية والفيروسية",
+  "definition": "مستضدات بكتيرية وفيروسية يقيسها ELISA.",
+  "chapters": [
+   10
+  ],
+  "en": "Bacterial and viral antigens",
+  "definitionEn": "Bacterial and viral antigens are substances measured by ELISA"
+ },
+ {
+  "ar": "الأجسام المضادة للميكروبات",
+  "definition": "أجسام مضادة يقيسها ELISA ضمن تطبيقاته.",
+  "chapters": [
+   10
+  ],
+  "en": "Antimicrobial antibodies",
+  "definitionEn": "Antimicrobial antibodies are among the antibodies measured by ELISA"
+ },
+ {
+  "ar": "السبكتروفوتومتري بالأشعة فوق البنفسجية",
+  "definition": "طريقة لتقييم كمية DNA المستخلص ونقائه باستخدام قراءة A260 ونسبة A260/280.",
+  "chapters": [
+   10
+  ],
+  "en": "Ultraviolet spectrophotometry",
+  "definitionEn": "Ultraviolet spectrophotometry assesses the amount and purity of extracted DNA using absorbance at 260 nm and the A260/280 ratio"
+ },
+ {
+  "en": "A260",
+  "definition": "قراءة تستخدم ضمن تقييم كمية DNA المستخلص ونقائه.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "A260 is an absorbance reading used to assess the amount and purity of extracted DNA",
+  "ar": "الامتصاص عند 260 نانومتر (A260)"
+ },
+ {
+  "en": "A260/280",
+  "definition": "نسبة تستخدم ضمن تقييم كمية DNA المستخلص ونقائه.",
+  "chapters": [
+   10
+  ],
+  "definitionEn": "A260/280 is a ratio used to assess the amount and purity of extracted DNA",
+  "ar": "نسبة الامتصاص 260/280 (A260/280)"
+ },
+ {
+  "ar": "التشخيص الجزيئي",
+  "definition": "تطبيق لعزل وتحليل DNA لتشخيص الأمراض، مثل أنيميا الخلايا المنجلية.",
+  "chapters": [
+   10
+  ],
+  "en": "Molecular diagnosis",
+  "definitionEn": "Molecular diagnosis isolates and analyzes DNA to diagnose diseases such as sickle cell anemia"
+ },
+ {
+  "ar": "أنيميا الخلايا المنجلية",
+  "definition": "مثال لمرض يمكن أن يستخدم التشخيص الجزيئي في تشخيصه.",
+  "chapters": [
+   10
+  ],
+  "en": "Sickle cell anaemia",
+  "definitionEn": "Sickle cell anaemia is an example of a disease that can be diagnosed by molecular methods"
+ },
+ {
+  "ar": "التشخيص قبل الولادة",
+  "definition": "تطبيق سريري لـPCR للكشف عن الأمراض الوراثية قبل الولادة.",
+  "chapters": [
+   10
+  ],
+  "en": "Prenatal diagnosis",
+  "definitionEn": "Prenatal diagnosis uses PCR to detect inherited diseases before birth"
+ },
+ {
+  "ar": "الاضطرابات الجينية",
+  "definition": "حالات يمكن أن يستخدم PCR في تشخيصها.",
+  "chapters": [
+   10
+  ],
+  "en": "Genetic disorders",
+  "definitionEn": "Genetic disorders are conditions that PCR can be used to diagnose"
+ },
+ {
+  "ar": "الحالات الطبية القانونية",
+  "definition": "حالات يُحلَّل فيها DNA من بصيلة شعر أو خلية دم باستخدام PCR.",
+  "chapters": [
+   10
+  ],
+  "en": "Medico-legal cases",
+  "definitionEn": "Medico-legal cases may use PCR analysis of DNA from a hair follicle or blood cell"
+ },
+ {
+  "ar": "بكتيريا الفم",
+  "definition": "كائنات يمكن الكشف عنها باستخدام PCR في طب الأسنان.",
+  "chapters": [
+   10
+  ],
+  "en": "Oral bacteria",
+  "definitionEn": "Oral bacteria are organisms that can be detected by PCR in dentistry"
+ },
+ {
+  "ar": "العدوى الفيروسية",
+  "definition": "عدوى يمكن تشخيصها باستخدام PCR في طب الأسنان.",
+  "chapters": [
+   10
+  ],
+  "en": "Viral infection",
+  "definitionEn": "Viral infection is a condition that PCR can be used to diagnose in dentistry"
+ },
+ {
+  "ar": "سرطان الفم",
+  "definition": "مرض يمكن أن يستخدم PCR لمسحه في تطبيقات طب الأسنان.",
+  "chapters": [
+   10
+  ],
+  "en": "Oral cancer",
+  "definitionEn": "Oral cancer is a disease for which PCR may be used in screening applications in dentistry"
+ }
+]

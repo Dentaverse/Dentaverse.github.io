@@ -1,0 +1,2503 @@
+{
+ "quality-ch01": {
+  "title_ar": "مقدمة في الجودة: التاريخ والتعريف والتكلفة",
+  "title_en": "Introduction to Quality: History, Definition and Cost",
+  "subject": "الجودة في طب الأسنان",
+  "chapter_number": 1,
+  "mcq": [
+   {
+    "stem": "الجودة في الرعاية الصحية اتعرّفت في المحاضرة بأنها:",
+    "options": [
+     "أقصى عدد من المرضى في أقل وقت ممكن جدًا",
+     "الوصول الأمثل للفائدة العلاجية وتجنب المخاطر وتقليل الضرر",
+     "استخدام أحدث الأجهزة في العيادة فقط",
+     "تقديم الخدمة مجانًا لكل المرضى دون مقابل"
+    ],
+    "answer_index": 1,
+    "answer_text": "الوصول الأمثل للفائدة العلاجية وتجنب المخاطر وتقليل الضرر",
+    "explanation": "التعريف المكتوب في السلايد هو الوصول الأمثل للفائدة العلاجية وتجنب المخاطر وتقليل الضرر، وهو الخيار التاني.",
+    "stemEn": "Quality in the health care was defined in the lecture as:",
+    "optionsEn": [
+     "the maximum number of patients in the least possible time indeed",
+     "the optimal attainment of the therapeutic benefit and avoiding the risks and reducing the harm",
+     "using the newest equipment in the clinic only",
+     "providing the service free to every patient with no charge"
+    ],
+    "explanationEn": "The definition written in the slide is the optimal attainment of the therapeutic benefit and avoiding the risks and reducing the harm, which is the second option."
+   },
+   {
+    "stem": "المرحلة اللي بتركز على المنتج فقط هي:",
+    "options": [
+     "Inspection",
+     "Quality Control",
+     "Quality Assurance",
+     "Total Quality Management"
+    ],
+    "answer_index": 1,
+    "answer_text": "Quality Control",
+    "explanation": "ضبط الجودة Quality Control بيركز على المنتج، أما الفحص فبيراقب المنتجات النهائية فقط، وتوكيد الجودة بيركز على العملية والمنتج.",
+    "stemEn": "The stage that focuses on the product only is:",
+    "optionsEn": [
+     "Inspection",
+     "Quality Control",
+     "Quality Assurance",
+     "Total Quality Management"
+    ],
+    "explanationEn": "Quality Control focuses on the product, while the inspection monitors the final products only, and the quality assurance focuses on the process and the product."
+   },
+   {
+    "stem": "حسب جدول تكلفة تصحيح الخطأ، تصحيح الخطأ بعد رجوع المريض من بيته بيساوي:",
+    "options": [
+     "1",
+     "5",
+     "10",
+     "100"
+    ],
+    "answer_index": 3,
+    "answer_text": "100",
+    "explanation": "الجدول بيحدد 1 للتصحيح فورًا و10 للتصحيح والمريض لسه في المؤسسة و100 لإرجاع المريض من بيته.",
+    "stemEn": "According to the table of the cost of correcting the error, correcting the error after the return of the patient from his home equals:",
+    "optionsEn": [
+     "1",
+     "5",
+     "10",
+     "100"
+    ],
+    "explanationEn": "The table defines 1 for the immediate correction, 10 for the correction while the patient is still in the institution, and 100 for bringing the patient back from his home."
+   },
+   {
+    "stem": "مين اللي فلسفته إن مشاكل عملية الإنتاج سببها عيوب في عمليات النظام؟",
+    "options": [
+     "جوزيف جوران",
+     "إدواردز ديمنج",
+     "شوهارت",
+     "عبير الهواري"
+    ],
+    "answer_index": 1,
+    "answer_text": "إدواردز ديمنج",
+    "explanation": "الفلسفة دي لإدواردز ديمنج: العيب في النظام مش في العامل. أما دورة شوهارت فنشرها سنة 1939، وصيغة PDCA اتولدت في اليابان سنة 1951، وديمنج فضّل PDSA لأن Study بتختبر التوقعات وتعدّل النظرية بينما Check بتتحقق من الالتزام بالخطة. وجوران قال إن إجراءات الجودة لازم تكون مخططة ومحسّنة ومضبوطة.",
+    "stemEn": "Whose philosophy is it that the problems of the production process are caused by defects in the processes of the system?",
+    "optionsEn": [
+     "Joseph Juran",
+     "Edwards Deming",
+     "Shewhart",
+     "Abeer El-Hawary"
+    ],
+    "explanationEn": "This philosophy belongs to Edwards Deming: the defect is in the system and not in the worker. As for the Shewhart cycle, he published it in 1939, and the PDCA formula was born in Japan in 1951, and Deming preferred the PDSA because Study tests the expectations and adjusts the theory while Check verifies the adherence to the plan. And Juran said that the quality activities must be planned and improved and controlled.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch01",
+     "section": 2,
+     "quote": "ديمنج: العيب في النظام مش في الشخص.",
+     "quoteEn": "Deming: the defect is in the system, not in the person.",
+     "block": 5,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "من أهداف الجودة المذكورة في المحاضرة:",
+    "options": [
+     "زيادة عدد الزيارات للعيادة",
+     "تقليل تكلفة الرعاية عن طريق تقليل الهدر",
+     "زيادة عدد العاملين في المؤسسة",
+     "تقليل عدد المرضى الجدد"
+    ],
+    "answer_index": 1,
+    "answer_text": "تقليل تكلفة الرعاية عن طريق تقليل الهدر",
+    "explanation": "من الأهداف تقليل تكلفة الرعاية عن طريق تقليل الهدر، ومعاها تحسين النتائج وسلامة المريض وانطباع المريض والتوثيق.",
+    "stemEn": "Among the objectives of quality mentioned in the lecture:",
+    "optionsEn": [
+     "increasing the number of the visits to the clinic",
+     "reducing the cost of the care by reducing the waste",
+     "increasing the number of the workers in the institution",
+     "reducing the number of the new patients"
+    ],
+    "explanationEn": "Among the objectives is reducing the cost of the care by reducing the waste, along with improving the results and the safety of the patient and the impression of the patient and the documentation."
+   },
+   {
+    "stem": "من التكاليف الخفية للجودة الرديئة:",
+    "options": [
+     "تشخيص خطأ",
+     "زيارات متكررة للعيادة الخارجية",
+     "فقدان ثقة المجتمع",
+     "طول مدة المرض"
+    ],
+    "answer_index": 2,
+    "answer_text": "فقدان ثقة المجتمع",
+    "explanation": "فقدان ثقة المجتمع مكتوب في عمود التكاليف الخفية، أما التشخيص الخطأ والزيارات المتكررة وطول المرض فمن التكاليف الظاهرة.",
+    "stemEn": "Among the hidden costs of the poor quality:",
+    "optionsEn": [
+     "a wrong diagnosis",
+     "repeated visits to the outpatient clinic",
+     "the loss of the confidence of the community",
+     "the length of the duration of the illness"
+    ],
+    "explanationEn": "The loss of the confidence of the community is written in the column of the hidden costs, while the wrong diagnosis and the repeated visits and the length of the illness are among the visible costs."
+   },
+   {
+    "stem": "ما الهدف العام للمقرر كما ورد في الفصل؟",
+    "options": [
+     "بناء قدرات طلاب طب الأسنان المفاهيمية في الجودة وإدارة العيادة مستقبلًا.",
+     "تدريب الطلاب على علاج الأسنان السريري فقط، دون تناول إدارة العيادة أو الجودة.",
+     "إعداد الطلاب للعمل في الصناعة العامة مع إهمال احتياجات ممارسات طب الأسنان المستقبلية.",
+     "تعليم الطلاب كيفية زيادة عدد المرضى دون التركيز على مبادئ الجودة أو إدارة العيادة."
+    ],
+    "answer_index": 0,
+    "answer_text": "بناء قدرات طلاب طب الأسنان المفاهيمية في الجودة وإدارة العيادة مستقبلًا.",
+    "explanation": "هدف المقرر هو بناء القدرات المفاهيمية لطلاب طب الأسنان لاستخدام مبادئ الجودة الأساسية وإدارة العيادة في ممارستهم المستقبلية.",
+    "stemEn": "What is the general aim of the course as given in the chapter?",
+    "optionsEn": [
+     "building the conceptual capacities of the dental students in quality and the management of the clinic in the future",
+     "training the students on the clinical dental treatment only, with no dealing with the management of the clinic or the quality",
+     "preparing the students to work in the general industry with neglecting the needs of the future dental practices",
+     "teaching the students how to increase the number of the patients with no focus on the principles of quality or the management of the clinic"
+    ],
+    "explanationEn": "The aim of the course is building the conceptual capacities of the dental students to use the basic principles of quality and the management of the clinic in their future practice.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch01",
+     "section": 0,
+     "quote": "هدف المقرر كما هو مكتوب في السلايد: بناء القدرات المفاهيمية لطلاب طب الأسنان في المرحلة الجامعية، عشان يستخدموا مبادئ الجودة الأساسية وإدارة العيادة في ممارستهم المستقبلية.",
+     "quoteEn": "The aim of the course, as written on the slide, is to build the conceptual capacity of undergraduate dental students so that they can use the basic principles of quality and clinic management in their future practice.",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "أي هدف من الآتي يخص المحاضرة الأولى؟",
+    "options": [
+     "حفظ أسماء جميع مؤسسات الرعاية الصحية ومقارنة مواردها المالية بالتفصيل.",
+     "شرح العلاقة بين التكلفة والجودة.",
+     "تعلم علاج الأسنان المتقدم بوصفه الموضوع المركزي للمحاضرة الأولى.",
+     "دراسة تاريخ الأدوية والمستلزمات الطبية خارج موضوع جودة الرعاية الصحية."
+    ],
+    "answer_index": 1,
+    "answer_text": "شرح العلاقة بين التكلفة والجودة.",
+    "explanation": "من أهداف المحاضرة شرح العلاقة بين التكلفة والجودة، إلى جانب تعريف جودة الرعاية الصحية وفهم أبعادها المختلفة.",
+    "stemEn": "Which of the following objectives concerns the first lecture?",
+    "optionsEn": [
+     "memorising the names of all the health care institutions and comparing their financial resources in detail",
+     "explaining the relation between the cost and the quality",
+     "learning the advanced dental treatment as the central topic of the first lecture",
+     "studying the history of the medicines and the medical supplies outside the topic of the quality of the health care"
+    ],
+    "explanationEn": "Among the objectives of the lecture is explaining the relation between the cost and the quality, along with defining the quality of the health care and understanding its different dimensions.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch01",
+     "section": 1,
+     "quote": "شرح **العلاقة بين التكلفة والجودة**.",
+     "quoteEn": "Explain **how cost and quality relate**.",
+     "block": 2,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما التسلسل التاريخي الصحيح المرتبط بدورة الجودة؟",
+    "options": [
+     "بدأت PDCA في الثمانينيات، ثم أنشأها شوهارت في 1950، ثم نقلها ديمنج إلى اليابان.",
+     "نقل ديمنج دورة شوهارت إلى اليابان في 1939، ثم ظهرت PDSA في 1951 قبل دورة شوهارت.",
+     "عمل شوهارت 1939، ديمنج إلى اليابان 1950، ثم PDCA سنة 1951.",
+     "ظهرت عجلة ديمنج أولًا في اليابان سنة 1951، ثم بدأت دورة شوهارت في الصناعة في الثمانينيات."
+    ],
+    "answer_index": 2,
+    "answer_text": "عمل شوهارت 1939، ديمنج إلى اليابان 1950، ثم PDCA سنة 1951.",
+    "explanation": "يذكر الفصل أن شوهارت عمل الدورة سنة 1939، ونقلها ديمنج إلى اليابان سنة 1950، ثم تحولت إلى PDCA سنة 1951.",
+    "stemEn": "What is the correct historical sequence linked with the cycle of quality?",
+    "optionsEn": [
+     "the PDCA began in the eighties, then Shewhart created it in 1950, then Deming transferred it to Japan",
+     "Deming transferred the Shewhart cycle to Japan in 1939, then the PDSA appeared in 1951 before the Shewhart cycle",
+     "Shewhart worked in 1939, Deming to Japan in 1950, then the PDCA in 1951",
+     "the Deming wheel appeared first in Japan in 1951, then the Shewhart cycle began in the industry in the eighties"
+    ],
+    "explanationEn": "The chapter mentions that Shewhart made the cycle in 1939, and Deming transferred it to Japan in 1950, then it turned into the PDCA in 1951."
+   },
+   {
+    "stem": "لماذا كان ديمنج يفضّل PDSA على PDCA؟",
+    "options": [
+     "لأن Check تعني تعديل النظرية، بينما Study تكتفي بالتحقق من الالتزام بالخطة.",
+     "لأن PDSA صُممت قبل دورة شوهارت ولا ترتبط باختبار التوقعات أو تعديل النظرية.",
+     "لأن صيغة PDCA لا تتضمن أي مرحلة لدراسة النتائج أو مراجعة الخطة بعد تنفيذها.",
+     "لأن Study تختبر التوقعات وتعدّل النظرية؛ Check للتحقق من الالتزام بالخطة."
+    ],
+    "answer_index": 3,
+    "answer_text": "لأن Study تختبر التوقعات وتعدّل النظرية؛ Check للتحقق من الالتزام بالخطة.",
+    "explanation": "Study أوسع من Check؛ فهي تختبر التوقعات وتعدّل النظرية، بينما Check تتحقق من الالتزام بالخطة.",
+    "stemEn": "Why did Deming prefer the PDSA over the PDCA?",
+    "optionsEn": [
+     "because Check means adjusting the theory, while Study settles for verifying the adherence to the plan",
+     "because the PDSA was designed before the Shewhart cycle and is not linked to testing the expectations or adjusting the theory",
+     "because the PDCA formula includes no stage for studying the results or reviewing the plan after its execution",
+     "because Study tests the expectations and adjusts the theory; Check is for verifying the adherence to the plan"
+    ],
+    "explanationEn": "Study is wider than Check; it tests the expectations and adjusts the theory, while Check verifies the adherence to the plan."
+   },
+   {
+    "stem": "ما وصف جوران لأنشطة الجودة؟",
+    "options": [
+     "مخططة ومحسّنة ومضبوطة.",
+     "أن تقتصر أنشطة الجودة على فحص المنتج النهائي بعد انتهاء العمل في المؤسسة الصحية.",
+     "أن تركز على تدريب العاملين فقط، دون تخطيط العمليات أو تحسينها أو ضبطها المستمر.",
+     "أن تؤجل أنشطة الجودة حتى تظهر الأخطاء، ثم تعالجها بعد مغادرة المريض للمؤسسة الصحية."
+    ],
+    "answer_index": 0,
+    "answer_text": "مخططة ومحسّنة ومضبوطة.",
+    "explanation": "يذكر الفصل أن جوران يرى أن أنشطة الجودة يجب أن تكون planned وimproved وcontrolled.",
+    "stemEn": "What is the description of Juran of the quality activities?",
+    "optionsEn": [
+     "planned and improved and controlled",
+     "that the quality activities are limited to examining the final product after the end of the work in the health institution",
+     "that they focus on training the workers only, with no planning of the processes or improving them or controlling them continuously",
+     "that the quality activities are postponed until the errors appear, then treated after the departure of the patient from the health institution"
+    ],
+    "explanationEn": "The chapter mentions that Juran sees that the quality activities must be planned and improved and controlled."
+   },
+   {
+    "stem": "أي مرحلة من مراحل تطور الجودة نطاقها المنتج، بينما Quality Assurance نطاقها العملية والمنتج معًا؟",
+    "options": [
+     "Inspection (الفحص)، لأنه يراقب المنتجات النهائية فقط بعد اكتمالها.",
+     "Quality Assurance (توكيد الجودة)، لأنها تجمع بين العملية والمنتج في نطاقها.",
+     "Quality Control (ضبط الجودة)، لأنها تركز على المنتج.",
+     "Total Quality Management (إدارة الجودة الشاملة)، لأنها تشمل المؤسسة والعملية والمنتج معًا."
+    ],
+    "answer_index": 2,
+    "answer_text": "Quality Control (ضبط الجودة)، لأنها تركز على المنتج.",
+    "explanation": "يوضح الجدول أن Quality Control (ضبط الجودة) يركز على المنتج.",
+    "stemEn": "Which stage of the stages of the development of quality has the product as its scope, while Quality Assurance has the process and the product together as its scope?",
+    "optionsEn": [
+     "Inspection, because it monitors the final products only after their completion",
+     "Quality Assurance, because it combines the process and the product in its scope",
+     "Quality Control, because it focuses on the product",
+     "Total Quality Management, because it includes the institution and the process and the product together"
+    ],
+    "explanationEn": "The table shows that Quality Control focuses on the product."
+   },
+   {
+    "stem": "ما نطاق Total Quality Management (إدارة الجودة الشاملة)؟",
+    "options": [
+     "فحص المنتج النهائي فقط، مع اكتشاف العيب بعد حدوثه دون النظر إلى المؤسسة أو العملية.",
+     "المنتج وحده، مع ترك مسؤولية العملية والمؤسسة خارج نطاق إدارة الجودة.",
+     "العملية والمنتج فقط، دون إدخال المؤسسة ضمن نطاق الاهتمام بالجودة.",
+     "المؤسسة والعملية والمنتج معًا، بهدف محاولة منع العيب من أصله."
+    ],
+    "answer_index": 3,
+    "answer_text": "المؤسسة والعملية والمنتج معًا، بهدف محاولة منع العيب من أصله.",
+    "explanation": "تركز Total Quality Management على المؤسسة والعملية والمنتج، وتحاول منع العيب من أصله.",
+    "stemEn": "What is the scope of Total Quality Management?",
+    "optionsEn": [
+     "examining the final product only, with detecting the defect after it happens with no regard to the institution or the process",
+     "the product alone, with leaving the responsibility of the process and the institution outside the scope of the quality management",
+     "the process and the product only, with no including of the institution within the scope of the interest in quality",
+     "the institution and the process and the product together, with the aim of trying to prevent the defect from its origin"
+    ],
+    "explanationEn": "Total Quality Management focuses on the institution and the process and the product, and tries to prevent the defect from its origin."
+   },
+   {
+    "stem": "كيف عرّف الفصل الجودة؟",
+    "options": [
+     "أنها صفة مطلقة ثابتة في المنتج، ولا تتأثر بتوقعات العميل أو مستوى الأداء.",
+     "تميز يحقق أو يتجاوز توقعات العميل في المنتج أو الخدمة.",
+     "أنها خفض التكلفة فقط، حتى لو لم يحقق المنتج أو الخدمة توقعات العميل أو يتجاوزها.",
+     "أنها زيادة عدد الخدمات المقدمة بصرف النظر عن الأداء الفعلي وتوقعات العملاء المختلفة."
+    ],
+    "answer_index": 1,
+    "answer_text": "تميز يحقق أو يتجاوز توقعات العميل في المنتج أو الخدمة.",
+    "explanation": "الجودة هي التميز (excellence) في المنتج أو الخدمة الذي يحقق أو يتجاوز توقعات العميل، وهي مقارنة بين الأداء والتوقع.",
+    "stemEn": "How did the chapter define quality?",
+    "optionsEn": [
+     "that it is an absolute quality fixed in the product, and is not affected by the expectations of the client or the level of the performance",
+     "an excellence that achieves or exceeds the expectations of the client in the product or the service",
+     "that it is reducing the cost only, even if the product or the service does not achieve the expectations of the client or exceed them",
+     "that it is increasing the number of the services provided regardless of the actual performance and the different expectations of the clients"
+    ],
+    "explanationEn": "Quality is the excellence in the product or the service that achieves or exceeds the expectations of the client, and it is a comparison between the performance and the expectation."
+   },
+   {
+    "stem": "ما السببان اللذان يبرران الاهتمام بالجودة في الرعاية الصحية؟",
+    "options": [
+     "زيادة تكاليف الرعاية مع الطلب وقلة الموارد، وتفاوت جودة الأداء والنتائج بين مؤسسات متشابهة.",
+     "انخفاض الطلب على الرعاية مع وفرة الموارد، وتطابق النتائج الطبية تمامًا بين المؤسسات الصحية المتشابهة.",
+     "كثرة الأجهزة الطبية فقط، مع عدم وجود تفاوت في جودة الأداء أو النتائج بين المؤسسات الصحية المختلفة.",
+     "رغبة المؤسسات في زيادة الأرباح وحدها، دون ارتباط ذلك بتكاليف الرعاية أو تفاوت الأداء والنتائج."
+    ],
+    "answer_index": 0,
+    "answer_text": "زيادة تكاليف الرعاية مع الطلب وقلة الموارد، وتفاوت جودة الأداء والنتائج بين مؤسسات متشابهة.",
+    "explanation": "يذكر الفصل زيادة تكاليف الرعاية مع زيادة الطلب وقلة الموارد، ووجود تفاوت في جودة الأداء والنتائج بين مؤسسات متشابهة.",
+    "stemEn": "What are the two reasons that justify the interest in quality in the health care?",
+    "optionsEn": [
+     "the increase of the costs of the care with the demand and the fewness of the resources, and the variation of the quality of the performance and the results between similar institutions",
+     "the drop of the demand for the care with the abundance of the resources, and the complete conformity of the medical results between the similar health institutions",
+     "the manyness of the medical devices only, with no variation in the quality of the performance or the results between the different health institutions",
+     "the desire of the institutions to increase the profits alone, with no link of that to the costs of the care or the variation of the performance and the results"
+    ],
+    "explanationEn": "The chapter mentions the increase of the costs of the care with the increase of the demand and the fewness of the resources, and the existence of a variation in the quality of the performance and the results between similar institutions."
+   },
+   {
+    "stem": "أي عبارة تعبّر عن تعريف الجودة في الرعاية الصحية؟",
+    "options": [
+     "تقديم أكبر عدد من الخدمات، حتى إذا زادت المخاطر والضرر على المرضى والمستخدمين.",
+     "الوصول الأمثل للفائدة العلاجية، وتجنب المخاطر، وتقليل الضرر.",
+     "تقليل تكلفة الرعاية فقط، ولو أدى ذلك إلى تقليل الفائدة العلاجية أو زيادة المخاطر على المرضى.",
+     "اختيار العلاج الأسرع للمؤسسة، بغض النظر عن الفائدة العلاجية أو المخاطر أو مقدار الضرر."
+    ],
+    "answer_index": 1,
+    "answer_text": "الوصول الأمثل للفائدة العلاجية، وتجنب المخاطر، وتقليل الضرر.",
+    "explanation": "عرّف الفصل الجودة في الرعاية الصحية بأنها الوصول الأمثل للفائدة العلاجية، وتجنب المخاطر، وتقليل الضرر.",
+    "stemEn": "Which statement expresses the definition of quality in the health care?",
+    "optionsEn": [
+     "providing the largest number of the services, even if the risks and the harm to the patients and the users increase",
+     "the optimal attainment of the therapeutic benefit, and avoiding the risks, and reducing the harm",
+     "reducing the cost of the care only, even if that leads to reducing the therapeutic benefit or increasing the risks on the patients",
+     "choosing the fastest treatment for the institution, regardless of the therapeutic benefit or the risks or the amount of the harm"
+    ],
+    "explanationEn": "The chapter defined the quality in the health care as the optimal attainment of the therapeutic benefit, and avoiding the risks, and reducing the harm.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch01",
+     "section": 6,
+     "quote": "تعريف الجودة في الرعاية الصحية: **الوصول الأمثل للفائدة العلاجية، وتجنب المخاطر، وتقليل الضرر**.",
+     "quoteEn": "Quality in health care means **achieving the greatest possible benefit from treatment, avoiding risks, and reducing harm**.",
+     "block": 0,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "أي مما يأتي أحد أهداف الجودة (Quality Objectives) المذكورة؟",
+    "options": [
+     "زيادة تكلفة الرعاية بإضافة إجراءات كثيرة، حتى لو لم تقلل الهدر أو تحسن النتائج.",
+     "تقليل توثيق أنشطة تحسين الجودة، لأن التوثيق المنطقي والفعّال والكفء ليس من أهداف الجودة.",
+     "تحسين سلامة المريض.",
+     "إلغاء متابعة انطباع العميل أو المريض عن الخدمات الصحية، والتركيز على النتائج المالية فقط."
+    ],
+    "answer_index": 2,
+    "answer_text": "تحسين سلامة المريض.",
+    "explanation": "يتضمن الجدول هدف Improve patient safety، أي تحسين سلامة المريض.",
+    "stemEn": "Which of the following is one of the quality objectives mentioned?",
+    "optionsEn": [
+     "increasing the cost of the care by adding many procedures, even if it does not reduce the waste or improve the results",
+     "reducing the documentation of the activities of the quality improvement, because a logical and effective and efficient documentation is not among the objectives of quality",
+     "improving the safety of the patient",
+     "cancelling the follow-up of the impression of the client or the patient about the health services, and focusing on the financial results only"
+    ],
+    "explanationEn": "The table includes the objective Improve patient safety, that is, improving the safety of the patient."
+   },
+   {
+    "stem": "وفق قاعدة 1 : 10 : 100، ما التكلفة النسبية لإرجاع المريض من بيته للمؤسسة لتصحيح الخطأ؟",
+    "options": [
+     "1، وهي تكلفة التصحيح الفوري قبل أن يغادر المريض المؤسسة الصحية.",
+     "100، عند إرجاع المريض من بيته للمؤسسة.",
+     "قيمة متغيرة لا يحددها الفصل، لأنها تعتمد على نوع الخطأ ومدة بقاء المريض في المنزل.",
+     "10، وهي تكلفة التصحيح والمريض لا يزال داخل المؤسسة الصحية."
+    ],
+    "answer_index": 1,
+    "answer_text": "100، عند إرجاع المريض من بيته للمؤسسة.",
+    "explanation": "يضع الجدول تصحيح الخطأ بعد رجوع المريض من البيت عند تكلفة نسبية قدرها 100.",
+    "stemEn": "According to the rule 1 : 10 : 100, what is the relative cost of bringing the patient back from his home to the institution to correct the error?",
+    "optionsEn": [
+     "1, which is the cost of the immediate correction before the patient leaves the health institution",
+     "100, when the patient is brought back from his home to the institution",
+     "a variable value that the chapter does not define, because it depends on the type of the error and the duration of the stay of the patient at home",
+     "10, which is the cost of the correction while the patient is still inside the health institution"
+    ],
+    "explanationEn": "The table puts the correction of the error after the return of the patient from home at a relative cost of 100."
+   },
+   {
+    "stem": "أي مما يأتي مثال على تكلفة خفية للجودة الرديئة (Cost of poor quality)؟",
+    "options": [
+     "تشخيص خطأ يظهر ضمن التكاليف المسجلة مباشرة في حسابات المؤسسة الصحية.",
+     "طول مدة المرض، وهي مدرجة ضمن التكاليف الظاهرة في جدول الفصل.",
+     "وفاة المرضى، وهي مدرجة في العمود الخاص بالتكاليف الظاهرة في الفصل.",
+     "ضعف التزام المريض (compliance)."
+    ],
+    "answer_index": 3,
+    "answer_text": "ضعف التزام المريض (compliance).",
+    "explanation": "يضع الجدول ضعف التزام المريض (compliance) ضمن التكاليف Hidden (خفية).",
+    "stemEn": "Which of the following is an example of a hidden cost of the poor quality?",
+    "optionsEn": [
+     "a wrong diagnosis that appears among the costs recorded directly in the accounts of the health institution",
+     "the length of the duration of the illness, which is listed among the visible costs in the table of the chapter",
+     "the death of the patients, which is listed in the column of the visible costs in the chapter",
+     "the weak compliance of the patient"
+    ],
+    "explanationEn": "The table puts the weak compliance of the patient among the hidden costs."
+   },
+   {
+    "stem": "ما الذي يريده مقدم الرعاية الصحية من منظور الجودة؟",
+    "options": [
+     "خدمة في وقتها وموظفون ودودون وخصوصية وراحة واستمرارية في الرعاية، وهي مطالب المريض أو العميل.",
+     "إدارة موارد المؤسسة بكفاءة والوصول إلى الأهداف المحددة والإشراف المنتظم على العاملين.",
+     "معرفة ومهارات كافية، وموارد كافية، ومكان عمل آمن ونظيف، وتدريب منتظم.",
+     "نتيجة إيجابية وتكلفة في المتناول ومعلومات كافية عن الحالة والعلاج، مع توفير كل الأدوية اللازمة."
+    ],
+    "answer_index": 2,
+    "answer_text": "معرفة ومهارات كافية، وموارد كافية، ومكان عمل آمن ونظيف، وتدريب منتظم.",
+    "explanation": "يطلب مقدم الرعاية معرفة ومهارات وموارد كافية، ومكان عمل آمنًا ونظيفًا، وتدريبًا منتظمًا.",
+    "stemEn": "What does the health care provider want from the perspective of quality?",
+    "optionsEn": [
+     "a service at its time and friendly employees and privacy and comfort and continuity in the care, which are the demands of the patient or the client",
+     "managing the resources of the institution efficiently and reaching the defined objectives and the regular supervision of the workers",
+     "enough knowledge and skills, and enough resources, and a safe and clean workplace, and regular training",
+     "a positive result and an affordable cost and enough information about the condition and the treatment, with providing all the necessary medicines"
+    ],
+    "explanationEn": "The care provider wants enough knowledge and skills and resources, and a safe and clean workplace, and regular training."
+   },
+   {
+    "stem": "ما العناصر التي طُلب تحديدها في واجب المرضى الذين ينتظرون أكثر من ساعة لمواعيد محجوزة؟",
+    "options": [
+     "التبعات على المرضى، والتبعات على العاملين، وتبعات التكلفة.",
+     "أسماء المرضى وأرقام ملفاتهم، مع مقارنة مواعيدهم بالمواعيد المحجوزة في العيادة الخارجية.",
+     "عدد الأجهزة والأدوية، مع حساب تكلفة شراء المستلزمات اللازمة لتقليل وقت الانتظار.",
+     "مراحل تاريخ الجودة الأربع، مع تحديد الفرق بين Inspection وQuality Control وQuality Assurance وTotal Quality Management."
+    ],
+    "answer_index": 0,
+    "answer_text": "التبعات على المرضى، والتبعات على العاملين، وتبعات التكلفة.",
+    "explanation": "يطلب الواجب تحديد التبعات على المرضى، والتبعات على العاملين، وتبعات التكلفة.",
+    "stemEn": "What elements were required to be defined in the assignment of the patients who wait more than an hour for booked appointments?",
+    "optionsEn": [
+     "the consequences on the patients, and the consequences on the workers, and the consequences of the cost",
+     "the names of the patients and the numbers of their files, with comparing their appointments with the appointments booked in the outpatient clinic",
+     "the number of the devices and the medicines, with calculating the cost of buying the supplies necessary to reduce the waiting time",
+     "the four stages of the history of quality, with defining the difference between the Inspection and the Quality Control and the Quality Assurance and the Total Quality Management"
+    ],
+    "explanationEn": "The assignment requires defining the consequences on the patients, and the consequences on the workers, and the consequences of the cost."
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح العلاقة بين التكلفة والجودة في الرعاية الصحية باستخدام جدول 1 : 10 : 100.",
+    "a": "تكلفة الجودة الرديئة هي تكلفة عمل الأشياء غلط. والسلايد بتوضح إن تصحيح الخطأ فورًا تكلفته 1، ولو التصحيح حصل والمريض لسه في المؤسسة الصحية تبقى التكلفة 10، ولو المريض رجع بيته ولازم يرجع تاني للمؤسسة عشان تصحح الخطأ تبقى التكلفة 100. يعني كل ما التصحيح يتأخر، التكلفة تزيد، والوقاية من الخطأ من الأول أرخص من تصحيحه.",
+    "qEn": "Explain the relation between the cost and the quality in the health care using the table 1 : 10 : 100.",
+    "aEn": "The cost of the poor quality is the cost of doing the things wrong. And the slide shows that correcting the error immediately costs 1, and if the correction happens while the patient is still in the health institution the cost becomes 10, and if the patient went back to his home and has to come back again to the institution to correct the error the cost becomes 100. That means the more the correction is delayed, the more the cost rises, and preventing the error from the beginning is cheaper than correcting it."
+   },
+   {
+    "q": "اذكر المراحل الأربع لتطور الجودة وبين على إيه بتركز كل مرحلة.",
+    "a": "المراحل: الفحص (Inspection) وبيراقب المنتجات النهائية فقط، ثم ضبط الجودة (Quality Control) وبيركز على المنتج، ثم توكيد الجودة (Quality Assurance) وبيركز على العملية والمنتج، ثم إدارة الجودة الشاملة (TQM) وبتركز على المؤسسة والعملية والمنتج معًا.",
+    "qEn": "Name the four stages of the development of quality and show what each stage focuses on.",
+    "aEn": "The stages: the inspection, and it monitors the final products only, then the quality control, and it focuses on the product, then the quality assurance, and it focuses on the process and the product, then the total quality management, and it focuses on the institution and the process and the product together."
+   },
+   {
+    "q": "قارن بين وجهة نظر المريض ووجهة نظر مقدم الرعاية الصحية في تقييم الجودة.",
+    "a": "المريض بيهمه إن الخدمة تيجي في وقتها وبموظفين ودودين ومحترمين، وتكون آمنة وبتدي نتيجة إيجابية وفي متناوله، ومعاه معلومات كافية وكل الأدوية، ومعاها خصوصية وسرية وراحة واستمرارية. أما مقدم الرعاية فبيهمه إن معاه معرفة ومهارات كافية وموارد كافية، ومكان عمل آمن ونظيف، وتدريب منتظم، وأجر ومكافأة وتقدير، ووصول للمعلومات وتوجيه من المستويات الأعلى.",
+    "qEn": "Compare the point of view of the patient and the point of view of the health care provider in evaluating the quality.",
+    "aEn": "The patient cares that the service comes at its time and with friendly and respectful employees, and that it is safe and gives a positive result and is affordable, and that it comes with enough information and all the medicines, and with privacy and confidentiality and comfort and continuity. As for the care provider, he cares that he has enough knowledge and skills and enough resources, and a safe and clean workplace, and regular training, and a wage and a reward and appreciation, and access to the information and guidance from the higher levels."
+   }
+  ]
+ },
+ "quality-ch02": {
+  "title_ar": "عملاء الرعاية الصحية وأبعاد الجودة ومبادئها",
+  "title_en": "Customers, Dimensions and Principles of Healthcare Quality",
+  "subject": "الجودة في طب الأسنان",
+  "chapter_number": 2,
+  "mcq": [
+   {
+    "stem": "الجهات اللي بتدفع بالنيابة عن المريض وشركات التأمين بتتصنف كـ:",
+    "options": [
+     "عملاء داخليين",
+     "عملاء خارجيين",
+     "أصحاب مصلحة فقط",
+     "مقدمي رعاية"
+    ],
+    "answer_index": 1,
+    "answer_text": "عملاء خارجيين",
+    "explanation": "السلايد بتحط المرضى وthird-party payers وشركات التأمين وأصحاب العمل والجهات الحكومية تحت العملاء الخارجيين لأنهم مش جزء من المؤسسة.",
+    "stemEn": "The parties that pay on behalf of the patient and the insurance companies are classified as:",
+    "optionsEn": [
+     "internal customers",
+     "external customers",
+     "stakeholders only",
+     "care providers"
+    ],
+    "explanationEn": "The slide puts the patients and the third-party payers and the insurance companies and the employers and the government bodies under the external customers because they are not part of the institution."
+   },
+   {
+    "stem": "البُعد اللي معناه استخدام أقل قدر من الموارد للوصول للنتيجة هو:",
+    "options": [
+     "Efficacy",
+     "Effectiveness",
+     "Efficiency",
+     "Equity"
+    ],
+    "answer_index": 2,
+    "answer_text": "Efficiency",
+    "explanation": "الكفاءة Efficiency هي استخدام أقل قدر من الجهد أو الموارد للوصول للنتيجة المطلوبة، أما الفاعلية Effectiveness فهي الوصول للنتائج المطلوبة.",
+    "stemEn": "The dimension that means using the least amount of the resources to reach the result is:",
+    "optionsEn": [
+     "Efficacy",
+     "Effectiveness",
+     "Efficiency",
+     "Equity"
+    ],
+    "explanationEn": "Efficiency is using the least amount of the effort or the resources to reach the required result, while the effectiveness is reaching the required results."
+   },
+   {
+    "stem": "«عمل الأشياء الصحيحة» بيرتبط بأي بُعد؟",
+    "options": [
+     "Appropriateness",
+     "Timeliness",
+     "Continuity",
+     "Safety أولًا"
+    ],
+    "answer_index": 0,
+    "answer_text": "Appropriateness",
+    "explanation": "بُعد الملاءمة Appropriateness معناه إن التدخل مناسب لاحتياجات المريض، ومكتوب معاه صريح: عمل الأشياء الصحيحة.",
+    "stemEn": "\"Doing the right things\" is linked to which dimension?",
+    "optionsEn": [
+     "Appropriateness",
+     "Timeliness",
+     "Continuity",
+     "Safety first"
+    ],
+    "explanationEn": "The dimension of appropriateness means that the intervention suits the needs of the patient, and it is written with it explicitly: doing the right things.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch02",
+     "section": 4,
+     "quote": "والفرق بين Appropriateness وEffectiveness: الأولى «بنعمل الحاجة المناسبة للمريض؟»، والتانية «الحاجة دي بتحقق النتيجة في الواقع؟».",
+     "quoteEn": "Appropriateness asks, \"Is this the right care for this patient?\" Effectiveness asks, \"Does it achieve the desired result in practice?\" Efficiency asks, \"Are we doing it right, with the least waste?\"",
+     "block": 2,
+     "sent": 1
+    }
+   },
+   {
+    "stem": "مبدأ «التحسين المستمر» في السلايد معناه إن:",
+    "options": [
+     "التحسين يكون هدف دائم للمؤسسة",
+     "التحسين يحصل مرة كل سنة",
+     "التحسين مسؤولية المدير وحده",
+     "التحسين يتوقف لما توصل للأهداف"
+    ],
+    "answer_index": 0,
+    "answer_text": "التحسين يكون هدف دائم للمؤسسة",
+    "explanation": "نص المبدأ إن تحسين الأداء الكلي للمؤسسة لازم يكون هدف دائم ليها، مش حملة مؤقتة.",
+    "stemEn": "The principle of \"continual improvement\" in the slide means that:",
+    "optionsEn": [
+     "the improvement is a permanent aim of the institution",
+     "the improvement happens once every year",
+     "the improvement is the responsibility of the manager alone",
+     "the improvement stops when it reaches the goals"
+    ],
+    "explanationEn": "The text of the principle is that improving the overall performance of the institution must be a permanent aim for it, not a temporary campaign."
+   },
+   {
+    "stem": "بُعد Equity معناه إن الخدمة:",
+    "options": [
+     "تتقدم بسرعة في كل الحالات دون أي تأخير يذكر للمريض دائمًا",
+     "تتقدم لكل محتاجها من غير ما تختلف جودتها بسبب الجنس أو المكان أو المستوى الاجتماعي",
+     "تتقدم بأقل تكلفة ممكنة لكل المرضى المحتاجين لها دائمًا",
+     "تتقدم في مكان آمن للمريض والعاملين فيه معًا دائمًا"
+    ],
+    "answer_index": 1,
+    "answer_text": "تتقدم لكل محتاجها من غير ما تختلف جودتها بسبب الجنس أو المكان أو المستوى الاجتماعي",
+    "explanation": "العدالة Equity بتفرض إن الخدمة تتقدم لكل اللي محتاجها من غير تفاوت بسبب الجنس أو العرق أو المكان أو المستوى الاجتماعي والاقتصادي.",
+    "stemEn": "The dimension Equity means that the service:",
+    "optionsEn": [
+     "provided quickly in all cases with no noticeable delay for the patient always",
+     "is provided to everyone who needs it with no difference in its quality because of the gender or the place or the social level",
+     "provided at the lowest possible cost to every patient who needs it always",
+     "provided in a place that is safe for the patient and the staff in it always"
+    ],
+    "explanationEn": "Equity requires that the service is provided to everyone who needs it with no disparity because of the gender or the race or the place or the social and economic level."
+   },
+   {
+    "stem": "مين اللي بيشوف الجودة كـ«أفضل خدمة وأقل تكلفة وأفضل نتيجة»؟",
+    "options": [
+     "المجتمع المحلي",
+     "فريق الصحة كله",
+     "مدير المؤسسة الصحية",
+     "المريض نفسه"
+    ],
+    "answer_index": 2,
+    "answer_text": "مدير المؤسسة الصحية",
+    "explanation": "مدير المؤسسة الصحية هو رأس المثلث اللي معياره أفضل خدمة وأقل تكلفة وأفضل نتيجة، أما المجتمع فمعياره التوفر والراحة والإنسانية والسعر المعقول.",
+    "stemEn": "Who sees the quality as \"the best service and the lowest cost and the best result\"?",
+    "optionsEn": [
+     "the community around the hospital",
+     "the health team in the hospital",
+     "the manager of the health institution",
+     "the patient in the clinic itself"
+    ],
+    "explanationEn": "The manager of the health institution is the head of the triangle whose criterion is the best service and the lowest cost and the best result, while the criterion of the community is the availability and the comfort and the humanity and the reasonable price."
+   },
+   {
+    "stem": "أي عبارة تلخّص تعريف الجودة الوارد في الفصل؟",
+    "options": [
+     "عمل الأشياء الصحيحة للأشخاص الصحيحين في الوقت الصحيح، ومن أول مرة وكل مرة",
+     "زيادة المجهود المبذول حتى لو لم تتحقق أفضل نتيجة للمرضى",
+     "تقديم الخدمة للمرضى فقط دون اعتبار لبقية العملاء أو توقيت الخدمة",
+     "تنفيذ العمل بأعلى تكلفة ممكنة لضمان أن تكون الموارد المستخدمة كثيرة، مع تكرار الفحص بعد كل خطوة"
+    ],
+    "answer_index": 0,
+    "answer_text": "عمل الأشياء الصحيحة للأشخاص الصحيحين في الوقت الصحيح، ومن أول مرة وكل مرة",
+    "explanation": "يعرّف الفصل الجودة بأنها «عمل الأشياء الصحيحة للأشخاص الصحيحين في الوقت الصحيح، وعملها صح من أول مرة وكل مرة».",
+    "stemEn": "Which statement summarises the definition of quality given in the chapter?",
+    "optionsEn": [
+     "doing the right things for the right people at the right time, and doing them right the first time and every time",
+     "increasing the effort exerted even if the best result is not achieved for the patients",
+     "providing the service to the patients only with no regard to the rest of the customers or the timing of the service",
+     "carrying out the work at the highest possible cost to guarantee that the resources used are many, with repeating the examination after every step"
+    ],
+    "explanationEn": "The chapter defines quality as doing the right things for the right people at the right time, and doing them right the first time and every time.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch02",
+     "section": 1,
+     "quote": "الجودة هي **«عمل الأشياء الصحيحة للأشخاص الصحيحين في الوقت الصحيح، وعملها صح من أول مرة وكل مرة»**، عشان نضمن أفضل نتيجة ممكنة للمرضى ورضا كل عملائنا.",
+     "quoteEn": "Quality is **\"doing the right things for the right people at the right time, and doing them right the first time and every time\"**, so that we guarantee the best possible outcome for the patients and the satisfaction of all our customers.",
+     "block": 0,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما الترتيب التطوري الصحيح لمراحل الجودة الأربع؟",
+    "options": [
+     "ضبط الجودة، الفحص، إدارة الجودة الشاملة، توكيد الجودة",
+     "الفحص، ضبط الجودة، توكيد الجودة، إدارة الجودة الشاملة",
+     "توكيد الجودة، إدارة الجودة الشاملة، الفحص، ضبط الجودة",
+     "إدارة الجودة الشاملة، توكيد الجودة، ضبط الجودة، الفحص، ثم إعادة الترتيب بحسب نوع المؤسسة"
+    ],
+    "answer_index": 1,
+    "answer_text": "الفحص، ضبط الجودة، توكيد الجودة، إدارة الجودة الشاملة",
+    "explanation": "يذكر الفصل المراحل بالترتيب: الفحص، ضبط الجودة، توكيد الجودة، إدارة الجودة الشاملة.",
+    "stemEn": "What is the correct evolutionary order of the four stages of quality?",
+    "optionsEn": [
+     "quality control, inspection, total quality management, quality assurance",
+     "inspection, quality control, quality assurance, total quality management",
+     "quality assurance, total quality management, inspection, quality control",
+     "total quality management, quality assurance, quality control, inspection, then rearranging according to the type of the institution"
+    ],
+    "explanationEn": "The chapter mentions the stages in order: inspection, quality control, quality assurance, total quality management.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch02",
+     "section": 1,
+     "quote": "والمراحل التطورية زي ما هي: **الفحص، ضبط الجودة، توكيد الجودة، إدارة الجودة الشاملة**.",
+     "quoteEn": "The evolutionary stages as they are: **inspection, quality control, quality assurance, total quality management**.",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "أي فئة تندرج تحت العملاء الخارجيين (External customers)؟",
+    "options": [
+     "الزميل في المعمل الذي يستلم نتيجة عمل الطبيب",
+     "الطبيب الذي يعتمد على مخرجات موظف الاستقبال",
+     "شركات التأمين والجهات التي تدفع بالنيابة",
+     "العاملون داخل المؤسسة الذين يتأثرون بمخرجات شغل غيرهم، مهما اختلفت أدوارهم"
+    ],
+    "answer_index": 2,
+    "answer_text": "شركات التأمين والجهات التي تدفع بالنيابة",
+    "explanation": "العملاء الخارجيون ليسوا جزءًا من المؤسسة، ومنهم شركات التأمين والجهات التي تدفع بالنيابة (third-party payers).",
+    "stemEn": "Which category falls under the external customers?",
+    "optionsEn": [
+     "the colleague in the laboratory who receives the result of the work of the doctor",
+     "the doctor who relies on the outputs of the reception employee",
+     "the insurance companies and the parties that pay on behalf",
+     "the workers inside the institution who are affected by the outputs of the work of others, whatever their roles"
+    ],
+    "explanationEn": "The external customers are not part of the institution, and among them are the insurance companies and the third-party payers."
+   },
+   {
+    "stem": "لماذا يُعدّ الزميل في المعمل عميلًا للطبيب وفق الفصل؟",
+    "options": [
+     "لأنه يدفع تكلفة الخدمة نيابة عن المريض",
+     "لأنه يمثل جهة حكومية تراقب أداء الطبيب",
+     "لأنه مريض يتلقى العلاج مباشرة من الطبيب",
+     "لأنه داخل المؤسسة ويتأثر بمخرجاته"
+    ],
+    "answer_index": 3,
+    "answer_text": "لأنه داخل المؤسسة ويتأثر بمخرجاته",
+    "explanation": "العميل الداخلي هو من داخل المؤسسة ويتأثر بمخرجات شغل غيره؛ لذلك الزميل في المعمل عميل للطبيب والطبيب عميل له.",
+    "stemEn": "Why is the colleague in the laboratory considered a customer of the doctor according to the chapter?",
+    "optionsEn": [
+     "because he pays the cost of the service on behalf of the patient",
+     "because he represents a government body that monitors the performance of the doctor",
+     "because he is a patient who receives the treatment directly from the doctor",
+     "because he is inside the institution and is affected by his outputs"
+    ],
+    "explanationEn": "The internal customer is whoever is inside the institution and is affected by the outputs of the work of others; that is why the colleague in the laboratory is a customer of the doctor and the doctor is a customer of him."
+   },
+   {
+    "stem": "أي منظور يركز في Health Care Services Triad على «أفضل خدمة، أقل تكلفة، أفضل نتيجة»؟",
+    "options": [
+     "مدير المؤسسة (HC Manager)",
+     "المجتمع (Community)",
+     "فريق الصحة (Health Team)",
+     "المريض وحده، بصرف النظر عن التكلفة والنتيجة المؤسسية العامة"
+    ],
+    "answer_index": 0,
+    "answer_text": "مدير المؤسسة (HC Manager)",
+    "explanation": "يوضح المثلث أن مدير المؤسسة (HC Manager) يرى الجودة من خلال أفضل خدمة وأقل تكلفة وأفضل نتيجة.",
+    "stemEn": "Which perspective focuses in the Health Care Services Triad on \"the best service, the lowest cost, the best result\"?",
+    "optionsEn": [
+     "the manager of the institution (HC Manager)",
+     "the community (Community)",
+     "the health team (Health Team)",
+     "the patient alone, regardless of the cost and the general institutional result"
+    ],
+    "explanationEn": "The triangle shows that the manager of the institution sees the quality through the best service and the lowest cost and the best result."
+   },
+   {
+    "stem": "ماذا يميّز منظور المجتمع (Community) للجودة في مثلث الخدمة الصحية؟",
+    "options": [
+     "التركيز على المهارات التقنية والموارد وبيئة العمل",
+     "خدمة متاحة ويمكن الوصول إليها ومريحة وإنسانية وبتكلفة معقولة",
+     "تحقيق أفضل نتيجة بأقل تكلفة حتى إن لم تكن الخدمة مريحة أو متاحة للسكان",
+     "قياس جودة الخدمة فقط بمدى التزام مقدم الرعاية بالمعايير المهنية وأدائه الفعلي"
+    ],
+    "answer_index": 1,
+    "answer_text": "خدمة متاحة ويمكن الوصول إليها ومريحة وإنسانية وبتكلفة معقولة",
+    "explanation": "يربط الفصل منظور المجتمع بخدمة متاحة ويمكن الوصول لها ومريحة وإنسانية، مع تخفيف الأعراض والوقاية وتكلفة معقولة.",
+    "stemEn": "What distinguishes the perspective of the community for the quality in the triangle of the health service?",
+    "optionsEn": [
+     "focusing on the technical skills and the resources and the work environment",
+     "an available and accessible and comfortable and humane service at a reasonable cost",
+     "achieving the best result at the lowest cost even if the service is not comfortable or available to the population",
+     "measuring the quality of the service only by the extent of the adherence of the care provider to the professional standards and his actual performance"
+    ],
+    "explanationEn": "The chapter links the perspective of the community with an available and accessible and comfortable and humane service, with the easing of the symptoms and the prevention and a reasonable cost."
+   },
+   {
+    "stem": "أي بُعد يعني أن الخدمة موجودة فعلًا وأن مواردها وقدرتها كافية لاحتياج السكان؟",
+    "options": [
+     "Accessibility",
+     "Timeliness",
+     "Availability",
+     "Continuity، أي تنسيق الخدمات عبر المؤسسات المشاركة مع الوقت"
+    ],
+    "answer_index": 2,
+    "answer_text": "Availability",
+    "explanation": "يعرّف الفصل Availability (التوفر) بوجود الخدمة وكفاية مواردها وقدرتها، ويميّزه عن Accessibility (الإتاحة).",
+    "stemEn": "Which dimension means that the service actually exists and its resources and its capacity are enough for the need of the population?",
+    "optionsEn": [
+     "Accessibility",
+     "Timeliness",
+     "Availability",
+     "Continuity, that is, the coordination of the services across the participating institutions over time"
+    ],
+    "explanationEn": "The chapter defines Availability as the existence of the service and the sufficiency of its resources and its capacity, and distinguishes it from Accessibility."
+   },
+   {
+    "stem": "ما المقصود ببُعد Continuity (الاستمرارية)؟",
+    "options": [
+     "تقديم الرعاية اللازمة في أنسب وقت للمريض",
+     "استخدام أقل قدر من الجهد أو الموارد للوصول إلى النتيجة المطلوبة",
+     "قدرة العلاج على تحسين الصحة كما أثبتت الأبحاث العلمية",
+     "تنسيق خدمات المريض المطلوبة عبر المؤسسات مع الوقت"
+    ],
+    "answer_index": 3,
+    "answer_text": "تنسيق خدمات المريض المطلوبة عبر المؤسسات مع الوقت",
+    "explanation": "Continuity (الاستمرارية) هي تنسيق الخدمات التي يحتاجها المريض عبر كل المؤسسات المشاركة مع الوقت.",
+    "stemEn": "What is meant by the dimension Continuity?",
+    "optionsEn": [
+     "providing the necessary care at the most suitable time for the patient",
+     "using the least amount of the effort or the resources to reach the required result",
+     "the ability of the treatment to improve the health as the scientific research proved",
+     "coordinating the services that the patient needs across the institutions over time"
+    ],
+    "explanationEn": "Continuity is the coordination of the services that the patient needs across all the participating institutions over time."
+   },
+   {
+    "stem": "ما الفرق الذي يورده الفصل بين Efficacy وEffectiveness؟",
+    "options": [
+     "Efficacy قدرة الإجراء كما تثبت الأبحاث، وEffectiveness بلوغ النتيجة في الواقع",
+     "Efficacy تعني تقليل الهدر، أما Effectiveness فتعني تقديم الرعاية دون مخاطر",
+     "Efficacy تعني ملاءمة التدخل للمريض، أما Effectiveness فتعني مشاركة المريض في القرار",
+     "المصطلحان متطابقان تمامًا، ولا يذكر الفصل فرقًا بين البحث العلمي والنتائج الواقعية للخدمة"
+    ],
+    "answer_index": 0,
+    "answer_text": "Efficacy قدرة الإجراء كما تثبت الأبحاث، وEffectiveness بلوغ النتيجة في الواقع",
+    "explanation": "يوضح الفصل أن Efficacy هي قدرة الإجراء أو العلاج كما أثبتتها الأبحاث، بينما Effectiveness تسأل هل يصل إلى النتائج المطلوبة.",
+    "stemEn": "What is the difference that the chapter gives between Efficacy and Effectiveness?",
+    "optionsEn": [
+     "Efficacy is the ability of the procedure as the research proves, and Effectiveness is reaching the result in reality",
+     "Efficacy means reducing the waste, while Effectiveness means providing the care with no risks",
+     "Efficacy means the suitability of the intervention to the patient, while Effectiveness means the participation of the patient in the decision",
+     "the two terms are completely identical, and the chapter mentions no difference between the scientific research and the actual results of the service"
+    ],
+    "explanationEn": "The chapter shows that Efficacy is the ability of the procedure or the treatment as the research proved it, while Effectiveness asks whether it reaches the required results."
+   },
+   {
+    "stem": "أي بُعد يعبّر عن استخدام أقل قدر من الجهد أو الموارد للوصول إلى النتيجة المطلوبة؟",
+    "options": [
+     "Equity (العدالة)",
+     "Efficiency (الكفاءة)",
+     "Safety (السلامة)",
+     "Appropriateness (الملاءمة)، أي اختيار التدخل المناسب لاحتياجات المريض دون التركيز على الموارد"
+    ],
+    "answer_index": 1,
+    "answer_text": "Efficiency (الكفاءة)",
+    "explanation": "يعرّف الفصل Efficiency (الكفاءة) بأنها استخدام أقل قدر من الجهد أو الموارد للوصول إلى النتيجة المطلوبة.",
+    "stemEn": "Which dimension expresses using the least amount of the effort or the resources to reach the required result?",
+    "optionsEn": [
+     "Equity",
+     "Efficiency",
+     "Safety",
+     "Appropriateness, that is, choosing the intervention suitable for the needs of the patient with no focus on the resources"
+    ],
+    "explanationEn": "The chapter defines Efficiency as using the least amount of the effort or the resources to reach the required result."
+   },
+   {
+    "stem": "أي هدف من أهداف IOM يعني احترام تفضيلات المريض واحتياجاته وقيمه بحيث توجه القرار؟",
+    "options": [
+     "Safe",
+     "Efficient",
+     "Patient-centered",
+     "Equitable، أي ألا تختلف جودة الخدمة حسب مكان المريض أو مستواه الاجتماعي والاقتصادي"
+    ],
+    "answer_index": 2,
+    "answer_text": "Patient-centered",
+    "explanation": "الهدف Patient-centered (محور المريض) يجعل تفضيلات المريض واحتياجاته وقيمه موجّهة للقرار.",
+    "stemEn": "Which of the IOM objectives means respecting the preferences of the patient and his needs and his values so that they direct the decision?",
+    "optionsEn": [
+     "Safe",
+     "Efficient",
+     "Patient-centered",
+     "Equitable, that is, that the quality of the service does not differ according to the place of the patient or his social and economic level"
+    ],
+    "explanationEn": "The objective Patient-centered makes the preferences of the patient and his needs and his values directing the decision."
+   },
+   {
+    "stem": "ما العبارة الصحيحة عن العلاقة بين الأبعاد الاثني عشر والأهداف الستة؟",
+    "options": [
+     "هما قائمتان متطابقتان تختلفان فقط في عدد المصطلحات الإنجليزية",
+     "الأهداف الستة أسئلة عن الخدمة، أما الأبعاد فهي النتائج النهائية المطلوب الوصول إليها",
+     "الأبعاد تخص الإدارة فقط، بينما الأهداف تخص المرضى ولا تتداخل مع الخدمة",
+     "البُعد سؤال عن الخدمة، والهدف نتيجة مطلوبة؛ وهما متداخلان لا متطابقان"
+    ],
+    "answer_index": 3,
+    "answer_text": "البُعد سؤال عن الخدمة، والهدف نتيجة مطلوبة؛ وهما متداخلان لا متطابقان",
+    "explanation": "يصرّح الفصل بأن الأهداف الستة والأبعاد الاثني عشر متداخلان، لكن البُعد سؤال عن الخدمة والهدف نتيجة مطلوب الوصول إليها.",
+    "stemEn": "What is the correct statement about the relation between the twelve dimensions and the six objectives?",
+    "optionsEn": [
+     "they are two identical lists that differ only in the number of the English terms",
+     "the six objectives are questions about the service, while the dimensions are the final results to be reached",
+     "the dimensions concern the administration only, while the objectives concern the patients and do not overlap with the service",
+     "the dimension is a question about the service, and the objective is a required result; and they overlap and are not identical"
+    ],
+    "explanationEn": "The chapter states that the six objectives and the twelve dimensions overlap, but the dimension is a question about the service and the objective is a result to be reached."
+   },
+   {
+    "stem": "أي مبدأ يقرر أن المؤسسة يجب أن تفهم احتياجات المرضى الحالية والمستقبلية وتسعى لتجاوز توقعاتهم؟",
+    "options": [
+     "التركيز على المرضى (Patients focus)",
+     "القيادة (Leadership)",
+     "مدخل العملية (Process approach)",
+     "التحسين المستمر (Continual improvement) الذي يجعل تحسين الأداء الكلي هدفًا دائمًا للمؤسسة"
+    ],
+    "answer_index": 0,
+    "answer_text": "التركيز على المرضى (Patients focus)",
+    "explanation": "يربط الفصل مبدأ التركيز على المرضى (Patients focus) بفهم احتياجاتهم وتلبية متطلباتهم وتجاوز توقعاتهم.",
+    "stemEn": "Which principle decides that the institution must understand the current and future needs of the patients and seek to exceed their expectations?",
+    "optionsEn": [
+     "Patients focus",
+     "Leadership",
+     "Process approach",
+     "Continual improvement, which makes improving the overall performance a permanent aim of the institution"
+    ],
+    "explanationEn": "The chapter links the principle of the patients focus with understanding their needs and meeting their requirements and exceeding their expectations."
+   },
+   {
+    "stem": "متى تتحقق النتيجة المطلوبة بكفاءة أعلى وفق مبدأ مدخل العملية (Process approach)؟",
+    "options": [
+     "عندما تُدار كل الأنشطة منفصلة عن الموارد المرتبطة بها",
+     "عندما تُدار الأنشطة والموارد المرتبطة بالنتيجة كعملية",
+     "عندما تترك المؤسسة إدارة العمليات المترابطة دون تحديد أو فهم أو متابعة",
+     "عندما يشارك القادة وحدهم في العمل، بينما تظل قدرات الناس في المستويات الأخرى خارج خدمة المؤسسة"
+    ],
+    "answer_index": 1,
+    "answer_text": "عندما تُدار الأنشطة والموارد المرتبطة بالنتيجة كعملية",
+    "explanation": "يذكر الفصل أن النتيجة المطلوبة تتحقق بكفاءة أعلى عندما تدار الأنشطة والموارد المرتبطة بها كعملية.",
+    "stemEn": "When is the required result achieved with a higher efficiency according to the principle of the process approach?",
+    "optionsEn": [
+     "when all the activities are managed separately from the resources linked to them",
+     "when the activities and the resources linked to the result are managed as a process",
+     "when the institution leaves the management of the interrelated processes with no defining or understanding or follow-up",
+     "when the leaders alone take part in the work, while the capacities of the people in the other levels stay outside the service of the institution"
+    ],
+    "explanationEn": "The chapter mentions that the required result is achieved with a higher efficiency when the activities and the resources linked to them are managed as a process."
+   },
+   {
+    "stem": "أي مجموعة تمثل تبعات انتظار المرضى أكثر من ساعة في مواعيد محجوزة؟",
+    "options": [
+     "تحسن رضا المرضى، وانخفاض وقت العاملين، وعدم الحاجة إلى مساحات انتظار إضافية",
+     "زيادة الراحة وتقليل التوتر، مع بقاء التكلفة كما هي مهما طال الانتظار",
+     "زيادة الكفاءة التشغيلية لأن الجراج يفرغ أسرع، مع تقليل الحاجة إلى الشرح والاسترضاء",
+     "توتر وإحباط للمرضى، ودور دفاعي للعاملين، ووقت أو مساحات وتكاليف إضافية"
+    ],
+    "answer_index": 3,
+    "answer_text": "توتر وإحباط للمرضى، ودور دفاعي للعاملين، ووقت أو مساحات وتكاليف إضافية",
+    "explanation": "يذكر الواجب أن الانتظار يسبب توترًا وإحباطًا للمرضى، ويدفع العاملين لدور دفاعي، ويزيد وقت الشرح والاسترضاء واحتياجات المساحات والمواقف.",
+    "stemEn": "Which set represents the consequences of the waiting of the patients more than an hour in booked appointments?",
+    "optionsEn": [
+     "the improvement of the satisfaction of the patients, and the drop in the time of the workers, and no need for additional waiting areas",
+     "increasing the comfort and reducing the tension, with the cost staying the same however the waiting lengthens",
+     "increasing the operational efficiency because the queue empties faster, with reducing the need for the explanation and the appeasement",
+     "tension and frustration for the patients, and a defensive role for the workers, and additional time or spaces and costs"
+    ],
+    "explanationEn": "The assignment mentions that the waiting causes tension and frustration for the patients, and drives the workers to a defensive role, and increases the time of the explanation and the appeasement and the needs of the spaces and the parking."
+   }
+  ],
+  "essays": [
+   {
+    "q": "اذكر أنواع عملاء الرعاية الصحية مع مثال لكل نوع.",
+    "a": "العملاء الخارجيون مش جزء من المؤسسة، ومثالهم المريض وشركات التأمين والجهات اللي بتدفع بالنيابة وأصحاب العمل والجهات الحكومية. والعملاء الداخليون هما اللي جوّا المؤسسة وبيتأثروا بمخرجات شغل غيرهم، ومثالهم الزميل في المعمل أو الاستقبال بالنسبة للطبيب.",
+    "qEn": "Name the types of the customers of the health care with an example of each type.",
+    "aEn": "The external customers are not part of the institution, and their example is the patient and the insurance companies and the third-party payers and the employers and the government bodies. And the internal customers are those inside the institution who are affected by the outputs of the work of others, and their example is the colleague in the laboratory or the reception with respect to the doctor."
+   },
+   {
+    "q": "اشرح أبعاد Appropriateness وEffectiveness وEfficiency مع التمييز بينها.",
+    "a": "الملاءمة Appropriateness معناها إن التدخل مناسب لاحتياجات المريض، يعني عمل الأشياء الصحيحة. والفاعلية Effectiveness بتسأل هل الإجراء أو العلاج وصل للنتائج المطلوبة، يعني عمل الأشياء صح. والكفاءة Efficiency معناها استخدام أقل قدر من الجهد أو الموارد للوصول للنتيجة المطلوبة.",
+    "qEn": "Explain the dimensions Appropriateness and Effectiveness and Efficiency with the distinction between them.",
+    "aEn": "Appropriateness means that the intervention suits the needs of the patient, that is, doing the right things. And Effectiveness asks whether the procedure or the treatment reached the required results, that is, doing the things right. And Efficiency means using the least amount of the effort or the resources to reach the required result."
+   },
+   {
+    "q": "فسّر ليه انتظار المرضى أكتر من ساعة في موعد محجوز مشكلة جودة من كل الزوايا.",
+    "a": "من ناحية المريض بيسبب توتر وإحباط ومشاكل في ركن العربيات. ومن ناحية العاملين بيخليهم ياخدوا دور دفاعي. ومن ناحية التكلفة بيستهلك وقت إضافي في الشرح واسترضاء المرضى، وبيحتاج صالات انتظار ومواقف عربيات أكبر. وده يمس أبعاد التوقيت والاحترام والكفاءة.",
+    "qEn": "Explain why the waiting of the patients more than an hour in a booked appointment is a problem of quality from every angle.",
+    "aEn": "From the side of the patient it causes tension and frustration and problems in the parking. And from the side of the workers it makes them take a defensive role. And from the side of the cost it consumes additional time in the explanation and the appeasement of the patients, and it needs bigger waiting halls and parking. And that touches the dimensions of the timing and the respect and the efficiency."
+   }
+  ]
+ },
+ "quality-ch03": {
+  "title_ar": "العمليات والأنظمة في ممارسة طب الأسنان",
+  "title_en": "Processes and Systems in Dental Practice",
+  "subject": "الجودة في طب الأسنان",
+  "chapter_number": 3,
+  "mcq": [
+   {
+    "stem": "العملية (Process) اتعرّفت في المحاضرة بأنها:",
+    "options": [
+     "مجموع العناصر اللي بتتفاعل لإنتاج هدف مشترك واحد",
+     "تسلسل خطوات بتتحول فيها المدخلات من الموردين لمخرجات للعملاء",
+     "الإشراف على أداء العاملين في القسم كله",
+     "النتيجة النهائية للرعاية الصحية كلها"
+    ],
+    "answer_index": 1,
+    "answer_text": "تسلسل خطوات بتتحول فيها المدخلات من الموردين لمخرجات للعملاء",
+    "explanation": "التعريف المكتوب للعملية هو تسلسل من الخطوات بتتحول فيها المدخلات من الموردين إلى مخرجات للعملاء، أما مجموع العناصر المتفاعلة فهو تعريف النظام.",
+    "stemEn": "The process was defined in the lecture as:",
+    "optionsEn": [
+     "the sum of the elements that interact to produce one shared goal",
+     "a sequence of steps in which the inputs are transformed from the suppliers into outputs for the customers",
+     "supervising the performance of the staff in the whole department",
+     "the final result of the health care as a whole"
+    ],
+    "explanationEn": "The written definition of the process is a sequence of steps in which the inputs are transformed from the suppliers into outputs for the customers, while the sum of the interacting elements is the definition of the system.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch03",
+     "section": 3,
+     "quote": "العملية هي **«تسلسل من الخطوات بتتحول فيها المدخلات من الموردين إلى مخرجات للعملاء»**.",
+     "quoteEn": "A process is **\"a sequence of steps in which inputs from suppliers are transformed into outputs for customers\"**.",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "العملية اللي بيتاخد بيها القرار الإكلينيكي اسمها:",
+    "options": [
+     "Patient flow process",
+     "Material flow process",
+     "Clinical algorithms",
+     "Information flow process"
+    ],
+    "answer_index": 2,
+    "answer_text": "Clinical algorithms",
+    "explanation": "الـClinical algorithms هي العمليات اللي بيتاخد بيها القرار الإكلينيكي، أما المعلومات والمواد والمرضى فلكل واحد منهم تدفق مختلف.",
+    "stemEn": "The process through which the clinical decision is taken is called:",
+    "optionsEn": [
+     "Patient flow process",
+     "Material flow process",
+     "Clinical algorithms",
+     "Information flow process"
+    ],
+    "explanationEn": "The clinical algorithms are the processes through which the clinical decision is taken, while the information and the materials and the patients each have a different flow."
+   },
+   {
+    "stem": "في نموذج دونابيديان، «الموارد والأجهزة والميزانية والسياسات» بتتصنف كـ:",
+    "options": [
+     "Outcome النهائي",
+     "Process الداخلي",
+     "Structure / Inputs",
+     "Impact التأثير"
+    ],
+    "answer_index": 2,
+    "answer_text": "Structure / Inputs",
+    "explanation": "الـStructure / Inputs هي الموارد زي المواد والفلوس والموارد البشرية والأجهزة والسياسات، والـProcess هي الأنشطة اللي بتحولها، والـOutcome هي النتيجة.",
+    "stemEn": "In the Donabedian model, \"the resources and the devices and the budget and the policies\" are classified as:",
+    "optionsEn": [
+     "Outcome, the final one",
+     "Process, the internal one",
+     "Structure / Inputs",
+     "Impact, the effect"
+    ],
+    "explanationEn": "The Structure / Inputs are the resources such as the materials and the money and the human resources and the devices and the policies, and the Process is the activities that transform them, and the Outcome is the result."
+   },
+   {
+    "stem": "الخطوة التانية في ضبط الجودة هي:",
+    "options": [
+     "قياس الأداء الفعلي",
+     "مقارنة النتائج بالمعايير الموضوعة",
+     "التصرف بناءً على الفرق",
+     "تصميم معايير الاعتماد الرسمية"
+    ],
+    "answer_index": 1,
+    "answer_text": "مقارنة النتائج بالمعايير الموضوعة",
+    "explanation": "الخطوة الأولى قياس الأداء الفعلي، والتانية مقارنة النتائج بالمعايير الموضوعة، والتالتة التصرف بناءً على الفرق.",
+    "stemEn": "The second step in quality control is:",
+    "optionsEn": [
+     "measuring the actual performance",
+     "comparing the results with the set standards",
+     "acting on the difference",
+     "designing the official accreditation standards"
+    ],
+    "explanationEn": "The first step is measuring the actual performance, the second is comparing the results with the set standards, and the third is acting on the difference."
+   },
+   {
+    "stem": "اللي عنده مصلحة في موضوع معين وفي موقف يخليه يأثر على اتخاذ القرار اسمه:",
+    "options": [
+     "Provider",
+     "Customer",
+     "Stakeholder",
+     "Manager"
+    ],
+    "answer_index": 2,
+    "answer_text": "Stakeholder",
+    "explanation": "ده تعريف الـStakeholder في السلايد، ومن أمثلته واضعي السياسات وجهات التمويل وأطباء الأسنان والعاملين.",
+    "stemEn": "Whoever has an interest in a certain matter and a position that enables him to influence the taking of the decision is called:",
+    "optionsEn": [
+     "Provider",
+     "Customer",
+     "Stakeholder",
+     "Manager"
+    ],
+    "explanationEn": "This is the definition of the stakeholder in the slide, and its examples are the policy makers and the funding bodies and the dentists and the workers."
+   },
+   {
+    "stem": "أدوات قياس الجودة المذكورة في المحاضرة هي:",
+    "options": [
+     "المؤشرات والاستبيانات وأوراق جمع البيانات ورأي الخبراء",
+     "الفحص وضبط الجودة وتوكيد الجودة كلها",
+     "المدخلات والعمليات والمخرجات معًا",
+     "الملاءمة والتوفر والتوقيت في الخدمة كلها"
+    ],
+    "answer_index": 0,
+    "answer_text": "المؤشرات والاستبيانات وأوراق جمع البيانات ورأي الخبراء",
+    "explanation": "الأدوات هي المؤشرات والاستبيانات وأوراق جمع البيانات ورأي الخبراء، والباقي مراحل تطور الجودة أو مكونات النظام أو أبعاد الجودة.",
+    "stemEn": "The tools of measuring the quality mentioned in the lecture are:",
+    "optionsEn": [
+     "the indicators and the surveys and the data collection sheets and the expert opinion",
+     "inspection, quality control and quality assurance, all of them",
+     "inputs, processes and outputs together",
+     "appropriateness, availability and timeliness in the service, all of them"
+    ],
+    "explanationEn": "The tools are the indicators and the surveys and the data collection sheets and the expert opinion, and the rest are stages of the development of quality or components of the system or dimensions of quality."
+   },
+   {
+    "stem": "ما أحد أهداف المحاضرة الثالثة؟",
+    "options": [
+     "تعريف **العمليات (Processes)** و**الأنظمة (Systems)**",
+     "دراسة تاريخ طب الأسنان في المستشفيات والجامعات بالتفصيل",
+     "وضع خطة علاجية فردية لكل مريض دون تحليل للنظام أو برنامج للجودة",
+     "تدريب العاملين على استخدام الأجهزة السنية الحديثة فقط دون تناول العمليات أو الأنظمة"
+    ],
+    "answer_index": 0,
+    "answer_text": "تعريف **العمليات (Processes)** و**الأنظمة (Systems)**",
+    "explanation": "تذكر بداية الفصل أن من أهداف المحاضرة تعريف العمليات والأنظمة.",
+    "stemEn": "What is one of the objectives of the third lecture?",
+    "optionsEn": [
+     "defining the processes and the systems",
+     "studying the history of the dentistry in the hospitals and the universities in detail",
+     "setting an individual treatment plan for every patient with no analysis of the system or a programme of quality",
+     "training the workers on using the modern dental devices only with no dealing with the processes or the systems"
+    ],
+    "explanationEn": "The beginning of the chapter mentions that among the objectives of the lecture is defining the processes and the systems.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch03",
+     "section": 0,
+     "quote": "تعريف **العمليات (Processes)** و**الأنظمة (Systems)**.",
+     "quoteEn": "Defining **processes** and **systems**.",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "من هو **صاحب المصلحة (Stakeholder)** وفق الفصل؟",
+    "options": [
+     "الفرد الذي يستقبل خدمة رعاية الأسنان مباشرة فقط",
+     "فرد لديه مصلحة ويستطيع التأثير على اتخاذ القرار، مثل واضعي السياسات وجهات التمويل",
+     "الفرد المسؤول عن تقديم خدمة رعاية الأسنان دون أن يكون له تأثير في القرار",
+     "المريض الذي يحضر إلى العيادة، حتى لو لم تكن له مصلحة في الموضوع أو قدرة على التأثير في القرارات"
+    ],
+    "answer_index": 1,
+    "answer_text": "فرد لديه مصلحة ويستطيع التأثير على اتخاذ القرار، مثل واضعي السياسات وجهات التمويل",
+    "explanation": "يعرّف الفصل صاحب المصلحة بأنه من لديه مصلحة وموقف يسمح له بالتأثير على اتخاذ القرار.",
+    "stemEn": "Who is the stakeholder according to the chapter?",
+    "optionsEn": [
+     "the individual who receives the service of the dental care directly only",
+     "an individual who has an interest and can influence the taking of the decision, such as the policy makers and the funding bodies",
+     "the individual responsible for providing the service of the dental care with no influence on the decision",
+     "the patient who attends the clinic, even if he has no interest in the matter or ability to influence the decisions"
+    ],
+    "explanationEn": "The chapter defines the stakeholder as whoever has an interest and a position that allows him to influence the taking of the decision."
+   },
+   {
+    "stem": "ما المبدأان اللذان يمثلان مفتاح المحاضرة؟",
+    "options": [
+     "التركيز على المرضى والقيادة",
+     "مشاركة العاملين والتحسين المستمر",
+     "مدخل العملية والمدخل النظامي للإدارة",
+     "التركيز على المرضى ومشاركة العاملين مع استبعاد تحليل العمليات المترابطة"
+    ],
+    "answer_index": 2,
+    "answer_text": "مدخل العملية والمدخل النظامي للإدارة",
+    "explanation": "يذكر الفصل أن المبدأين الرابع والخامس هما مدخل العملية والمدخل النظامي للإدارة.",
+    "stemEn": "What are the two principles that represent the key of the lecture?",
+    "optionsEn": [
+     "the focus on the patients and the leadership",
+     "the participation of the workers and the continual improvement",
+     "the process approach and the systems approach to management",
+     "the focus on the patients and the participation of the workers with the exclusion of the analysis of the interrelated processes"
+    ],
+    "explanationEn": "The chapter mentions that the fourth and the fifth principles are the process approach and the systems approach to management."
+   },
+   {
+    "stem": "كيف يعرّف الفصل العملية (Process)؟",
+    "options": [
+     "قائمة بالموارد والأجهزة والسياسات الموجودة في المنشأة",
+     "نتيجة الرعاية والتغير في الحالة الصحية الحالية والمستقبلية للمريض",
+     "مجموعة عناصر تتفاعل لإنتاج هدف أو منتج مشترك",
+     "خطوات تحول المدخلات إلى مخرجات للعملاء"
+    ],
+    "answer_index": 3,
+    "answer_text": "خطوات تحول المدخلات إلى مخرجات للعملاء",
+    "explanation": "يورد الفصل تعريف العملية بأنها تسلسل خطوات يحول المدخلات إلى مخرجات للعملاء.",
+    "stemEn": "How does the chapter define the process?",
+    "optionsEn": [
+     "a list of the resources and the devices and the policies present in the facility",
+     "the result of the care and the change in the current and future health condition of the patient",
+     "a set of elements that interact to produce a shared goal or product",
+     "steps that transform the inputs into outputs for the customers"
+    ],
+    "explanationEn": "The chapter gives the definition of the process as a sequence of steps that transforms the inputs into outputs for the customers."
+   },
+   {
+    "stem": "أي نوع من العمليات يتخذ به القرار الإكلينيكي؟",
+    "options": [
+     "Clinical algorithms",
+     "Information flow processes",
+     "Material flow processes",
+     "Patient flow processes التي تصف حركة المريض داخل المنشأة أثناء طلب الرعاية وتلقيها"
+    ],
+    "answer_index": 0,
+    "answer_text": "Clinical algorithms",
+    "explanation": "يعرّف الجدول **Clinical algorithms** بأنها العمليات التي يُتخذ بها القرار الإكلينيكي.",
+    "stemEn": "Which type of the processes is used to take the clinical decision?",
+    "optionsEn": [
+     "Clinical algorithms",
+     "Information flow processes",
+     "Material flow processes",
+     "Patient flow processes that describe the movement of the patient inside the facility during the request of the care and its receipt"
+    ],
+    "explanationEn": "The table defines the clinical algorithms as the processes through which the clinical decision is taken."
+   },
+   {
+    "stem": "ما المقصود بأن معظم العمليات هي **Multiple flow processes**؟",
+    "options": [
+     "أنها تقتصر على حركة المواد ولا تشمل المرضى أو المعلومات",
+     "أن المريض والمعلومة والمادة يتحركون في الوقت نفسه",
+     "أنها عمليات قرار إكلينيكي فقط، ولا تتضمن أي تدفق آخر داخل النظام",
+     "أنها تحدث بالتتابع في أيام مختلفة، بحيث لا يجتمع فيها تدفق المريض والمعلومات والمواد"
+    ],
+    "answer_index": 1,
+    "answer_text": "أن المريض والمعلومة والمادة يتحركون في الوقت نفسه",
+    "explanation": "ينبه الفصل إلى أن معظم العمليات متعددة التدفقات، ويتحرك فيها المريض والمعلومة والمادة معًا.",
+    "stemEn": "What is meant by the fact that most of the processes are multiple flow processes?",
+    "optionsEn": [
+     "that they are limited to the movement of the materials and do not include the patients or the information",
+     "that the patient and the information and the material move at the same time",
+     "that they are processes of a clinical decision only, and include no other flow inside the system",
+     "that they happen sequentially on different days, so that the flow of the patient and the information and the materials do not meet in them"
+    ],
+    "explanationEn": "The chapter warns that most of the processes are multiple flow, and in them the patient and the information and the material move together."
+   },
+   {
+    "stem": "ما تعريف النظام (System) في الفصل؟",
+    "options": [
+     "مجموعة المدخلات التي تستخدمها العيادة قبل بدء أي نشاط",
+     "عملية واحدة تحول المواد إلى خدمة دون تفاعل مع عناصر أخرى",
+     "مجموع كل العناصر، بما فيها العمليات، التي تتفاعل لإنتاج هدف أو منتج مشترك",
+     "قائمة المخرجات والنتائج فقط، مع استبعاد الموارد والعمليات التي تؤدي إليها داخل النظام"
+    ],
+    "answer_index": 2,
+    "answer_text": "مجموع كل العناصر، بما فيها العمليات، التي تتفاعل لإنتاج هدف أو منتج مشترك",
+    "explanation": "يعرّف الفصل النظام بأنه مجموع العناصر، بما فيها العمليات، المتفاعلة لإنتاج هدف أو منتج مشترك.",
+    "stemEn": "What is the definition of the system in the chapter?",
+    "optionsEn": [
+     "the set of the inputs that the clinic uses before the start of any activity",
+     "one process that transforms the materials into a service with no interaction with other elements",
+     "the sum of all the elements, including the processes, that interact to produce a shared goal or product",
+     "the list of the outputs and the results only, with the exclusion of the resources and the processes that lead to them inside the system"
+    ],
+    "explanationEn": "The chapter defines the system as the sum of the elements, including the processes, interacting to produce a shared goal or product."
+   },
+   {
+    "stem": "ما التسلسل الذي يصفه **نموذج دونابيديان (Donabedian model)** في الفصل؟",
+    "options": [
+     "المخرجات تغذي المدخلات، ثم تحدد العمليات، ثم تُهمل النتائج",
+     "النتائج تحدد الموارد أولًا، ثم تُستخدم لتغيير المخرج قبل بدء العملية",
+     "الأثر يسبق النتيجة، والنتيجة تسبق المدخلات، دون علاقة سببية بين المكونات أو اتجاه واضح بينها",
+     "المدخلات تغذي العملية، والعملية تنتج مخرجًا، ويُقاس المخرج بنتيجته على المريض"
+    ],
+    "answer_index": 3,
+    "answer_text": "المدخلات تغذي العملية، والعملية تنتج مخرجًا، ويُقاس المخرج بنتيجته على المريض",
+    "explanation": "يوضح الفصل أن النموذج يسير في اتجاه واحد من المدخلات إلى العملية ثم المخرج ونتيجته على المريض.",
+    "stemEn": "What is the sequence that the Donabedian model describes in the chapter?",
+    "optionsEn": [
+     "the outputs feed the inputs, then define the processes, then the results are neglected",
+     "the results define the resources first, then are used to change the output before the start of the process",
+     "the impact precedes the result, and the result precedes the inputs, with no causal relation between the components or a clear direction between them",
+     "the inputs feed the process, and the process produces an output, and the output is measured by its result on the patient"
+    ],
+    "explanationEn": "The chapter shows that the model goes in one direction from the inputs to the process then the output and its result on the patient."
+   },
+   {
+    "stem": "أي مما يلي يندرج ضمن **Structure / Inputs**؟",
+    "options": [
+     "مواد وفلوس وموارد بشرية وأجهزة وسياسات مطلوبة للنشاط",
+     "الأنشطة والمهام التي تحول المدخلات إلى منتجات وخدمات",
+     "التغير في الحالة الصحية الحالية والمستقبلية للمريض بسبب التدخلات",
+     "عدد المرضى الذين عولجوا والخدمات التي قُدمت، مع تفاصيل نتائج الرضا الوظيفية"
+    ],
+    "answer_index": 0,
+    "answer_text": "مواد وفلوس وموارد بشرية وأجهزة وسياسات مطلوبة للنشاط",
+    "explanation": "يضع الجدول ضمن **Structure / Inputs** المواد والفلوس والموارد البشرية والأجهزة والسياسات.",
+    "stemEn": "Which of the following falls under the Structure / Inputs?",
+    "optionsEn": [
+     "materials and money and human resources and devices and policies required for the activity",
+     "the activities and the tasks that transform the inputs into products and services",
+     "the change in the current and future health condition of the patient because of the interventions",
+     "the number of the patients who were treated and the services that were provided, with the details of the results of the job satisfaction"
+    ],
+    "explanationEn": "The table puts under the Structure / Inputs the materials and the money and the human resources and the devices and the policies."
+   },
+   {
+    "stem": "في مثال حجز موعد في عيادة الأسنان، أي مما يلي يمثل مدخلًا؟",
+    "options": [
+     "حجز موعد",
+     "مساعدون",
+     "التأكد من التوفر",
+     "تسجيل التاريخ على الكمبيوتر ثم تسليم الكروت للمريض بعد إتمام الحجز"
+    ],
+    "answer_index": 1,
+    "answer_text": "مساعدون",
+    "explanation": "يذكر جدول المثال «مساعدين» ضمن المدخلات، بينما «حجز موعد» مخرج و«التأكد من التوفر» معالجة.",
+    "stemEn": "In the example of booking an appointment in the dental clinic, which of the following represents an input?",
+    "optionsEn": [
+     "booking an appointment",
+     "assistants",
+     "making sure of the availability",
+     "recording the date on the computer then handing the cards to the patient after the completion of the booking"
+    ],
+    "explanationEn": "The table of the example mentions the assistants among the inputs, while booking an appointment is an output and making sure of the availability is a processing."
+   },
+   {
+    "stem": "في مثال حجز موعد في عيادة الأسنان، ما المخرج المذكور؟",
+    "options": [
+     "كمبيوتر/برنامج",
+     "تسجيل التاريخ",
+     "حجز موعد",
+     "تقويم/أقلام/كروت، وهي أدوات تستخدم قبل اكتمال المعالجة ولا تمثل المخرج"
+    ],
+    "answer_index": 2,
+    "answer_text": "حجز موعد",
+    "explanation": "يوضح جدول المثال أن المعالجة تؤدي إلى مخرج هو «حجز موعد».",
+    "stemEn": "In the example of booking an appointment in the dental clinic, what is the output mentioned?",
+    "optionsEn": [
+     "a computer or a programme",
+     "recording the date",
+     "booking an appointment",
+     "a calendar or pens or cards, which are tools used before the completion of the processing and do not represent the output"
+    ],
+    "explanationEn": "The table of the example shows that the processing leads to an output which is the booking of the appointment.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch03",
+     "section": 5,
+     "quote": "مثال حجز موعد في عيادة الأسنان",
+     "quoteEn": "An example: booking an appointment in a dental clinic",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما وظيفة **تخطيط الجودة (Quality planning)**؟",
+    "options": [
+     "قياس الأداء الفعلي ومقارنة النتائج بالمعايير والتصرف في الفرق بعد بدء التنفيذ والمتابعة",
+     "الإشراف والمراقبة المستمرة لأداء العاملين والأنشطة الروتينية",
+     "تطوير الأداء بشكل مستمر باستخدام دورة التحسين والأدوات",
+     "تحديد الاتجاه والأهداف وتخصيص الموارد ووضع المعايير قبل تنفيذ أنشطة الضبط والتحسين"
+    ],
+    "answer_index": 3,
+    "answer_text": "تحديد الاتجاه والأهداف وتخصيص الموارد ووضع المعايير قبل تنفيذ أنشطة الضبط والتحسين",
+    "explanation": "يحدد الفصل وظيفة تخطيط الجودة في تحديد الاتجاه والأهداف وتخصيص الموارد ووضع المعايير.",
+    "stemEn": "What is the function of quality planning?",
+    "optionsEn": [
+     "measuring the actual performance and comparing the results with the standards and acting on the differences after the start of the execution and the follow-up",
+     "the supervision and the continuous monitoring of the performance of the workers and the routine activities",
+     "developing the performance continuously using the cycle of improvement and the tools",
+     "defining the direction and the goals and allocating the resources and setting the standards before the execution of the activities of the control and the improvement"
+    ],
+    "explanationEn": "The chapter defines the function of quality planning as defining the direction and the goals and allocating the resources and setting the standards."
+   },
+   {
+    "stem": "ما الذي تمثله **Step 2** في ضبط الجودة؟",
+    "options": [
+     "مقارنة النتائج بالمعايير الموضوعة (الجودة المتوقعة)",
+     "قياس الأداء الفعلي قبل معرفة المعايير أو تحديد النتائج",
+     "التصرف بناءً على الفرق بعد إنهاء جميع مراحل التحسين المستمر",
+     "تحديد رؤية المشروع واحتياجات العملاء وتطوير خصائص الخدمة قبل القياس"
+    ],
+    "answer_index": 0,
+    "answer_text": "مقارنة النتائج بالمعايير الموضوعة (الجودة المتوقعة)",
+    "explanation": "يذكر جدول ضبط الجودة أن **Step 2** هي مقارنة النتائج بالمعايير الموضوعة.",
+    "stemEn": "What does Step 2 represent in quality control?",
+    "optionsEn": [
+     "comparing the results with the set standards (the expected quality)",
+     "measuring the actual performance before knowing the standards or defining the results",
+     "acting on the difference after finishing all the stages of the continual improvement",
+     "defining the vision of the project and the needs of the clients and developing the characteristics of the service before the measurement"
+    ],
+    "explanationEn": "The table of quality control mentions that Step 2 is comparing the results with the set standards."
+   },
+   {
+    "stem": "أي أداة قياس ذكر الفصل أنها نوعية؟",
+    "options": [
+     "المؤشرات (Indicators)",
+     "رأي الخبراء (Expert Opinion)",
+     "أوراق جمع البيانات (Data collection Sheets)",
+     "الاستبيانات (Surveys) التي تقيس آراء المشاركين بصورة كمية مباشرة في كل الحالات"
+    ],
+    "answer_index": 1,
+    "answer_text": "رأي الخبراء (Expert Opinion)",
+    "explanation": "ينص الفصل على أن رأي الخبراء (Expert Opinion) أداة نوعية.",
+    "stemEn": "Which measurement tool did the chapter mention as qualitative?",
+    "optionsEn": [
+     "Indicators",
+     "Expert Opinion",
+     "Data collection Sheets",
+     "Surveys that measure the opinions of the participants quantitatively directly in all cases"
+    ],
+    "explanationEn": "The chapter states that the expert opinion is a qualitative tool.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch03",
+     "section": 6,
+     "quote": "وأدوات القياس المذكورة في المحاضرة: **المؤشرات (Indicators)، الاستبيانات (Surveys)، أوراق جمع البيانات (Data collection Sheets)، ورأي الخبراء (Expert Opinion) وهو نوعي**.",
+     "quoteEn": "The measurement tools mentioned in the lecture are **indicators, surveys, data collection sheets, and expert opinion**, which is qualitative.",
+     "block": 12,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما الخانات المطلوبة في واجب استخدام العلاج في العيادة الخارجية؟",
+    "options": [
+     "Provider، Customer، Stakeholder، Process، System",
+     "Structure، Process، Outcome، Survey، Impact",
+     "INPUT، PROCESS، OUTPUT، OUTCOME، IMPACT",
+     "Inputs، Clinical algorithms، Material flow processes، Quality control، Quality improvement"
+    ],
+    "answer_index": 2,
+    "answer_text": "INPUT، PROCESS، OUTPUT، OUTCOME، IMPACT",
+    "explanation": "يحدد الفصل للواجب جدولًا من خمس خانات: INPUT وPROCESS وOUTPUT وOUTCOME وIMPACT.",
+    "stemEn": "What are the boxes required in the assignment of the use of the treatment in the outpatient clinic?",
+    "optionsEn": [
+     "Provider, Customer, Stakeholder, Process, System",
+     "Structure, Process, Outcome, Survey, Impact",
+     "INPUT, PROCESS, OUTPUT, OUTCOME, IMPACT",
+     "Inputs, Clinical algorithms, Material flow processes, Quality control, Quality improvement"
+    ],
+    "explanationEn": "The chapter defines for the assignment a table of five boxes: INPUT and PROCESS and OUTPUT and OUTCOME and IMPACT.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch03",
+     "section": 7,
+     "quote": "الواجب: **وضّح النظام والعملية لاستخدام العلاج في العيادة الخارجية**، بجدول من خمس خانات: **INPUT، PROCESS، OUTPUT، OUTCOME، IMPACT**.",
+     "quoteEn": "The assignment is to **describe the system and process of using a treatment in the outpatient clinic** in a table with five columns: **INPUT, PROCESS, OUTPUT, OUTCOME, IMPACT**.",
+     "block": 0,
+     "sent": 0
+    }
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح الفرق بين العملية والنظام، واذكر أنواع العمليات في الرعاية الصحية.",
+    "a": "العملية تسلسل من الخطوات بتتحول فيها المدخلات من الموردين إلى مخرجات للعملاء. والنظام مجموع كل العناصر بما فيها العمليات اللي بتتفاعل مع بعض لإنتاج هدف أو منتج مشترك، يعني النظام بيحتوي العمليات. وأنواع العمليات: الـclinical algorithms للقرار الإكلينيكي، وتدفق المعلومات، وتدفق المواد، وتدفق المرضى، ومعظم العمليات عمليات متعددة التدفقات.",
+    "qEn": "Explain the difference between the process and the system, and name the types of the processes in the health care.",
+    "aEn": "The process is a sequence of steps in which the inputs are transformed from the suppliers into outputs for the customers. And the system is the sum of all the elements including the processes that interact with each other to produce a shared goal or product, that is, the system contains the processes. And the types of the processes: the clinical algorithms for the clinical decision, and the information flow, and the material flow, and the patient flow, and most of the processes are multiple flow processes."
+   },
+   {
+    "q": "اشرح برنامج إدارة الجودة بأركانه الثلاثة.",
+    "a": "البرنامج بيتكون من تخطيط الجودة وضبط الجودة وتحسين الجودة. التخطيط بيحدد الرؤية والأهداف ويخصص الموارد ويضع المعايير ويحدد العملاء واحتياجاتهم ويطور خصائص الخدمة والعملية ويصمم معايير الاعتماد. والضبط بيشرف ويراقب الأداء بشكل مستمر عبر قياس الأداء الفعلي ومقارنته بالمعايير والتصرف بناءً على الفرق. والتحسين بيطور الأداء باستمرار.",
+    "qEn": "Explain the programme of the quality management with its three pillars.",
+    "aEn": "The programme consists of quality planning and quality control and quality improvement. The planning defines the vision and the goals and allocates the resources and sets the standards and defines the customers and their needs and develops the characteristics of the service and the process and designs the standards of the accreditation. And the control supervises and monitors the performance continuously through measuring the actual performance and comparing it with the standards and acting on the difference. And the improvement develops the performance continuously."
+   },
+   {
+    "q": "اكتب مثال حجز موعد في عيادة الأسنان كمدخلات ومعالجة ومخرجات.",
+    "a": "المدخلات: مساعدين، وتقويم أو أقلام أو كروت، وكمبيوتر أو برنامج، وكروت رقمية أو ورقية، وأجور ومصاريف. والمعالجة: التأكد من التوفر، وتسجيل التاريخ، والتسجيل على الكمبيوتر، وتسليم الكروت. والمخرج: حجز الموعد.",
+    "qEn": "Write the example of booking an appointment in the dental clinic as inputs and processing and outputs.",
+    "aEn": "The inputs: assistants, and a calendar or pens or cards, and a computer or a programme, and digital or paper cards, and wages and expenses. And the processing: making sure of the availability, and recording the date, and the registration on the computer, and handing the cards. And the output: the booking of the appointment."
+   }
+  ]
+ },
+ "quality-ch04": {
+  "title_ar": "قياس الجودة وتحسينها وأدوات التحسين",
+  "title_en": "Quality Measurement, Improvement and Tools",
+  "subject": "الجودة في طب الأسنان",
+  "chapter_number": 4,
+  "mcq": [
+   {
+    "stem": "المؤشرات (Indicators) في السلايد بتوصف بأنها:",
+    "options": [
+     "مقاييس مباشرة للجودة في المستشفى فقط دون غيرها أبدًا",
+     "مقاييس موثوقة وصحيحة بتستخدم لفحص مشاكل الأداء لكنها مش مقاييس مباشرة للجودة",
+     "أرقام بتتحسب مرة واحدة فقط في السنة كلها دون غيرها",
+     "آراء شخصية من الخبراء المعتمدين فقط دون قياس إطلاقًا"
+    ],
+    "answer_index": 1,
+    "answer_text": "مقاييس موثوقة وصحيحة بتستخدم لفحص مشاكل الأداء لكنها مش مقاييس مباشرة للجودة",
+    "explanation": "السلايد بتقول إنها مقاييس موثوقة وصحيحة تستخدم لفحص أو تقييم مشاكل الأداء المؤسسي والمهني، لكنها مش مقاييس مباشرة للجودة.",
+    "stemEn": "The indicators in the slide are described as:",
+    "optionsEn": [
+     "direct measures of quality in the hospital only, never anything else",
+     "reliable and valid measures used to examine the problems of the performance but they are not direct measures of the quality",
+     "numbers calculated only once in the whole year and nothing else",
+     "personal opinions from accredited experts only, with no measurement at all"
+    ],
+    "explanationEn": "The slide says that they are reliable and valid measures used to examine or evaluate the problems of the institutional and professional performance, but they are not direct measures of the quality.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch04",
+     "section": 4,
+     "quote": "المؤشرات هي **مقاييس موثوقة وصحيحة (reliable and valid) بتستخدم لفحص أو تقييم مشاكل الأداء المؤسسي والمهني، لكنها مش مقاييس مباشرة للجودة**.",
+     "quoteEn": "Indicators are **reliable and valid measures used to examine or assess the problems of institutional and professional performance, but they are not direct measures of quality**.",
+     "block": 0,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "المؤشر اللي بيقيس الموارد المخصصة لتقديم الرعاية هو:",
+    "options": [
+     "Outcome indicator",
+     "Process indicator",
+     "Structure indicator",
+     "Efficiency indicator"
+    ],
+    "answer_index": 2,
+    "answer_text": "Structure indicator",
+    "explanation": "Structure indicator بيقيس المدخلات للعملية والموارد المخصصة لتقديم الرعاية، أما Process فبيقيس نشاط محدد، وOutcome بيقيس اللي حصل نتيجة العملية.",
+    "stemEn": "The indicator that measures the resources allocated to providing the care is:",
+    "optionsEn": [
+     "Outcome indicator",
+     "Process indicator",
+     "Structure indicator",
+     "Efficiency indicator"
+    ],
+    "explanationEn": "The structure indicator measures the inputs of the process and the resources allocated to providing the care, while the Process measures a defined activity, and the Outcome measures what happened as a result of the process."
+   },
+   {
+    "stem": "في مرحلة Plan في دورة PDCA، من اللي بتعمله؟",
+    "options": [
+     "تنفيذ التغيير وتوثيق نتائجه كلها",
+     "جمع بيانات أساسية (baseline) وعمل خطة للتغيير",
+     "مقارنة النتائج بالبيانات الأساسية",
+     "تثبيت التغيير لو نجح في التجربة"
+    ],
+    "answer_index": 1,
+    "answer_text": "جمع بيانات أساسية (baseline) وعمل خطة للتغيير",
+    "explanation": "مرحلة التخطيط فيها فهم الفجوة وعمل خطة للتغيير وجمع البيانات الأساسية وإعلان اختبار التغيير، أما التنفيذ فمرحلة Do والتثبيت فمرحلة Act.",
+    "stemEn": "In the Plan stage of the PDCA cycle, what is done?",
+    "optionsEn": [
+     "carrying out the change and documenting all its results",
+     "collecting baseline data and making a plan for the change",
+     "comparing the results with the baseline data",
+     "fixing the change if it succeeded in the trial"
+    ],
+    "explanationEn": "The planning stage includes understanding the gap and making a plan for the change and collecting the baseline data and announcing the test of the change, while the execution is the Do stage and the fixing is the Act stage."
+   },
+   {
+    "stem": "«Reduce Variation» و«Centre Around Target» من أسس:",
+    "options": [
+     "Lean management",
+     "Six Sigma",
+     "PDSA",
+     "Pareto chart"
+    ],
+    "answer_index": 1,
+    "answer_text": "Six Sigma",
+    "explanation": "الأسس دي مكتوبة تحت Six Sigma، ومعاها معرفة المهم للعميل وتقليل العيوب، أما Lean فأساسها القيمة وتقليل الهدر.",
+    "stemEn": "\"Reduce Variation\" and \"Centre Around Target\" are among the foundations of:",
+    "optionsEn": [
+     "Lean management",
+     "Six Sigma",
+     "PDSA",
+     "Pareto chart"
+    ],
+    "explanationEn": "These foundations are written under Six Sigma, along with knowing what matters to the client and reducing the defects, while the foundation of Lean is the value and the reduction of the waste.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch04",
+     "section": 8,
+     "quote": "Six Sigma موجهة لمديري المؤسسات الصحية اللي بيؤمنوا إن **إلغاء العيوب والأخطاء حاجة كويسة للمرضى والمجتمع وللإدارة والعاملين على حد سواء**.",
+     "quoteEn": "Six Sigma is directed at the managers of health institutions who believe that **eliminating the defects and the errors is a good thing for the patients, the community, the management and the staff alike**.",
+     "block": 3,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "الأداة اللي بتعرض القيم الفردية بأعمدة مرتبة تنازليًا مع المجموع التراكمي بخط هي:",
+    "options": [
+     "Histogram",
+     "Check Sheet",
+     "Pareto chart",
+     "Scatter diagram"
+    ],
+    "answer_index": 2,
+    "answer_text": "Pareto chart",
+    "explanation": "الـPareto chart (مخطط باريتو) فيه أعمدة وخط مع بعض، الأعمدة للقيم الفردية بترتيب تنازلي والخط للمجموع التراكمي، أما الهيستوجرام فأعمدة رأسية لتوزيع البيانات في نقطة زمنية واحدة.",
+    "stemEn": "The tool that shows the individual values in bars arranged descending with the cumulative total in a line is:",
+    "optionsEn": [
+     "Histogram",
+     "Check Sheet",
+     "Pareto chart",
+     "Scatter diagram"
+    ],
+    "explanationEn": "The Pareto chart has bars and a line together, the bars for the individual values in a descending order and the line for the cumulative total, while the histogram is vertical bars for the distribution of the data at one point of time.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch04",
+     "section": 10,
+     "quote": "**مخطط باريتو**: فيه أعمدة وخط مع بعض، القيم الفردية بتترتب تنازليًا بالأعمدة، والمجموع التراكمي بيتنسب للخط.",
+     "quoteEn": "**The Pareto chart**: it has bars and a line together, the individual values are ordered in descending order by the bars, and the cumulative total is plotted as the line.",
+     "block": 12,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "الخطوة الخامسة في Lean management هي:",
+    "options": [
+     "Define Value أولًا",
+     "Create Flow ثانيًا",
+     "Establish Pull ثالثًا",
+     "Seek Perfection (Kaizen)"
+    ],
+    "answer_index": 3,
+    "answer_text": "Seek Perfection (Kaizen)",
+    "explanation": "الخطوات بالترتيب: Define Value ثم Map the Value Stream ثم Create Flow ثم Establish Pull ثم Seek Perfection (Kaizen).",
+    "stemEn": "The fifth step in Lean management is:",
+    "optionsEn": [
+     "Define Value first",
+     "Create Flow second",
+     "Establish Pull third",
+     "Seek Perfection (Kaizen)"
+    ],
+    "explanationEn": "The steps in order: Define Value then Map the Value Stream then Create Flow then Establish Pull then Seek Perfection (Kaizen)."
+   },
+   {
+    "stem": "ما المقصود بقياس جودة الرعاية الصحية وفق الفصل؟",
+    "options": [
+     "مراجعة مقدمي الرعاية أداءهم، وتعديل ممارساتهم، والبحث عن أسباب القصور لتحسين نتائج صحة المريض.",
+     "إعداد تقرير إداري نهائي عن عدد العاملين في المؤسسة.",
+     "مقارنة أسعار الأدوية بين العيادات المختلفة فقط.",
+     "استبدال جميع إجراءات الرعاية بخطة موحدة دون مراجعة الأداء أو البحث عن أسباب القصور أو متابعة نتائج صحة المريض."
+    ],
+    "answer_index": 0,
+    "answer_text": "مراجعة مقدمي الرعاية أداءهم، وتعديل ممارساتهم، والبحث عن أسباب القصور لتحسين نتائج صحة المريض.",
+    "explanation": "القياس هو عملية يراجع فيها مقدمو الرعاية أداءهم، ويجرون تعديلات، ويبحثون عن أسباب القصور لتحسين نتائج صحة المريض.",
+    "stemEn": "What is meant by measuring the quality of the health care according to the chapter?",
+    "optionsEn": [
+     "the care providers reviewing their performance, and modifying their practices, and searching for the reasons of the shortcoming to improve the results of the health of the patient",
+     "preparing a final administrative report about the number of the workers in the institution",
+     "comparing the prices of the medicines between the different clinics only",
+     "replacing all the procedures of the care with a unified plan with no review of the performance or search for the reasons of the shortcoming or follow-up of the results of the health of the patient"
+    ],
+    "explanationEn": "The measurement is a process in which the care providers review their performance, and make adjustments, and search for the reasons of the shortcoming to improve the results of the health of the patient."
+   },
+   {
+    "stem": "أي مما يأتي يوضح أهمية قياس الجودة؟",
+    "options": [
+     "يضمن إلغاء الحاجة إلى تعديل خطة التنفيذ.",
+     "يعطي رؤية موضوعية لمستوى الجودة الحالي وللتقدم الناتج عن إجراءات التحسين.",
+     "يحوّل القياس إلى تقرير مخصص للمدير ولا علاقة له بالتحسين.",
+     "يقتصر على تسجيل الأخطاء دون إظهار قيمة العمل أو ثقة المشاركين في التحسين المستمر."
+    ],
+    "answer_index": 1,
+    "answer_text": "يعطي رؤية موضوعية لمستوى الجودة الحالي وللتقدم الناتج عن إجراءات التحسين.",
+    "explanation": "القياس يعطي رؤية موضوعية للجودة الحالية وللتقدم الذي حدث بسبب إجراءات التحسين.",
+    "stemEn": "Which of the following shows the importance of measuring the quality?",
+    "optionsEn": [
+     "it guarantees the cancelling of the need to modify the plan of the execution",
+     "it gives an objective vision of the current level of the quality and of the progress resulting from the procedures of improvement",
+     "it turns the measurement into a report dedicated to the manager with no relation to the improvement",
+     "it is limited to recording the errors with no showing of the value of the work or the confidence of the participants in the continual improvement"
+    ],
+    "explanationEn": "The measurement gives an objective vision of the current quality and of the progress that happened because of the procedures of improvement."
+   },
+   {
+    "stem": "أي مثال يمثل «العدد المطلق (Absolute number)»؟",
+    "options": [
+     "نسبة الموظفين الجدد الذين تلقوا تدريبًا، محسوبة من إجمالي الموظفين الجدد في المؤسسة.",
+     "متوسط وقت انتظار المريض في الطوارئ.",
+     "عدد المرضى الذين خُدموا في العيادة.",
+     "نسبة التمريض إلى المرضى."
+    ],
+    "answer_index": 2,
+    "answer_text": "عدد المرضى الذين خُدموا في العيادة.",
+    "explanation": "من أمثلة العدد المطلق عدد المرضى الذين خُدموا في العيادة.",
+    "stemEn": "Which example represents the absolute number?",
+    "optionsEn": [
+     "the ratio of the new employees who received training, calculated from the total of the new employees in the institution",
+     "the average waiting time of the patient in the emergency",
+     "the number of the patients who were served in the clinic",
+     "the ratio of the nursing to the patients"
+    ],
+    "explanationEn": "Among the examples of the absolute number is the number of the patients who were served in the clinic."
+   },
+   {
+    "stem": "أي أداة من أدوات القياس الآتية نوعية (qualitative)؟",
+    "options": [
+     "المؤشرات (Indicators).",
+     "الاستبيانات (Surveys).",
+     "أوراق جمع البيانات (Data collection Sheets).",
+     "رأي الخبراء (Expert Opinion)."
+    ],
+    "answer_index": 3,
+    "answer_text": "رأي الخبراء (Expert Opinion).",
+    "explanation": "يذكر الفصل أن رأي الخبراء (Expert Opinion) أداة نوعية (qualitative).",
+    "stemEn": "Which of the following measurement tools is qualitative?",
+    "optionsEn": [
+     "Indicators",
+     "Surveys",
+     "Data collection Sheets",
+     "Expert Opinion"
+    ],
+    "explanationEn": "The chapter mentions that the expert opinion is a qualitative tool.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch04",
+     "section": 3,
+     "quote": "**رأي الخبراء (Expert Opinion)** وهو نوعي (qualitative).",
+     "quoteEn": "**Expert opinion**, which is qualitative.",
+     "block": 4,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما الوصف الأدق للمؤشرات؟",
+    "options": [
+     "أحكام نهائية ومباشرة على جودة الرعاية في كل الحالات.",
+     "مقاييس موثوقة وصحيحة لفحص مشكلات الأداء، لكنها ليست مقاييس مباشرة للجودة.",
+     "أدوات إحصائية مخصصة لجمع البيانات في الوقت الحقيقي فقط.",
+     "بدائل عن تحليل الأسباب وعن قياس الأداء الحالي وعن تطوير استراتيجية التحسين وتنفيذها في منهجية التحسين."
+    ],
+    "answer_index": 1,
+    "answer_text": "مقاييس موثوقة وصحيحة لفحص مشكلات الأداء، لكنها ليست مقاييس مباشرة للجودة.",
+    "explanation": "المؤشرات مقاييس موثوقة وصحيحة لفحص أو تقييم مشكلات الأداء، لكنها ليست مقاييس مباشرة للجودة.",
+    "stemEn": "What is the most accurate description of the indicators?",
+    "optionsEn": [
+     "final and direct judgements on the quality of the care in all the cases",
+     "reliable and valid measures for examining the problems of the performance, but they are not direct measures of the quality",
+     "statistical tools dedicated to collecting the data in the real time only",
+     "substitutes for the analysis of the causes and for measuring the current performance and for developing the strategy of improvement and executing it in the methodology of the improvement"
+    ],
+    "explanationEn": "The indicators are reliable and valid measures for examining or evaluating the problems of the performance, but they are not direct measures of the quality."
+   },
+   {
+    "stem": "أي نوع من المؤشرات يقيس المدخلات والموارد المخصصة لتقديم الرعاية؟",
+    "options": [
+     "Outcome indicator.",
+     "Process indicator.",
+     "Structure indicator.",
+     "Impact indicator الذي يصف الأثر المجتمعي النهائي ولا يقيس المدخلات والموارد المخصصة لتقديم الرعاية."
+    ],
+    "answer_index": 2,
+    "answer_text": "Structure indicator.",
+    "explanation": "Structure indicator يقيس المدخلات للعملية والموارد المخصصة لتقديم الرعاية.",
+    "stemEn": "Which type of the indicators measures the inputs and the resources allocated to providing the care?",
+    "optionsEn": [
+     "Outcome indicator",
+     "Process indicator",
+     "Structure indicator",
+     "Impact indicator that describes the final societal effect and does not measure the inputs and the resources allocated to providing the care"
+    ],
+    "explanationEn": "The structure indicator measures the inputs of the process and the resources allocated to providing the care."
+   },
+   {
+    "stem": "ما الخطوة التي تأتي بعد «عمل تحليل للأسباب (cause analysis)» في منهجية تحسين الجودة؟",
+    "options": [
+     "تطوير استراتيجية تحسين وتنفيذها.",
+     "قياس الأداء الحالي قبل تنفيذ أي استراتيجية، مع الاستمرار في وصف المشكلة دون تحليل أسبابها.",
+     "قياس تأثير التدخل.",
+     "تحديد المشكلة."
+    ],
+    "answer_index": 0,
+    "answer_text": "تطوير استراتيجية تحسين وتنفيذها.",
+    "explanation": "بعد تحليل الأسباب تأتي خطوة تطوير استراتيجية تحسين وتنفيذها، ثم قياس تأثير التدخل.",
+    "stemEn": "What is the step that comes after carrying out a cause analysis in the methodology of the improvement of the quality?",
+    "optionsEn": [
+     "developing a strategy of improvement and executing it",
+     "measuring the current performance before executing any strategy, with continuing to describe the problem with no analysis of its causes",
+     "measuring the effect of the intervention",
+     "defining the problem"
+    ],
+    "explanationEn": "After the analysis of the causes comes the step of developing a strategy of improvement and executing it, then measuring the effect of the intervention.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch04",
+     "section": 5,
+     "quote": "تطوير استراتيجية تحسين وتنفيذها.",
+     "quoteEn": "Developing an improvement strategy and carrying it out.",
+     "block": 5,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما الهدف المركزي من دورة PDCA كما يورده الفصل؟",
+    "options": [
+     "الوصول إلى مستويات أداء أعلى مع الحفاظ على النتائج وتحسين الأداء وتحقيق الأهداف.",
+     "جمع بيانات أساسية مرة واحدة ثم إيقاف مراقبة العملية الجديدة نهائيًا.",
+     "استبدال كل تغيير ناجح بتدخل مختلف حتى لا تُثبت الإجراءات.",
+     "استخدام الفحص لإثبات السببية بين أي متغيرين دون مقارنة بالبيانات الأساسية، ودون فحص القيود أو مقاومة التغيير."
+    ],
+    "answer_index": 0,
+    "answer_text": "الوصول إلى مستويات أداء أعلى مع الحفاظ على النتائج وتحسين الأداء وتحقيق الأهداف.",
+    "explanation": "الغرض من الدورة هو الوصول لمستويات أداء أعلى، مع الحفاظ على النتائج وتحسين الأداء وتحقيق الأهداف.",
+    "stemEn": "What is the central aim of the PDCA cycle as the chapter gives it?",
+    "optionsEn": [
+     "reaching higher levels of the performance with keeping the results and improving the performance and achieving the goals",
+     "collecting baseline data once and then stopping the monitoring of the new process definitively",
+     "replacing every successful change with a different intervention so that the procedures are not fixed",
+     "using the examination to prove the causality between any two variables with no comparison with the baseline data, and with no examination of the constraints or the resistance to change"
+    ],
+    "explanationEn": "The purpose of the cycle is reaching higher levels of the performance, with keeping the results and improving the performance and achieving the goals."
+   },
+   {
+    "stem": "في مرحلة Plan من دورة PDCA، ما الإجراء المذكور؟",
+    "options": [
+     "تثبيت التغييرات الناجحة ونشرها مباشرة.",
+     "فهم الفجوة، ووضع خطة للتغيير، وجمع بيانات أساسية (baseline)، وإعلان الاختبار.",
+     "فحص القيود غير المتوقعة ومقاومة التغيير بعد التنفيذ.",
+     "تنفيذ التغيير وتوثيق نتائجه مع استمرار مراقبة البيانات، وهي مرحلة تسبق فحص النتائج ومقارنتها بالبيانات الأساسية."
+    ],
+    "answer_index": 1,
+    "answer_text": "فهم الفجوة، ووضع خطة للتغيير، وجمع بيانات أساسية (baseline)، وإعلان الاختبار.",
+    "explanation": "Plan تشمل فهم الفجوة ووضع خطة التغيير وجمع بيانات أساسية (baseline) وإعلان اختبار التغيير.",
+    "stemEn": "In the Plan stage of the PDCA cycle, what is the procedure mentioned?",
+    "optionsEn": [
+     "fixing the successful changes and publishing them directly",
+     "understanding the gap, and setting a plan for the change, and collecting baseline data, and announcing the test",
+     "examining the unexpected constraints and the resistance to change after the execution",
+     "carrying out the change and documenting its results with the continuation of the monitoring of the data, which is a stage that precedes the examination of the results and their comparison with the baseline data"
+    ],
+    "explanationEn": "Plan includes understanding the gap and setting the plan of the change and collecting baseline data and announcing the test of the change."
+   },
+   {
+    "stem": "ما الذي يحدث في مرحلة Act عندما ينجح التغيير؟",
+    "options": [
+     "تُحذف البيانات الأساسية كي لا تؤثر في القرار.",
+     "يُعاد تحليل المشكلة دون تثبيت أي إجراء ناجح.",
+     "تُثبّت التغييرات (standardize) ويُعمل على تحسينات إضافية أو المشكلة التالية.",
+     "يُكتفى بمراقبة البيانات دون اتخاذ قرار بشأن العملية أو دراسة النتيجة أو البحث عن طرق أخرى عند عدم النجاح."
+    ],
+    "answer_index": 2,
+    "answer_text": "تُثبّت التغييرات (standardize) ويُعمل على تحسينات إضافية أو المشكلة التالية.",
+    "explanation": "إذا نجح التغيير في Act تُثبّت التغييرات (standardize)، وتُبحث تحسينات إضافية أو المشكلة التالية.",
+    "stemEn": "What happens in the Act stage when the change succeeds?",
+    "optionsEn": [
+     "the baseline data is deleted so that it does not affect the decision",
+     "the problem is re-analysed with no fixing of any successful procedure",
+     "the changes are standardized and work is done on additional improvements or the next problem",
+     "it is enough to monitor the data with no decision about the process or study of the result or search for other ways when it does not succeed"
+    ],
+    "explanationEn": "If the change succeeds, in Act the changes are standardized, and additional improvements or the next problem are sought."
+   },
+   {
+    "stem": "ما الوصف الصحيح لمنهج Six Sigma؟",
+    "options": [
+     "طريقة لتقديم الخدمات حسب الطلب الفعلي بدلًا من التوقعات، مع التركيز على انسياب الخطوات وإزالة الهدر.",
+     "تمثيل جرافيكي لتسلسل خطوات العملية.",
+     "أداة لجمع البيانات في الوقت الحقيقي وفي مكان تولدها.",
+     "منهج إداري ينقل المؤسسة من معدل أخطائها الحالي إلى معدل منخفض جدًا."
+    ],
+    "answer_index": 3,
+    "answer_text": "منهج إداري ينقل المؤسسة من معدل أخطائها الحالي إلى معدل منخفض جدًا.",
+    "explanation": "Six Sigma منهج إداري ينقل المؤسسة بشكل منظم من معدل أخطائها الحالي إلى معدل منخفض جدًا.",
+    "stemEn": "What is the correct description of the Six Sigma approach?",
+    "optionsEn": [
+     "a way of providing the services according to the actual demand instead of the expectations, with focusing on the smoothness of the steps and the removal of the waste",
+     "a graphic representation of the sequence of the steps of the process",
+     "a tool for collecting the data in the real time and in the place of their generation",
+     "a management approach that moves the institution from its current rate of errors to a very low rate"
+    ],
+    "explanationEn": "Six Sigma is a management approach that moves the institution in an organised way from its current rate of errors to a very low rate.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch04",
+     "section": 8,
+     "quote": "وهي **منهج إداري بينقل المؤسسة بشكل منظم من معدل أخطائها الحالي لمعدل منخفض جدًا**.",
+     "quoteEn": "It is **a management approach that moves the institution in an organised way from its current rate of errors to a very low rate**.",
+     "block": 3,
+     "sent": 1
+    }
+   },
+   {
+    "stem": "ما المقصود بخطوة Establish Pull في Lean management؟",
+    "options": [
+     "تحليل دورة حياة الخدمة كلها لإزالة الخطوات التي لا تضيف قيمة.",
+     "تقديم المنتجات أو الخدمات حسب الطلب الفعلي، لا حسب التوقعات.",
+     "جعل خطوات إضافة القيمة المتبقية تسير بسلاسة وإزالة الاختناقات.",
+     "تحسين العمليات باستمرار وتشجيع العاملين على اختبار الحلول وقياس النتائج."
+    ],
+    "answer_index": 1,
+    "answer_text": "تقديم المنتجات أو الخدمات حسب الطلب الفعلي، لا حسب التوقعات.",
+    "explanation": "Establish Pull تعني تقديم المنتجات أو الخدمات حسب الطلب الفعلي، وليس حسب التوقعات.",
+    "stemEn": "What is meant by the step Establish Pull in Lean management?",
+    "optionsEn": [
+     "analysing the whole life cycle of the service to remove the steps that add no value",
+     "providing the products or the services according to the actual demand, not according to the expectations",
+     "making the remaining steps of adding value go smoothly and removing the bottlenecks",
+     "improving the processes continuously and encouraging the workers to test the solutions and measure the results"
+    ],
+    "explanationEn": "Establish Pull means providing the products or the services according to the actual demand, and not according to the expectations."
+   },
+   {
+    "stem": "أي أداة تمثل العملية وتسلسل خطواتها تمثيلًا جرافيكيًا؟",
+    "options": [
+     "Brainstorming.",
+     "Pareto Charts.",
+     "Flowcharts.",
+     "Scatter diagram."
+    ],
+    "answer_index": 2,
+    "answer_text": "Flowcharts.",
+    "explanation": "Flowcharts تمثل طريقة عمل العملية وتسلسل خطواتها، وتساعد على فهمها وتحديد مشكلاتها وفرص تحسينها.",
+    "stemEn": "Which tool represents the process and the sequence of its steps graphically?",
+    "optionsEn": [
+     "Brainstorming",
+     "Pareto Charts",
+     "Flowcharts",
+     "Scatter diagram"
+    ],
+    "explanationEn": "The flowcharts represent the way of the work of the process and the sequence of its steps, and help in understanding it and defining its problems and the opportunities of its improvement.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch04",
+     "section": 10,
+     "quote": "**المخططات الانسيابية (Flowcharts)**: تمثيل جرافيكي لطريقة عمل العملية وتسلسل خطواتها.",
+     "quoteEn": "**Flowcharts**: a graphic representation of the way the process works and the sequence of its steps.",
+     "block": 11,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما الوظيفة الأساسية لـ Run chart وفق الفصل؟",
+    "options": [
+     "إثبات أن سببًا محددًا أحدث النتيجة دون احتمال بديل.",
+     "ترتيب القيم الفردية تنازليًا وعرض المجموع التراكمي بخط.",
+     "توضيح توزيع مجموعة بيانات في نقطة زمنية واحدة بأعمدة رأسية.",
+     "كشف وجود تغير والأنماط والاتجاه، لا قياس حجم التغير."
+    ],
+    "answer_index": 3,
+    "answer_text": "كشف وجود تغير والأنماط والاتجاه، لا قياس حجم التغير.",
+    "explanation": "Run chart يكشف إن كان هناك تغير أم لا، وتظهر منه الأنماط والاتجاه، لكنه لا يقيس حجم التغير.",
+    "stemEn": "What is the basic function of the Run chart according to the chapter?",
+    "optionsEn": [
+     "proving that a defined cause produced the result with no alternative possibility",
+     "arranging the individual values descending and showing the cumulative total in a line",
+     "clarifying the distribution of a set of data at one point of time in vertical bars",
+     "revealing the existence of a change and the patterns and the trend, not measuring the size of the change"
+    ],
+    "explanationEn": "The run chart reveals whether there is a change or not, and the patterns and the trend appear from it, but it does not measure the size of the change."
+   },
+   {
+    "stem": "في نظام استخدام العلاج في العيادة الخارجية، ماذا يمثل OUTCOME؟",
+    "options": [
+     "المريض والطبيب والعامل والدواء.",
+     "الفحص وتحاليل المعمل والتشخيص والعلاج والتثقيف.",
+     "مرضى متعالجين.",
+     "مرضى متحسنين."
+    ],
+    "answer_index": 3,
+    "answer_text": "مرضى متحسنين.",
+    "explanation": "يوضح الفصل أن OUTCOME هو مرضى متحسنون، بينما IMPACT هو تقليل الاعتلال والوفاة ومجتمع صحي.",
+    "stemEn": "In the system of the use of the treatment in the outpatient clinic, what does OUTCOME represent?",
+    "optionsEn": [
+     "the patient and the doctor and the worker and the medicine",
+     "the examination and the laboratory tests and the diagnosis and the treatment and the education",
+     "treated patients",
+     "improved patients"
+    ],
+    "explanationEn": "The chapter shows that OUTCOME is improved patients, while IMPACT is the reduction of the morbidity and the mortality and a healthy community."
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح مراحل دورة PDCA بالتفصيل.",
+    "a": "في مرحلة التخطيط تفهم الفجوة بين توقعات المريض واللي بيتقدم فعلاً، وتعمل خطة للتغيير تحدد إيه ومين وإزاي وإمتى وفين، وتجمع بيانات أساسية، وتعلن اختبار التغيير. وفي مرحلة التنفيذ تنفذ التغيير وتوثق نتائجه وتكمل مراقبة البيانات. وفي مرحلة الفحص تلاحظ تأثير التغيير وتفحص النتائج من حيث النجاح والقيود زي المشاكل غير المتوقعة أو مقاومة التغيير، وتقارن بيانات العملية الجديدة بالبيانات الأساسية. وفي مرحلة التصحيح تدرس النتيجة، فلو نجحت تثبّت التغييرات وتشتغل على تحسينات إضافية، ولو مش ناجحة تدور على طرق تانية أو أسباب مختلفة.",
+    "qEn": "Explain the stages of the PDCA cycle in detail.",
+    "aEn": "In the planning stage the gap between the expectations of the patient and what is actually provided is understood, and a plan for the change is made that defines what and who and how and when and where, and baseline data is collected, and the test of the change is announced. And in the execution stage the change is carried out and its results are documented and the monitoring of the data continues. And in the examination stage the effect of the change is observed and the results are examined in terms of the success and the constraints such as the unexpected problems or the resistance to change, and the data of the new process is compared with the baseline data. And in the correction stage the result is studied, so if it succeeded the changes are fixed and work continues on additional improvements, and if it did not succeed other ways or different causes are sought."
+   },
+   {
+    "q": "اذكر أدوات تحسين الجودة وبين فايدة كل أداة.",
+    "a": "أدوات العمليات هي العصف الذهني لتوليد أفكار وأسباب في وقت قصير، ومخطط عظمة السمكة لاكتشاف الأسباب المحتملة لتأثير معين، والمخططات الانسيابية لتمثيل تسلسل خطوات العملية وفهمها وتدريب العاملين وتحديد فرص التحسين. والأدوات الإحصائية هي مخطط باريتو بالأعمدة والخط التراكمي، وورقة الفحص لجمع البيانات في وقت ومكان توليدها، والهيستوجرام لتوزيع البيانات في نقطة زمنية واحدة، ومخطط التشغيل، ومخطط التشتت.",
+    "qEn": "Name the tools of the improvement of the quality and show the benefit of each tool.",
+    "aEn": "The tools of the processes are the brainstorming to generate ideas and causes in a short time, and the fishbone diagram to discover the probable causes of a defined effect, and the flowcharts to represent the sequence of the steps of the process and understand it and train the workers and define the opportunities of improvement. And the statistical tools are the Pareto chart with the bars and the cumulative line, and the check sheet to collect the data at the time and the place of their generation, and the histogram for the distribution of the data at one point of time, and the run chart, and the scatter diagram."
+   },
+   {
+    "q": "وضّح النظام والعملية لاستخدام العلاج في العيادة الخارجية بخمس خانات.",
+    "a": "المدخلات: المريض والطبيب والعامل والدواء. والمعالجة: الفحص وتحاليل المعمل والتشخيص والعلاج والتثقيف. والمخرجات: مرضى متعالجين. والنتائج: مرضى متحسنين. والأثر: تقليل الاعتلال والوفاة ومجتمع صحي.",
+    "qEn": "Clarify the system and the process of the use of the treatment in the outpatient clinic with five boxes.",
+    "aEn": "The inputs: the patient and the doctor and the worker and the medicine. And the processing: the examination and the laboratory tests and the diagnosis and the treatment and the education. And the outputs: treated patients. And the results: improved patients. And the impact: the reduction of the morbidity and the mortality and a healthy community."
+   }
+  ]
+ },
+ "quality-ch05": {
+  "title_ar": "سلامة المريض وأنواع الأخطاء",
+  "title_en": "Patient Safety and Types of Error",
+  "subject": "الجودة في طب الأسنان",
+  "chapter_number": 5,
+  "mcq": [
+   {
+    "stem": "تعريف منظمة الصحة العالمية لسلامة المريض بيركز على:",
+    "options": [
+     "منع كل الأخطاء الطبية تمامًا دون أي استثناء يذكر في العمل أبدًا",
+     "تقليل وتخفيف الأفعال غير الآمنة واستخدام أفضل الممارسات، يعني غياب الضرر اللي يمكن منعه",
+     "زيادة عدد العاملين في المستشفى إلى أقصى حد ممكن لها دائمًا",
+     "تقليل مدة إقامة المريض في المستشفى إلى أقل وقت ممكن دائمًا"
+    ],
+    "answer_index": 1,
+    "answer_text": "تقليل وتخفيف الأفعال غير الآمنة واستخدام أفضل الممارسات، يعني غياب الضرر اللي يمكن منعه",
+    "explanation": "التعريف هو تقليل وتخفيف الأفعال غير الآمنة داخل نظام الرعاية الصحية واستخدام أفضل الممارسات، يعني غياب الضرر اللي يمكن منعه أثناء عملية الرعاية.",
+    "stemEn": "The definition of the World Health Organization of patient safety focuses on:",
+    "optionsEn": [
+     "preventing all medical errors completely with no exception at all in the work ever",
+     "reducing and mitigating the unsafe acts and using the best practices, that is, the absence of the preventable harm",
+     "increasing the number of hospital staff to the maximum possible always",
+     "reducing the patient stay in the hospital to the least possible time always"
+    ],
+    "explanationEn": "The definition is reducing and mitigating the unsafe acts inside the health care system and using the best practices, that is, the absence of the preventable harm during the process of the care.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 2,
+     "quote": "وتعريف **منظمة الصحة العالمية (WHO)** لسلامة المريض: **تقليل وتخفيف الأفعال غير الآمنة داخل نظام الرعاية الصحية، واستخدام أفضل الممارسات اللي أثبتت إنها بتوصل لأفضل نتائج للمريض، يعني غياب الضرر اللي يمكن منعه أثناء عملي",
+     "quoteEn": "The definition of patient safety by **the World Health Organization**: **reducing and mitigating the unsafe acts inside the health care system, and using the best practices that have been shown to reach the best outcomes for the patient, th",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "الحادث اللي ما سببش ضرر للمريض لأنه ما وصلوش أصلاً، لكن كان ممكن يسببه لو وصل، اسمه:",
+    "options": [
+     "Sentinel event",
+     "Adverse drug reaction",
+     "Near miss",
+     "Adverse health care event"
+    ],
+    "answer_index": 2,
+    "answer_text": "Near miss",
+    "explanation": "الـNear miss هو الموقف اللي ما سببش ضرر (وما وصلش للمريض) لكن كان ممكن يسببه، زي تحضير جرعة غلط واكتشافها قبل الإعطاء.",
+    "stemEn": "The incident that caused no harm to the patient because it did not reach him at all, but could have caused it if it had reached, is called:",
+    "optionsEn": [
+     "Sentinel event",
+     "Adverse drug reaction",
+     "Near miss",
+     "Adverse health care event"
+    ],
+    "explanationEn": "The near miss is the situation that caused no harm and did not reach the patient but could have caused it, such as preparing a wrong dose and discovering it before the administration.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 11,
+     "quote": "الحادث الوشيك (Near miss)",
+     "quoteEn": "The near miss",
+     "block": 4,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "الحدث الجسيم (Sentinel event) اللي الشابتر ذكره صراحة من أمثلته:",
+    "options": [
+     "شكوى مريض من طول الانتظار في العيادة",
+     "إعطاء دواء في وقت غلط",
+     "عملية في جزء جسم غلط",
+     "طفح جلدي بعد مضاد حيوي بالجرعة الصحيحة"
+    ],
+    "answer_index": 2,
+    "answer_text": "عملية في جزء جسم غلط",
+    "explanation": "من أمثلة الحدث الجسيم إجراء عملية في جزء جسم غلط، أو لمريض غلط، أو إجراء عملية غلط، أو تفاعل انحلالي في نقل الدم.",
+    "stemEn": "Among the examples of the sentinel event that the chapter names explicitly:",
+    "optionsEn": [
+     "a patient complaining about a long wait in the clinic",
+     "giving a medicine at a wrong time",
+     "an operation on a wrong part of the body",
+     "a skin rash after an antibiotic with the correct dose"
+    ],
+    "explanationEn": "Among the examples of the sentinel event are an operation on a wrong part of the body, or for a wrong patient, or a wrong operation, or a haemolytic reaction in the blood transfusion.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 11,
+     "quote": "أمثلته: تفاعل انحلالي في نقل الدم بسبب عدم توافق فصائل رئيسية، أو عملية لمريض غلط، أو عملية في جزء جسم غلط، أو إجراء عملية غلط.",
+     "quoteEn": "Examples include a haemolytic reaction during a blood transfusion because of incompatibility of major blood groups, surgery on the wrong patient, surgery on the wrong part of the body, or the wrong operation.",
+     "block": 9,
+     "sent": 1
+    }
+   },
+   {
+    "stem": "الخطأ اللي بيرتكبه العاملون في الصف الأول ونتائجه مباشرة على المريض اسمه:",
+    "options": [
+     "Latent error",
+     "Active error",
+     "Structure indicator",
+     "Near miss"
+    ],
+    "answer_index": 1,
+    "answer_text": "Active error",
+    "explanation": "الفشل النشط Active error بيرتكبه العاملون في الصف الأول ونتائجه مباشرة، زي إعطاء دواء غلط، أما الفشل الكامن فمصدره الإدارة والبروتوكولات والعوامل الخارجية.",
+    "stemEn": "The error committed by the front-line workers with direct results on the patient is called:",
+    "optionsEn": [
+     "Latent error",
+     "Active error",
+     "Structure indicator",
+     "Near miss"
+    ],
+    "explanationEn": "The active error is committed by the front-line workers and its results are direct, such as giving a wrong medicine, while the latent failure has its source in the administration and the protocols and the external factors."
+   },
+   {
+    "stem": "في نموذج الجبنة السويسرية، الضرر بيحصل لما:",
+    "options": [
+     "طبقة واحدة فيها فتحة واحدة فقط هنا",
+     "الفتحات في طبقات كتير تتصادف في نفس اللحظة",
+     "كل الطبقات سليمة تمامًا في العمل هنا",
+     "العاملين ياخدوا تدريب على السلامة"
+    ],
+    "answer_index": 1,
+    "answer_text": "الفتحات في طبقات كتير تتصادف في نفس اللحظة",
+    "explanation": "الفتحات في شريحة واحدة عادة مش بتسبب ضرر لأن الشرائح السليمة بتمنع الخطر، والضرر بيحصل لما فتحات طبقات كتير تتصادف في نفس اللحظة.",
+    "stemEn": "In the Swiss cheese model, the harm happens when:",
+    "optionsEn": [
+     "one layer has a hole in it at all here right now",
+     "the holes in many layers coincide at the same moment",
+     "all the layers are intact in the whole system here",
+     "the workers receive training on safety at work here"
+    ],
+    "explanationEn": "The holes in one slice usually cause no harm because the intact slices prevent the danger, and the harm happens when the holes of many layers coincide at the same moment.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 8,
+     "quote": "لكن **لما فتحات طبقات كتير تتصادف في نفس اللحظة**، مسار فرصة الحادث بيوصل للضحية ويحصل الضرر.",
+     "quoteEn": "But **when the holes in several layers line up at the same moment**, the path of the incident reaches the victim and harm occurs.",
+     "block": 2,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "في حالة الأدرينالين في الواجب، الجرعة الموصى بها في التفاعل التحسسي الشديد هي:",
+    "options": [
+     "1 مجم وريدي",
+     "0.3 - 0.5 مجم عضلي",
+     "10 مجم عضلي",
+     "1:10,000 وريدي"
+    ],
+    "answer_index": 1,
+    "answer_text": "0.3 - 0.5 مجم عضلي",
+    "explanation": "الجرعة الموصى بها 0.3 - 0.5 مجم عضليًا (IM)، والمريض خد 1 مجم وريديًا (IV)، وده فرق خطير.",
+    "stemEn": "In the case of the adrenaline in the assignment, the recommended dose in the severe allergic reaction is:",
+    "optionsEn": [
+     "1 mg intravenously",
+     "0.3 to 0.5 mg intramuscularly",
+     "10 mg intramuscularly",
+     "1:10,000 intravenously"
+    ],
+    "explanationEn": "The recommended dose is 0.3 to 0.5 mg intramuscularly, and the patient received 1 mg intravenously, which is a dangerous difference.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 13,
+     "quote": "والجرعة الموصى بها للأدرينالين في التفاعل التحسسي الشديد (anaphylaxis) هي **0.3 - 0.5 مجم عضلي (IM)**، والمريض ده خد **1 مجم وريدي (IV)**.",
+     "quoteEn": "The recommended dose of adrenaline in severe anaphylaxis is **0.3 to 0.5 mg intramuscularly (IM)**, and this patient received **1 mg intravenously (IV)**.",
+     "block": 2,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما المقصود بـ **السلامة (SAFETY)** في الفصل؟",
+    "options": [
+     "الحرية من الخطر والمخاطر والإصابة",
+     "تقليل مدة الإقامة في المؤسسات الصحية فقط، حتى لو بقيت المخاطر الأخرى",
+     "علاج كل مضاعفات الرعاية بعد حدوثها مع تجاهل الوقاية والإبلاغ والتدريب",
+     "ضمان عدم وقوع أي خطأ على الإطلاق في كل عملية علاجية، بما في ذلك المخاطر الملازمة للعلاج"
+    ],
+    "answer_index": 0,
+    "answer_text": "الحرية من الخطر والمخاطر والإصابة",
+    "explanation": "عرّف الفصل السلامة بأنها «الحرية من الخطر والمخاطر والإصابة» (freedom from danger, risks, and injury).",
+    "stemEn": "What is meant by safety in the chapter?",
+    "optionsEn": [
+     "freedom from danger and risks and injury",
+     "reducing the duration of the stay in the health institutions only, even if the other risks remain",
+     "treating all the complications of the care after they happen with neglecting the prevention and the reporting and the training",
+     "guaranteeing that no error at all happens in every treatment process, including the risks inherent in the treatment"
+    ],
+    "explanationEn": "The chapter defines safety as freedom from danger, risks and injury.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 1,
+     "quote": "**السلامة (SAFETY): الحرية من الخطر والمخاطر والإصابة** (freedom from danger, risks, and injury).",
+     "quoteEn": "**Safety: freedom from danger, risks and injury.**",
+     "block": 0,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "ما الذي يعنيه تعريف منظمة الصحة العالمية (WHO) لسلامة المريض؟",
+    "options": [
+     "الوصول إلى صفر أخطاء في كل إجراءات الرعاية الصحية مهما كانت طبيعة العلاج",
+     "غياب الضرر القابل للمنع أثناء الرعاية",
+     "منع دخول المرضى إلى الأجزاء المختلفة من المستشفى لتقليل التعرض للمخاطر",
+     "التركيز على سلامة الأجهزة والممتلكات فقط دون اعتبار لنتائج المريض أو الممارسات السريرية"
+    ],
+    "answer_index": 1,
+    "answer_text": "غياب الضرر القابل للمنع أثناء الرعاية",
+    "explanation": "يذكر الفصل أن تعريف WHO هو تقليل الأفعال غير الآمنة واستخدام أفضل الممارسات، أي غياب الضرر الذي يمكن منعه أثناء الرعاية.",
+    "stemEn": "What does the definition of the World Health Organization of patient safety mean?",
+    "optionsEn": [
+     "reaching zero errors in all the procedures of the health care whatever the nature of the treatment",
+     "the absence of the preventable harm during the care",
+     "preventing the patients from entering the different parts of the hospital to reduce the exposure to the risks",
+     "focusing on the safety of the devices and the property only with no regard to the results of the patient or the clinical practices"
+    ],
+    "explanationEn": "The chapter mentions that the definition of the WHO is reducing the unsafe acts and using the best practices, that is, the absence of the harm that can be prevented during the care."
+   },
+   {
+    "stem": "أي مجموعة تمثل عناصر الوقاية المذكورة في الفصل؟",
+    "options": [
+     "وصف الدواء، وإجراء العملية، ومغادرة المستشفى",
+     "زيادة ساعات العمل، والاعتماد على الذاكرة، وتأجيل الصيانة",
+     "تدريب السلامة، والإبلاغ، وتعديل البيئة",
+     "منع الإبلاغ عن الأخطاء، وتقليل التواصل، والسماح بالعمل دون إشراف"
+    ],
+    "answer_index": 2,
+    "answer_text": "تدريب السلامة، والإبلاغ، وتعديل البيئة",
+    "explanation": "لخّص الفصل الوقاية في: تدريب + إبلاغ + تعديل البيئة.",
+    "stemEn": "Which set represents the elements of prevention mentioned in the chapter?",
+    "optionsEn": [
+     "prescribing the medicine, and carrying out the operation, and leaving the hospital",
+     "increasing the working hours, and relying on the memory, and postponing the maintenance",
+     "the training on safety, and the reporting, and the modification of the environment",
+     "preventing the reporting of the errors, and reducing the communication, and allowing the work with no supervision"
+    ],
+    "explanationEn": "The chapter sums up the prevention in: training, reporting and modification of the environment."
+   },
+   {
+    "stem": "أي حالة ذكرها الفصل مثالًا على حدث جسيم (sentinel events)؟",
+    "options": [
+     "سقوط مريض دون إصابة أو احتمال إصابة جسيمة",
+     "كتابة جرعة دواء بطريقة غير واضحة ثم تصحيحها قبل صرف الدواء",
+     "تأخر بسيط في موعد الاستشارة مع بقاء المريض دون ضرر",
+     "بتر ساق غلط (wrong leg amputation)"
+    ],
+    "answer_index": 3,
+    "answer_text": "بتر ساق غلط (wrong leg amputation)",
+    "explanation": "ذكر الفصل بتر ساق غلط ونقل دم من نوع غلط كأمثلة على أخطاء جسيمة ومن الأحداث الجسيمة.",
+    "stemEn": "Which case did the chapter mention as an example of a sentinel event?",
+    "optionsEn": [
+     "a patient falling with no injury or probability of a serious injury",
+     "writing the dose of a medicine in an unclear way then correcting it before the dispensing",
+     "a slight delay in the appointment of the consultation with the patient staying with no harm",
+     "a wrong leg amputation"
+    ],
+    "explanationEn": "The chapter mentioned a wrong leg amputation and a blood transfusion of a wrong type as examples of serious errors and among the sentinel events.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 4,
+     "quote": "**بتر ساق غلط** (wrong leg amputation): حالة اتذكرت في السلايد بالاسم ده.",
+     "quoteEn": "**Wrong leg amputation**: a case named this way on the slide.",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "لماذا تُعد المستشفى مكانًا مزدحمًا بالناس (people intensive)؟",
+    "options": [
+     "لأنها تقدم خدمات للمرضى 24 ساعة يوميًا وتعمل تحت ضغط مستمر مع دخول الناس إليها",
+     "لأنها تمنع دخول الزوار والمرضى إلى معظم أجزائها ولا تستقبل الحالات إلا في أوقات محددة",
+     "لأنها تعمل في هدوء كامل وتقتصر مشكلاتها على الأجهزة والمخزن دون مشاعر أو مواجهات",
+     "لأنها تقدم خدمات إدارية فقط، ولا تتعامل مع مرضى أو عاملين أو زوار داخل بيئة الرعاية"
+    ],
+    "answer_index": 0,
+    "answer_text": "لأنها تقدم خدمات للمرضى 24 ساعة يوميًا وتعمل تحت ضغط مستمر مع دخول الناس إليها",
+    "explanation": "يوضح الفصل أن المستشفى تقدم خدمات 24 ساعة، وللناس حرية دخول أجزائها، وتعمل تحت ضغط مستمر ومشاعر متعددة.",
+    "stemEn": "Why is the hospital considered a place crowded with people?",
+    "optionsEn": [
+     "because it provides services to the patients 24 hours a day and works under continuous pressure with the entry of the people into it",
+     "because it prevents the entry of the visitors and the patients to most of its parts and receives the cases only at defined times",
+     "because it works in complete quiet and its problems are limited to the devices and the store with no feelings or confrontations",
+     "because it provides administrative services only, and deals with no patients or workers or visitors inside the environment of the care"
+    ],
+    "explanationEn": "The chapter shows that the hospital provides services 24 hours, and the people have the freedom to enter its parts, and it works under continuous pressure and multiple feelings."
+   },
+   {
+    "stem": "أي اقتران بين الفئة ومثالها صحيح وفق جدول «مين وإيه وفين»؟",
+    "options": [
+     "الناس (People): الكهرباء والحرائق والبنية التحتية",
+     "الممتلكات (Property): الأجهزة والأصول والمخزن",
+     "المكان (Place): العاملون والزوار والمرضى",
+     "الناس (People): الأجهزة والأصول والمخزن مع استبعاد المرضى والزوار والعاملين"
+    ],
+    "answer_index": 1,
+    "answer_text": "الممتلكات (Property): الأجهزة والأصول والمخزن",
+    "explanation": "يضع الفصل الأجهزة والأصول والمخزن تحت الممتلكات (Property).",
+    "stemEn": "Which pairing between the category and its example is correct according to the table of who and what and where?",
+    "optionsEn": [
+     "the people: the electricity and the fires and the infrastructure",
+     "the property: the devices and the assets and the store",
+     "the place: the workers and the visitors and the patients",
+     "the people: the devices and the assets and the store with the exclusion of the patients and the visitors and the workers"
+    ],
+    "explanationEn": "The chapter puts the devices and the assets and the store under the property."
+   },
+   {
+    "stem": "ما الفكرة الأساسية حول معظم الأخطاء في الرعاية الصحية؟",
+    "options": [
+     "أنها دائمًا نتيجة إهمال شخص واحد في الصف الأول",
+     "أنها لا ترتبط بالأنظمة أو التنظيم، بل بضعف المريض وحده",
+     "أنها غالبًا ناتجة عن عيوب في النظام أو فشل تنظيمي، وليست مجرد خطأ شخصي أو إهمال",
+     "أنها تحدث فقط عندما يكون العامل الصحي غير مدرّب، ولا علاقة لها بالبروتوكولات أو العمليات"
+    ],
+    "answer_index": 2,
+    "answer_text": "أنها غالبًا ناتجة عن عيوب في النظام أو فشل تنظيمي، وليست مجرد خطأ شخصي أو إهمال",
+    "explanation": "يؤكد الفصل أن معظم الأخطاء ناتجة عن عيوب في النظام أو فشل تنظيمي، لا عن خطأ شخصي أو إهمال فقط.",
+    "stemEn": "What is the basic idea about most of the errors in the health care?",
+    "optionsEn": [
+     "that they are always the result of the negligence of one person in the front line",
+     "that they are linked to no systems or organisation, but to the weakness of the patient alone",
+     "that they are often caused by defects in the system or an organisational failure, and are not a mere personal error or negligence",
+     "that they happen only when the health worker is untrained, and have no relation to the protocols or the processes"
+    ],
+    "explanationEn": "The chapter confirms that most of the errors are caused by defects in the system or an organisational failure, and not by a personal error or negligence only.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 7,
+     "quote": "والسلايد بتؤكد إن **معظم الأخطاء مش نتيجة خطأ شخصي أو إهمال، لكنها ناتجة عن عيوب في النظام أو فشل تنظيمي**.",
+     "quoteEn": "The slide affirms that **most errors are not the result of a personal mistake or negligence, but result from faults in the system or an organisational failure**.",
+     "block": 1,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "وفق نموذج **«Swiss cheese»**، متى يصل مسار فرصة الحادث إلى الضحية؟",
+    "options": [
+     "عندما توجد فتحة واحدة في طبقة واحدة، حتى لو كانت كل الطبقات الأخرى سليمة",
+     "عندما تختفي طبقات الحماية تمامًا من النظام قبل بدء عملية الرعاية",
+     "عندما تتحرك الفتحات داخل الطبقات، لأن كل حركة للفتحات تؤدي حتمًا إلى ضرر",
+     "عندما تتصادف فتحات طبقات كثيرة في اللحظة نفسها"
+    ],
+    "answer_index": 3,
+    "answer_text": "عندما تتصادف فتحات طبقات كثيرة في اللحظة نفسها",
+    "explanation": "يذكر الفصل أن الضرر يحدث عندما تتصادف فتحات طبقات كثيرة في اللحظة نفسها ويصل مسار الحادث إلى الضحية.",
+    "stemEn": "According to the Swiss cheese model, when does the path of the opportunity of the incident reach the victim?",
+    "optionsEn": [
+     "when there is one hole in one layer, even if all the other layers are intact",
+     "when the layers of protection disappear completely from the system before the start of the process of the care",
+     "when the holes move inside the layers, because every movement of the holes leads inevitably to harm",
+     "when the holes of many layers coincide at the same moment"
+    ],
+    "explanationEn": "The chapter mentions that the harm happens when the holes of many layers coincide at the same moment and the path of the incident reaches the victim."
+   },
+   {
+    "stem": "أي مما يلي يُعد عاملًا بشريًا (Human factors)؟",
+    "options": [
+     "الإجهاد (fatigue)",
+     "تعقيد عمليات الرعاية الصحية وبيئات العمل الصحية",
+     "غياب ممارسات إدارية ثابتة مع صيانة مؤجلة وتكنولوجيا غير مريحة في استخدامها",
+     "نقص العاملين في الأقسام بسبب قرارات الإدارة، مع خلل في البروتوكولات ونقل المعرفة"
+    ],
+    "answer_index": 0,
+    "answer_text": "الإجهاد (fatigue)",
+    "explanation": "أدرج الفصل الإجهاد (fatigue) ضمن العوامل البشرية، إلى جانب التشتت والتدريب غير الكافي والاعتماد على الذاكرة.",
+    "stemEn": "Which of the following is considered a human factor?",
+    "optionsEn": [
+     "fatigue",
+     "the complexity of the processes of the health care and the environments of the health work",
+     "the absence of stable administrative practices with a postponed maintenance and a technology uncomfortable in its use",
+     "the shortage of the workers in the departments because of the decisions of the administration, with a defect in the protocols and the transfer of the knowledge"
+    ],
+    "explanationEn": "The chapter listed fatigue among the human factors, along with the distraction and the insufficient training and the reliance on the memory."
+   },
+   {
+    "stem": "ما الوصف الصحيح للفشل النشط (Active errors)؟",
+    "options": [
+     "أخطاء غير مباشرة تختبئ في الإدارة وثقافة المؤسسة ثم تظهر بعد مدة",
+     "أخطاء بيئية لا يرتكبها العاملون، مثل أعطال الكهرباء والميكانيكا والبنية التحتية",
+     "أخطاء بشرية يرتكبها العاملون في الصف الأول وتكون لها نتائج مباشرة على المريض",
+     "أخطاء لا يمكن منعها لأنها جزء طبيعي من العلاج، حتى عند اتباع السياسات والإجراءات الصحيحة"
+    ],
+    "answer_index": 2,
+    "answer_text": "أخطاء بشرية يرتكبها العاملون في الصف الأول وتكون لها نتائج مباشرة على المريض",
+    "explanation": "عرّف الفصل الفشل النشط بأنه أخطاء بشرية من العاملين في الصف الأول ذات نتائج مباشرة على المريض.",
+    "stemEn": "What is the correct description of the active errors?",
+    "optionsEn": [
+     "indirect errors that hide in the administration and the culture of the institution then appear after a period",
+     "environmental errors that the workers do not commit, such as the failures of the electricity and the mechanics and the infrastructure",
+     "human errors committed by the front-line workers with direct results on the patient",
+     "errors that cannot be prevented because they are a natural part of the treatment, even when the correct policies and procedures are followed"
+    ],
+    "explanationEn": "The chapter defines the active failure as human errors from the front-line workers with direct results on the patient."
+   },
+   {
+    "stem": "أي موقف يمثل الحادث الوشيك (Near miss)؟",
+    "options": [
+     "تفاعل تحسسي شديد بعد تناول دواء بالجرعة العادية الصحيحة",
+     "إعطاء دواء لمريض غلط ووصول الدواء إليه وحدوث ضرر بسبب ذلك",
+     "وفاة غير متوقعة بعد إجراء عملية في جزء الجسم الصحيح وبالطريقة المخططة",
+     "اكتشاف الصيدلي الجرعة قبل إعطائها للمريض"
+    ],
+    "answer_index": 3,
+    "answer_text": "اكتشاف الصيدلي الجرعة قبل إعطائها للمريض",
+    "explanation": "الحادث الوشيك هو موقف لم يسبب ضررًا ولم يصل إلى المريض لكنه كان يمكن أن يسببه، مثل اكتشاف الجرعة قبل إعطائها.",
+    "stemEn": "Which situation represents the near miss?",
+    "optionsEn": [
+     "a severe allergic reaction after taking a medicine with the correct normal dose",
+     "giving a medicine to a wrong patient and the medicine reaching him and harm happening because of that",
+     "an unexpected death after an operation on the correct part of the body and in the planned way",
+     "the pharmacist discovering the dose before giving it to the patient"
+    ],
+    "explanationEn": "The near miss is a situation that caused no harm and did not reach the patient but could have caused it, such as discovering the dose before giving it."
+   },
+   {
+    "stem": "ما تعريف التفاعل الدوائي الضار (Adverse drug reaction)؟",
+    "options": [
+     "رد فعل ضار وغير مقصود لدواء أُخذ بالجرعة العادية للوقاية أو التشخيص أو العلاج",
+     "أي خطأ في كتابة وصفة الدواء حتى لو لم يُصرف الدواء ولم يتعرض المريض لأي أثر",
+     "إعطاء دواء مختلف عن المكتوب بسبب خطأ في الصرف، بغض النظر عن الجرعة أو حدوث تفاعل",
+     "حدث جسيم يتضمن فقدان عضو أو وظيفة، سواء كان سببه دواء أو عملية أو نقل دم غير متوافق"
+    ],
+    "answer_index": 0,
+    "answer_text": "رد فعل ضار وغير مقصود لدواء أُخذ بالجرعة العادية للوقاية أو التشخيص أو العلاج",
+    "explanation": "يعرّف الفصل التفاعل الدوائي الضار بأنه رد فعل ضار وغير مقصود لدواء أُخذ بالجرعة العادية.",
+    "stemEn": "What is the definition of the adverse drug reaction?",
+    "optionsEn": [
+     "a harmful and unintended reaction to a medicine taken in the normal dose for the prevention or the diagnosis or the treatment",
+     "any error in writing the prescription of the medicine even if the medicine was not dispensed and the patient was exposed to no effect",
+     "giving a medicine different from what was written because of a dispensing error, regardless of the dose or the occurrence of a reaction",
+     "a sentinel event that includes the loss of an organ or a function, whether its cause is a medicine or an operation or an incompatible blood transfusion"
+    ],
+    "explanationEn": "The chapter defines the adverse drug reaction as a harmful and unintended reaction to a medicine taken in the normal dose.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 11,
+     "quote": "**رد فعل ضار وغير مقصود لدواء اتاخد بالجرعة العادية** للوقاية أو التشخيص أو علاج مرض.",
+     "quoteEn": "**A harmful and unintended reaction to a drug taken at the normal dose** for the prevention, diagnosis or treatment of a disease.",
+     "block": 7,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "أي خيار يطابق نوع خطأ الدواء مع مثاله؟",
+    "options": [
+     "طريق غلط (Wrong route): إعطاء دواء في الوقت غير الصحيح",
+     "جرعة غلط (Wrong dose): إعطاء جرعة أعلى أو أقل من المكتوبة",
+     "مريض غلط (Wrong patient): إعطاء دواء مختلف عن الذي كُتب",
+     "وقت غلط (Wrong time): إعطاء دواء وريدي عن طريق الفم، مع بقاء الجرعة صحيحة"
+    ],
+    "answer_index": 1,
+    "answer_text": "جرعة غلط (Wrong dose): إعطاء جرعة أعلى أو أقل من المكتوبة",
+    "explanation": "يذكر جدول الفصل أن جرعة غلط (Wrong dose) تعني إعطاء جرعة أعلى أو أقل من المكتوبة.",
+    "stemEn": "Which option matches the type of the medication error with its example?",
+    "optionsEn": [
+     "Wrong route: giving a medicine at the incorrect time",
+     "Wrong dose: giving a dose higher or lower than what is written",
+     "Wrong patient: giving a medicine different from what was written",
+     "Wrong time: giving an intravenous medicine by mouth, with the dose staying correct"
+    ],
+    "explanationEn": "The table of the chapter mentions that the wrong dose means giving a dose higher or lower than what is written."
+   },
+   {
+    "stem": "ما الجرعة والطريق الموصى بهما للأدرينالين في التفاعل التحسسي الشديد (anaphylaxis) وفق الحالة؟",
+    "options": [
+     "1 مجم وريدي (IV)",
+     "10 مل بتركيز 1:10,000 وريديًا لجميع حالات التفاعل التحسسي",
+     "0.3 - 0.5 مجم عضلي (IM)",
+     "0.3 - 0.5 مجم وريدي (IV) بعد ترك السرنجة غير معلّمة بجانب السرير"
+    ],
+    "answer_index": 2,
+    "answer_text": "0.3 - 0.5 مجم عضلي (IM)",
+    "explanation": "يذكر الفصل أن الجرعة الموصى بها في anaphylaxis هي 0.3 - 0.5 مجم عضلي (IM)، بينما الحالة أعطت 1 مجم وريديًا.",
+    "stemEn": "What are the dose and the route recommended for the adrenaline in the severe allergic reaction according to the case?",
+    "optionsEn": [
+     "1 mg intravenously",
+     "10 ml at a concentration of 1:10,000 intravenously for all the cases of the allergic reaction",
+     "0.3 to 0.5 mg intramuscularly",
+     "0.3 to 0.5 mg intravenously after leaving the syringe unlabelled beside the bed"
+    ],
+    "explanationEn": "The chapter mentions that the recommended dose in anaphylaxis is 0.3 to 0.5 mg intramuscularly, while the case gave 1 mg intravenously.",
+    "source": {
+     "kind": "chapter",
+     "chapter": "quality-ch05",
+     "section": 13,
+     "quote": "والجرعة الموصى بها للأدرينالين في التفاعل التحسسي الشديد (anaphylaxis) هي **0.3 - 0.5 مجم عضلي (IM)**، والمريض ده خد **1 مجم وريدي (IV)**.",
+     "quoteEn": "The recommended dose of adrenaline in severe anaphylaxis is **0.3 to 0.5 mg intramuscularly (IM)**, and this patient received **1 mg intravenously (IV)**.",
+     "block": 2,
+     "sent": 0
+    }
+   },
+   {
+    "stem": "أي عامل كان من العوامل المساهمة في خطأ حالة الأدرينالين؟",
+    "options": [
+     "وجود تواصل واضح وتحقق مزدوج من محتوى السرنجة قبل إعطائها",
+     "استخدام دواء غير قوي مع وضع علامة كافية ومقروءة على السرنجة",
+     "إعطاء الجرعة الموصى بها عضليًا بعد التأكد من هوية المادة وطريق إعطائها",
+     "غياب التواصل ووسم السرنجة غير الكافي"
+    ],
+    "answer_index": 3,
+    "answer_text": "غياب التواصل ووسم السرنجة غير الكافي",
+    "explanation": "عدّد الفصل غياب التواصل، وعدم كفاية وسم السرنجة، وعدم التحقق المزدوج، وقلة الحرص مع دواء قوي ضمن العوامل المساهمة.",
+    "stemEn": "Which factor was among the contributing factors in the error of the adrenaline case?",
+    "optionsEn": [
+     "the presence of a clear communication and a double check of the content of the syringe before giving it",
+     "using a non-potent medicine with an adequate and readable marking on the syringe",
+     "giving the recommended dose intramuscularly after making sure of the identity of the substance and its route of administration",
+     "the absence of the communication and the insufficient labelling of the syringe"
+    ],
+    "explanationEn": "The chapter counted the absence of the communication, and the insufficiency of the labelling of the syringe, and the lack of the double check, and the little caution with a potent medicine among the contributing factors."
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح نموذج الجبنة السويسرية في تسبب الحوادث.",
+    "a": "النظام فيه طبقات حماية، وكل طبقة فيها فتحات، بعضها من الفشل النشط وبعضها من الظروف الكامنة، والفتحات دي بتفتح وتقفل وتتحرك مكانها. في شريحة واحدة الفتحات عادة مش بتسبب ضرر لأن الشرائح السليمة التانية بتمنع الخطر من إنه يوصل للضحية، لكن لما فتحات طبقات كتير تتصادف في نفس اللحظة، مسار فرصة الحادث بيوصل للضحية ويحصل الضرر.",
+    "qEn": "Explain the Swiss cheese model in causing the incidents.",
+    "aEn": "The system has layers of protection, and every layer has holes, some of them from the active failure and some from the latent conditions, and these holes open and close and move their places. In one slice the holes usually cause no harm because the other intact slices prevent the danger from reaching the victim, but when the holes of many layers coincide at the same moment, the path of the opportunity of the incident reaches the victim and the harm happens."
+   },
+   {
+    "q": "فرّق بين الفشل النشط والفشل الكامن مع مثال لكل نوع.",
+    "a": "الفشل النشط أخطاء بشرية بيرتكبها العاملون في الصف الأول ونتائجها مباشرة على المريض، ومثاله إعطاء دواء غلط أو علاج مريض غلط أو موضع تشريحي غلط. والفشل الكامن أخطاء بتحصل بسبب قوى خارجية وفشل غير مباشر في الإدارة والبروتوكولات والعمليات وثقافة المؤسسة ونقل المعرفة والعوامل الخارجية، ومثاله قسم ناقص العاملين أو أجهزة غير كافية.",
+    "qEn": "Distinguish between the active failure and the latent failure with an example of each type.",
+    "aEn": "The active failure is human errors committed by the front-line workers with direct results on the patient, and its example is giving a wrong medicine or treating a wrong patient or a wrong anatomical site. And the latent failure is errors that happen because of external forces and an indirect failure in the administration and the protocols and the processes and the culture of the institution and the transfer of the knowledge and the external factors, and its example is a department short of workers or insufficient devices."
+   },
+   {
+    "q": "اذكر العوامل المساهمة في خطأ الأدرينالين في الواجب.",
+    "a": "غياب التواصل بين الطبيب والممرضة، ووضع علامات غير كافية على السرنجة، وإعطاء مادة من غير التحقق والتحقق المزدوج من إنها إيه، وقلة الحرص مع دواء قوي زي الأدرينالين.",
+    "qEn": "Name the contributing factors in the adrenaline error in the assignment.",
+    "aEn": "The absence of the communication between the doctor and the nurse, and putting insufficient marks on the syringe, and giving a substance with no verification and double check of what it is, and the little caution with a potent medicine such as the adrenaline."
+   }
+  ]
+ }
+}

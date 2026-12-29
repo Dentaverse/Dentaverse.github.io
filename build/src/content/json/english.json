@@ -1,0 +1,4585 @@
+{
+ "english-ch01": {
+  "titleAr": "أقسام الكلام في اللغة الإنجليزية",
+  "titleEn": "Parts of Speech",
+  "deep": true,
+  "sections": [
+   {
+    "ar": "المحاضرة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المحاضرة دي من مقرر **English for Dentistry (1)** في **جامعة الزقازيق الأهلية**، والمحاضر **Dr Ahmed Abd El-Salam Edries**."
+     },
+     {
+      "t": "p",
+      "x": "عنوان المحاضرة **Parts of Speech**، وهي أول محاضرة في القواعد، وبعدها المحاضرة الجاية عن **Verb Tenses in Detail**."
+     },
+     {
+      "t": "sum",
+      "x": "المحاضرة تعريفية: إيه أنواع الكلمات في الجملة الإنجليزية وإزاي تفرق بينها."
+     }
+    ]
+   },
+   {
+    "ar": "ما معنى Part of Speech؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "**Part of speech** هو مصطلح في القواعد بيدل على واحد من **تسع فئات رئيسية** بتتصنف فيها الكلمات حسب **وظيفتها في الجملة**، زي الأسماء أو الأفعال. وبيتسمى كذلك **word classes**، وهي **وحدات بناء القواعد** (the building blocks of grammar). والتسعة هو تقسيم المحاضرة؛ والقواعد التقليدية بتعدّها **تمانينة** لأنها بتحسب الأدوات والـdeterminers جوّا الصفات."
+     },
+     {
+      "t": "p",
+      "x": "وفي ملاحظتين مهمتين:"
+     },
+     {
+      "t": "ul",
+      "x": "**بعض الكلمات ممكن تتحسب أكتر من part of speech** حسب السياق والاستخدام."
+     },
+     {
+      "t": "ul",
+      "x": "**Interjections ممكن تكوّن جمل كاملة لوحدها**."
+     },
+     {
+      "t": "more",
+      "x": "الملاحظة الأولى هي اللي بتفرق بين طالب بيحفظ القوائم وطالب بيفهم: الكلمة بتتحدد من موقعها في الجملة، مش من شكلها."
+     }
+    ]
+   },
+   {
+    "ar": "أقسام الكلام التسعة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أنواع الكلمات بتتقسم إلى **تسع أقسام**:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "#",
+        "Part of speech",
+        "المعنى بالعربي"
+       ],
+       [
+        "1",
+        "Nouns",
+        "الأسماء"
+       ],
+       [
+        "2",
+        "Pronouns",
+        "الضمائر"
+       ],
+       [
+        "3",
+        "Verbs",
+        "الأفعال"
+       ],
+       [
+        "4",
+        "Adjectives",
+        "الصفات"
+       ],
+       [
+        "5",
+        "Adverbs",
+        "الظروف"
+       ],
+       [
+        "6",
+        "Prepositions",
+        "حروف الجر"
+       ],
+       [
+        "7",
+        "Conjunctions",
+        "حروف العطف والربط"
+       ],
+       [
+        "8",
+        "Articles / determiners",
+        "أدوات التعريف والتنكير"
+       ],
+       [
+        "9",
+        "Interjections",
+        "التعجب"
+       ]
+      ]
+     },
+     {
+      "t": "map",
+      "lines": [
+       "Parts of Speech",
+       "Open: Nouns, Verbs, Adjectives, Adverbs",
+       "Closed: Pronouns, Prepositions, Conjunctions, Articles/determiners, Interjections"
+      ]
+     }
+    ]
+   },
+   {
+    "ar": "الفئات المفتوحة والفئات المقفولة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أقسام الكلام بتتقسم عادة لفئتين:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الفئة",
+        "بتشمل",
+        "معناها"
+       ],
+       [
+        "Open classes (فئات مفتوحة)",
+        "Nouns, Verbs, Adjectives, Adverbs",
+        "بتقبل كلمات جديدة تدخل اللغة"
+       ],
+       [
+        "Closed classes (فئات مقفولة)",
+        "Pronouns, Prepositions, Conjunctions, Articles/determiners, Interjections",
+        "قايمة محدودة ومش بتزيد بكلمات جديدة"
+       ]
+      ]
+     },
+     {
+      "t": "more",
+      "x": "القسم ده بيسمّي الفئتين ويعدّد أعضاء كل واحدة، والوصف اللي بين قوسين هو معنى التقسيم نفسه."
+     }
+    ]
+   },
+   {
+    "ar": "1. Nouns (الأسماء)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الأسماء هي **شخص، أو مكان، أو شيء، أو فكرة**. وممكن تاخد أدوار كتير في الجملة، من **فاعل الجملة (subject)** لحد **مفعول الفعل (object)**."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **Teacher, Dentist, ship, freedom, Captain Jack Sparrow**."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "المثال",
+        "نوعه"
+       ],
+       [
+        "Teacher, Dentist",
+        "شخص (person)"
+       ],
+       [
+        "ship",
+        "شيء (thing)"
+       ],
+       [
+        "freedom",
+        "فكرة (idea)"
+       ],
+       [
+        "Captain Jack Sparrow",
+        "اسم علم لشخص"
+       ]
+      ]
+     },
+     {
+      "t": "sum",
+      "x": "لو الكلمة اسم لشخص أو مكان أو شيء أو فكرة، فهي noun، وممكن تكون فاعل أو مفعول."
+     }
+    ]
+   },
+   {
+    "ar": "2. Pronouns (الضمائر)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "**Pronoun** هو **«كلمة بتستخدم بدل الاسم أو بدل عبارة اسمية (noun phrase)»**. الضمائر بتقف مكان الأسماء في الجملة."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **I, you, he, she, it, ours, them, who, which, anybody, ourselves**."
+     },
+     {
+      "t": "p",
+      "x": "وأشهر الضمائر هي **personal pronouns**، لكن فيه فعليًا **تسعة أنواع**:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "#",
+        "النوع",
+        "بالعربي"
+       ],
+       [
+        "1",
+        "Personal Pronouns",
+        "الضمائر الشخصية"
+       ],
+       [
+        "2",
+        "Possessive Pronouns",
+        "ضمائر الملكية"
+       ],
+       [
+        "3",
+        "Relative Pronouns",
+        "ضمائر الوصل"
+       ],
+       [
+        "4",
+        "Demonstrative Pronouns",
+        "ضمائر الإشارة"
+       ],
+       [
+        "5",
+        "Reciprocal Pronouns",
+        "الضمائر المتبادلة"
+       ],
+       [
+        "6",
+        "Emphatic Pronouns",
+        "ضمائر التوكيد"
+       ],
+       [
+        "7",
+        "Reflexive Pronouns",
+        "الضمائر الانعكاسية"
+       ],
+       [
+        "8",
+        "Indefinite Pronouns",
+        "الضمائر غير المحددة"
+       ],
+       [
+        "9",
+        "Interrogative Pronouns",
+        "ضمائر الاستفهام"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "الضمائر الشخصية: ضمائر الفاعل (Subject Pronouns)"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الشخص",
+        "المفرد",
+        "الجمع"
+       ],
+       [
+        "First Person (المتكلم)",
+        "I",
+        "We"
+       ],
+       [
+        "Second Person (المخاطب)",
+        "You",
+        "You"
+       ],
+       [
+        "Third Person (الغائب)",
+        "He, She, it",
+        "they"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "x": "ضمائر المفعول (Object Pronouns)"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "المفرد",
+        "الجمع"
+       ],
+       [
+        "me, you, him, her, it",
+        "us, you, them"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "وفي جدول ضمائر المفعول: خمس صيغ للمفرد (**me, you, him, her, it**) وتلاتة للجمع (**us, you, them**)."
+     },
+     {
+      "t": "h",
+      "x": "مثالان على ضمائر المفعول"
+     },
+     {
+      "t": "p",
+      "x": "**«The young rascal has spirit. Throw him to the floor.»** كلمة **him** هي الـobjective personal pronoun، والـ**antecedent** بتاعها هو **the young rascal**. وكلمة him مش فاعل، فكان لازم نستخدم صيغة المفعول."
+     },
+     {
+      "t": "p",
+      "x": "**«Get the facts first, then distort them.»** كلمة **them** ضمير مفعول، وبتستبدل العبارة الاسمية **the facts** وهي الـantecedent، وthem مش فاعل الفعل distort، فاستخدمنا صيغة المفعول."
+     },
+     {
+      "t": "sum",
+      "x": "الضمير بيقف مكان الاسم، وصيغته بتتحدد بدوره: فاعل ولا مفعول."
+     }
+    ]
+   },
+   {
+    "ar": "3. Verbs (الأفعال)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الأفعال هي **كلمات الحركة اللي بتقول إيه اللي بيحصل في الجملة**، وممكن كذلك توضح **حالة كون** فاعل الجملة (زي is وwas)."
+     },
+     {
+      "t": "p",
+      "x": "والأفعال **بتتغير شكلها حسب الزمن** (present, past) و**حسب العدد** (مفرد أو جمع)."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **sing, dance, believes, seemed, finish, eat, drink, be, became**."
+     },
+     {
+      "t": "more",
+      "x": "لاحظ إن القايمة فيها أفعال حركة (sing, eat) وأفعال حالة (seemed, be)، وهذا القسم يذكر النوعين صريحًا."
+     }
+    ]
+   },
+   {
+    "ar": "4. Adjectives (الصفات)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الصفات **بتوصف الأسماء والضمائر**. وهي بتحدد **أي واحد، وقد إيه، وأي نوع** وغيرها. والصفات بتخلي القارئ أو السامع يستخدم حواسه عشان يتخيل الحاجة بوضوح أكتر."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **hot, lazy, funny, unique, bright, beautiful, poor, smooth**."
+     },
+     {
+      "t": "sum",
+      "x": "الصفة بترد على أسئلة: أي واحد؟ قد إيه؟ أي نوع؟"
+     }
+    ]
+   },
+   {
+    "ar": "5. Adverbs (الظروف)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الظروف **بتوصف الأفعال، والصفات، وحتى ظروف تانية**."
+     },
+     {
+      "t": "p",
+      "x": "وهي بتحدد **إمتى، وفين، وإزاي، وليه** حصل شيء، وكذلك **لأي مدى** أو **كام مرة** (how often)."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **softly, lazily, often, only, hopefully, sometimes**."
+     },
+     {
+      "t": "more",
+      "x": "الفرق عن الصفة: الصفة بتوصف اسم، والظرف بيوصف فعل أو صفة أو ظرف تاني."
+     }
+    ]
+   },
+   {
+    "ar": "6. Prepositions (حروف الجر)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "حروف الجر بتوضح **علاقات مكانية وزمنية وعلاقات دور** بين الاسم أو الضمير وباقي كلمات الجملة."
+     },
+     {
+      "t": "p",
+      "x": "وهي بتيجي في **أول العبارة الجرية (prepositional phrase)**، والعبارة دي بتتكون من حرف جر ومفعوله."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **up, over, against, by, for, into, close to, out of, apart from**."
+     },
+     {
+      "t": "sum",
+      "x": "حرف الجر بيربط اسم بعلاقة مكان أو زمان أو دور، وبيبدأ العبارة الجرية."
+     }
+    ]
+   },
+   {
+    "ar": "7. Conjunctions (حروف الربط)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "حروف الربط **بتضم كلمات أو عبارات أو جمل (clauses)** في جملة واحدة."
+     },
+     {
+      "t": "p",
+      "x": "وفيها ثلاثة أنواع: **coordinating، وsubordinating، وcorrelative conjunctions**."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **and, but, or, so, yet**."
+     },
+     {
+      "t": "more",
+      "x": "هذا القسم يعدّد الأنواع الثلاثة من غير أن يشرح كل نوع بالتفصيل، فالشرح التفصيلي لها ليس في هذه المحاضرة."
+     },
+     {
+      "t": "p",
+      "x": "**ملاحظة:** بعض المراجع تضع **with** بين حروف الربط، وهي **حرف جر (preposition)** وليست حرف ربط؛ فإن سُئلت عنها في الامتحان فصنّفها preposition."
+     }
+    ]
+   },
+   {
+    "ar": "8. Articles and Determiners (أدوات التعريف والتنكير)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الأدوات والـdeterminers بتشتغل **زي الصفات** لأنها بتعدّل الأسماء، لكنها **مختلفة عن الصفات** في إنها **ضرورية عشان الجملة يكون ليها تركيب صحيح (proper syntax)**."
+     },
+     {
+      "t": "p",
+      "x": "والأدوات والـdeterminers **بتحدد وتعرّف الأسماء**، وفيه أدوات **نكرة (indefinite)** وأدوات **معرفة (definite)**."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "النوع",
+        "أمثلة"
+       ],
+       [
+        "Articles",
+        "a, an, the"
+       ],
+       [
+        "Determiners",
+        "these, that, those, enough, much, few, which, what"
+       ]
+      ]
+     },
+     {
+      "t": "sum",
+      "x": "أدوات زي a وan وthe مش صفات، لأن الجملة من غيرها بيبقى تركيبها غلط."
+     }
+    ]
+   },
+   {
+    "ar": "9. Interjections (التعجب)",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الـInterjections تعبيرات **ممكن تقف لوحدها أو تكون جوّا جمل**، وكتير منها بيحمل **مشاعر قوية**."
+     },
+     {
+      "t": "p",
+      "x": "والـinterjection هي **تعجب قصير، وأحيانًا بيتحط جوّا الجملة**."
+     },
+     {
+      "t": "p",
+      "x": "أمثلة: **oh!, ouch!, hi!, well**."
+     },
+     {
+      "t": "more",
+      "x": "وده اللي بيربط بملاحظة أول المحاضرة إن الـinterjections ممكن تكوّن جمل كاملة لوحدها."
+     }
+    ]
+   },
+   {
+    "ar": "الواجب واللي جاي",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "**الواجب المنزلي (Home Assignment):** حل الأسئلة اللي في آخر الشابتر ده نفسه: أسئلة الاختيار من متعدد والأسئلة المقالية."
+     },
+     {
+      "t": "p",
+      "x": "**المحاضرة الجاية:** **Grammar: Verb Tenses in Detail**، يعني الأزمنة بالتفصيل."
+     }
+    ]
+   },
+   {
+    "ar": "خريطة ذهنية للشابتر",
+    "blocks": [
+     {
+      "t": "mindmap",
+      "hub": {
+       "ar": "أقسام الكلام في اللغة الإنجليزية",
+       "en": "The parts of speech in English"
+      },
+      "branches": [
+       {
+        "ar": "أقسام الكلام التسعة",
+        "en": "The nine parts of speech",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "تسع فئات تصنف الكلمات حسب وظيفتها في الجملة",
+          "en": "Nine classes that sort words by their function in the sentence"
+         },
+         {
+          "ar": "والفئات المفتوحة تقبل كلمات جديدة والمقفولة لا",
+          "en": "Open classes take new words and closed classes do not"
+         }
+        ]
+       },
+       {
+        "ar": "الأسماء والضمائر",
+        "en": "Nouns and pronouns",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "الاسم لشخص أو مكان أو شيء أو فكرة",
+          "en": "A noun is a person, a place, a thing or an idea"
+         },
+         {
+          "ar": "والضمير يقف مكان الاسم وصيغته بحسب دوره",
+          "en": "A pronoun stands in place of a noun and its form follows its role"
+         }
+        ]
+       },
+       {
+        "ar": "الأفعال والصفات والظروف",
+        "en": "Verbs, adjectives and adverbs",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "الفعل يعبّر عن حدث أو حالة",
+          "en": "The verb expresses an action or a state"
+         },
+         {
+          "ar": "والصفة تصف الاسم والظرف يصف الفعل",
+          "en": "The adjective describes the noun and the adverb describes the verb"
+         }
+        ]
+       },
+       {
+        "ar": "حروف الجر والربط والأدوات والتعجب",
+        "en": "Prepositions, conjunctions, articles and interjections",
+        "color": "#3f7a74",
+        "items": [
+         {
+          "ar": "حرف الجر يربط اسمًا بعلاقة مكان أو زمان أو دور",
+          "en": "A preposition links a noun to a relation of place, time or role"
+         },
+         {
+          "ar": "وحرف الربط يصل جملتين أو كلمتين",
+          "en": "A conjunction joins two sentences or two words"
+         },
+         {
+          "ar": "وأدوات التعريف والتنكير ليست صفات لأن الجملة من غيرها تركيبها غلط",
+          "en": "Articles are not adjectives because without them the sentence structure is wrong"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "url": "images/english/ch01-fig1.svg",
+    "urlEn": "images/english/ch01-fig1-en.svg",
+    "section": 3,
+    "caption": "أقسام الكلام التسعة: كل كلمة في الجملة تنتمي إلى واحد منها، والجدول على ترتيب المحاضرة.",
+    "credit": "رسم توضيحي من إعداد المكتبة · © Dentaverse Library",
+    "key": [],
+    "drawn": true,
+    "labels": [
+     {
+      "ar": "الأسماء",
+      "en": "Nouns"
+     },
+     {
+      "ar": "الضمائر",
+      "en": "Pronouns"
+     },
+     {
+      "ar": "الأفعال",
+      "en": "Verbs"
+     },
+     {
+      "ar": "الصفات",
+      "en": "Adjectives"
+     },
+     {
+      "ar": "الظروف",
+      "en": "Adverbs"
+     },
+     {
+      "ar": "حروف الجر",
+      "en": "Prepositions"
+     },
+     {
+      "ar": "حروف الربط",
+      "en": "Conjunctions"
+     },
+     {
+      "ar": "أدوات التعريف",
+      "en": "Articles"
+     },
+     {
+      "ar": "التعجب",
+      "en": "Interjections"
+     }
+    ],
+    "section_index": 0,
+    "license": "© Dentaverse Library"
+   },
+   {
+    "url": "images/english/ch01-fig2.svg",
+    "urlEn": "images/english/ch01-fig2-en.svg",
+    "section": 4,
+    "caption": "الفئات المفتوحة والفئات المقفولة: المفتوحة تقبل كلمات جديدة مع الزمن، أسماء وأفعال وصفات وظروف، والمقفولة قائمتها ثابتة: ضمائر وحروف جر وربط وأدوات تعريف وتعجب.",
+    "credit": "رسم توضيحي من إعداد المكتبة · © Dentaverse Library",
+    "key": [],
+    "drawn": true,
+    "labels": [
+     {
+      "ar": "المفتوحة: أسماء وأفعال وصفات وظروف",
+      "en": "Open: nouns, verbs, adjectives, adverbs"
+     },
+     {
+      "ar": "المقفولة: ضمائر وحروف جر وربط وأدوات وتعجب",
+      "en": "Closed: pronouns, prepositions, conjunctions, articles, interjections"
+     }
+    ],
+    "section_index": 0,
+    "license": "© Dentaverse Library"
+   },
+   {
+    "url": "images/english/english-ch01-01-dictionary-closeup.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Close_up_Samuel_Johnson_Folio_and_Abridged_dictionaries_%E2%80%93_letter_M.JPG",
+    "license": "CC BY-SA 3.0",
+    "credit": "Jkarjalainen",
+    "caption": "لقطة قريبة من قاموس إنجليزي عند حرف M، حيث كل كلمة مسجلة بنوعها.",
+    "section": 2,
+    "section_index": 0
+   }
+  ],
+  "quiz": [
+   {
+    "q": "حسب المحاضرة، الـpart of speech هو:",
+    "options": [
+     "واحد من تسع فئات رئيسية بتتصنف فيها الكلمات حسب وظيفتها في الجملة",
+     "شكل الكلمة في الكتابة وطريقة رسم حروفها على الورق",
+     "عدد حروف الكلمة وعدد مقاطعها لما تتكتب",
+     "نوع الجملة اللي الكلمة بتظهر فيها وموقعها في آخرها"
+    ],
+    "answer": 0,
+    "why": "التعريف في S2 إنه مصطلح للفئة الرئيسية من تسع فئات بتتصنف فيها الكلمات حسب وظيفتها في الجملة، وبتتسمى كذلك word classes.",
+    "qEn": "According to the lecture, the part of speech is:",
+    "optionsEn": [
+     "one of nine main classes into which the words are classified according to their function in the sentence",
+     "How the word looks in writing and how its letters are drawn on paper",
+     "The number of letters in the word and how many syllables it has when written",
+     "The type of sentence the word appears in and its position at the end of it"
+    ],
+    "whyEn": "The definition in the slide is that it is a term for the main class of nine classes into which the words are classified according to their function in the sentence, and they are also called word classes."
+   },
+   {
+    "q": "أي مجموعة كلها من الفئات المفتوحة (open classes):",
+    "options": [
+     "Pronouns, Prepositions, Conjunctions",
+     "Nouns, Verbs, Adjectives, Adverbs",
+     "Articles, Determiners, Interjections",
+     "Nouns, Pronouns, Articles"
+    ],
+    "answer": 1,
+    "why": "الفئات المفتوحة في S4 هي Nouns وVerbs وAdjectives وAdverbs، أما الضمائر وحروف الجر والربط والأدوات والـinterjections فكلها من الفئات المقفولة.",
+    "qEn": "Which group is all of the open classes?",
+    "optionsEn": [
+     "Pronouns, Prepositions, Conjunctions",
+     "Nouns, Verbs, Adjectives, Adverbs",
+     "Articles, Determiners, Interjections",
+     "Nouns, Pronouns, Articles"
+    ],
+    "whyEn": "The open classes according to the slide are the nouns and the verbs and the adjectives and the adverbs, while the pronouns and the prepositions and the conjunctions and the articles and the interjections are all closed classes."
+   },
+   {
+    "q": "في جملة «Get the facts first, then distort them»، كلمة them ضمير مفعول لأن:",
+    "options": [
+     "هي فاعل الفعل distort، فبتاخد صيغة الفاعل زي he وshe",
+     "هي antecedent للفعل، والـantecedent دايمًا بيتكتب في صيغة المفعول",
+     "هي مش فاعل الفعل distort فبتاخد صيغة المفعول",
+     "هي صفة للاسم facts، والصفة بتاخد صيغة المفعول لما تجي بعد الاسم"
+    ],
+    "answer": 2,
+    "why": "S6 يقول إن them مش فاعل الفعل distort، فلهذا بنستخدم صيغة المفعول، وهي بتستبدل العبارة الاسمية the facts اللي هي الـantecedent.",
+    "qEn": "In the sentence \"Get the facts first, then distort them\", the word them is an object pronoun because:",
+    "optionsEn": [
+     "It is the subject of the verb distort, so it takes the subject form like he and she",
+     "It is the antecedent of the verb, and the antecedent is always written in the object form",
+     "it is not the subject of the verb distort, so it takes the object form",
+     "It is an adjective for the noun facts, and an adjective takes the object form when it comes after the noun"
+    ],
+    "whyEn": "The slide says that them is not the subject of the verb distort, and that is why we use the object form, and it replaces the noun phrase the facts which is the antecedent."
+   },
+   {
+    "q": "الـAdverbs بتوصف:",
+    "options": [
+     "الأسماء والضمائر فقط",
+     "أدوات التعريف فقط",
+     "حروف الجر فقط",
+     "الأفعال والصفات وحتى ظروف تانية"
+    ],
+    "answer": 3,
+    "why": "الظروف بتوصف الأفعال والصفات وحتى ظروف تانية، وبتحدد إمتى وفين وإزاي وليه وكام مرة، أما الأسماء والضمائر فبتوصفها الصفات.",
+    "qEn": "The adverbs describe:",
+    "optionsEn": [
+     "the nouns and the pronouns only",
+     "the definite articles only",
+     "the prepositions only",
+     "the verbs and the adjectives and even other adverbs"
+    ],
+    "whyEn": "The adverbs describe the verbs and the adjectives and even other adverbs, and they define when and where and how and why and how many times, while the nouns and the pronouns are described by the adjectives."
+   },
+   {
+    "q": "الفرق الذي يذكره S12 بين الأدوات/الـdeterminers والصفات إن الأدوات:",
+    "options": [
+     "ضرورية عشان الجملة يكون ليها تركيب صحيح",
+     "أطول من الصفات في الكتابة، وده اللي بيفرق بينهم في الجملة",
+     "بتيجي بعد الاسم دائمًا، وده اللي بيخليها أداة مش صفة",
+     "مش بتعدّل الأسماء خالص، وبتعدّل الفعل بدالها"
+    ],
+    "answer": 0,
+    "why": "S12 يقول إن الأدوات والـdeterminers بتشتغل زي الصفات في تعديل الأسماء، لكنها مختلفة عنها في إنها ضرورية عشان الجملة يكون ليها تركيب صحيح.",
+    "qEn": "The difference S12 mentions between articles/determiners and adjectives is that articles:",
+    "optionsEn": [
+     "Are necessary for the sentence to have a correct structure",
+     "Longer than adjectives in writing, and that is what tells them apart in the sentence",
+     "They always come after the noun, and that is what makes them determiners rather than adjectives",
+     "They do not modify nouns at all, and they modify the verb instead"
+    ],
+    "whyEn": "S12 says articles and determiners work like adjectives in modifying nouns, but differ from them in being necessary for the sentence to have a correct structure."
+   },
+   {
+    "q": "من أمثلة الـinterjections في المحاضرة:",
+    "options": [
+     "and, but, or",
+     "oh!, ouch!, hi!, well",
+     "up, over, against",
+     "a, an, the"
+    ],
+    "answer": 1,
+    "why": "أمثلة الـinterjections هي oh! وouch! وhi! وwell، أما and وbut وor فحروف ربط، وup وover وagainst حروف جر، وa وan وthe أدوات.",
+    "qEn": "Among the examples of the interjections in the lecture:",
+    "optionsEn": [
+     "and, but, or",
+     "oh!, ouch!, hi!, well",
+     "up, over, against",
+     "a, an, the"
+    ],
+    "whyEn": "The examples of the interjections are oh! and ouch! and hi! and well, while and and but and or are conjunctions, and up and over and against are prepositions, and a and an and the are articles."
+   }
+  ],
+  "essays": [
+   {
+    "q": "اذكر أقسام الكلام التسعة وقسّمها إلى فئات مفتوحة ومقفولة، وبيّن لماذا يهم هذا التقسيم.",
+    "a": "الأقسام التسعة هي Nouns وPronouns وVerbs وAdjectives وAdverbs وPrepositions وConjunctions وArticles/determiners وInterjections. والفئات المفتوحة أربع: Nouns وVerbs وAdjectives وAdverbs، وهي التي تقبل كلمات جديدة تدخل اللغة باستمرار، ولهذا صار فعل «google» كلمة إنجليزية معروفة بعد أن كان اسم شركة. والفئات المقفولة خمس: Pronouns وPrepositions وConjunctions وArticles/determiners وInterjections، وقائمتها محدودة لا تقبل أعضاء جددًا، ولهذا لم تدخل اللغة حرف جر جديد في القرنين الأخيرين. ويهم هذا التقسيم لأن الطالب الذي يعرفه يتوقع من أين تأتي الكلمات الجديدة في نص لم يره، ويفرق بين كلمة أصلية في اللغة وكلمة دخيلة على فئة مقفولة. وهو أيضًا سبب عدّ القواعد التقليدية الأقسام ثمانية لا تسعة، لأنها تحسب الأدوات والـdeterminers داخل الصفات.",
+    "qEn": "List the nine parts of speech and divide them into open and closed classes, and show why this division matters.",
+    "aEn": "The nine parts are Nouns, Pronouns, Verbs, Adjectives, Adverbs, Prepositions, Conjunctions, Articles/determiners and Interjections. The open classes are four: Nouns, Verbs, Adjectives and Adverbs, and they are the ones that accept new words entering the language all the time, and for this the verb \"google\" became a known English word after it had been the name of a company. The closed classes are five: Pronouns, Prepositions, Conjunctions, Articles/determiners and Interjections, and their list is limited and does not accept new members, and for this no new preposition has entered the language in the last two centuries. This division matters because the student who knows it expects where the new words come from in a text he has not seen, and distinguishes a word original to the language from a word intruding on a closed class. It is also the reason traditional grammar counts the parts as eight and not nine, because it counts the articles and the determiners inside the adjectives."
+   },
+   {
+    "q": "اشرح أنواع الضمائر واذكر أمثلة ضمائر الفاعل والمفعول، وبيّن لماذا تتغير صيغة الضمير.",
+    "a": "الضمائر تسعة أنواع: الشخصية والملكية والوصل والإشارة والمتبادلة والتوكيد والانعكاسية وغير المحددة والاستفهام. والنوع الأكثر استعمالًا هو الشخصي، وله صيغتان: صيغة الفاعل وصيغة المفعول. فصيغ الفاعل: I وWe للمتكلم، وYou للمخاطب مفردًا وجمعًا، وHe وShe وit للمفرد الغائب، وthey للجمع. وصيغ المفعول ثمانية: me وyou وhim وher وit وus وyou وthem، خمسة للمفرد وثلاثة للجمع. وتتغير الصيغة لأن الضمير يأخذ الحالة التي يحتاجها موقعه في الجملة لا التي كانت للاسم الذي يستبدله: في «Throw him to the floor» الضمير مفعول الفعل، فجاء بصيغة المفعول، ولو كان فاعلًا لجاء he. وهذا هو معنى الـantecedent: الاسم الذي يعود إليه الضمير ويحدد معناه، وهو هنا the young rascal.",
+    "qEn": "Explain the types of pronouns and give examples of subject and object pronouns, and show why the form of the pronoun changes.",
+    "aEn": "The pronouns are nine types: personal, possessive, relative, demonstrative, reciprocal, emphatic, reflexive, indefinite and interrogative. The most used type is the personal, and it has two forms: the subject form and the object form. The subject forms are: I and We for the speaker, You for the addressee singular and plural, He and She and it for the absent singular, and they for the plural. The object forms are eight: me and you and him and her and it and us and you and them, five for the singular and three for the plural. The form changes because the pronoun takes the case that its position in the sentence needs and not the one that the noun it replaces had: in \"Throw him to the floor\" the pronoun is the object of the verb, so it comes in the object form, and if it were a subject it would come as he. This is the meaning of the antecedent: the noun that the pronoun refers back to and that defines its meaning, and it is here the young rascal."
+   },
+   {
+    "q": "فرّق بين الصفة والظرف وحرف الجر، مع سبب الفرق ومثال من المحاضرة لكل واحد.",
+    "a": "الصفة تصف اسمًا أو ضميرًا، ووظيفتها أن تحدد أي واحد وأي نوع وقد إيه، مثل hot وlazy وfunny في «a hot day». والظرف يصف فعلًا أو صفة أو ظرفًا آخر، ويحدد إمتى وفين وإزاي وليه وإلى أي مدى وكم مرة، مثل softly وoften وsometimes؛ والفرق بينه وبين الصفة أن الصفة تعمل داخل العبارة الاسمية، والظرف يعمل على الفعل أو على وصف آخر. وحرف الجر يربط اسمًا أو ضميرًا بعلاقة مكان أو زمان أو دور، ويبدأ العبارة الجرية التي تتكون منه ومن مفعوله، مثل up وover وagainst وinto. ولهذا فإن الخطأ الشائع في الامتحان أن يُصنَّف حرف الجر صفة أو ظرفًا لمجرد أنه يعدّل معنى: هو لا يصف، بل يبني علاقة بين كلمتين، وهذه العلاقة هي وظيفته النحوية.",
+    "qEn": "Distinguish between the adjective, the adverb and the preposition, with the reason for the difference and an example from the lecture for each one.",
+    "aEn": "The adjective describes a noun or a pronoun, and its function is to define which one and which kind and how much, such as hot and lazy and funny in \"a hot day\". The adverb describes a verb or an adjective or another adverb, and it defines when and where and how and why and to what extent and how often, such as softly and often and sometimes; the difference between it and the adjective is that the adjective works inside the noun phrase, and the adverb works on the verb or on another description. The preposition links a noun or a pronoun with a relation of place or time or role, and it begins the prepositional phrase that is made of it and its object, such as up and over and against and into. For this the common mistake in the exam is to classify the preposition as an adjective or an adverb just because it modifies a meaning: it does not describe, but builds a relation between two words, and this relation is its grammatical function."
+   }
+  ],
+  "terms": [
+   {
+    "ar": "أقسام الكلام",
+    "en": "Parts of speech"
+   },
+   {
+    "ar": "فئات الكلمات",
+    "en": "Word classes"
+   },
+   {
+    "ar": "الاسم",
+    "en": "Noun"
+   },
+   {
+    "ar": "الضمير",
+    "en": "Pronoun"
+   },
+   {
+    "ar": "الفعل",
+    "en": "Verb"
+   },
+   {
+    "ar": "الصفة",
+    "en": "Adjective"
+   },
+   {
+    "ar": "الظرف",
+    "en": "Adverb"
+   },
+   {
+    "ar": "حرف الجر",
+    "en": "Preposition"
+   },
+   {
+    "ar": "حرف الربط",
+    "en": "Conjunction"
+   },
+   {
+    "ar": "أداة التعريف والتنكير",
+    "en": "Article / determiner"
+   },
+   {
+    "ar": "التعجب",
+    "en": "Interjection"
+   },
+   {
+    "ar": "الفئات المفتوحة",
+    "en": "Open classes"
+   },
+   {
+    "ar": "الفئات المقفولة",
+    "en": "Closed classes"
+   },
+   {
+    "ar": "ضمير الفاعل",
+    "en": "Subject pronoun"
+   },
+   {
+    "ar": "ضمير المفعول",
+    "en": "Object pronoun"
+   },
+   {
+    "ar": "الاسم اللي بيُشار إليه",
+    "en": "Antecedent"
+   },
+   {
+    "ar": "العبارة الجرية",
+    "en": "Prepositional phrase"
+   },
+   {
+    "ar": "الجملة",
+    "en": "Clause"
+   }
+  ],
+  "sources": [
+   {
+    "title": "English for Dentistry (One)",
+    "author": "Dr. Ahmed Abd El-Salam Edries",
+    "publisher": "Zagazig National University, Faculty of Dentistry",
+    "year": "2027",
+    "note": "الكتاب الرسمي للمقرر، وهو المصدر الأساسي للوحدة دي."
+   }
+  ],
+  "videos": [
+   {
+    "title": "PARTS of SPEECH in English | Master ALL 9 Types of English Words with Examples + Practice Activities",
+    "channel": "English Speaking 360",
+    "url": "https://www.youtube.com/watch?v=pELuBxTBB4o"
+   }
+  ]
+ },
+ "english-ch02": {
+  "video": {
+   "title": "Tense, Aspect and Mood",
+   "channel": "Aze Linguistics",
+   "url": "https://www.youtube.com/watch?v=QLADCI9aaYU",
+   "grammarOnlyNote": "محاضرة لغويات عن الزمن والجهة والصيغة، يعني إطار الشابتر مش تدريب على أسئلته."
+  },
+  "titleAr": "الغذاء وصحة الفم ونظام الفعل الإنجليزي",
+  "titleEn": "Nutrition and Oral Health, and the English Verb System",
+  "deep": true,
+  "sections": [
+   {
+    "ar": "ليه الكلام ده مهم؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة دي بتجمع حاجتين بييجوا مع بعض في الامتحان: كلام عن الغذاء وصحة الفم، وقواعد نظام الفعل الإنجليزي. الطالب اللي بيذاكر الموضوع من غير الأفعال بيحفظ كلام، واللي بيذاكر الأفعال لوحده بيعرف قاعدة ومش عارف يستخدمها في جملة عن أسنانه."
+     },
+     {
+      "t": "p",
+      "x": "الوحدة في الكتاب الرسمي بتبدأ بقراءة عن الغذاء وصحة الفم، وبعدها الجزء اللغوي عن نظام الفعل: الزمن، والجهة، والصيغة، وأنواع الأفعال. الشرح هنا بيمشي بنفس الترتيب ده."
+     },
+     {
+      "t": "p",
+      "x": "الوحدة = موضوع سني + قاعدة لغوية، والامتحان بيسأل في الاتنين."
+     }
+    ]
+   },
+   {
+    "ar": "الكلام ده بيطلب منك إيه",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المطلوب منك تطلع من الوحدة بتلات حاجات: تفهم نص إنجليزي عن الغذاء وصحة الفم، وتعرف تعبّر عن نفسك بفعل في الزمن الصح، وتعرف تفرّق بين أنواع الفعل لما يتقالك «حدد نوع الفعل في الجملة دي»."
+     },
+     {
+      "t": "p",
+      "x": "الأسئلة في آخر الشابتر مبنية على التلاتة دول، مش على حفظ تعريفات."
+     }
+    ]
+   },
+   {
+    "ar": "السكريات وتسوس الأسنان",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "السكر نفسه مش هو اللي بيعمل التسوس؛ البكتيريا في البلاك بتخمّر السكريات وتطلّع أحماض، والأحماض دي هي اللي بتذوّب المينا. عشان كده السؤال الصح مش «كام سكر أكلت؟» بس، لكن «السكر فضل على الأسنان قد إيه؟»."
+     },
+     {
+      "t": "p",
+      "x": "النشا المطبوخ (عيش، بطاطس، مكرونة) بيتكسر في الفم لسكريات بسيطة، فبيغذي نفس البكتيريا. يعني الأكل اللي مش حلو طعمه ممكن يكون وقود للتسوس."
+     },
+     {
+      "t": "p",
+      "x": "التسوس نتيجة حمض، والحمض نتيجة تخمير السكريات على سطح السن."
+     }
+    ]
+   },
+   {
+    "ar": "عدد المرات أهم من الكمية",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "اللعاب بيغسل السكر ويرجّع حموضة الفم لطبيعتها، وعملية الرجوع دي بتاخد وقت. لو الطالب بياكل حلويات صغيرة كل نص ساعة، الفم بيفضل في الحموضة طول اليوم، ولو نفس الكمية اتاكلت مرة واحدة، الفم بيرجع لطبيعته بعدها."
+     },
+     {
+      "t": "p",
+      "x": "عشان كده النصيحة العملية في الوحدة: قلّل عدد المرات اللي السكر بيلمس الأسنان، مش الكمية بس."
+     },
+     {
+      "t": "p",
+      "x": "اللي بيأذي هو تكرار نوبات السكر، مش مجموع السكر في اليوم."
+     }
+    ]
+   },
+   {
+    "ar": "الحمض والتآكل",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "غير التسوس، فيه التآكل: حمض جاي من بره السن، من مشروبات غازية أو عصير ليمون أو ارتجاع معدي، بيدوّب المينا من غير بكتيريا. السن في الحالة دي بيبان لامع ومقعرّ، وبعدها بيحصل حساسية."
+     },
+     {
+      "t": "p",
+      "x": "الفرق في الفحص: التسوس بيبدأ في مناطق البلاك (شقوق وأسطح جانبية)، والتآكل بيصيب الأسطح اللي الحمض بيلمسها، زي السطح الداخلي للأسنان الأمامية العلوية في الارتجاع."
+     },
+     {
+      "t": "p",
+      "x": "تسوس = حمض من بكتيريا. تآكل = حمض من بره. الاتنين بيدوّبوا المينا، والسبب مختلف."
+     }
+    ]
+   },
+   {
+    "ar": "الفلورايد",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الفلورايد بيقلل ذوبان المينا في الحمض، وبييسّر إعادة التمعدن، وبيقلل قدرة البكتيريا على إنتاج الحمض. عشان كده معجون فيه فلورايد بيشتغل على تلات محاور مرة واحدة."
+     },
+     {
+      "t": "p",
+      "x": "ومعنى كده للامتحان: الفلورايد مش «بيقتل البكتيريا» بس، ده أشهر خطأ في الأسئلة. الفعل الأساسي بتاعه كيميائي على سطح المينا."
+     },
+     {
+      "t": "p",
+      "x": "الفلورايد بيقلل الذوبان ويزوّد التمعدن، مش مجرد مطهّر."
+     }
+    ]
+   },
+   {
+    "ar": "نظام الفعل: أربع زوايا",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الكتاب بيقسّم نظام الفعل لأربع زوايا: الزمن (tense) وبيقول إمتى حصل الفعل، والجهة (aspect) وبتقول إزاي الفعل ممتد في الوقت، والصيغة (mood) وبتقول موقف المتكلم من الفعل، وأنواع الأفعال الخاصة (special types) اللي بتتصنّف حسب وظيفتها في الجملة."
+     },
+     {
+      "t": "p",
+      "x": "كل زاوية ليها سؤال مختلف. لو السؤال «إمتى؟» فالجواب زمن. لو «مستمر ولا خلص؟» فالجواب جهة. لو «طلب ولا شرط ولا حقيقة؟» فالجواب صيغة."
+     },
+     {
+      "t": "p",
+      "x": "أربع زوايا: إمتى، وإزاي ممتد، وموقف المتكلم، ووظيفة الفعل."
+     }
+    ]
+   },
+   {
+    "ar": "الزمن: حاضر وماضي ومستقبل",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الزمن بيحدد وقت الحدث: She studies every day (حاضر)، She studied yesterday (ماضي)، She will study tomorrow (مستقبل). العلامة الأوضح في الجملة عادةً ظرف الزمن، مش شكل الفعل لوحده."
+     },
+     {
+      "t": "p",
+      "x": "غلطة شائعة: الطالب بيشوف ing ويفتكرها زمن مستقبل. ing دي جهة استمرار، مش زمن؛ الزمن جاي من الفعل المساعد: is studying حاضر مستمر، was studying ماضي مستمر."
+     },
+     {
+      "t": "p",
+      "x": "الزمن من الفعل المساعد والظرف، وing لوحدها مش زمن."
+     }
+    ]
+   },
+   {
+    "ar": "الجهة: بسيط ومستمر وتام",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الجهة بتقول إزاي الفعل ممتد: بسيط (simple) بيقول إن الفعل حصل، ومستمر (progressive) بيقول إنه شغال في اللحظة، وتام (perfect) بيربط فعل سابق بلحظة الحاضر، وتام مستمر بيجمع الاتنين."
+     },
+     {
+      "t": "p",
+      "x": "أوضح مثال للفرق: I read the book (خلصته أو قريت فيه)، I am reading the book (شغال فيه دلوقتي)، I have read the book (خلصته والنتيجة موجودة دلوقتي)."
+     },
+     {
+      "t": "p",
+      "x": "الجهة مش وقت، الجهة شكل امتداد الفعل في الوقت."
+     }
+    ]
+   },
+   {
+    "ar": "الصيغة: خبر وطلب وشرط",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الصيغة بتقول موقف المتكلم: خبرية (indicative) بتقول حقيقة أو معلومة، وأمرية (imperative) بتطلب طلب، وشرطية (subjunctive) بتقول افتراض أو رغبة: If I were the dentist, I would take an x-ray."
+     },
+     {
+      "t": "p",
+      "x": "علامة الشرطية اللي بتتسأل كتير: were مع كل الضمائر في الافتراض، مش was. وده اللي بيفرّقها عن الماضي العادي."
+     },
+     {
+      "t": "p",
+      "x": "were في الافتراض = صيغة شرطية، مش ماضي."
+     }
+    ]
+   },
+   {
+    "ar": "أنواع الأفعال الخاصة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الفعل الرابط (linking) بيربط المبتدأ بوصف: The enamel is hard، وطعم: The soup tastes salty. والفعل المتعدي (transitive) بياخد مفعول به، واللازم (intransitive) مابياخدش. والمساعد (auxiliary) بيساعد الفعل الأساسي: is, has, do. والناقص (modal) بيضيف معنى إمكانية أو وجوب: can, must, should."
+     },
+     {
+      "t": "p",
+      "x": "التمييز العملي: اسأل «فيه مفعول به بعد الفعل؟» لو أيوه فمتعدي. واسأل «الفعل لوحده بيكفي؟» لو أيوه فلازم."
+     },
+     {
+      "t": "p",
+      "x": "نوع الفعل بيتحدد من وظيفته في الجملة، مش من شكله."
+     }
+    ]
+   },
+   {
+    "ar": "أخطاء شائعة في الفعل",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أشهر خطأ: مطابقة الفاعل بالفعل في الحاضر (He go بدل He goes)، وخصوصًا لما الفاعل بعيد عن الفعل. وتاني خطأ: استخدام do مع فعل مساعد تاني (doesn't has بدل doesn't have)."
+     },
+     {
+      "t": "p",
+      "x": "وتالت خطأ في الكتابة العلمية: الخلط بين المعلوم والمجهول في نفس الفقرة، فالنص بيبقى مرة «الأسنان بتتأثر» ومرة «السكر بيأثر» من غير سبب."
+     },
+     {
+      "t": "p",
+      "x": "المطابقة، وتكرار المساعد، والخلط بين المعلوم والمجهول: تلات أخطاء بتيجي في كل امتحان."
+     }
+    ]
+   },
+   {
+    "ar": "خريطة ذهنية للشابتر",
+    "blocks": [
+     {
+      "t": "mindmap",
+      "hub": {
+       "ar": "الغذاء وصحة الفم ونظام الفعل الإنجليزي",
+       "en": "Nutrition and Oral Health, and the English Verb System"
+      },
+      "branches": [
+       {
+        "ar": "ليه الكلام ده مهم؟",
+        "en": "Why this matters",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "الوحدة = موضوع سني + قاعدة لغوية، والامتحان بيسأل في الاتنين.",
+          "en": "One unit, one dental topic and one grammar topic—and the exam asks about both."
+         }
+        ]
+       },
+       {
+        "ar": "الكلام ده بيطلب منك إيه",
+        "en": "What this lecture asks of you",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "الأسئلة في آخر الشابتر مبنية على التلاتة دول، مش على حفظ تعريفات.",
+          "en": "The questions at the end of the chapter test these three skills, rather than definitions on their own."
+         }
+        ]
+       },
+       {
+        "ar": "السكريات وتسوس الأسنان",
+        "en": "Sugars and dental caries",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "التسوس نتيجة حمض، والحمض نتيجة تخمير السكريات على سطح السن.",
+          "en": "Decay results from acid, and the acid results from sugar being fermented on the tooth surface."
+         }
+        ]
+       },
+       {
+        "ar": "عدد المرات أهم من الكمية",
+        "en": "Frequency matters more than amount",
+        "color": "#3f7a74",
+        "items": [
+         {
+          "ar": "اللي بيأذي هو تكرار نوبات السكر، مش مجموع السكر في اليوم.",
+          "en": "What harms the tooth is the number of sugar episodes, not the total amount of sugar consumed in a day."
+         }
+        ]
+       },
+       {
+        "ar": "الحمض والتآكل",
+        "en": "Acid and erosion",
+        "color": "#a8452f",
+        "items": [
+         {
+          "ar": "تسوس = حمض من بكتيريا. تآكل = حمض من بره. الاتنين بيدوّبوا المينا، والسبب مختلف.",
+          "en": "Caries is acid from bacteria; erosion is acid from outside. Both dissolve enamel, but for different reasons."
+         }
+        ]
+       },
+       {
+        "ar": "الفلورايد",
+        "en": "Fluoride",
+        "color": "#6a5a8a",
+        "items": [
+         {
+          "ar": "الفلورايد بيقلل الذوبان ويزوّد التمعدن، مش مجرد مطهّر.",
+          "en": "Fluoride lowers dissolution and raises remineralisation; it is not just a disinfectant."
+         }
+        ]
+       },
+       {
+        "ar": "نظام الفعل: أربع زوايا",
+        "en": "The verb system: four areas",
+        "color": "#8a5a2a",
+        "items": [
+         {
+          "ar": "إمتى، وإزاي ممتد، وموقف المتكلم، ووظيفة الفعل.",
+          "en": "when, how it extends, the speaker's attitude, and the verb's job."
+         }
+        ]
+       },
+       {
+        "ar": "الزمن: حاضر وماضي ومستقبل",
+        "en": "Tense: present, past, future",
+        "color": "#3a6b4a",
+        "items": [
+         {
+          "ar": "الزمن من الفعل المساعد والظرف، وing لوحدها مش زمن.",
+          "en": "Tense comes from the auxiliary and the time expression; -ing on its own is not a tense."
+         }
+        ]
+       },
+       {
+        "ar": "الجهة: بسيط ومستمر وتام",
+        "en": "Aspect: simple, progressive, perfect",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "الجهة مش وقت، الجهة شكل امتداد الفعل في الوقت.",
+          "en": "Aspect is not time; aspect is the shape of the action across time."
+         }
+        ]
+       },
+       {
+        "ar": "الصيغة: خبر وطلب وشرط",
+        "en": "Mood: indicative, imperative, subjunctive",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "were في الافتراض = صيغة شرطية، مش ماضي.",
+          "en": "Were in a hypothesis marks the subjunctive, not the past."
+         }
+        ]
+       },
+       {
+        "ar": "أنواع الأفعال الخاصة",
+        "en": "Special types of verbs",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "نوع الفعل بيتحدد من وظيفته في الجملة، مش من شكله.",
+          "en": "The type of a verb is determined by its job in the sentence, not by its shape."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "url": "images/english/ch02-fig1.svg",
+    "urlEn": "images/english/ch02-fig1-en.svg",
+    "section": 7,
+    "caption": "نظام الفعل في أربع زوايا: الزمن يقول متى، والجهة تقول كيف يمتد الفعل، والصيغة تقول موقف المتكلم، وأنواع الأفعال الخاصة تُصنَّف حسب وظيفتها في الجملة.",
+    "credit": "رسم توضيحي من إعداد المكتبة · © Dentaverse Library",
+    "key": [],
+    "drawn": true,
+    "labels": [
+     {
+      "ar": "الزمن: حاضر، ماضي، مستقبل",
+      "en": "Tense: present, past, future"
+     },
+     {
+      "ar": "الجهة: بسيط، مستمر، تام",
+      "en": "Aspect: simple, continuous, perfect"
+     },
+     {
+      "ar": "الصيغة: خبر، طلب، شرط",
+      "en": "Mood: statement, request, condition"
+     },
+     {
+      "ar": "أنواع الأفعال الخاصة: تُصنَّف حسب وظيفتها في الجملة",
+      "en": "Special verb types: classified by their job in the sentence"
+     }
+    ],
+    "section_index": 0,
+    "license": "© Dentaverse Library"
+   },
+   {
+    "url": "images/english/english-ch02-01-caries-etiology.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dental_caries_etiology_diagram.png",
+    "license": "CC BY-SA 3.0",
+    "credit": "Lesion",
+    "caption": "العوامل الثلاثة التي لا بد أن تلتقي لحدوث التسوس: السن وبكتيريا البلاك والسكر القابل للتخمير.",
+    "section": 3,
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch02-03-tooth-decay.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blausen_0864_ToothDecay.svg",
+    "license": "CC BY-SA 4.0",
+    "credit": "KDS4444",
+    "caption": "قطاع في سن متسوس: التجويف يصل إلى العاج واللب.",
+    "section": 3,
+    "section_index": 0
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أي جملة فيها فعل رابط (linking verb):",
+    "options": [
+     "The dentist removed the tooth.",
+     "She brushes twice a day.",
+     "The soup tastes salty.",
+     "They will come tomorrow."
+    ],
+    "answer": 2,
+    "why": "tastes هنا بيربط المبتدأ بوصف، مش بيعمل حركة على مفعول. الباقي أفعال حركة أو زمن.",
+    "qEn": "Which sentence contains a linking verb:",
+    "whyEn": "tastes here links the subject to a description; it does not perform an action on an object. The others are action verbs or a tense form.",
+    "optionsEn": [
+     "The dentist removed the tooth.",
+     "She brushes twice a day.",
+     "The soup tastes salty.",
+     "They will come tomorrow."
+    ]
+   },
+   {
+    "q": "في جملة «She is studying now»، الفعل المساعد is بيحدد إيه:",
+    "options": [
+     "الجهة فقط، يعني إن الفعل مستمر، من غير ما يحدد الزمن",
+     "الصيغة الشرطية، يعني إن الجملة مربوطة بشرط لازم يتحقق",
+     "نوع الفعل المتعدي، يعني إذا كان الفعل محتاج مفعول به ولا لأ",
+     "الزمن (حاضر) والجهة (مستمر)"
+    ],
+    "answer": 3,
+    "why": "الفعل المساعد is بيحدد الحاضر، وing بتحدد الاستمرار. الاتنين مع بعض: حاضر مستمر.",
+    "qEn": "In the sentence «She is studying now», what does the auxiliary verb is determine:",
+    "whyEn": "The auxiliary is determines the present, and ing determines the continuous aspect. Together they make the present continuous.",
+    "optionsEn": [
+     "Aspect only, meaning the verb is continuous, without marking the tense",
+     "The conditional form, meaning the sentence is tied to a condition that must be met",
+     "The type of transitive verb, meaning whether the verb needs an object or not",
+     "The tense (present) and the aspect (continuous)"
+    ]
+   },
+   {
+    "q": "أي جملة صيغتها شرطية (subjunctive):",
+    "options": [
+     "If I were the dentist, I would take an x-ray.",
+     "If I was late, I called the clinic.",
+     "I am taking an x-ray now.",
+     "The x-ray is on the table."
+    ],
+    "answer": 0,
+    "why": "were مع I في الافتراض علامة الشرطية، مش ماضي عادي.",
+    "qEn": "Which sentence is in the subjunctive form:",
+    "whyEn": "were with I in a hypothetical statement is the sign of the subjunctive, not an ordinary past.",
+    "optionsEn": [
+     "If I were the dentist, I would take an x-ray.",
+     "If I was late, I called the clinic.",
+     "I am taking an x-ray now.",
+     "The x-ray is on the table."
+    ]
+   },
+   {
+    "q": "إيه اللي بيخلي السكر يأذي السن أكتر:",
+    "options": [
+     "كمية السكر في اليوم",
+     "عدد المرات اللي السكر بيلمس السن",
+     "نوع السكر أبيض ولا بني",
+     "درجة حرارة السكر"
+    ],
+    "answer": 1,
+    "why": "كل نوبة سكر بتفتح فترة حمض، واللعاب محتاج وقت يرجّع الفم لطبيعته. التكرار هو العامل الحاسم.",
+    "qEn": "What makes sugar harm the tooth more:",
+    "whyEn": "Each sugar exposure starts an acid period, and the saliva needs time to return the mouth to normal. Frequency is the decisive factor.",
+    "optionsEn": [
+     "The amount of sugar per day",
+     "The number of times the sugar touches the tooth",
+     "Whether the sugar is white or brown",
+     "The temperature of the sugar"
+    ]
+   },
+   {
+    "q": "التآكل (erosion) بيختلف عن التسوس في إيه:",
+    "options": [
+     "التآكل بيصيب الأطفال بس، والتسوس بيصيب الكبار بس",
+     "التسوس مش بيأثر على المينا، لأنه بيبدأ من العاج على طول",
+     "التآكل سببه حمض من بره السن، والتسوس حمض من بكتيريا البلاك",
+     "الاتنين نفس الحاجة باسمين مختلفين، ومفيش فرق بينهم في العيادة"
+    ],
+    "answer": 2,
+    "why": "المصدر هو الفرق: حمض خارجي (مشروب أو ارتجاع) ضد حمض بكتيري من تخمير السكريات.",
+    "qEn": "How does erosion differ from caries:",
+    "whyEn": "The source is the difference: external acid (a drink or reflux) against bacterial acid from the fermentation of sugars.",
+    "optionsEn": [
+     "Erosion affects only children, and caries affects only adults",
+     "Caries does not affect enamel, because it starts in dentine straight away",
+     "Erosion is caused by acid from outside the tooth, and caries by acid from the plaque bacteria",
+     "The two are the same thing under two names, with no difference between them in the clinic"
+    ]
+   },
+   {
+    "q": "أي جملة فيها فعل لازم (intransitive):",
+    "options": [
+     "He opened the clinic.",
+     "She gave the child a brush.",
+     "They cleaned the chair.",
+     "The patient slept."
+    ],
+    "answer": 3,
+    "why": "slept مابياخدش مفعول به. الباقي أفعال متعدية ومحتاجة مفعول.",
+    "qEn": "Which sentence contains an intransitive verb:",
+    "whyEn": "slept does not take an object. The others are transitive verbs and need an object.",
+    "optionsEn": [
+     "He opened the clinic.",
+     "She gave the child a brush.",
+     "They cleaned the chair.",
+     "The patient slept."
+    ]
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح الفرق بين التسوس والتآكل، وإزاي كل واحد بيظهر في الفحص.",
+    "a": "التسوس حمض بكتيري في مناطق البلاك، والتآكل حمض خارجي على الأسطح المكشوفة. الفحص بيوضح المكان والشكل: تسوس في الشقوق والأسطح الجانبية، وتآكل لامع مقعرّ على السطح اللي بيلمسه الحمض.",
+    "qEn": "Explain the difference between caries and erosion, and how each one appears in the examination.",
+    "aEn": "Caries is bacterial acid in the plaque areas, and erosion is external acid on the exposed surfaces. The examination shows the place and the shape: caries in the pits and the approximal surfaces, and erosion shiny and concave on the surface that the acid touches."
+   },
+   {
+    "q": "استخدم نظام الفعل الإنجليزي في وصف عادة يومية لمريض: جملة في الحاضر البسيط، وجملة في الحاضر المستمر، وجملة في المضارع التام.",
+    "a": "مثال: He brushes twice a day (حاضر بسيط). He is using a soft brush now (حاضر مستمر). He has stopped drinking soda (مضارع تام بنتيجة في الحاضر).",
+    "qEn": "Use the English verb system to describe a patient's daily habit: a sentence in the present simple, a sentence in the present continuous, and a sentence in the present perfect.",
+    "aEn": "Example: He brushes twice a day (present simple). He is using a soft brush now (present continuous). He has stopped drinking soda (present perfect with a result in the present)."
+   }
+  ],
+  "terms": [
+   {
+    "ar": "السكريات القابلة للتخمير",
+    "en": "Fermentable carbohydrates"
+   },
+   {
+    "ar": "البلاك",
+    "en": "Dental plaque"
+   },
+   {
+    "ar": "التسوس",
+    "en": "Dental caries"
+   },
+   {
+    "ar": "التآكل",
+    "en": "Erosion"
+   },
+   {
+    "ar": "المينا",
+    "en": "Enamel"
+   },
+   {
+    "ar": "إعادة التمعدن",
+    "en": "Remineralization"
+   },
+   {
+    "ar": "الفلورايد",
+    "en": "Fluoride"
+   },
+   {
+    "ar": "اللعاب",
+    "en": "Saliva"
+   },
+   {
+    "ar": "الزمن",
+    "en": "Tense"
+   },
+   {
+    "ar": "الجهة",
+    "en": "Aspect"
+   },
+   {
+    "ar": "الصيغة",
+    "en": "Mood"
+   },
+   {
+    "ar": "فعل رابط",
+    "en": "Linking verb"
+   },
+   {
+    "ar": "فعل متعدي",
+    "en": "Transitive verb"
+   },
+   {
+    "ar": "فعل لازم",
+    "en": "Intransitive verb"
+   },
+   {
+    "ar": "فعل مساعد",
+    "en": "Auxiliary verb"
+   },
+   {
+    "ar": "فعل ناقص",
+    "en": "Modal verb"
+   },
+   {
+    "ar": "المبني للمجهول",
+    "en": "Passive voice"
+   },
+   {
+    "ar": "المضارع البسيط",
+    "en": "Present simple"
+   }
+  ],
+  "sources": [
+   {
+    "title": "English for Dentistry (One) — Unit Two: Nutrition and Oral/Dental Health; Verb System in English Language",
+    "author": "Dr. Ahmed Abd El-Salam Edries",
+    "publisher": "Zagazig National University, Faculty of Dentistry",
+    "year": "2027",
+    "note": "الكتاب الرسمي للمقرر، وهو المصدر الوحيد للوحدة دي."
+   }
+  ],
+  "videos": [
+   {
+    "title": "NUTRITION AND ORAL HEALTH",
+    "channel": "DENTISTRY ’N MORE",
+    "url": "https://www.youtube.com/watch?v=2IckJdevO-o"
+   },
+   {
+    "title": "Nutrition and oral health - Lecture 1 - part 1",
+    "channel": "Dr Ahmed Galhoom",
+    "language": "ar",
+    "url": "https://youtu.be/kLUaomq5sk4",
+    "gap": "مش نظام الأفعال.",
+    "titleEn": "Nutrition and oral health - lecture 1, part 1"
+   }
+  ]
+ },
+ "english-ch03": {
+  "titleAr": "الفيروسات في ممارسة طب الأسنان والأزمنة الحاضرة",
+  "titleEn": "Viruses in Dental Practice, and the Present Tenses",
+  "deep": true,
+  "sections": [
+   {
+    "ar": "ليه الكلام ده مهم؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة دي عن الفيروسات في ممارسة طب الأسنان: اللي بيوصلك من المريض، واللي بيوصلك من الأدوات، واللي بتحمله إنت وبتنقله له. وده مش موضوع نظري: ده اللي بيحدد إنت بتلبس إيه، وبتعقم إزاي، وبتتعامل إزاي مع وخز الإبرة."
+     },
+     {
+      "t": "p",
+      "x": "الجزء اللغوي في نفس الوحدة هو الأزمنة الحاضرة: البسيط والمستمر والتام. وهي أكتر تلات أزمنة هتستخدمهم وإنت بتكتب عن العدوى، لأنك بتوصف حاجة بتحصل دايمًا، وحاجة بتحصل دلوقتي، وحاجة حصلت ونتيجتها لسه موجودة."
+     },
+     {
+      "t": "p",
+      "x": "فيروسات في العيادة + تلات أزمنة حاضرة: الاتنين بيتقابلو في جملة واحدة زي The virus stays in the nerve ganglion."
+     }
+    ]
+   },
+   {
+    "ar": "الكلام ده بيطلب منك إيه",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "تطلع من الوحدة عارف أربع فيروسات بتقابلك في العيادة، وعارف لكل واحد فيهم طريق العدوى والاحتياط الأساسي، وقادر تحكي عن العدوى بجملة في الزمن الصح."
+     },
+     {
+      "t": "p",
+      "x": "والأسئلة في الآخر على الاتنين: سؤال عن طريق العدوى، وسؤال عن زمن الجملة."
+     }
+    ]
+   },
+   {
+    "ar": "فيروس الهربس البسيط",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "فيروس الهربس البسيط من النوع الأول هو المسؤول عن القروح الباردة حوالين الفم، والنوع التاني حوالين الأعضاء التناسلية، والاتنين ممكن يصيبوا الفم. العدوى بتيجي من اللعاب أو من لمس القروح، وأهم حاجة إن الفيروس بيفضل نايم في العقدة العصبية وبيرجع تاني."
+     },
+     {
+      "t": "p",
+      "x": "عشان كده القروح بترجع في نفس المكان تقريبًا: الفيروس مش بيدخل من جديد، هو بيصحى من العقدة. وفي العيادة: لمس القروح من غير جوانتي هو أشهر طريق لنقل العدوى من إيد الطبيب لعين المريض."
+     },
+     {
+      "t": "p",
+      "x": "الهربس بيفضل نايم في العقدة، فالنكس جزء من المرض مش عدوى جديدة."
+     }
+    ]
+   },
+   {
+    "ar": "التهاب الكبد B وC",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "فيروس B بينتقل بالدم وسوائل الجسم، وفيروس C بالدم أساسًا. الاتنين ممكن يعدّوا من غير أعراض لسنين، وده اللي بيخليهم خطر في العيادة: المريض اللي شكله سليم ممكن يكون حامل للفيروس."
+     },
+     {
+      "t": "p",
+      "x": "الاحتياط الأساسي واحد للاتنين: تعقيم الأدوات اللي بتخترق الجلد، والتخلص الآمن من الحاد، وجوانتي ونظارة لما فيه احتمال رشاش. فيه تطعيم فعال ضد B، ومفيش تطعيم ضد C لحد الآن."
+     },
+     {
+      "t": "p",
+      "x": "B له تطعيم وC مفيش، والاحتياط العملي واحد للاتنين."
+     }
+    ]
+   },
+   {
+    "ar": "فيروس HIV في العيادة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "HIV بينتقل بالدم وسوائل الجسم، وخطر الانتقال في العيادة منخفض جدًا لو الإجراءات الوقائية متبعة. أهم موقف عملي هو وخز الإبرة: غسل المكان بالماء والصابون من غير ضغط، وتقرير فوري، ومتابعة طبية."
+     },
+     {
+      "t": "p",
+      "x": "واللي بيتسأل في الامتحان: HIV مش بينتقل باللمس ولا بالهوا ولا بأدوات سليمة، وده الفرق بينه وبين الخوف الشائع منه."
+     },
+     {
+      "t": "p",
+      "x": "HIV خطر مهني منخفض مع الاحتياط، مش عدوى بالتعامل العادي."
+     }
+    ]
+   },
+   {
+    "ar": "العدوى العابرة والاحتياطات القياسية",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الاحتياطات القياسية معناها إنك بتعامل كل مريض كأنه مصدر عدوى محتمل، من غير ما تحتاج تعرف تشخيصه. السبب إن أغلب الحاملين للفيروسات من غير أعراض، فسؤال «عندك مرض معدٍ؟» مش أداة وقاية."
+     },
+     {
+      "t": "p",
+      "x": "الاحتياطات دي: نظافة الإيد، والجوانتي والكمامة والنظارة، والتعامل الآمن مع الحاد، وتعقيم الأدوات، وتغطية الأسطح. وهي نفسها لكل مريض، وده اللي بيخليها قابلة للتنفيذ."
+     },
+     {
+      "t": "p",
+      "x": "الاحتياطات القياسية لكل مريض، لأن التشخيص مش معروف ولا مضمون."
+     }
+    ]
+   },
+   {
+    "ar": "الأزمنة الحاضرة: بسيط ومستمر وتام",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الحاضر البسيط بيوصف حقيقة أو عادة أو جدول: The virus stays latent in the ganglion. والحاضر المستمر بيوصف حاجة بتحصل دلوقتي أو في الفترة دي: The patient is taking antivirals. والمضارع التام بيربط ماضي بحاضر: The wound has healed."
+     },
+     {
+      "t": "p",
+      "x": "الفرق العملي في الكتابة العلمية: الحاضر البسيط هو الافتراضي للحقائق، والمستمر لما الحاجة مؤقتة أو جارية، والتام لما النتيجة هي المهمة مش وقت الحدث."
+     },
+     {
+      "t": "p",
+      "x": "حقيقة = بسيط، مؤقت = مستمر، نتيجة مستمرة = تام."
+     }
+    ]
+   },
+   {
+    "ar": "علامات الحاضر البسيط",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الحاضر البسيط بياخد s مع he/she/it، وبيجي معه ظروف زي every day وusually وalways. وأي جملة بتقول قاعدة ثابتة في الطب بتتكتب بيه: Saliva contains enzymes."
+     },
+     {
+      "t": "p",
+      "x": "والغلطة الشائعة هنا هي المطابقة: The virus stay بدل stays، خصوصًا لما الفاعل بعيد عن الفعل أو بينهم كلام كتير."
+     },
+     {
+      "t": "p",
+      "x": "s مع he/she/it، والظرف المتكرر علامة إن الزمن بسيط."
+     }
+    ]
+   },
+   {
+    "ar": "علامات الحاضر المستمر",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الحاضر المستمر = am/is/are + الفعل + ing، وبيجي مع now وat the moment وcurrently. وفي العيادة بيوصف إجراء جاري: The dentist is removing the restoration."
+     },
+     {
+      "t": "p",
+      "x": "وهو الزمن اللي بيتغلط فيه الطالب لما بيوصف حقيقة: الأسنان بتتأثر بالسكر: دي حقيقة، فبسيط، مش مستمر."
+     },
+     {
+      "t": "p",
+      "x": "is/are + ing للإجراء الجاري، مش للحقيقة الثابتة."
+     }
+    ]
+   },
+   {
+    "ar": "المضارع التام: النتيجة مش الوقت",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المضارع التام = have/has + التصريف التالت، وبيستعمل لما الحدث حصل في وقت مش محدد والنتيجة موجودة دلوقتي: The patient has completed the course of antibiotics."
+     },
+     {
+      "t": "p",
+      "x": "والفرق عن الماضي البسيط إن الماضي بيحدد وقت: The patient completed the course last week. لو فيه وقت محدد، مفيش تام."
+     },
+     {
+      "t": "p",
+      "x": "فيه وقت محدد = ماضي بسيط. مفيش وقت والنتيجة مهمة = مضارع تام."
+     }
+    ]
+   },
+   {
+    "ar": "أخطاء شائعة في الأزمنة الحاضرة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أشهر تلات أخطاء: مطابقة الفاعل في البسيط، واستخدام المستمر مع أفعال الحالة زي know وcontain، ووضع ظرف زمن ماضي مع المضارع التام (has left yesterday)."
+     },
+     {
+      "t": "p",
+      "x": "والرابع في الكتابة العلمية: الخلط بين البسيط والتام في نفس الفقرة، فالنص بيبقى مرة «العدوى بتنتقل» ومرة «العدوى انتقلت» من غير سبب واضح للقارئ."
+     },
+     {
+      "t": "p",
+      "x": "أفعال الحالة مابتيجيش مستمرة، والظرف الماضي بيخرج الجملة من التام."
+     }
+    ]
+   },
+   {
+    "ar": "خريطة ذهنية للشابتر",
+    "blocks": [
+     {
+      "t": "mindmap",
+      "hub": {
+       "ar": "الفيروسات في ممارسة طب الأسنان والأزمنة الحاضرة",
+       "en": "Viruses in Dental Practice, and the Present Tenses"
+      },
+      "branches": [
+       {
+        "ar": "ليه الكلام ده مهم؟",
+        "en": "Why this matters",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "فيروسات في العيادة + تلات أزمنة حاضرة: الاتنين بيتقابلو في جملة واحدة زي The virus stays in the nerve ganglion.",
+          "en": "Viruses in the clinic and the three present tenses come together in a sentence such as The virus stays in the nerve ganglion."
+         }
+        ]
+       },
+       {
+        "ar": "الكلام ده بيطلب منك إيه",
+        "en": "What this lecture expects of you",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "والأسئلة في الآخر على الاتنين: سؤال عن طريق العدوى، وسؤال عن زمن الجملة.",
+          "en": "The questions at the end test both areas: one asks about the route of transmission, and another asks about the tense of a sentence."
+         }
+        ]
+       },
+       {
+        "ar": "فيروس الهربس البسيط",
+        "en": "Herpes simplex virus",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "الهربس بيفضل نايم في العقدة، فالنكس جزء من المرض مش عدوى جديدة.",
+          "en": "Herpes remains latent in the ganglion, so a recurrence is part of the disease, not a new infection."
+         }
+        ]
+       },
+       {
+        "ar": "التهاب الكبد B وC",
+        "en": "Hepatitis B and C",
+        "color": "#3f7a74",
+        "items": [
+         {
+          "ar": "B له تطعيم وC مفيش، والاحتياط العملي واحد للاتنين.",
+          "en": "B has a vaccine and C does not; the practical precautions are the same for both."
+         }
+        ]
+       },
+       {
+        "ar": "فيروس HIV في العيادة",
+        "en": "HIV in the clinic",
+        "color": "#a8452f",
+        "items": [
+         {
+          "ar": "HIV خطر مهني منخفض مع الاحتياط، مش عدوى بالتعامل العادي.",
+          "en": "With precautions, HIV is a low occupational risk, not an infection spread through ordinary contact."
+         }
+        ]
+       },
+       {
+        "ar": "العدوى العابرة والاحتياطات القياسية",
+        "en": "Cross-infection and standard precautions",
+        "color": "#6a5a8a",
+        "items": [
+         {
+          "ar": "الاحتياطات القياسية لكل مريض، لأن التشخيص مش معروف ولا مضمون.",
+          "en": "Standard precautions apply to every patient because the diagnosis is neither known nor a reliable basis for protection."
+         }
+        ]
+       },
+       {
+        "ar": "الأزمنة الحاضرة: بسيط ومستمر وتام",
+        "en": "Present tenses: simple, continuous and perfect",
+        "color": "#8a5a2a",
+        "items": [
+         {
+          "ar": "حقيقة = بسيط، مؤقت = مستمر، نتيجة مستمرة = تام.",
+          "en": "Fact, temporary action, result: simple, continuous, perfect."
+         }
+        ]
+       },
+       {
+        "ar": "علامات الحاضر البسيط",
+        "en": "Signals of the present simple",
+        "color": "#3a6b4a",
+        "items": [
+         {
+          "ar": "s مع he/she/it، والظرف المتكرر علامة إن الزمن بسيط.",
+          "en": "S with he, she and it, together with a frequency adverb, is a sign of the simple."
+         }
+        ]
+       },
+       {
+        "ar": "علامات الحاضر المستمر",
+        "en": "Signals of the present continuous",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "is/are + ing للإجراء الجاري، مش للحقيقة الثابتة.",
+          "en": "Is or are plus ing is for what is happening, not for what is always true."
+         }
+        ]
+       },
+       {
+        "ar": "المضارع التام: النتيجة مش الوقت",
+        "en": "Present perfect: the result, not the time",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "فيه وقت محدد = ماضي بسيط. مفيش وقت والنتيجة مهمة = مضارع تام.",
+          "en": "A named past time takes the past simple; an unnamed time with a present result takes the perfect."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "url": "images/english/ch03-fig1.webp",
+    "section": 3,
+    "caption": "صورة بالمجهر الإلكتروني النافذ لفيروس الهربس البسيط: جزيئات الفيروس (virions) ظاهرة بقشرتها الخارجية، وهي الصورة التي تفسر بقاء الفيروس مختبئًا في العقدة العصبية وعودته بعد ذلك.",
+    "credit": "CDC / Dr. Fred Murphy · Public domain",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Herpes_simplex_virions,_TEM.jpg",
+    "license": "Public domain",
+    "key": [],
+    "drawn": false,
+    "labels": [],
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch03-02-hiv.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HIV-budding-Color.jpg",
+    "license": "Public domain",
+    "credit": "Photo Credit: C. Goldsmith Content Providers: CDC/ C. Goldsmith, P. Feorino",
+    "caption": "فيروس HIV يتبرعم من سطح الخلية بالمجهر الإلكتروني.",
+    "section": 5,
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch03-03-virus-size.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virus_size.png",
+    "license": "CC BY 4.0",
+    "credit": "ViralZone, SIB Swiss Institute of Bioinformatics: Human virus relative",
+    "caption": "أحجام وأشكال الفيروسات مقارنة بالبكتيريا: الفيروس أصغر بكثير من الخلية التي يصيبها.",
+    "section": 1,
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch03-01-ebola-virus-em.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ebola_virus_em.png",
+    "license": "Public domain",
+    "credit": "CDC/ Dr. Frederick A. Murphy",
+    "caption": "صورة بالمجهر الإلكتروني لفيروس إيبولا: الشكل الخيطي لفيروس يعبر العيادة في قطرة دم.",
+    "section": 6,
+    "section_index": 0
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أي فيروس بيرجع تاني بعد ما يفضل نايم في العقدة العصبية:",
+    "options": [
+     "الهربس البسيط",
+     "فيروس C، لأنه بيفضل في الكبد ومابيكمنش في العقدة العصبية",
+     "HIV، لأنه بيكمن في الخلايا اللمفاوية مش في العقدة العصبية",
+     "فيروس B، لأنه بيفضل في الكبد زي C ومابيكمنش في العقدة"
+    ],
+    "answer": 0,
+    "why": "الهربس بيدخل العقدة ويفضل فيها، والنكس معناه إنه صحى من العقدة مش عدوى جديدة.",
+    "qEn": "Which virus comes back after remaining dormant in the nerve ganglion:",
+    "whyEn": "Herpes enters the ganglion and stays in it, and a recurrence means that it has woken from the ganglion, not that it is a new infection.",
+    "optionsEn": [
+     "Herpes simplex",
+     "Hepatitis C, because it persists in the liver and does not lie dormant in the nerve ganglion",
+     "HIV, because it lies dormant in lymphocytes, not in the nerve ganglion",
+     "Hepatitis B, because it persists in the liver like C and does not lie dormant in the ganglion"
+    ]
+   },
+   {
+    "q": "أي فيروس ليه تطعيم فعال:",
+    "options": [
+     "التهاب الكبد C",
+     "التهاب الكبد B",
+     "HIV",
+     "الهربس البسيط"
+    ],
+    "answer": 1,
+    "why": "B ليه تطعيم فعال، وC مفيش له تطعيم لحد الآن، والاحتياط العملي واحد للاتنين.",
+    "qEn": "Which virus has an effective vaccine:",
+    "whyEn": "B has an effective vaccine, C has had no vaccine up to now, and the practical precautions are the same for both.",
+    "optionsEn": [
+     "Hepatitis C",
+     "Hepatitis B",
+     "HIV",
+     "Herpes simplex"
+    ]
+   },
+   {
+    "q": "الاحتياطات القياسية معناها إيه:",
+    "options": [
+     "تطبيق الاحتياطات على المرضى المعروف إنهم مصابون فقط",
+     "سؤال المريض عن الأمراض المعدية قبل العلاج",
+     "تطبيق نفس الاحتياطات على كل مريض",
+     "استخدام جوانتي في الحالات المشتبهة بس"
+    ],
+    "answer": 2,
+    "why": "أغلب الحاملين للفيروسات من غير أعراض، فالتشخيص مش أداة وقاية؛ الاحتياطات لكل مريض.",
+    "qEn": "What do standard precautions mean:",
+    "whyEn": "Most carriers of the viruses have no symptoms, so diagnosis is not a means of prevention; the precautions are for every patient.",
+    "optionsEn": [
+     "Applying the precautions only to patients known to be infected",
+     "Asking the patient about infectious diseases before treatment",
+     "Applying the same precautions to every patient",
+     "Using gloves only in suspected cases"
+    ]
+   },
+   {
+    "q": "HIV في العيادة بينتقل إزاي:",
+    "options": [
+     "باللمس وبالهوا، وأي تعامل عادي مع المريض بينقل الفيروس",
+     "بأدوات سليمة بعد التعقيم، لأن التعقيم مش بيأثر على الفيروس",
+     "باللعاب فقط، والدم مش بينقل الفيروس خالص",
+     "بالدم وسوائل الجسم، وخطر الانتقال منخفض مع الاحتياطات"
+    ],
+    "answer": 3,
+    "why": "الطريق دم وسوائل جسم، والخطر المهني منخفض مع الالتزام بالاحتياطات القياسية؛ مش باللمس ولا بالهوا.",
+    "qEn": "How is HIV transmitted in the clinic:",
+    "whyEn": "The route is blood and body fluids, and the occupational risk is low with adherence to the standard precautions; it is not by touch and not through the air.",
+    "optionsEn": [
+     "By touch and through the air, and any ordinary contact with the patient transmits the virus",
+     "Through intact instruments after sterilisation, because sterilisation does not affect the virus",
+     "Through saliva only, and blood does not transmit the virus at all",
+     "By blood and body fluids, and the risk of transmission is low with precautions"
+    ]
+   },
+   {
+    "q": "في جملة «The virus stays latent in the ganglion»، الزمن بيقول إيه:",
+    "options": [
+     "حقيقة ثابتة (حاضر بسيط)",
+     "إجراء جاري دلوقتي (حاضر مستمر)",
+     "حدث بوقت محدد في الماضي",
+     "نتيجة مستمرة (مضارع تام)"
+    ],
+    "answer": 0,
+    "why": "الحاضر البسيط بيوصف حقيقة أو قاعدة ثابتة، وده اللي بيتقال عن سلوك الفيروس.",
+    "qEn": "In the sentence «The virus stays latent in the ganglion», what does the tense say:",
+    "whyEn": "The present simple describes a fact or a fixed rule, and that is what is said about the behaviour of the virus.",
+    "optionsEn": [
+     "A fixed fact (present simple)",
+     "An action in progress now (present continuous)",
+     "An event at a definite time in the past",
+     "A continuing result (present perfect)"
+    ]
+   },
+   {
+    "q": "أي جملة صح:",
+    "options": [
+     "The patient has left yesterday.",
+     "The patient left yesterday.",
+     "The patient is knowing the diagnosis.",
+     "The virus stay latent."
+    ],
+    "answer": 1,
+    "why": "وجود ظرف زمن ماضي محدد (yesterday) بيخرج الجملة من المضارع التام للماضي البسيط؛ وknow فعل حالة مابيجيش مستمر، وstay محتاجة s مع virus.",
+    "qEn": "Which sentence is correct:",
+    "whyEn": "The presence of a definite past time adverb (yesterday) takes the sentence out of the present perfect into the past simple; know is a state verb and is not used in the continuous, and stay needs s with virus.",
+    "optionsEn": [
+     "The patient has left yesterday.",
+     "The patient left yesterday.",
+     "The patient is knowing the diagnosis.",
+     "The virus stay latent."
+    ]
+   }
+  ],
+  "essays": [
+   {
+    "q": "قارن بين التهاب الكبد B وHIV من ناحية طريق الانتقال والاحتياط في العيادة.",
+    "a": "الاتنين بينتقلوا بالدم وسوائل الجسم، والاحتياط العملي واحد: تعقيم الأدوات اللي بتخترق الجلد، وتخلص آمن من الحاد، وجوانتي ونظارة عند احتمال الرشاش. الفرق إن B ليه تطعيم فعال وHIV لأ، وإن خطر الانتقال في العيادة منخفض جدًا مع الالتزام بالاحتياطات.",
+    "qEn": "Compare hepatitis B and HIV in the route of transmission and the precaution in the clinic.",
+    "aEn": "Both are transmitted by blood and body fluids, and the practical precaution is one: sterilising the instruments that penetrate the skin, safe disposal of the sharp, and gloves and glasses when a splash is possible. The difference is that B has an effective vaccine and HIV does not, and that the risk of transmission in the clinic is very low with adherence to the precautions."
+   },
+   {
+    "q": "اكتب جملتين عن العدوى: واحدة في الحاضر البسيط وواحدة في المضارع التام، واشرح ليه كل واحدة في الزمن ده.",
+    "a": "مثال: The virus stays latent in the nerve ganglion (حاضر بسيط لأنه حقيقة ثابتة عن سلوك الفيروس). The wound has healed (مضارع تام لأن النتيجة موجودة دلوقتي والوقت مش محدد).",
+    "qEn": "Write two sentences about infection: one in the present simple and one in the present perfect, and explain why each one is in that tense.",
+    "aEn": "Example: The virus stays latent in the nerve ganglion (present simple because it is a fixed fact about the behaviour of the virus). The wound has healed (present perfect because the result exists now and the time is not defined)."
+   }
+  ],
+  "terms": [
+   {
+    "ar": "الهربس البسيط",
+    "en": "Herpes simplex virus"
+   },
+   {
+    "ar": "كامن",
+    "en": "Latent"
+   },
+   {
+    "ar": "العقدة العصبية",
+    "en": "Nerve ganglion"
+   },
+   {
+    "ar": "النكس",
+    "en": "Recurrence"
+   },
+   {
+    "ar": "التهاب الكبد B",
+    "en": "Hepatitis B"
+   },
+   {
+    "ar": "التهاب الكبد C",
+    "en": "Hepatitis C"
+   },
+   {
+    "ar": "فيروس نقص المناعة البشري",
+    "en": "Human immunodeficiency virus (HIV)"
+   },
+   {
+    "ar": "الاحتياطات القياسية",
+    "en": "Standard precautions"
+   },
+   {
+    "ar": "العدوى العابرة",
+    "en": "Cross-infection",
+    "aliases": [
+     "انتقال العدوى"
+    ]
+   },
+   {
+    "ar": "الأدوات الحادة",
+    "en": "Sharps",
+    "aliases": [
+     "النفايات الحادة"
+    ]
+   },
+   {
+    "ar": "وخز الإبرة",
+    "en": "Needlestick injury"
+   },
+   {
+    "ar": "التعقيم",
+    "en": "Sterilisation"
+   },
+   {
+    "ar": "الحاضر البسيط",
+    "en": "Present simple"
+   },
+   {
+    "ar": "الحاضر المستمر",
+    "en": "Present continuous"
+   },
+   {
+    "ar": "المضارع التام",
+    "en": "Present perfect"
+   },
+   {
+    "ar": "فعل حالة",
+    "en": "State verb"
+   },
+   {
+    "ar": "رشاش",
+    "en": "Splatter"
+   }
+  ],
+  "sources": [
+   {
+    "title": "English for Dentistry (One) — Unit Three: Viruses in Dental Practice; Verb Tenses: Present Tenses",
+    "author": "Dr. Ahmed Abd El-Salam Edries",
+    "publisher": "Zagazig National University, Faculty of Dentistry",
+    "year": "2027",
+    "note": "الكتاب الرسمي للمقرر، وهو المصدر الوحيد للوحدة دي."
+   }
+  ],
+  "videos": [
+   {
+    "title": "English Grammar: All 4 Present Tenses",
+    "channel": "POC English",
+    "url": "https://www.youtube.com/watch?v=2BgjygvZ_vE",
+    "grammarOnlyNote": "بيشرح أزمنة المضارع، من غير قراءة الفيروسات في عيادة الأسنان."
+   }
+  ]
+ },
+ "english-ch04": {
+  "titleAr": "تجميل الأسنان: الفن والعلم والأزمنة الماضية",
+  "titleEn": "Cosmetic Dentistry: Art and Science, and the Past Tenses",
+  "deep": true,
+  "sections": [
+   {
+    "ar": "ليه الكلام ده مهم؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة دي عن طب الأسنان التجميلي: الإجراءات اللي بتغيّر شكل الأسنان والابتسامة، والفرق بينها وبين اللي بيصلّح الوظيفة. الفرق ده هو أول سؤال في الوحدة، وأول سؤال بيتلخبط فيه الطالب."
+     },
+     {
+      "t": "p",
+      "x": "والجزء اللغوي هو الأزمنة الماضية الأربعة: البسيط والمستمر والتام والتام المستمر. الأربعة بيتكلموا عن الماضي، واللي بيفرّقهم إزاي الحكاية بتتحكي: حاجة خلصت، ولا كانت شغالة، ولا خلصت قبل حاجة تانية."
+     },
+     {
+      "t": "p",
+      "x": "الحاجة والزمن بيتقابلو في جملة زي The patient had lost two incisors before the veneers were fitted."
+     }
+    ]
+   },
+   {
+    "ar": "الكلام ده بيطلب منك إيه",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "تطلع من الوحدة عارف الفرق بين التجميلي والترميمي، وعارف كل إجراء تجميلي بيعمل إيه وبيدخل على أنهي جزء من السن، وقادر تحكي عن حالة مريض بالأربع أزمنة الماضية."
+     },
+     {
+      "t": "p",
+      "x": "والأسئلة في الآخر على الاتنين: إجراء ولا مصطلح، وزمن جملة."
+     }
+    ]
+   },
+   {
+    "ar": "التجميلي ولا الترميمي",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "طب الأسنان الترميمي (restorative) هدفه يرجع الوظيفة والصحة: حشو ضرس متسوس، أو تاج على سن مكسور. طب الأسنان التجميلي (cosmetic) هدفه يغيّر الشكل: لون، أو ترتيب، أو خط الابتسامة."
+     },
+     {
+      "t": "p",
+      "x": "الحد بينهم مش حاد: تاج ممكن يبقى ترميمي وتجميلي في نفس الوقت. اللي بيحدد هو الهدف الأساسي من الإجراء، مش اسم الإجراء نفسه."
+     },
+     {
+      "t": "p",
+      "x": "الوظيفة = ترميمي، الشكل = تجميلي، وبعض الإجراءات في النص."
+     }
+    ]
+   },
+   {
+    "ar": "الفينير والحشو المركب",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الفينير (veneer) قشرة رقيقة بتتلزق على وش السن الأمامي عشان تغيّر لونه أو شكله. والحشو المركب (composite) مادة بلون السن بتتحط جوه السن أو عليه."
+     },
+     {
+      "t": "p",
+      "x": "الفرق العملي: الفينير بيغطي سطح السن، والحشو بيملأ جزء ناقص. والاتنين بيعتمدوا على المينا كسطح للالتصاق، فلو المينا اتآكلت أو اتشالت كتير، الخيارات بتضيق."
+     },
+     {
+      "t": "p",
+      "x": "الفينير غلاف، والحشو ترقيع، والاتنين بيحتاجوا مينا سليمة يلزقوا فيها."
+     }
+    ]
+   },
+   {
+    "ar": "التاج والزرع",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "التاج (crown) غطاء كامل بيغطي السن اللي فضل، والزرع (implant) جذر صناعي من التيتانيوم بيتحط في عظم الفك (jawbone) وبعدها بيتحط عليه تاج."
+     },
+     {
+      "t": "p",
+      "x": "التيتانيوم مش اختيار عشوائي: بيتقبله العظم (osseointegration)، وده اللي بيخلي الزرع يثبت. وده الفرق بين الزرع والطقم (denture) اللي بيقعد على اللثة."
+     },
+     {
+      "t": "p",
+      "x": "التاج بيغطي سن موجود، والزرع بيحل مكان جذر مخلوع."
+     }
+    ]
+   },
+   {
+    "ar": "التبييض وتغيّر اللون",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "تغيّر اللون (discoloration) ممكن يكون خارجي (staining) على السطح من الشاي والقهوة والدخان، أو داخلي جوه السن من صبغة أو إصابة قديمة أو دواء."
+     },
+     {
+      "t": "p",
+      "x": "التبييض (whitening/bleaching) بيشتغل على الصبغة، ونتيجته على التصبغ الخارجي أسرع من الداخلي. ولو السبب بنيوي (زي تلف المينا) فالتبييض مش الحل الأول."
+     },
+     {
+      "t": "p",
+      "x": "اعرف السبب الأول: خارجي ولا داخلي، وبعدها اختار الإجراء."
+     }
+    ]
+   },
+   {
+    "ar": "التقويم وتصحيح الشكل",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "التقويم (orthodontics) بيحرّك الأسنان عشان يرتّبها (alignment) ويصلّح تراكب أو فراغات. وتشكيل المينا (enamel shaping) بيغيّر حدود السن نفسه من غير ما يتحرك."
+     },
+     {
+      "t": "p",
+      "x": "الفرق إن التقويم بيشتغل على المكان، وتشكيل المينا بيشتغل على الشكل. وسن مكسور (chipped) ممكن يتصلّح بالحشو المركب أو بالفينير حسب حجم الكسر."
+     },
+     {
+      "t": "p",
+      "x": "التقويم مكان، والتشكيل شكل، والكسر حسب حجمه."
+     }
+    ]
+   },
+   {
+    "ar": "الماضي البسيط",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الماضي البسيط بيوصف فعل بدأ وخلص في وقت ماضي معروف: The dentist removed the decayed tooth yesterday. صيغته: الفعل + ed في المنتظم، والشكل التاني في الشاذ."
+     },
+     {
+      "t": "p",
+      "x": "وبيستعمل كمان لسلسلة أفعال ورا بعض (He examined, cleaned and filled the tooth)، ولعادة قديمة انتهت (When I was a child, I visited the clinic every month)."
+     },
+     {
+      "t": "p",
+      "x": "وقت معروف + فعل خلص = ماضي بسيط."
+     }
+    ]
+   },
+   {
+    "ar": "الماضي المستمر",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الماضي المستمر = was/were + الفعل + ing، وبيوصف فعل كان شغال في لحظة معينة في الماضي: The dentist was taking the impression when the light went out."
+     },
+     {
+      "t": "p",
+      "x": "وأشهر استخدام ليه إنه بيبقى الخلفية لحاجة تانية حصلت: الخلفية مستمر، والحدث اللي قطعها بسيط."
+     },
+     {
+      "t": "p",
+      "x": "خلفية جارية = مستمر، وحدث قطعها = بسيط."
+     }
+    ]
+   },
+   {
+    "ar": "الماضي التام والتام المستمر",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الماضي التام = had + التصريف التالت، وبيوصف فعل خلص قبل فعل تاني في الماضي: The patient had lost two incisors before the veneers were fitted. الترتيب هنا هو اللي بيهم، مش الوقت."
+     },
+     {
+      "t": "p",
+      "x": "والماضي التام المستمر = had been + الفعل + ing، وبيوصف فعل كان شغال لفترة قبل لحظة في الماضي: She had been wearing a denture for five years before the implants."
+     },
+     {
+      "t": "p",
+      "x": "التام بيقول «قبل»، والتام المستمر بيقول «كان شغال لفترة قبل»."
+     }
+    ]
+   },
+   {
+    "ar": "أخطاء شائعة في الأزمنة الماضية",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أشهر خطأ: استخدام الماضي التام من غير حاجة قبله، فالجملة تبقى فيها «قبل» ومفيش حاجة بعدها. والتاني: الماضي المستمر مع فعل حالة زي knew وhad."
+     },
+     {
+      "t": "p",
+      "x": "والتالت في الكتابة السريرية: الخلط بين الماضي البسيط والمضارع التام في نفس الفقرة، فالحالة بتبقى مرة «المريض راجع» ومرة «المريض كان راجع» من غير سبب."
+     },
+     {
+      "t": "p",
+      "x": "التام محتاج نقطة تانية يقارن بيها، وأفعال الحالة مابتيجيش مستمرة."
+     }
+    ]
+   },
+   {
+    "ar": "خريطة ذهنية للشابتر",
+    "blocks": [
+     {
+      "t": "mindmap",
+      "hub": {
+       "ar": "تجميل الأسنان: الفن والعلم والأزمنة الماضية",
+       "en": "Cosmetic Dentistry: Art and Science, and the Past Tenses"
+      },
+      "branches": [
+       {
+        "ar": "ليه الكلام ده مهم؟",
+        "en": "Why this matters",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "الحاجة والزمن بيتقابلو في جملة زي The patient had lost two incisors before the veneers were fitted.",
+          "en": "The subject and the tense come together in a sentence such as The patient had lost two incisors before the veneers were fitted."
+         }
+        ]
+       },
+       {
+        "ar": "الكلام ده بيطلب منك إيه",
+        "en": "What this lecture asks of you",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "والأسئلة في الآخر على الاتنين: إجراء ولا مصطلح، وزمن جملة.",
+          "en": "The questions at the end test both areas: a procedure or term, and the tense of a sentence."
+         }
+        ]
+       },
+       {
+        "ar": "التجميلي ولا الترميمي",
+        "en": "Cosmetic and restorative",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "الوظيفة = ترميمي، الشكل = تجميلي، وبعض الإجراءات في النص.",
+          "en": "Function is restorative, appearance is cosmetic, and some procedures fall somewhere in between."
+         }
+        ]
+       },
+       {
+        "ar": "الفينير والحشو المركب",
+        "en": "Veneers and composite",
+        "color": "#3f7a74",
+        "items": [
+         {
+          "ar": "الفينير غلاف، والحشو ترقيع، والاتنين بيحتاجوا مينا سليمة يلزقوا فيها.",
+          "en": "A veneer is a cover, a filling is a repair, and both need sound enamel to stay in place."
+         }
+        ]
+       },
+       {
+        "ar": "التاج والزرع",
+        "en": "Crowns and implants",
+        "color": "#a8452f",
+        "items": [
+         {
+          "ar": "التاج بيغطي سن موجود، والزرع بيحل مكان جذر مخلوع.",
+          "en": "A crown covers an existing tooth; an implant replaces a root that has been lost."
+         }
+        ]
+       },
+       {
+        "ar": "التبييض وتغيّر اللون",
+        "en": "Whitening and discoloration",
+        "color": "#6a5a8a",
+        "items": [
+         {
+          "ar": "اعرف السبب الأول: خارجي ولا داخلي، وبعدها اختار الإجراء.",
+          "en": "Find the cause first, extrinsic or intrinsic, and then choose the procedure."
+         }
+        ]
+       },
+       {
+        "ar": "التقويم وتصحيح الشكل",
+        "en": "Orthodontics and shaping",
+        "color": "#8a5a2a",
+        "items": [
+         {
+          "ar": "التقويم مكان، والتشكيل شكل، والكسر حسب حجمه.",
+          "en": "Position is orthodontics, form is shaping, and a chip is treated according to its size."
+         }
+        ]
+       },
+       {
+        "ar": "الماضي البسيط",
+        "en": "The simple past",
+        "color": "#3a6b4a",
+        "items": [
+         {
+          "ar": "وقت معروف + فعل خلص = ماضي بسيط.",
+          "en": "A known time and a completed action call for the simple past."
+         }
+        ]
+       },
+       {
+        "ar": "الماضي المستمر",
+        "en": "The past continuous",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "خلفية جارية = مستمر، وحدث قطعها = بسيط.",
+          "en": "A background action in progress is continuous; the event that cuts across it is simple."
+         }
+        ]
+       },
+       {
+        "ar": "الماضي التام والتام المستمر",
+        "en": "The past perfect and past perfect continuous",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "التام بيقول «قبل»، والتام المستمر بيقول «كان شغال لفترة قبل».",
+          "en": "The perfect says before, and the perfect continuous says that something continued for a period before."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "url": "images/english/ch04-fig1.webp",
+    "section": 3,
+    "caption": "حالة تجميلية قبل وبعد: الإطار العلوي للأسنان قبل العلاج، والسفلي بعد تركيب قشور (veneer) خزفية على الأسنان الأمامية، وهو الفرق الذي يشرحه الشابتر بين التجميلي والترميمي.",
+    "credit": "Yvul · CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Faccette_estetiche_confronto_prima_e_dopo.jpg",
+    "license": "CC BY-SA 4.0",
+    "key": [],
+    "drawn": false,
+    "labels": [],
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch04-01-inlay-on-model.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Inlay_on_model.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "AmirAttallah",
+    "caption": "حشوة إنلاي على نموذج جبسي: الترميم يُصنع خارج الفم ثم يُثبَّت في التجويف.",
+    "section": 4,
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch04-02-crown-implant.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Single_crown_implant.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Coronation Dental Specialty Group",
+    "caption": "زرعة مع دعامتها والتاج الذي يجلس عليها، كل جزء مسمّى.",
+    "section": 5,
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch04-03-shade-guide.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:VITA_shade_guide.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Matthew Ferguson 57",
+    "caption": "مقياس ألوان: الطبيب يضعه بجانب السن ليختار اللون.",
+    "section": 6,
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch04-04-braces.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Orthobraces_-_dental_braces_lower_upper_jaw.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "MAKY.OREL",
+    "caption": "تقويم ثابت على الأسنان العلوية والسفلية: الحواجز والسلك الذي يحرك الأسنان.",
+    "section": 7,
+    "section_index": 0
+   }
+  ],
+  "quiz": [
+   {
+    "q": "إيه اللي بيفرّق طب الأسنان التجميلي عن الترميمي:",
+    "options": [
+     "نوع المادة المستخدمة",
+     "سن المريض",
+     "الهدف: الشكل ضد الوظيفة",
+     "مكان العيادة"
+    ],
+    "answer": 2,
+    "why": "التجميلي هدفه الشكل، والترميمي هدفه الوظيفة والصحة، وبعض الإجراءات زي التاج بتخدم الاتنين.",
+    "qEn": "What distinguishes cosmetic dentistry from restorative dentistry:",
+    "whyEn": "Cosmetic dentistry aims at appearance, and restorative dentistry aims at function and health, and some procedures such as a crown serve both.",
+    "optionsEn": [
+     "The type of material used",
+     "The age of the patient",
+     "The aim: appearance against function",
+     "The location of the clinic"
+    ]
+   },
+   {
+    "q": "الفينير بيغطي إيه في السن:",
+    "options": [
+     "جذر السن المخلوع",
+     "السن كله من فوق لتحت",
+     "عظم الفك حوالين الجذر",
+     "وش السن الأمامي (سطحه)"
+    ],
+    "answer": 3,
+    "why": "الفينير قشرة بتتلزق على وش السن الأمامي؛ اللي بيغطي السن كله هو التاج، واللي بيحل مكان الجذر هو الزرع.",
+    "qEn": "What does a veneer cover on the tooth:",
+    "whyEn": "A veneer is a shell that is bonded to the front surface of the anterior tooth; the one that covers the whole tooth is the crown, and the one that takes the place of the root is the implant.",
+    "optionsEn": [
+     "The root of the extracted tooth",
+     "The whole tooth from top to bottom",
+     "The jaw bone around the root",
+     "The front surface of the anterior tooth (its surface)"
+    ]
+   },
+   {
+    "q": "الزرع بيتثبت في العظم ليه:",
+    "options": [
+     "لأن التيتانيوم بيقبله العظم (osseointegration)",
+     "لأنه بيلزق بالجير اللي على سطح الزرعة ويثبت بيه",
+     "لأنه بيثبت بالغراء اللي بيحطوه على الزرعة قبل التركيب",
+     "لأنه بيقعد على اللثة، واللثة هي اللي بتمسكه في مكانه"
+    ],
+    "answer": 0,
+    "why": "التيتانيوم بيقبله العظم فيندمج معاه؛ الطقم هو اللي بيقعد على اللثة.",
+    "qEn": "Why does the implant become fixed in the bone:",
+    "whyEn": "Titanium is accepted by the bone, which fuses with it; it is the denture that sits on the gum.",
+    "optionsEn": [
+     "Because titanium is accepted by the bone (osseointegration)",
+     "Because it sticks to the calculus on the implant surface and is held by it",
+     "Because it is fixed with glue applied to the implant before placement",
+     "Because it sits on the gum, and the gum is what holds it in place"
+    ]
+   },
+   {
+    "q": "«The dentist was taking the impression when the light went out»: إيه وظيفة الماضي المستمر هنا:",
+    "options": [
+     "حدث خلص قبل حدث تاني",
+     "خلفية كانت شغالة وحدث قطعها",
+     "عادة قديمة انتهت",
+     "خطة للمستقبل"
+    ],
+    "answer": 1,
+    "why": "المستمر بيبقى الخلفية الجارية، والبسيط (went out) هو الحدث اللي قطعها.",
+    "qEn": "«The dentist was taking the impression when the light went out» — what is the function of the past continuous here:",
+    "whyEn": "The continuous is the background in progress, and the simple (went out) is the event that interrupted it.",
+    "optionsEn": [
+     "An event that finished before another event",
+     "A background that was going on and an event interrupted it",
+     "An old habit that ended",
+     "A plan for the future"
+    ]
+   },
+   {
+    "q": "أي جملة فيها ترتيب زمني صح بين حدثين في الماضي:",
+    "options": [
+     "The patient lost two teeth before the veneers had fitted.",
+     "The patient has lost two teeth before the veneers were fitted.",
+     "The patient had lost two teeth before the veneers were fitted.",
+     "The patient was losing two teeth before the veneers fit."
+    ],
+    "answer": 2,
+    "why": "الحدث الأسبق بياخد الماضي التام (had lost) واللي بعده ماضي بسيط (were fitted).",
+    "qEn": "Which sentence has a correct time order between two events in the past:",
+    "whyEn": "The earlier event takes the past perfect (had lost) and the one after it the past simple (were fitted).",
+    "optionsEn": [
+     "The patient lost two teeth before the veneers had fitted.",
+     "The patient has lost two teeth before the veneers were fitted.",
+     "The patient had lost two teeth before the veneers were fitted.",
+     "The patient was losing two teeth before the veneers fit."
+    ]
+   },
+   {
+    "q": "تغيّر لون السن الداخلي (intrinsic) سببه إيه:",
+    "options": [
+     "شاي وقهوة على السطح، والصبغة بتتشرب جوه السن مع الوقت",
+     "دخان، لأن التدخين بيصبغ السن من جوه مع الوقت",
+     "عدم استخدام فرشاة، لأن الأكل بيفضل على السن ويصبغه من جوه",
+     "صبغة أو إصابة قديمة أو دواء جوه السن"
+    ],
+    "answer": 3,
+    "why": "الخارجي (extrinsic) على السطح من الشاي والقهوة والدخان، والداخلي جوه السن من صبغة أو إصابة أو دواء.",
+    "qEn": "What causes intrinsic discolouration of the tooth:",
+    "whyEn": "Extrinsic discolouration is on the surface from tea, coffee and smoke, and intrinsic is inside the tooth from pigment, an injury or a drug.",
+    "optionsEn": [
+     "Tea and coffee on the surface, and the stain soaks into the tooth over time",
+     "Smoke, because smoking stains the tooth from the inside over time",
+     "Not using a brush, because food stays on the tooth and stains it from the inside",
+     "Pigment, an old injury or a drug inside the tooth"
+    ]
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح الفرق بين الفينير والتاج والزرع من ناحية الجزء اللي كل واحد بيغطيه أو بيحلّه.",
+    "a": "الفينير قشرة بتغطي وش السن الأمامي وبتغيّر لونه أو شكله. التاج غطاء كامل بيغطي السن اللي فضل بعد التحضير. الزرع جذر صناعي من التيتانيوم بيتحط في عظم الفك وبعدها بيتحط عليه تاج. يعني الفينير سطح، والتاج غلاف كامل، والزرع بديل للجذر.",
+    "qEn": "Explain the difference between the veneer, the crown and the implant in the part that each one covers or replaces.",
+    "aEn": "The veneer is a shell that covers the face of the front tooth and changes its colour or its shape. The crown is a complete cover that covers the tooth that remains after preparation. The implant is an artificial root of titanium that is placed in the jaw bone and then a crown is placed on it. That is, the veneer is a surface, the crown is a complete cover, and the implant is a replacement for the root."
+   },
+   {
+    "q": "اكتب جملتين عن حالة مريض: واحدة بالماضي المستمر وواحدة بالماضي التام، واشرح ليه كل واحدة في الزمن ده.",
+    "a": "مثال: The dentist was taking the impression when the light went out (المستمر للخلفية الجارية، والبسيط للحدث اللي قطعها). The patient had lost two incisors before the veneers were fitted (التام للحدث الأسبق، والبسيط للحدث اللي بعده).",
+    "qEn": "Write two sentences about a patient case: one in the past continuous and one in the past perfect, and explain why each one is in that tense.",
+    "aEn": "Example: The dentist was taking the impression when the light went out (the continuous for the running background, and the simple for the event that interrupted it). The patient had lost two incisors before the veneers were fitted (the perfect for the earlier event, and the simple for the event after it)."
+   }
+  ],
+  "terms": [
+   {
+    "ar": "طب الأسنان التجميلي",
+    "en": "Cosmetic dentistry"
+   },
+   {
+    "ar": "علم الجمال",
+    "en": "Aesthetics"
+   },
+   {
+    "ar": "ابتسامة جديدة",
+    "en": "Smile makeover"
+   },
+   {
+    "ar": "طب الأسنان الترميمي",
+    "en": "Restorative dentistry"
+   },
+   {
+    "ar": "التعويضات السنية",
+    "en": "Dental prosthetics"
+   },
+   {
+    "ar": "تغيّر اللون",
+    "en": "Discoloration"
+   },
+   {
+    "ar": "تصبغ",
+    "en": "Staining"
+   },
+   {
+    "ar": "تبييض الأسنان",
+    "en": "Teeth whitening (bleaching)"
+   },
+   {
+    "ar": "قشرة الأسنان",
+    "en": "Veneer"
+   },
+   {
+    "ar": "مادة مركبة",
+    "en": "Composite material"
+   },
+   {
+    "ar": "زراعة الأسنان",
+    "en": "Dental implant"
+   },
+   {
+    "ar": "تيتانيوم",
+    "en": "Titanium"
+   },
+   {
+    "ar": "عظم الفك",
+    "en": "Jawbone"
+   },
+   {
+    "ar": "تاج",
+    "en": "Dental crown (cap)"
+   },
+   {
+    "ar": "طقم أسنان",
+    "en": "Denture"
+   },
+   {
+    "ar": "تجميل السن بالحشو",
+    "en": "Tooth bonding"
+   },
+   {
+    "ar": "تشكيل المينا",
+    "en": "Enamel shaping"
+   },
+   {
+    "ar": "تقويم الأسنان",
+    "en": "Orthodontics"
+   },
+   {
+    "ar": "ترتيب الأسنان",
+    "en": "Alignment"
+   },
+   {
+    "ar": "سن مكسور",
+    "en": "Chipped tooth"
+   },
+   {
+    "ar": "الماضي البسيط",
+    "en": "Simple past"
+   },
+   {
+    "ar": "الماضي المستمر",
+    "en": "Past continuous"
+   },
+   {
+    "ar": "الماضي التام",
+    "en": "Past perfect"
+   }
+  ],
+  "sources": [
+   {
+    "title": "English for Dentistry (One) — Unit Four: Cosmetic Dentistry: Art and Science; Past Tenses in English",
+    "author": "Dr. Ahmed Abd El-Salam Edries",
+    "publisher": "Zagazig National University, Faculty of Dentistry",
+    "year": "2027",
+    "note": "الكتاب الرسمي للمقرر، وهو المصدر الوحيد للوحدة دي."
+   }
+  ],
+  "videos": [
+   {
+    "title": "English Grammar in 15 Minutes: All About Past Tenses",
+    "channel": "POC English",
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=92foCQ5bT2w",
+    "gap": "الأزمنة بس؛ مفيش مفردات طب الأسنان التجميلي."
+   }
+  ]
+ },
+ "english-ch05": {
+  "video": {
+   "title": "ALL FUTURE Verb Tenses: Simple, Progressive, Perfect and Perfect Continuous 50 examples + Diagrams",
+   "channel": "English Speaking 360",
+   "url": "https://www.youtube.com/watch?v=sK1SPkLZz2Q"
+  },
+  "titleAr": "الفراعنة: أول جراحي أسنان والأزمنة المستقبلة",
+  "titleEn": "Pharaohs: The First Dental Surgeons, and the Future Tenses",
+  "deep": true,
+  "sections": [
+   {
+    "ar": "ليه الكلام ده مهم؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة دي بتحكي بداية المهنة اللي إنت داخل عليها: طب الأسنان في مصر القديمة، من أقدم إشارات لتركيب أسنان بديلة، لمعجون من ملح صخري وزهرة سوسن وفلفل ونعناع، لجسور أسنان، لطبيب اسمه معروف في التاريخ."
+     },
+     {
+      "t": "p",
+      "x": "والجزء اللغوي هو الأزمنة المستقبلة الأربعة: will، وwill be + ing، وwill have + التصريف التالت، وwill have been + ing. الأربعة عن المستقبل، واللي بيفرّقهم علاقة الفعل بنقطة في المستقبل."
+     },
+     {
+      "t": "p",
+      "x": "الماضي والحاضر والمستقبل بيتقابلو في جملة واحدة عن المهنة: Dentistry began in Egypt, it is changing now, and it will change again."
+     }
+    ]
+   },
+   {
+    "ar": "الكلام ده بيطلب منك إيه",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "تطلع من الوحدة عارف ثلاث حاجات عن مصر القديمة (بدايات التركيب، أدوات التنظيف، والدليل الأثري)، وعارف اسم أقدم طبيب أسنان معروف، وقادر تتكلم عن المستقبل بالأربع صيغ."
+     },
+     {
+      "t": "p",
+      "x": "والأسئلة في الآخر على الاتنين: حقيقة تاريخية، وزمن جملة."
+     }
+    ]
+   },
+   {
+    "ar": "بدايات طب الأسنان في مصر",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة بتقول إن العناية الأساسية بالأسنان كانت موجودة في مصر القديمة، وإن فيه ادعاءات إن أقدم أمثلة طب الأسنان ترجع لحد 7500 قبل الميلاد، لما المصريين استخدموا أسنان بديلة مكان الأسنان المفقودة."
+     },
+     {
+      "t": "p",
+      "x": "كلمة «ادعاءات» هنا مهمة: ده تاريخ قديم والدليل أثري، فالوحدة نفسها بتقدمه كادعاء مش كحقيقة مؤكدة. والطالب اللي بيكتب «أول طب أسنان في التاريخ» من غير التحفظ ده بيبالغ."
+     },
+     {
+      "t": "p",
+      "x": "أقدم الإشارات ترجع لـ7500 قبل الميلاد، والوحدة بتقدمها كادعاء."
+     }
+    ]
+   },
+   {
+    "ar": "معجون الأسنان المصري",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المصريون القدماء، وخصوصًا الفراعنة والأغنياء، كانوا بيهتموا بالنظافة وصحة الفم، وجرّبوا شكل مبكر من معجون الأسنان: ملح صخري، وزهرة سوسن مجففة، وفلفل، ونعناع، بيتطحنوا بودرة ناعمة أو معجون ويتخلطوا بقليل من الماء."
+     },
+     {
+      "t": "p",
+      "x": "الملاحظة العملية: المكونات دي كاشطة ومطهّرة أكتر منها منظفة بالمعنى الحديث، لكنها بتوريك إن الفكرة نفسها قديمة جدًا."
+     },
+     {
+      "t": "p",
+      "x": "ملح وزهرة سوسن وفلفل ونعناع: أقدم تركيبة معجون في الوحدة."
+     }
+    ]
+   },
+   {
+    "ar": "الجسور والأسنان البديلة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المصريون القدماء بيتحسب لهم تطوير واستخدام بعض من أقدم جسور الأسنان، اللي كانت بتعوّض الأسنان اللي بتضيع. وفيه كمان استخدام لأسنان بديلة بدل المفقودة."
+     },
+     {
+      "t": "p",
+      "x": "ودي بداية فكرة التعويض: مش بس علاج الألم، لكن رجوع الشكل والوظيفة. وهي نفس الفكرة اللي بتكمل بعد آلاف السنين في التاج والزرع اللي في الوحدة اللي فاتت."
+     },
+     {
+      "t": "p",
+      "x": "الجسور والأسنان البديلة: أقدم شكل من التعويض."
+     }
+    ]
+   },
+   {
+    "ar": "التآكل: مشكلة مصر القديمة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أشهر مشكلة سنية في مصر القديمة كانت التآكل (attrition)، وسببه طبيعة الأكل الخشن اللي كان فيه حبيبات رمل ومواد صلبة. وعلماء الآثار لقوا جماجم وفكوك في المدافن فيها علامات تآكل شديد."
+     },
+     {
+      "t": "p",
+      "x": "الفرق المهم: التآكل ده ميكانيكي (احتكاك)، مش التسوس ولا التآكل الحمضي (erosion) اللي اتكلمنا عنه في وحدة تانية. السبب هنا حبيبات صلبة في الأكل."
+     },
+     {
+      "t": "p",
+      "x": "attrition = احتكاك ميكانيكي بالأكل الخشن، مش حمض ولا بكتيريا."
+     }
+    ]
+   },
+   {
+    "ar": "معرفناش منين؟ الدليل",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الدليل جاي من ترجمة النقوش الهيروغليفية اللي اتلقت في المقابر، ومن الفكوك والجماجم نفسها. يعني المصدر مش حكاية، هو نقش وأثر."
+     },
+     {
+      "t": "p",
+      "x": "وده اللي بيخلي طب الأسنان المصري القديم مادة بتتدرس: عندنا اسم، وعندنا أداة، وعندنا نص."
+     },
+     {
+      "t": "p",
+      "x": "الدليل نقش وأثر، مش رواية."
+     }
+    ]
+   },
+   {
+    "ar": "أقدم طبيب أسنان معروف",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة بتقول إن حسي رع (Hesy-Re) بيتحسب غالبًا أقدم طبيب أسنان معروف. كان موظف مصري كبير، وعاش في عصر الأسرة التالتة تقريبًا، وكان بيخدم الفرعون وبلاطه."
+     },
+     {
+      "t": "p",
+      "x": "والنقش اللي بيوصفه فيه لقب «الأكبر بين اللي بيتعاملوا مع الأسنان». والمكانة دي بتوريك إن المهنة كانت محترمة في المجتمع المصري القديم مش حرفة صغيرة."
+     },
+     {
+      "t": "p",
+      "x": "حسي رع: أقدم اسم معروف، ولقبه «الأكبر بين اللي بيتعاملوا مع الأسنان»."
+     }
+    ]
+   },
+   {
+    "ar": "المستقبل البسيط",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المستقبل البسيط = will + الفعل الأساسي، وبيوصف قرار أو توقع أو وعد: I will visit my uncle tomorrow. و«going to» بتستعمل للنية اللي اتقررت قبل الكلام."
+     },
+     {
+      "t": "p",
+      "x": "الفرق العملي: will قرار لحظي أو توقع، وgoing to خطة موجودة بالفعل. والاتنين مستقبل بسيط في المعنى."
+     },
+     {
+      "t": "p",
+      "x": "will للقرار والتوقع، going to للخطة."
+     }
+    ]
+   },
+   {
+    "ar": "المستقبل المستمر",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المستقبل المستمر = will be + الفعل + ing، وبيوصف فعل هيبقى شغال في لحظة معينة في المستقبل: At 10 a.m. tomorrow, the dentist will be taking the impression."
+     },
+     {
+      "t": "p",
+      "x": "استخدامه العملي في العيادة إنه بيوصف إجراء جاري في وقت متفق عليه، مش وعد إنه هيحصل."
+     },
+     {
+      "t": "p",
+      "x": "will be + ing = شغال في لحظة مستقبلية."
+     }
+    ]
+   },
+   {
+    "ar": "المستقبل التام والتام المستمر",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المستقبل التام = will have + التصريف التالت، وبيوصف فعل هيخلص قبل نقطة في المستقبل: By next month, the patient will have finished the implant course."
+     },
+     {
+      "t": "p",
+      "x": "والمستقبل التام المستمر = will have been + الفعل + ing، وبيوصف فعل هيكون شغال لفترة لحد نقطة في المستقبل: By June, she will have been wearing the aligners for a year."
+     },
+     {
+      "t": "p",
+      "x": "التام بيقول «هيخلص قبل»، والتام المستمر بيقول «هيكون شغال لحد»."
+     }
+    ]
+   },
+   {
+    "ar": "أخطاء شائعة في المستقبل",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أشهر خطأ: will مع if في الشرط (If it will rain): الشرط بياخد حاضر بسيط والتاني بياخد will. والتاني: will + ing من غير be (will taking)."
+     },
+     {
+      "t": "p",
+      "x": "والتالت: استخدام المستقبل في جملة زمنية بعد when أو until، والصح إن الجملة الزمنية بتاخد حاضر: When the crown is ready, we will fit it."
+     },
+     {
+      "t": "p",
+      "x": "بعد if وwhen وuntil: حاضر مش مستقبل."
+     }
+    ]
+   },
+   {
+    "ar": "خريطة ذهنية للشابتر",
+    "blocks": [
+     {
+      "t": "mindmap",
+      "hub": {
+       "ar": "الفراعنة: أول جراحي أسنان والأزمنة المستقبلة",
+       "en": "Pharaohs: The First Dental Surgeons, and the Future Tenses"
+      },
+      "branches": [
+       {
+        "ar": "ليه الكلام ده مهم؟",
+        "en": "Why this matters",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "الماضي والحاضر والمستقبل بيتقابلو في جملة واحدة عن المهنة: Dentistry began in Egypt, it is changing now, and it will change again.",
+          "en": "Past, present and future come together in one sentence about the profession: Dentistry began in Egypt, it is changing now, and it will change again."
+         }
+        ]
+       },
+       {
+        "ar": "الكلام ده بيطلب منك إيه",
+        "en": "What this lecture asks of you",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "والأسئلة في الآخر على الاتنين: حقيقة تاريخية، وزمن جملة.",
+          "en": "The questions at the end test both a historical fact and the tense of a sentence."
+         }
+        ]
+       },
+       {
+        "ar": "بدايات طب الأسنان في مصر",
+        "en": "The beginnings of dentistry in Egypt",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "أقدم الإشارات ترجع لـ7500 قبل الميلاد، والوحدة بتقدمها كادعاء.",
+          "en": "The earliest indications date back to 7500 BC, and the unit presents them as a claim."
+         }
+        ]
+       },
+       {
+        "ar": "معجون الأسنان المصري",
+        "en": "The Egyptian toothpaste",
+        "color": "#3f7a74",
+        "items": [
+         {
+          "ar": "ملح وزهرة سوسن وفلفل ونعناع: أقدم تركيبة معجون في الوحدة.",
+          "en": "Salt, iris, pepper and mint: the oldest paste in the unit."
+         }
+        ]
+       },
+       {
+        "ar": "الجسور والأسنان البديلة",
+        "en": "Bridges and replacement teeth",
+        "color": "#a8452f",
+        "items": [
+         {
+          "ar": "الجسور والأسنان البديلة: أقدم شكل من التعويض.",
+          "en": "Bridges and replacement teeth are the earliest forms of restoration."
+         }
+        ]
+       },
+       {
+        "ar": "التآكل: مشكلة مصر القديمة",
+        "en": "Attrition: the Egyptian problem",
+        "color": "#6a5a8a",
+        "items": [
+         {
+          "ar": "attrition = احتكاك ميكانيكي بالأكل الخشن، مش حمض ولا بكتيريا.",
+          "en": "Attrition is mechanical wear from coarse food, not acid and not bacteria."
+         }
+        ]
+       },
+       {
+        "ar": "معرفناش منين؟ الدليل",
+        "en": "How we know: the evidence",
+        "color": "#8a5a2a",
+        "items": [
+         {
+          "ar": "الدليل نقش وأثر، مش رواية.",
+          "en": "The evidence is an inscription and a specimen, not a narrative."
+         }
+        ]
+       },
+       {
+        "ar": "أقدم طبيب أسنان معروف",
+        "en": "The earliest known dentist",
+        "color": "#3a6b4a",
+        "items": [
+         {
+          "ar": "حسي رع: أقدم اسم معروف، ولقبه «الأكبر بين اللي بيتعاملوا مع الأسنان».",
+          "en": "Hesy-Re is the earliest known name, and his title is the greatest of those who deal with teeth."
+         }
+        ]
+       },
+       {
+        "ar": "المستقبل البسيط",
+        "en": "The simple future",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "will للقرار والتوقع، going to للخطة.",
+          "en": "Will for a decision or prediction, going to for a plan."
+         }
+        ]
+       },
+       {
+        "ar": "المستقبل المستمر",
+        "en": "The future continuous",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "will be + ing = شغال في لحظة مستقبلية.",
+          "en": "Will be with ing describes what will be in progress at a future moment."
+         }
+        ]
+       },
+       {
+        "ar": "المستقبل التام والتام المستمر",
+        "en": "The future perfect and future perfect continuous",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "التام بيقول «هيخلص قبل»، والتام المستمر بيقول «هيكون شغال لحد».",
+          "en": "The perfect says will have finished before, while the perfect continuous says will have been running until then."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "url": "images/english/ch05-fig1.webp",
+    "section": 8,
+    "caption": "لوحة حسي رع الخشبية في المتحف المصري بالقاهرة: الوجه بالبروفيل من عصر الأسرة التالتة، وحسي رع هو اللي بيتحسب أقدم طبيب أسنان معروف في التاريخ، وألقابه منقوشة على لوحاته.",
+    "credit": "Djehouty · CC BY-SA 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Hesire_06.jpg",
+    "license": "CC BY-SA 4.0",
+    "key": [],
+    "drawn": false,
+    "labels": [],
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch05-01-hesy-ra.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hesy-Ra_CG1426_c.jpg",
+    "license": "Public domain",
+    "credit": "Hesy-Ra_CG1426.jpg: User:GDK: James Edward Quibell († 5. Juni 1935) de",
+    "caption": "نقش حسي رع من مقبرته في سقارة، أقدم اسم مسجّل بلقب طبيب أسنان.",
+    "section": 7,
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch05-02-edwin-smith-papyrus.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edwin_Smith_Papyrus_v2.jpg",
+    "license": "Public domain",
+    "credit": "Jeff Dahl",
+    "caption": "بردية إدوين سميث: النص الجراحي الذي يسجّل كيف كان المصريون يفحصون الإصابات ويعالجونها.",
+    "section": 7,
+    "section_index": 0
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أقدم إشارات طب الأسنان في مصر القديمة بترجع لحد إمتى حسب الوحدة:",
+    "options": [
+     "7500 قبل الميلاد",
+     "3000 قبل الميلاد",
+     "1000 قبل الميلاد",
+     "500 ميلادي"
+    ],
+    "answer": 0,
+    "why": "الوحدة بتقول إن فيه ادعاءات إن أقدم أمثلة طب الأسنان ترجع لـ7500 قبل الميلاد، وبتقدمها كادعاء مش حقيقة مؤكدة.",
+    "qEn": "To when do the oldest indications of dentistry in ancient Egypt go back, according to the unit:",
+    "whyEn": "The unit says that there are claims that the oldest examples of dentistry go back to 7500 BC, and it presents them as a claim, not an established fact.",
+    "optionsEn": [
+     "7500 BC",
+     "3000 BC",
+     "1000 BC",
+     "500 AD"
+    ]
+   },
+   {
+    "q": "معجون الأسنان المصري القديم كان فيه إيه:",
+    "options": [
+     "صابون وماء ورد، وده كان أول معجون اتصنع في مصر القديمة",
+     "ملح صخري وزهرة سوسن مجففة وفلفل ونعناع",
+     "فحم وحليب، وده كان أول معجون اتصنع في مصر القديمة",
+     "عسل وليمون، وده كان أول معجون اتصنع في مصر القديمة"
+    ],
+    "answer": 1,
+    "why": "التركيبة المذكورة في الوحدة: ملح صخري، زهرة سوسن مجففة، فلفل، نعناع، بتتطحن وتتخلط بقليل من مية.",
+    "qEn": "What did the ancient Egyptian toothpaste contain:",
+    "whyEn": "The mixture mentioned in the unit: rock salt, dried iris flower, pepper and mint, ground and mixed with a little water.",
+    "optionsEn": [
+     "Soap and rose water, and that was the first toothpaste made in ancient Egypt",
+     "Rock salt, dried iris flower, pepper and mint",
+     "Charcoal and milk, and that was the first toothpaste made in ancient Egypt",
+     "Honey and lemon, and that was the first toothpaste made in ancient Egypt"
+    ]
+   },
+   {
+    "q": "أشهر مشكلة سنية في مصر القديمة كانت إيه:",
+    "options": [
+     "التسوس بسبب السكر",
+     "التآكل الحمضي من المشروبات",
+     "التآكل (attrition) بسبب أكل خشن فيه رمل",
+     "التهاب اللثة من التدخين"
+    ],
+    "answer": 2,
+    "why": "الوحدة بتقول attrition، وسببه طبيعة الأكل الخشن اللي فيه حبيبات رمل ومواد صلبة؛ ده تآكل ميكانيكي مش حمضي.",
+    "qEn": "What was the most famous dental problem in ancient Egypt:",
+    "whyEn": "The unit says attrition, and its cause was the nature of the coarse food, which contained grains of sand and hard material; that is mechanical wear, not acid erosion.",
+    "optionsEn": [
+     "Caries, because of sugar",
+     "Acid erosion from drinks",
+     "Attrition, because of a coarse diet containing sand",
+     "Inflammation of the gums from smoking"
+    ]
+   },
+   {
+    "q": "مين أقدم طبيب أسنان معروف في الوحدة:",
+    "options": [
+     "أبقراط، وهو أقدم طبيب أسنان معروف في الوحدة",
+     "ابن سينا، وهو أقدم طبيب أسنان معروف في الوحدة",
+     "هيرودوت، وهو أقدم طبيب أسنان معروف في الوحدة",
+     "حسي رع (Hesy-Re)"
+    ],
+    "answer": 3,
+    "why": "الوحدة بتقول إن حسي رع بيتحسب غالبًا أقدم طبيب أسنان معروف، ولقبه «الأكبر بين اللي بيتعاملوا مع الأسنان».",
+    "qEn": "Who is the oldest known dentist in the unit:",
+    "whyEn": "The unit says that Hesy-Re is often considered the oldest known dentist, and his title was the greatest of those who deal with the teeth.",
+    "optionsEn": [
+     "Hippocrates, and he is the oldest known dentist in the unit",
+     "Ibn Sina, and he is the oldest known dentist in the unit",
+     "Herodotus, and he is the oldest known dentist in the unit",
+     "Hesy-Re"
+    ]
+   },
+   {
+    "q": "في جملة «By next month, the patient will have finished the implant course»، الزمن بيقول إيه:",
+    "options": [
+     "الفعل هيخلص قبل نقطة في المستقبل (مستقبل تام)",
+     "الفعل هيكون شغال ومستمر في لحظة مستقبلية، زي المستقبل المستمر",
+     "قرار اتاخد دلوقتي، والزمن ده بيوصف القرار مش الفعل",
+     "خطة موجودة بالفعل، والزمن ده بيوصف الخطة مش الفعل"
+    ],
+    "answer": 0,
+    "why": "will have + التصريف التالت = مستقبل تام، وبيوصف فعل هيخلص قبل نقطة في المستقبل (by next month).",
+    "qEn": "In the sentence «By next month, the patient will have finished the implant course», what does the tense say:",
+    "whyEn": "will have plus the past participle is the future perfect, and it describes an action that will be finished before a point in the future (by next month).",
+    "optionsEn": [
+     "The action will be finished before a point in the future (future perfect)",
+     "The verb will be running and ongoing at a future moment, like the future continuous",
+     "A decision taken now, and this tense describes the decision, not the action",
+     "A plan that already exists, and this tense describes the plan, not the action"
+    ]
+   }
+  ],
+  "essays": [
+   {
+    "q": "اذكر ثلاث حاجات بتدل على إن المصريين القدماء مارسوا طب الأسنان، واشرح الدليل على كل واحدة.",
+    "a": "الأسنان البديلة والجسور (دليلها الفكوك والجماجم والتركيبات اللي لقوها)، والتآكل الشديد في الفكوك (دليل أثري في المدافن بيوضح تأثير الأكل الخشن)، والنقوش الهيروغليفية اللي منها اتعرف لقب حسي رع «الأكبر بين اللي بيتعاملوا مع الأسنان».",
+    "qEn": "Mention three things that show the ancient Egyptians practised dentistry, and explain the evidence for each one.",
+    "aEn": "The replacement teeth and the bridges (their evidence is the jaws and skulls and prostheses that were found), the severe attrition in the jaws (archaeological evidence in the tombs showing the effect of coarse food), and the hieroglyphic inscriptions from which the title of Hesy-Ra was known, \"the greatest of those who deal with teeth\"."
+   },
+   {
+    "q": "اكتب جملتين عن مستقبل عيادة: واحدة بالمستقبل التام وواحدة بالمستقبل المستمر، واشرح الفرق بينهم.",
+    "a": "مثال: By next month, the patient will have finished the implant course (المستقبل التام: الفعل هيخلص قبل نقطة في المستقبل). At 10 a.m. tomorrow, the dentist will be taking the impression (المستقبل المستمر: الفعل هيكون شغال في لحظة مستقبلية).",
+    "qEn": "Write two sentences about the future of a clinic: one in the future perfect and one in the future continuous, and explain the difference between them.",
+    "aEn": "Example: By next month, the patient will have finished the implant course (future perfect: the action will be finished before a point in the future). At 10 a.m. tomorrow, the dentist will be taking the impression (future continuous: the action will be running at a future moment)."
+   }
+  ],
+  "terms": [
+   {
+    "ar": "مصر القديمة",
+    "en": "Ancient Egypt"
+   },
+   {
+    "ar": "الفراعنة",
+    "en": "The pharaohs"
+   },
+   {
+    "ar": "حسي رع",
+    "en": "Hesy-Re"
+   },
+   {
+    "ar": "النقوش الهيروغليفية",
+    "en": "Hieroglyphic inscriptions"
+   },
+   {
+    "ar": "جسر الأسنان",
+    "en": "Dental bridge"
+   },
+   {
+    "ar": "أسنان بديلة",
+    "en": "Replacement teeth"
+   },
+   {
+    "ar": "التآكل",
+    "en": "Attrition"
+   },
+   {
+    "ar": "أكل خشن",
+    "en": "Abrasive diet"
+   },
+   {
+    "ar": "زهرة السوسن",
+    "en": "Iris flower"
+   },
+   {
+    "ar": "ملح صخري",
+    "en": "Rock salt"
+   },
+   {
+    "ar": "المستقبل البسيط",
+    "en": "Simple future"
+   },
+   {
+    "ar": "المستقبل المستمر",
+    "en": "Future continuous"
+   },
+   {
+    "ar": "المستقبل التام",
+    "en": "Future perfect"
+   },
+   {
+    "ar": "المستقبل التام المستمر",
+    "en": "Future perfect continuous"
+   },
+   {
+    "ar": "جملة الشرط",
+    "en": "If clause"
+   },
+   {
+    "ar": "جملة زمنية",
+    "en": "Time clause"
+   }
+  ],
+  "sources": [
+   {
+    "title": "English for Dentistry (One) — Unit Five: Pharaohs: The First Dental Surgeons; Future Tenses in English",
+    "author": "Dr. Ahmed Abd El-Salam Edries",
+    "publisher": "Zagazig National University, Faculty of Dentistry",
+    "year": "2027",
+    "note": "الكتاب الرسمي للمقرر، وهو المصدر الوحيد للوحدة دي."
+   }
+  ],
+  "videos": [
+   {
+    "title": "The First Dentist in History | Dentistry in Ancient Egypt",
+    "channel": "Unit32",
+    "url": "https://www.youtube.com/watch?v=69YPteW2JqI"
+   },
+   {
+    "title": "تاريخ طب الأسنان | من الحضارة المصرية القديمة إلى طب الأسنان الحديث",
+    "channel": "Dr. Mohamed Sayed / Pure Dental",
+    "language": "ar",
+    "url": "https://youtu.be/_jPXlvuFiVc",
+    "titleEn": "The history of dentistry from ancient Egypt and the first known dentist"
+   }
+  ]
+ },
+ "english-ch06": {
+  "titleAr": "الأزمنة في السياق والخطابات والأيميلات الطبية",
+  "titleEn": "Verb Tenses in Context, and Business Letters and Emails",
+  "deep": true,
+  "sections": [
+   {
+    "ar": "ليه الكلام ده مهم؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة دي بتقفل موضوع الأزمنة: مش «إزاي بتتصرف» لكن «إمتى تختار أنهي زمن». وفيها كمان الجزء اللي هتستخدمه في شغلك الحقيقي: الخطابات والأيميلات في التواصل الطبي."
+     },
+     {
+      "t": "p",
+      "x": "الفكرة المركزية إن الزمن مش علامة على الوقت بس، هو علامة على العلاقة بين الحدث ونقطة الكلام: خلص، ولا مستمر، ولا قبل حاجة، ولا اتكرر."
+     },
+     {
+      "t": "p",
+      "x": "الزمن اختيار معنى، مش اختيار وقت."
+     }
+    ]
+   },
+   {
+    "ar": "الكلام ده بيطلب منك إيه",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "تطلع من الوحدة قادر تختار الزمن من المعنى مش من الظرف، وقادر تكتب أيميل مهني قصير لوظيفة محددة: تحويل مريض، أو طلب استشارة، أو إرسال نتيجة."
+     },
+     {
+      "t": "p",
+      "x": "والأسئلة في الآخر على الاتنين: اختيار زمن في سياق، ووظيفة أو تركيب في خطاب مهني."
+     }
+    ]
+   },
+   {
+    "ar": "الزمن في السياق: مش وقت بس",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة بتقول إن اللي بيتكلم مش بيختار الزمن لأنه «ماضي» أو «حاضر» بس، هو بيختار عشان يعبّر عن علاقة زمنية محددة: الترتيب، أو المدة، أو الاكتمال، أو التكرار، أو الصلة بين حدثين."
+     },
+     {
+      "t": "p",
+      "x": "يعني الكلمات اللي حوالين الفعل، ظرف الزمن، والأفعال التانية، والسياق، هي اللي بتحدد الاختيار، مش الفعل لوحده."
+     },
+     {
+      "t": "p",
+      "x": "السياق هو اللي بيحدد الزمن، مش الظرف لوحده."
+     }
+    ]
+   },
+   {
+    "ar": "حاضر بسيط ولا مستمر: الفرق في المعنى",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة بتقارن: I live in Cairo معناها وضعي الحالي، وI am living in Cairo this year معناها وضع مؤقت. نفس الفعل، فرق في المعنى مش في الوقت."
+     },
+     {
+      "t": "p",
+      "x": "والقاعدة العملية: لو الحالة دايمة أو حقيقة، بسيط. لو مؤقتة أو في الفترة دي، مستمر."
+     },
+     {
+      "t": "p",
+      "x": "دايم = بسيط، مؤقت = مستمر."
+     }
+    ]
+   },
+   {
+    "ar": "الماضي: أربع صيغ بتقول أربع علاقات",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة بتقارن أربع جمل بنفس الفعل: I worked at the hospital for five years (فترة ماضية خلصت)، I was working there when I met my wife (نشاط جاري في وقت ماضي)، I had worked there before I moved abroad (خبرة أسبق من حدث ماضي)، I had been working there for five years before I moved (مدة نشاط جاري قبل حدث)."
+     },
+     {
+      "t": "p",
+      "x": "الأربعة كلهم ماضي، واللي بيفرّقهم علاقة الفعل بالحدث التاني أو بنقطة الكلام."
+     },
+     {
+      "t": "p",
+      "x": "نفس الفعل، أربع علاقات، أربع صيغ."
+     }
+    ]
+   },
+   {
+    "ar": "الاختيار بين الصيغ في جملة واحدة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "لو الجملة فيها «قبل» أو «بعد»، الصيغة اللي بتاخد التام هي الأسبق. ولو الجملة فيها «بينما» أو «لما» مع حدث قاطع، الجارية بتاخد المستمر والحدث بياخد البسيط."
+     },
+     {
+      "t": "p",
+      "x": "ولو الجملة بتقول «لكم سنة» لحد دلوقتي، فالتام (أو التام المستمر) هو اللي بيحمل المدة."
+     },
+     {
+      "t": "p",
+      "x": "قبل/بعد = تام للأسبق. بينما = مستمر للجارية. لحد دلوقتي = تام."
+     }
+    ]
+   },
+   {
+    "ar": "ليه الخطابات والأيميلات في الطب",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الوحدة بتقول إن الخطابات والأيميلات في القطاع الصحي بتضمن تواصل مهني ودقيق وسريع بين الأطباء والمرضى والمستشفيات وشركات الأدوية وشركات التأمين والمؤسسات الطبية."
+     },
+     {
+      "t": "p",
+      "x": "وبعكس الرسايل غير الرسمية، الشكل ده بيتبع ترتيب ثابت بيزوّد الوضوح والمهنية والمسؤولية وبيقلل سوء الفهم."
+     },
+     {
+      "t": "p",
+      "x": "الاتصال المهني المكتوب له شكل ثابت، والشكل هو اللي بيحمي المعنى."
+     }
+    ]
+   },
+   {
+    "ar": "وظايفها: تحويل ونتائج وطلب استشارة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "من أهم وظايفها تبادل المعلومات الطبية: تحويل مريض، نتائج معمل، تقارير طبية، وصفات، طلبات استشارة، وتحديثات عن رعاية المريض."
+     },
+     {
+      "t": "p",
+      "x": "مثال الوحدة: طبيب عام بيبعت أيميل لأخصائي يطلب استشارة لحالة معقدة، أو مستشفى بتبعت ملخص خروج لطبيب المريض الأساسي عشان استمرارية الرعاية."
+     },
+     {
+      "t": "p",
+      "x": "التحويل والنتيجة والاستشارة: تلات وظايف متكررة."
+     }
+    ]
+   },
+   {
+    "ar": "سجل رسمي مش مجرد رسالة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الخطابات والأيميلات كمان سجل رسمي وتوثيق في المؤسسات الصحية: دليل مكتوب ممكن يستخدم لأغراض قانونية أو أخلاقية أو إدارية."
+     },
+     {
+      "t": "p",
+      "x": "عشان كده الدقة في الكتابة مش شكلية: جملة غامضة في تحويل مريض ممكن تبقى مشكلة إدارية بعد شهور."
+     },
+     {
+      "t": "p",
+      "x": "الأيميل الطبي وثيقة، مش كلام عابر."
+     }
+    ]
+   },
+   {
+    "ar": "تركيب الخطاب: افتتاحية وجسم وخاتمة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الخطاب المهني بيتقسم لتلاتة: افتتاحية بتقول مين بيكتب ولمين وبخصوص إيه، وجسم فيه المعلومة والطلب، وخاتمة فيها الخطوة اللي بعدها."
+     },
+     {
+      "t": "p",
+      "x": "واللي بيميّزه عن الرسالة العادية: الغرض واضح من أول سطرين، والمعلومة مرتبة، والطلب محدد، والخاتمة بتقول مين بيعمل إيه."
+     },
+     {
+      "t": "p",
+      "x": "غرض واضح، معلومة مرتبة، طلب محدد، خطوة بعدها."
+     }
+    ]
+   },
+   {
+    "ar": "SBAR: هيكل جاهز لجسم الرسالة",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "فيه هيكل معروف في التواصل الطبي اسمه **SBAR**، من AHRQ: **الموقف** (Situation)، **الخلفية** (Background)، **التقييم** (Assessment)، **التوصية** (Recommendation أو Request). AHRQ بتقول إن الهيكل ده بيخلّي الكلام موجز وواضح، وبيشتغل في الحالات اللي محتاجة تصرف سريع، وبتنصحك تبدأ بأنك **تعرّف بنفسك** بدل ما تفترض إن اللي قدامك عارفه."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الجزء",
+        "اللي بيتكتب فيه",
+        "جملة من النموذج"
+       ],
+       [
+        "**الموقف** (Situation)",
+        "مين بيبعت، بيانات المريض، والمشكلة الحالية",
+        "This is Dr Hassan from the oral surgery clinic. I am writing about Mr Ali, 34, who has had a swollen lower right molar for three days."
+       ],
+       [
+        "**الخلفية** (Background)",
+        "التاريخ والأعراض ونتائج الفحوص",
+        "The radiograph shows a periapical radiolucency, and he has been on amoxicillin for two days without improvement."
+       ],
+       [
+        "**التقييم** (Assessment)",
+        "إيه اللي انت شايفه إنه المشكلة",
+        "I think the infection is spreading into the buccal space and needs drainage today."
+       ],
+       [
+        "**التوصية** (Recommendation)",
+        "المطلوب بالظبط وإمتى",
+        "Could you see him today and reply with a time before 2 pm?"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "وبص على الأزمنة في النموذج، هي نفس درس الوحدة: **has had** للمدة اللي بدأت في الماضي ولسه لها أثر، و**shows** للمضارع البسيط في وصف الفحص، و**has been on** للمدة المستمرة لحد دلوقتي، والطلب في الآخر بـ **Could you** عشان يبقى مؤدب ومحدد."
+     },
+     {
+      "t": "more",
+      "x": "SBAR مش بديل عن شكل الخطاب: الافتتاحية بتقول مين بيكتب لمين وبخصوص إيه، وSBAR بيرتّب **الجسم**، والخاتمة بتقول الخطوة اللي بعدها. النموذج ده مكتوب للمكتبة كمثال، مش من الكتاب."
+     }
+    ]
+   },
+   {
+    "ar": "أخطاء شائعة في الكتابة الرسمية",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "أشهر خطأ: خلط الأزمنة في نفس الفقرة من غير سبب، فالحالة بتبقى مرة «المريض راجع» ومرة «المريض كان راجع». والتاني: جملة طويلة فيها أكتر من فكرة."
+     },
+     {
+      "t": "p",
+      "x": "والتالت: خاتمة مفتوحة من غير خطوة محددة («لو محتاج حاجة كلمني»)، والصح إنك تقول المطلوب: «أرسل النتيجة قبل الخميس»."
+     },
+     {
+      "t": "p",
+      "x": "زمن واحد للسياق، جملة لفكرة واحدة، وخاتمة بخطوة."
+     }
+    ]
+   },
+   {
+    "ar": "خريطة الوحدة",
+    "blocks": [
+     {
+      "t": "map",
+      "lines": [
+       "الوحدة السادسة: الأزمنة والخطابات",
+       "├── الزمن من المعنى",
+       "│ ├── السياق بيحدد الزمن مش الظرف",
+       "│ ├── دايم = بسيط، مؤقت = مستمر",
+       "│ ├── ماضي: أربع صيغ = أربع علاقات",
+       "│ └── قبل/بعد = تام، بينما = مستمر",
+       "├── الخطابات والأيميلات",
+       "│ ├── وظايف: تحويل، نتيجة، استشارة",
+       "│ ├── سجل رسمي وتوثيق",
+       "│ ├── الشكل: افتتاحية، جسم، خاتمة",
+       "│ └── الجسم بـ SBAR",
+       "└── الأخطاء الشائعة",
+       "  ├── خلط الأزمنة في فقرة واحدة",
+       "  ├── جملة طويلة لفكرتين",
+       "  └── خاتمة من غير خطوة محددة"
+      ]
+     },
+     {
+      "t": "sum",
+      "x": "**الخلاصة في سطر:** اختار الزمن من المعنى، ورتّب الجسم بـ SBAR، واقفل بخطوة محددة."
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "url": "images/english/ch06-fig1.webp",
+    "section": 7,
+    "caption": "طبيب في مستشفى ميداني يكتب خطاباً لمريض مصاب. الخطاب الطبي يقوم على الهيكل نفسه الذي يقوم عليه أي خطاب رسمي: افتتاحية، وجسم، وخاتمة وتوقيع، لكنه يُكتب بسجل رسمي ومعلومات دقيقة.",
+    "credit": "Wellcome Collection · CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_doctor_writing_a_letter_for_a_wounded_man_Wellcome_L0024168.jpg",
+    "key": [],
+    "drawn": false,
+    "labels": [],
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch06-01-email-client.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png",
+    "license": "CC BY-SA 3.0",
+    "credit": "AlexanderVanLoon",
+    "caption": "إيميل مفتوح في برنامج بريد: المرسل والتاريخ والموضوع والنص، الأجزاء الأربعة التي تُقرأ بها كل رسالة مهنية.",
+    "section": 7,
+    "section_index": 0
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«I am living in Cairo this year» بتقول إيه عن الزمن والمعنى:",
+    "options": [
+     "حقيقة دايمة، والزمن هنا حاضر بسيط مش حاضر مستمر",
+     "وضع مؤقت في الفترة الحالية (حاضر مستمر)",
+     "فعل خلص في الماضي، والزمن هنا ماضي مش حاضر",
+     "خطة للمستقبل، والزمن هنا مستقبل مش حاضر"
+    ],
+    "answer": 1,
+    "why": "الحاضر المستمر مع «this year» بيقول إن الوضع مؤقت؛ الحقيقة الدايمة بتاخد الحاضر البسيط I live in Cairo.",
+    "qEn": "What does «I am living in Cairo this year» say about the tense and the meaning:",
+    "whyEn": "The present continuous with «this year» says that the situation is temporary; a permanent fact takes the present simple I live in Cairo.",
+    "optionsEn": [
+     "A permanent fact, and the tense here is simple present, not present continuous",
+     "A temporary situation in the present period (present continuous)",
+     "An action finished in the past, and the tense here is past, not present",
+     "A plan for the future, and the tense here is future, not present"
+    ]
+   },
+   {
+    "q": "«I had worked at the hospital before I moved abroad»: إيه علاقة الفعل الأول بالتاني:",
+    "options": [
+     "حدث جاري في وقت ماضي، وده الماضي المستمر مش الماضي التام",
+     "حدث هيحصل في المستقبل، والزمن هنا ماضي مش مستقبل",
+     "حدث أسبق من الحدث الماضي التاني (ماضي تام)",
+     "عادة اتكررت في الماضي، وده الماضي البسيط مش الماضي التام"
+    ],
+    "answer": 2,
+    "why": "الماضي التام (had worked) بيقول إن الفعل ده حصل قبل الفعل الماضي التاني (moved).",
+    "qEn": "«I had worked at the hospital before I moved abroad» — what is the relation of the first action to the second:",
+    "whyEn": "The past perfect (had worked) says that this action happened before the second past action (moved).",
+    "optionsEn": [
+     "An action ongoing at a past time, and that is the past continuous, not the past perfect",
+     "An action that will happen in the future, and the tense here is past, not future",
+     "An action earlier than the second past action (past perfect)",
+     "A habit repeated in the past, and that is the simple past, not the past perfect"
+    ]
+   },
+   {
+    "q": "لو الجملة بتقول «for five years» لحد دلوقتي، أنهي صيغة تحمل المدة:",
+    "options": [
+     "الماضي البسيط، لأنه بيوصف مدة خلصت مش مدة لحد دلوقتي",
+     "المستقبل البسيط، لأنه بيوصف مدة هتبدأ بعدين مش مدة لحد دلوقتي",
+     "الحاضر المستمر، لأنه بيوصف لحظة مش مدة ممتدة لحد دلوقتي",
+     "المضارع التام أو التام المستمر"
+    ],
+    "answer": 3,
+    "why": "المدة اللي مستمرة لحد نقطة الكلام بيحملها المضارع التام (have worked) أو التام المستمر (have been working).",
+    "qEn": "If the sentence says «for five years» up to now, which form carries the duration:",
+    "whyEn": "A duration that continues up to the moment of speaking is carried by the present perfect (have worked) or the perfect continuous (have been working).",
+    "optionsEn": [
+     "The simple past, because it describes a period that ended, not one up to now",
+     "The simple future, because it describes a period starting later, not one up to now",
+     "The present continuous, because it describes a moment, not a period running up to now",
+     "The present perfect or the perfect continuous"
+    ]
+   },
+   {
+    "q": "من أهم وظايف الخطابات والأيميلات في القطاع الصحي إيه:",
+    "options": [
+     "تبادل المعلومات الطبية زي التحويل ونتائج المعمل وطلب الاستشارة",
+     "الإعلان عن العيادة وجذب المرضى الجدد ليها",
+     "بيع المنتجات الطبية والعروض على الأجهزة",
+     "تسجيل حضور المرضى والعاملين في بداية اليوم"
+    ],
+    "answer": 0,
+    "why": "الوحدة بتذكر التحويل ونتائج المعمل والتقارير والوصفات وطلبات الاستشارة وتحديثات رعاية المريض.",
+    "qEn": "What is one of the most important functions of letters and emails in the health sector:",
+    "whyEn": "The unit mentions referrals, lab results, reports, prescriptions, requests for consultation and updates on patient care.",
+    "optionsEn": [
+     "Exchanging medical information such as referrals, lab results and requests for consultation",
+     "Advertising the clinic and attracting new patients to it",
+     "Selling medical products and offers on equipment",
+     "Recording the attendance of patients and staff at the start of the day"
+    ]
+   },
+   {
+    "q": "ليه الخطاب الطبي بيتعامل كسجل رسمي:",
+    "options": [
+     "لأنه أطول من الرسالة العادية، والطول هو اللي بيخليه سجل رسمي",
+     "لأنه دليل مكتوب ممكن يستخدم لأغراض قانونية أو أخلاقية أو إدارية",
+     "لأنه بيتكتب بالإنجليزي، واللغة هي اللي بتخليه سجل رسمي",
+     "لأنه بيتبعت بالبريد، والطريقة هي اللي بتخليه سجل رسمي"
+    ],
+    "answer": 1,
+    "why": "الوحدة بتقول إنه توثيق رسمي ودليل مكتوب لأغراض قانونية وإدارية وأخلاقية، وعشان كده الدقة مهمة.",
+    "qEn": "Why is the medical letter treated as a formal record:",
+    "whyEn": "The unit says that it is a formal documentation and written evidence for legal, administrative and ethical purposes, and that is why accuracy matters.",
+    "optionsEn": [
+     "Because it is longer than an ordinary letter, and the length is what makes it an official record",
+     "Because it is written evidence that can be used for legal, ethical or administrative purposes",
+     "Because it is written in English, and the language is what makes it an official record",
+     "Because it is sent by post, and the method is what makes it an official record"
+    ]
+   },
+   {
+    "q": "أي خاتمة أيميل مهني أصح:",
+    "options": [
+     "Let me know if you need anything.",
+     "Thanks a lot, bye.",
+     "Please send the result before Thursday.",
+     "I hope this helps!"
+    ],
+    "answer": 2,
+    "why": "الخاتمة المهنية بتسمّي الخطوة اللي بعدها ووقتها؛ «لو محتاج حاجة كلمني» مفتوحة ومش بتحدد مطلوب.",
+    "qEn": "Which closing of a professional email is the most correct:",
+    "whyEn": "The professional closing names the next step and its time; «let me know if you need anything» is open and does not define what is required.",
+    "optionsEn": [
+     "Let me know if you need anything.",
+     "Thanks a lot, bye.",
+     "Please send the result before Thursday.",
+     "I hope this helps!"
+    ]
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح بأربع جمل (بنفس الفعل) الفرق بين الماضي البسيط والمستمر والتام والتام المستمر، وبيّن علاقة كل واحدة بالحدث التاني.",
+    "a": "I worked at the hospital for five years (فترة ماضية خلصت). I was working there when I met my wife (نشاط جاري وقت حدث ماضي). I had worked there before I moved abroad (خبرة أسبق من حدث ماضي). I had been working there for five years before I moved (مدة نشاط جاري قبل حدث ماضي).",
+    "qEn": "Explain in four sentences (with the same verb) the difference between the past simple, continuous, perfect and perfect continuous, and show the relation of each one to the other event.",
+    "aEn": "I worked at the hospital for five years (a past period that ended). I was working there when I met my wife (an activity running at the time of a past event). I had worked there before I moved abroad (an experience earlier than a past event). I had been working there for five years before I moved (a duration of a running activity before a past event)."
+   },
+   {
+    "q": "اكتب أيميل قصير لطبيب أخصائي تطلب فيه استشارة لمريض، واذكر الأجزاء التلاتة اللي الأيميل لازم يحتوي عليها.",
+    "a": "الافتتاحية: مين بيكتب ولمين وبخصوص إيه (طلب استشارة للمريض فلان). الجسم: المعلومة (الشكوى، الفحص، النتائج) والطلب المحدد. الخاتمة: الخطوة اللي بعدها ومين بيعملها، مع وقت. مثال خاتمة: Please send your opinion before Thursday so we can book the treatment.",
+    "qEn": "Write a short email to a specialist doctor asking for a consultation for a patient, and mention the three parts that the email must contain.",
+    "aEn": "The opening: who is writing and to whom and about what (a request for a consultation for the patient so-and-so). The body: the information (the complaint, the examination, the results) and the specific request. The closing: the next step and who does it, with a time. An example closing: Please send your opinion before Thursday so we can book the treatment."
+   }
+  ],
+  "terms": [
+   {
+    "ar": "الزمن في السياق",
+    "en": "Verb tenses in context"
+   },
+   {
+    "ar": "علاقة زمنية",
+    "en": "Time relationship"
+   },
+   {
+    "ar": "الترتيب",
+    "en": "Sequence"
+   },
+   {
+    "ar": "المدة",
+    "en": "Duration"
+   },
+   {
+    "ar": "الاكتمال",
+    "en": "Completion"
+   },
+   {
+    "ar": "التكرار",
+    "en": "Repetition"
+   },
+   {
+    "ar": "الخطاب المهني",
+    "en": "Business letter"
+   },
+   {
+    "ar": "البريد الإلكتروني",
+    "en": "Email"
+   },
+   {
+    "ar": "تحويل مريض",
+    "en": "Referral"
+   },
+   {
+    "ar": "نتيجة معمل",
+    "en": "Laboratory result"
+   },
+   {
+    "ar": "تقرير طبي",
+    "en": "Medical report"
+   },
+   {
+    "ar": "طلب استشارة",
+    "en": "Consultation request"
+   },
+   {
+    "ar": "ملخص خروج",
+    "en": "Discharge summary"
+   },
+   {
+    "ar": "استمرارية الرعاية",
+    "en": "Continuity of care"
+   },
+   {
+    "ar": "سجل رسمي",
+    "en": "Official record"
+   },
+   {
+    "ar": "الافتتاحية",
+    "en": "Salutation / opening"
+   },
+   {
+    "ar": "الخاتمة",
+    "en": "Closing"
+   }
+  ],
+  "sources": [
+   {
+    "title": "English for Dentistry (One) — Unit Six: Verb Tenses in Context; Business Letters and Emails in Medical Communication",
+    "author": "Dr. Ahmed Abd El-Salam Edries",
+    "publisher": "Zagazig National University, Faculty of Dentistry",
+    "year": "2027",
+    "note": "الكتاب الرسمي للمقرر، وهو المصدر الوحيد للوحدة دي."
+   }
+  ],
+  "videos": [
+   {
+    "title": "SBAR (Situation | Background | Assessment | Recommendation) | ABCDE Emergency | OSCE Guide | PLAB 2",
+    "channel": "Geeky Medics",
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=X_3wY-4f8HY",
+    "gap": "SBAR كتسليم شفوي، مش إيميل مكتوب."
+   }
+  ]
+ },
+ "english-ch07": {
+  "titleAr": "الاختصارات الطبية والسنية: الجزء الأول",
+  "titleEn": "Medical & Dental Abbreviations: Part One",
+  "deep": true,
+  "sections": [
+   {
+    "ar": "ليه الكلام ده مهم؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "المجتمع الطبي بيستخدم اختصارات لكلمات وعبارات وأمراض وأجزاء جسم بتتكرر، والاختصار بيوفر وقت في الكتابة وبيخلي تفاعل الطبيب مع المريض أسرع، وبيخلي ملف المريض أصغر وأسهل في النقل من عيادة لعيادة."
+     },
+     {
+      "t": "p",
+      "x": "لكن الاختلاف بيجي من هنا: الاختصار لازم يكون متعارف عليه في المهنة كلها. لو مش كده، بيعمل ضرر أكتر من نفعه، لأن قراءة كلمة مكان كلمة ممكن تعمل خطأ غالي ومضر للمريض وللطبيب."
+     },
+     {
+      "t": "p",
+      "x": "الاختصار مفيد بشرط إنه متعارف عليه، ومضر لو مش كده."
+     }
+    ]
+   },
+   {
+    "ar": "الكلام ده بيطلب منك إيه",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "تطلع من الوحدة قادر تفرّق بين الاختصار والأكرونيم، وتقرا لستة اختصارات سنية شائعة، وتفهم ليه اختصار غامض في ملف مريض خطر."
+     },
+     {
+      "t": "p",
+      "x": "والأسئلة في الآخر على التلاتة دول."
+     }
+    ]
+   },
+   {
+    "ar": "الاختصار إيه؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الاختصار (abbreviation) هو شكل مختصر من كلمة أو عبارة بيتستخدم بدل الكلمة الكاملة. أمثلة الكتاب: Dr. بدل doctor، وpars. بدل paragraphs، وFound. بدل Foundation، وlbs. بدل pounds، وAK بدل Alaska."
+     },
+     {
+      "t": "p",
+      "x": "لاحظ إن الاختصار مش لازم يتنطق كلمة: AK بيتنطق حرفين، وlbs. بيتقرا pounds."
+     },
+     {
+      "t": "p",
+      "x": "الاختصار بيختصر الشكل، ومش لازم يتنطق كلمة واحدة."
+     }
+    ]
+   },
+   {
+    "ar": "الأكرونيم إيه؟",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الأكرونيم (acronym) بيتكوّن من الحروف الأولى لعبارة أو مصطلح مركب، وبيتنطق كلمة واحدة. مثال الكتاب: radar جاية من radio detecting and ranging."
+     },
+     {
+      "t": "p",
+      "x": "وأكرونيمات تانية بتتكتب بحروف كبيرة لأن كلماتها الأصلية بحروف كبيرة، زي NATO وAIDS وUNICEF."
+     },
+     {
+      "t": "p",
+      "x": "الأكرونيم بيتنطق كلمة، والاختصار ممكن يتنطق حروف."
+     }
+    ]
+   },
+   {
+    "ar": "الفرق في سطر",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الاتنين شكل مختصر، لكن الأكرونيم بيختصر عبارة وبيتبني من حروفها الأولى وبيتنطق كلمة، زي NATO من North Atlantic Treaty Organization وASAP من as soon as possible."
+     },
+     {
+      "t": "p",
+      "x": "والاختصار ممكن يكون كلمة واحدة أو عبارة، ومش شرط يتنطق كلمة واحدة."
+     },
+     {
+      "t": "p",
+      "x": "عبارة + حروف أولى + نطق كلمة = أكرونيم. غير كده = اختصار."
+     }
+    ]
+   },
+   {
+    "ar": "الاختصارات السنية: العلامات والقياسات",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "من لستة الكتاب: العلامات والقياسات اللي بتتكرر في الملف، والجدول ده اللستة كاملة."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الاختصار",
+        "معناه"
+       ],
+       [
+        "**↑**",
+        "increase — زيادة"
+       ],
+       [
+        "**↓**",
+        "decrease — نقص"
+       ],
+       [
+        "adv",
+        "advanced — متقدم"
+       ],
+       [
+        "approx",
+        "approximately — تقريبًا"
+       ],
+       [
+        "bilat",
+        "bilateral — على الناحيتين"
+       ],
+       [
+        "BP",
+        "blood pressure — ضغط الدم"
+       ],
+       [
+        "bid",
+        "twice a day — مرتين في اليوم"
+       ],
+       [
+        "ea",
+        "each — كل"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "العلامات ↑ و↓ بتتكتب في الملف بدل كلمة كاملة، وده أسرع وأوضح في القراءة السريعة. وخد بالك: **bid** اختصار شائع ومقبول، لكن الأفضل يتكتب كامل «مرتين في اليوم» في الوصفة عشان مفيش أي لبس."
+     }
+    ]
+   },
+   {
+    "ar": "اختصارات التشخيص والعلاج",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الكتاب بيقسّم اختصارات التشخيص والعلاج، ودي اللستة:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الاختصار",
+        "معناه"
+       ],
+       [
+        "Dx",
+        "diagnosis — التشخيص"
+       ],
+       [
+        "DOB",
+        "date of birth — تاريخ الميلاد"
+       ],
+       [
+        "ASA",
+        "aspirin — الأسبرين"
+       ],
+       [
+        "CNS",
+        "central nervous system — الجهاز العصبي المركزي"
+       ],
+       [
+        "Endo",
+        "endodontic — علاج جذور"
+       ],
+       [
+        "CR",
+        "crown — تاج"
+       ],
+       [
+        "comp",
+        "composite — حشو كومبوزيت"
+       ],
+       [
+        "ext",
+        "extraction — خلع"
+       ],
+       [
+        "Fl",
+        "fluoride — فلوريد"
+       ],
+       [
+        "DC",
+        "discontinue — وقف"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "خد بالك: نفس الحروف ممكن يكون ليها أكتر من معنى في سياقين مختلفين، والسياق هو اللي بيحدد. و**ASA** مثلًا ممكن تكون **الأسبرين**، وممكن تكون **تصنيف الجمعية الأمريكية لأطباء التخدير (ASA I–IV)** للحالة الصحية العامة للمريض قبل العلاج."
+     }
+    ]
+   },
+   {
+    "ar": "اختصارات الأرباع والاتجاهات",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "في وصف مكان السن، الاختصارات بتوصف الربع والاتجاه، وبتيجي مع بعض في سطر واحد في الملف:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الاختصار",
+        "معناه"
+       ],
+       [
+        "UR",
+        "upper right quadrant — الربع العلوي الأيمن"
+       ],
+       [
+        "D",
+        "distal — الجانب البعيد عن منتصف الفم"
+       ],
+       [
+        "DB",
+        "distobuccal — بعيد وشدقي"
+       ],
+       [
+        "DL",
+        "distolingual — بعيد ولساني"
+       ],
+       [
+        "DI",
+        "disto-incisal — بعيد وقاطعي"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "حرف واحد في الربع أو الاتجاه = سن مختلفة."
+     }
+    ]
+   },
+   {
+    "ar": "اختصارات الزيارة والملف",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "من لستة الزيارة والملف:"
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الاختصار",
+        "معناه"
+       ],
+       [
+        "eval",
+        "evaluation — تقييم"
+       ],
+       [
+        "EX",
+        "examination — فحص"
+       ],
+       [
+        "Emer",
+        "emergency — حالة طارئة"
+       ],
+       [
+        "ER",
+        "emergency room — غرفة الطوارئ"
+       ],
+       [
+        "BWX",
+        "bitewings — أشعة العضة"
+       ],
+       [
+        "clm",
+        "claim — مطالبة (تأمين)"
+       ],
+       [
+        "dn",
+        "down payment — دفعة مقدمة"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "نفس الاختصار بيخدم العلاج والفلوس، فالدقة فيه مزدوجة."
+     }
+    ]
+   },
+   {
+    "ar": "ليه لازم يكون متعارف عليه",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الكتاب بيقول صريح: الاختصارات في الملفات والملاحظات لازم تكون موحّدة في المهنة كلها، وإلا بتعمل ضرر أكتر من نفعها."
+     },
+     {
+      "t": "p",
+      "x": "والسبب إن الخلط بين كلمة مكتوبة وكلمة تانية ممكن يعمل أخطاء مكلفة وغير صحية للطبيب والمريض، وأسوأ حاجة إن طبيب جديد يقرا ملاحظات طبيب قديم غلط."
+     },
+     {
+      "t": "p",
+      "x": "التوحيد مش شكل، هو اللي بيمنع الخطأ."
+     }
+    ]
+   },
+   {
+    "ar": "اختصارات ممنوعة: قائمة Do Not Use",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "الكتاب بيقول إن الاختصار لازم يكون متعارف عليه في المهنة كلها، وفيه نسخة رسمية من القاعدة دي: منظمة **Joint Commission** أصدرت تحذيرًا عن الاختصارات الطبية سنة 2001 (Sentinel Event Alert)، وفي 2002 وافق مجلس مفوضيها على هدف وطني للسلامة بيطلب من المستشفيات تعمل قائمة اختصارات ممنوعة، وفي 2003 أعلنت قائمتها الأولى بتسعة اختصارات ممنوعة سارية من أول يناير 2004، وأضافت ثلاث اختصارات خاصة بكل منظمة بحلول أول أبريل 2004، وفي 2010 دخلت القائمة في معيار إدارة المعلومات (IM.02.02.01) كعنصرين من عناصر الأداء."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الاختصار الممنوع",
+        "ليه ممنوع",
+        "البديل"
+       ],
+       [
+        "**U** أو **u**",
+        "بتتقرا صفر أو أربعة بسهولة",
+        "unit"
+       ],
+       [
+        "**IU**",
+        "بتتقرا IV أو عشرة",
+        "International Unit"
+       ],
+       [
+        "**Q.D.** أو **QD**",
+        "النقطة بعد الـQ بتتقرا I، والـO بتتقرا I، فبتتحول لـ QID",
+        "once daily"
+       ],
+       [
+        "**Q.O.D.** أو **QOD**",
+        "بتتلخبط مع QD",
+        "every other day"
+       ],
+       [
+        "**MS** و**MSO4** و**MgSO4**",
+        "مش بيفرّقوا بين المورفين والماغنيسيوم",
+        "morphine sulfate / magnesium sulfate"
+       ],
+       [
+        "**1.0** و**.9**",
+        "الصفر الزيادة أو الناقص بيتقرا غلط",
+        "1 و 0.9"
+       ]
+      ]
+     },
+     {
+      "t": "more",
+      "x": "دي نفس فكرة الكتاب بس بشكل رسمي: الاختصار الغامض مش مشكلة شكل، هو جرعة غلط أو سن غلط. ولو الاختصار مش في المفتاح المتعارف عليه في العيادة، اكتب الكلمة كاملة."
+     }
+    ]
+   },
+   {
+    "ar": "إزاي تقرا ملاحظة مكتوبة بالاختصارات",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "اقرا الربع الأول (UR/LR/UL/LL)، وبعده الاتجاه (D/M/B/L)، وبعده الإجراء (CR/comp/ext)، وبعده الحالة (Dx). الترتيب ده هو اللي بيخلي الجملة مفهومة."
+     },
+     {
+      "t": "p",
+      "x": "ولو حرف مش واضح في الملف، متخمّنش: اسأل أو ارجع للمفتاح المتعارف عليه في العيادة."
+     },
+     {
+      "t": "p",
+      "x": "متعرفش الحرف؟ متخمّنش."
+     }
+    ]
+   },
+   {
+    "ar": "خريطة ذهنية للشابتر",
+    "blocks": [
+     {
+      "t": "mindmap",
+      "hub": {
+       "ar": "الاختصارات الطبية والسنية: الجزء الأول",
+       "en": "Medical & Dental Abbreviations: Part One"
+      },
+      "branches": [
+       {
+        "ar": "ليه الكلام ده مهم؟",
+        "en": "Why this matters",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "الاختصار مفيد بشرط إنه متعارف عليه، ومضر لو مش كده.",
+          "en": "An abbreviation helps when it is standard and causes harm when it is not."
+         }
+        ]
+       },
+       {
+        "ar": "الكلام ده بيطلب منك إيه",
+        "en": "What this lecture asks of you",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "والأسئلة في الآخر على التلاتة دول.",
+          "en": "The questions at the end test all three skills."
+         }
+        ]
+       },
+       {
+        "ar": "الاختصار إيه؟",
+        "en": "What an abbreviation is",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "الاختصار بيختصر الشكل، ومش لازم يتنطق كلمة واحدة.",
+          "en": "An abbreviation shortens the written form and need not be spoken as a single word."
+         }
+        ]
+       },
+       {
+        "ar": "الأكرونيم إيه؟",
+        "en": "What an acronym is",
+        "color": "#3f7a74",
+        "items": [
+         {
+          "ar": "الأكرونيم بيتنطق كلمة، والاختصار ممكن يتنطق حروف.",
+          "en": "An acronym is spoken as a word; an abbreviation may be spoken letter by letter."
+         }
+        ]
+       },
+       {
+        "ar": "الفرق في سطر",
+        "en": "The difference in one line",
+        "color": "#a8452f",
+        "items": [
+         {
+          "ar": "عبارة + حروف أولى + نطق كلمة = أكرونيم. غير كده = اختصار.",
+          "en": "A phrase, initial letters, and pronunciation as one word make an acronym; anything else is an abbreviation."
+         }
+        ]
+       },
+       {
+        "ar": "الاختصارات السنية: العلامات والقياسات",
+        "en": "Dental abbreviations: signs and measures",
+        "color": "#6a5a8a",
+        "items": [
+         {
+          "ar": "العلامات ↑ و↓ بتتكتب في الملف بدل كلمة كاملة، وده أسرع وأوضح في القراءة السريعة. وخد بالك: **bid** اختصار شائع ومقبول، لكن الأفضل يتكتب كامل «مرتين في اليوم» في الوصفة عشان مفيش أي لبس.",
+          "en": "The arrows are written in the file instead of spelling out a whole word, which is faster and clearer at a glance."
+         }
+        ]
+       },
+       {
+        "ar": "اختصارات التشخيص والعلاج",
+        "en": "Diagnosis and treatment abbreviations",
+        "color": "#8a5a2a",
+        "items": [
+         {
+          "ar": "خد بالك: نفس الحروف ممكن يكون ليها أكتر من معنى في سياقين مختلفين، والسياق هو اللي بيحدد. و**ASA** مثلًا ممكن تكون **الأسبرين**، وممكن تكون **تصنيف الجمعية الأمريكية لأطباء التخدير (ASA I–IV)** للحالة الصحية العامة للمريض قبل العلاج.",
+          "en": "The same letters can have more than one meaning in different settings; the context determines which meaning applies."
+         }
+        ]
+       },
+       {
+        "ar": "اختصارات الأرباع والاتجاهات",
+        "en": "Quadrant and direction abbreviations",
+        "color": "#3a6b4a",
+        "items": [
+         {
+          "ar": "حرف واحد في الربع أو الاتجاه = سن مختلفة.",
+          "en": "One incorrect letter in the quadrant or direction identifies a different tooth."
+         }
+        ]
+       },
+       {
+        "ar": "اختصارات الزيارة والملف",
+        "en": "Visit and file abbreviations",
+        "color": "#476b5a",
+        "items": [
+         {
+          "ar": "نفس الاختصار بيخدم العلاج والفلوس، فالدقة فيه مزدوجة.",
+          "en": "The same abbreviation can refer to treatment or money, so accuracy matters twice."
+         }
+        ]
+       },
+       {
+        "ar": "ليه لازم يكون متعارف عليه",
+        "en": "Why it has to be standard",
+        "color": "#1a6bb8",
+        "items": [
+         {
+          "ar": "التوحيد مش شكل، هو اللي بيمنع الخطأ.",
+          "en": "Standardisation is not decoration; it is what prevents the error."
+         }
+        ]
+       },
+       {
+        "ar": "اختصارات ممنوعة: قائمة Do Not Use",
+        "en": "Banned abbreviations: the Do Not Use list",
+        "color": "#b07a2a",
+        "items": [
+         {
+          "ar": "الكتاب بيقول إن الاختصار لازم يكون متعارف عليه في المهنة كلها، وفيه نسخة رسمية من القاعدة دي: منظمة Joint Commission أصدرت تحذيرًا عن الاختصارات الطبية سنة 2001 (Sentinel Event Alert)، وفي 2002 وافق مجلس مفوضيها على هدف وطني للسلامة بيطلب من المستشفيات تعمل قائمة اختصارات ممنوعة، وفي 2003 أعلنت قائمتها الأولى بتسعة اختصارات ممنوعة سارية من أول يناير 2004، وأضافت ثلاث اختصارات خاصة بكل منظمة بحلول أول أبريل 2004، وفي 2010 دخلت القائمة في معيار إدارة المعلومات (IM.02.02.01) كعنصرين من عناصر الأداء.",
+          "en": "The chapter says that an abbreviation must be standard across the entire profession, and there is an official version of that rule: the Joint Commission issued a sentinel event alert on medical abbreviations in 2001; its board approved a national patient safety goal in 2002 requiring accredited organisations to keep a list of banned abbreviations; in 2003, it announced its first list of nine banned abbreviations, in force from 1 January 2004, and added three organisation-specific items by 1 April 2004; and in 2010, the list moved into the information-management standard, IM.02.02.01, as two elements of performance."
+         }
+        ]
+       },
+       {
+        "ar": "إزاي تقرا ملاحظة مكتوبة بالاختصارات",
+        "en": "Reading a note written in abbreviations",
+        "color": "#3f7a74",
+        "items": [
+         {
+          "ar": "متعرفش الحرف؟ متخمّنش.",
+          "en": "If the letter is unclear, do not guess."
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "url": "images/english/ch07-fig1.webp",
+    "section": 3,
+    "caption": "لافتة عيادة أسنان حقيقية، والاختصار EST. (من established) مكتوب عليها. الاختصارات منتشرة في أسماء العيادات والمستشفيات وفي الملفات، والشرط أن تكون متعارفاً عليها بين من يقرأ.",
+    "credit": "Mark Morgan · CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:80_Kensington_Dental_Clinic_sign_2025-04-19.jpg",
+    "key": [],
+    "drawn": false,
+    "labels": [],
+    "section_index": 0
+   },
+   {
+    "url": "images/english/english-ch07-01-prescription-symbol.webp",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg",
+    "license": "CC0",
+    "credit": "Psiĥedelisto",
+    "caption": "رمز الروشتة على لافتة صيدلية: الحرف الذي ما زالت تحمله كل روشتة وكل ملاحظة طبية.",
+    "section": 7,
+    "section_index": 0
+   }
+  ],
+  "quiz": [
+   {
+    "q": "إيه الفرق الأساسي بين الاختصار والأكرونيم:",
+    "options": [
+     "الاختصار دايمًا أطول من الأكرونيم في الكتابة",
+     "الأكرونيم بيتكتب بحروف صغيرة دايمًا، والاختصار بحروف كبيرة",
+     "مفيش فرق بينهم، والاسمين بيتستخدموا للشيء نفسه",
+     "الأكرونيم بيتكوّن من الحروف الأولى لعبارة وبيتنطق كلمة واحدة"
+    ],
+    "answer": 3,
+    "why": "الأكرونيم من الحروف الأولى لعبارة وبيتنطق كلمة زي NATO وASAP؛ الاختصار ممكن يكون كلمة واحدة ومش شرط يتنطق كلمة.",
+    "qEn": "What is the basic difference between an abbreviation and an acronym:",
+    "whyEn": "An acronym comes from the first letters of a phrase and is pronounced as a word, like NATO and ASAP; an abbreviation may be a single word and does not have to be pronounced as a word.",
+    "optionsEn": [
+     "An abbreviation is always longer than an acronym in writing",
+     "An acronym is always written in small letters, and an abbreviation in capitals",
+     "There is no difference between them, and the two names are used for the same thing",
+     "An acronym is formed from the first letters of a phrase and is pronounced as one word"
+    ]
+   },
+   {
+    "q": "«bid» في الملف معناها إيه:",
+    "options": [
+     "مرتين في اليوم (twice a day)",
+     "قبل الأكل، والاختصار ده بيتكتب في الملف قبل كل وجبة",
+     "مرة واحدة يوميًا، والاختصار ده بيتكتب مرة واحدة في الملف",
+     "عند اللزوم، والاختصار ده بيتكتب لما المريض يحتاج الدواء"
+    ],
+    "answer": 0,
+    "why": "bid من لستة الكتاب معناها twice a day.",
+    "qEn": "What does «bid» mean in the file:",
+    "whyEn": "bid, from the list in the book, means twice a day.",
+    "optionsEn": [
+     "Twice a day",
+     "Before food, and this abbreviation is written in the file before every meal",
+     "Once a day, and this abbreviation is written once in the file",
+     "When needed, and this abbreviation is written when the patient needs the medicine"
+    ]
+   },
+   {
+    "q": "«UR» في وصف مكان السن معناها إيه:",
+    "options": [
+     "الربع السفلي الأيسر (lower left quadrant) في وصف مكان السن",
+     "الربع العلوي الأيمن (upper right quadrant)",
+     "الجانب البعيد من السن، يعني السطح البعيد عن الخط النصفي",
+     "السن الأمامية، يعني القواطع والأنياب في مقدمة الفم"
+    ],
+    "answer": 1,
+    "why": "UR = upper right quadrant، ودي بتتكتب قبل الاتجاه والإجراء في الملف.",
+    "qEn": "What does «UR» mean in describing the position of a tooth:",
+    "whyEn": "UR is the upper right quadrant, and it is written before the direction and the procedure in the file.",
+    "optionsEn": [
+     "The lower left quadrant when describing where the tooth is",
+     "The upper right quadrant",
+     "The far side of the tooth, meaning the surface away from the midline",
+     "A front tooth, meaning the incisors and canines at the front of the mouth"
+    ]
+   },
+   {
+    "q": "ليه الاختصارات لازم تكون موحّدة في المهنة كلها:",
+    "options": [
+     "عشان الملف يبقى أشيك وأسهل في القراءة على أي حد",
+     "عشان الاختصارات أسهل في النطق من الكلمات الكاملة",
+     "لأن الخلط بين كلمة وكلمة ممكن يعمل أخطاء مكلفة للمريض والطبيب",
+     "عشان الطالب يحفظ أقل ويراجع أسرع قبل الامتحان"
+    ],
+    "answer": 2,
+    "why": "الكتاب بيقول إن الخلط بين كلمة مكتوبة وكلمة تانية ممكن يعمل أخطاء مكلفة وغير صحية، وأسوأ حالة إن طبيب جديد يقرا ملاحظات قديمة غلط.",
+    "qEn": "Why must abbreviations be unified across the whole profession:",
+    "whyEn": "The book says that confusing one written word with another can produce costly and unhealthy errors, and the worst case is a new dentist reading old notes wrongly.",
+    "optionsEn": [
+     "So the file looks tidier and is easier for anyone to read",
+     "Because abbreviations are easier to pronounce than full words",
+     "Because confusing one word with another can produce costly errors for the patient and the dentist",
+     "So the student memorises less and revises faster before the exam"
+    ]
+   },
+   {
+    "q": "«DC» في خطة العلاج معناها إيه:",
+    "options": [
+     "تشخيص (diagnosis)، والاختصار ده بيتكتب في أول خطة العلاج",
+     "حشو مركب (composite)، والاختصار ده بيتكتب في وصف الحشو",
+     "أشعة (radiography)، والاختصار ده بيتكتب في طلب الأشعة",
+     "وقف الدواء أو الإجراء (discontinue)"
+    ],
+    "answer": 3,
+    "why": "DC = discontinue. التشخيص Dx، والحشو المركب comp، والأشعة ليها اختصارات تانية زي BWX للبايت وينج.",
+    "qEn": "What does «DC» mean in the treatment plan:",
+    "whyEn": "DC is discontinue. The diagnosis is Dx, the composite filling is comp, and radiographs have other abbreviations such as BWX for the bitewing.",
+    "optionsEn": [
+     "Diagnosis, and this abbreviation is written at the start of the treatment plan",
+     "Composite filling, and this abbreviation is written when describing the filling",
+     "Radiography, and this abbreviation is written when requesting an X-ray",
+     "Stopping the drug or the procedure (discontinue)"
+    ]
+   },
+   {
+    "q": "لو حرف في اختصار الملف مش واضح، تعمل إيه:",
+    "options": [
+     "تسأل أو ترجع للمفتاح المتعارف عليه، مش تخمّن",
+     "تكمّل بالمعنى الأقرب",
+     "تسيب الملف وتكتب ملاحظة جديدة",
+     "تفترض إنه الجانب البعيد"
+    ],
+    "answer": 0,
+    "why": "حرف واحد غلط في الربع أو الاتجاه بيغيّر السن نفسها، فالتخمين خطر؛ الصح السؤال أو الرجوع للمفتاح.",
+    "qEn": "If a letter in the abbreviation in the file is not clear, what do you do:",
+    "whyEn": "One wrong letter in the quadrant or the direction changes the tooth itself, so guessing is dangerous; the right thing is to ask or to return to the key.",
+    "optionsEn": [
+     "You ask, or you return to the agreed key, and you do not guess",
+     "You continue with the nearest meaning",
+     "You leave the file and write a new note",
+     "You assume that it is the distal side"
+    ]
+   }
+  ],
+  "essays": [
+   {
+    "q": "اشرح الفرق بين الاختصار والأكرونيم بمثالين من الكتاب لكل واحد.",
+    "a": "الاختصار شكل مختصر من كلمة أو عبارة، زي Dr. بدل doctor وlbs. بدل pounds. الأكرونيم بيتكوّن من الحروف الأولى لعبارة وبيتنطق كلمة واحدة، زي radar من radio detecting and ranging، وNATO من North Atlantic Treaty Organization.",
+    "qEn": "Explain the difference between the abbreviation and the acronym with two examples from the book for each one.",
+    "aEn": "The abbreviation is a shortened form of a word or a phrase, such as Dr. for doctor and lbs. for pounds. The acronym is formed from the first letters of a phrase and is pronounced as one word, such as radar from radio detecting and ranging, and NATO from North Atlantic Treaty Organization."
+   },
+   {
+    "q": "اكتب ملاحظة ملف مريض قصيرة بالاختصارات (الربع، الاتجاه، الإجراء)، وبعدها اشرحها بالكامل بالكلمات.",
+    "a": "مثال: UR D CR: المعنى: الربع العلوي الأيمن، الجانب البعيد، تاج. الشرح: التاج على الجانب البعيد في الربع العلوي الأيمن. ولو الحرف مش واضح، مايخمّنش ويرجع للمفتاح.",
+    "qEn": "Write a short patient file note with the abbreviations (quadrant, direction, procedure), then explain it fully in words.",
+    "aEn": "Example: UR D CR - the meaning: upper right quadrant, distal side, crown. The explanation: the crown on the distal side in the upper right quadrant. And if the letter is not clear, he does not guess and goes back to the key."
+   }
+  ],
+  "terms": [
+   {
+    "ar": "اختصار",
+    "en": "Abbreviation"
+   },
+   {
+    "ar": "أكرونيم",
+    "en": "Acronym"
+   },
+   {
+    "ar": "زيادة",
+    "en": "Increase (up arrow)"
+   },
+   {
+    "ar": "نقص",
+    "en": "Decrease (down arrow)"
+   },
+   {
+    "ar": "تقريبًا",
+    "en": "Approximately (approx)"
+   },
+   {
+    "ar": "على الناحيتين",
+    "en": "Bilateral (bilat)"
+   },
+   {
+    "ar": "ضغط الدم",
+    "en": "Blood pressure (BP)"
+   },
+   {
+    "ar": "مرتين في اليوم",
+    "en": "Twice a day (bid)"
+   },
+   {
+    "ar": "تشخيص",
+    "en": "Diagnosis (Dx)"
+   },
+   {
+    "ar": "تاريخ الميلاد",
+    "en": "Date of birth (DOB)"
+   },
+   {
+    "ar": "أسبرين",
+    "en": "Aspirin (ASA)"
+   },
+   {
+    "ar": "الجهاز العصبي المركزي",
+    "en": "Central nervous system (CNS)"
+   },
+   {
+    "ar": "علاج جذور",
+    "en": "Endodontic (Endo)"
+   },
+   {
+    "ar": "تاج",
+    "en": "Crown (CR)"
+   },
+   {
+    "ar": "حشو مركب",
+    "en": "Composite (comp)"
+   },
+   {
+    "ar": "خلع",
+    "en": "Extraction (ext)"
+   },
+   {
+    "ar": "فلورايد",
+    "en": "Fluoride (Fl)"
+   },
+   {
+    "ar": "وقف",
+    "en": "Discontinue (DC)"
+   },
+   {
+    "ar": "الربع العلوي الأيمن",
+    "en": "Upper right quadrant (UR)"
+   },
+   {
+    "ar": "بايت وينج",
+    "en": "Bitewings (BWX)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "English for Dentistry (One) — Medical & Dental Abbreviations (Part One)",
+    "author": "Dr. Ahmed Abd El-Salam Edries",
+    "publisher": "Zagazig National University, Faculty of Dentistry",
+    "year": "2027",
+    "note": "الكتاب الرسمي للمقرر، وهو المصدر الأساسي للجزء ده، وفيه إشارات لمصادر إضافية في الأقسام اللي بتحتاجها."
+   },
+   {
+    "title": "Joint Commission — Do Not Use List/Prohibited Abbreviations",
+    "url": "https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/do-not-use-list-of-abbreviations"
+   },
+   {
+    "title": "Glassman — The Joint Commission's \"Do Not Use\" List: Brief Review, in Making Health Care Safer II (AHRQ, 2013)",
+    "url": "https://ncbi.nlm.nih.gov/books/NBK133373/"
+   }
+  ],
+  "videos": [
+   {
+    "title": "The Most Commonly Used Dental Abbreviations Explained",
+    "channel": "Enamel Academy",
+    "url": "https://www.youtube.com/watch?v=pla9xrREaoo"
+   },
+   {
+    "title": "اختصارات التشخيص والحالات الطبية",
+    "channel": "medical terms مصطلحات طبية",
+    "language": "ar",
+    "url": "https://youtu.be/8powNJmau8w",
+    "gap": "طبية عامة مش خاصة بالأسنان.",
+    "titleEn": "Abbreviations of diagnoses and medical conditions"
+   }
+  ]
+ }
+}

@@ -1,0 +1,334 @@
+{
+  "generated": "2026-12-16",
+  "topic": "Dentistry years 2-5, Zagazig National University (ZNU) — subject lists, weight, chapter estimates, references",
+  "college_publishes_curriculum": false,
+  "evidence_no_college_curriculum": [
+    {
+      "what": "ZNU program page for طب وجراحة الفم والأسنان: tabs وصف البرنامج / اللائحة / الملفات are empty, description field empty",
+      "url": "https://www.znu.edu.eg/programs/2"
+    },
+    {
+      "what": "ZNU backend program record has no description or attached bylaw; no program documents exposed",
+      "url": "https://api.znu.edu.eg/api/Program/2"
+    },
+    {
+      "what": "Ministry of Higher Education national-universities portal page for ZNU lists faculties only, no curriculum",
+      "url": "https://cnu.mohesr.gov.eg/zagazig"
+    },
+    {
+      "what": "No ZNU bylaw/curriculum PDF indexed anywhere (site: and Arabic searches)",
+      "url": "—"
+    }
+  ],
+  "standard_curriculum_source": {
+    "name": "Zagazig University Faculty of Dentistry (public university, same city) — internal bylaw, bachelor, credit hours",
+    "url": "http://www.fadmin.zu.edu.eg/UpFiles/Articles/756_85_154_EN_20170704100811_317.pdf",
+    "why": "closest official Egyptian dental curriculum: same city, complete year-by-year plan with codes, credit hours and exam weights",
+    "cross_check": {
+      "name": "South Valley University Faculty of Dentistry bylaw (Egyptian, credit hours, NARS-based)",
+      "url": "http://www.svu.edu.eg/ar/gasa/wp-content/uploads/2026/01/%D9%83%D9%84%D9%8A%D8%A9-%D8%B7%D8%A8-%D8%A7%D9%84%D9%81%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86.pdf"
+    }
+  },
+  "why_year1_hint_matches": {
+    "what": "Hospital Management appears as a university requirement in Egyptian dental bylaws (Sohag: ELC 111 Hospital Management), matching the year-1 subject the library follows",
+    "url": "https://dent.sohag-univ.edu.eg/%d8%aa%d9%88%d8%b5%d9%8a%d9%81-%d8%a7%d9%84%d9%85%d9%82%d8%b1%d8%b1%d8%a7%d8%aa/"
+  },
+  "label": "STANDARD EGYPTIAN CURRICULUM — not ZNU's own published list",
+  "chapter_rule": "chapter counts are estimates: no published course specification exists for ZNU; basis is the standard scope of each course and the standard reference textbook",
+  "years": [
+    {
+      "year": 2,
+      "stage": "preclinical (المرحلة الأكاديمية)",
+      "subjects": [
+        {
+          "en": "Dentition 1",
+          "ar": "تشريح الأسنان ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Microbiology 1",
+          "ar": "الميكروبيولوجي ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Infection control",
+          "ar": "مكافحة العدوى",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "General pathology 1",
+          "ar": "الباثولوجي العام ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Biomaterial 1",
+          "ar": "المواد الحيوية ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Pharmacology 1",
+          "ar": "الفارماكولوجي ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        }
+      ]
+    },
+    {
+      "year": 3,
+      "stage": "preclinical (المرحلة الأكاديمية)",
+      "subjects": [
+        {
+          "en": "Technology of Fixed prosthodontics 1",
+          "ar": "تقنية التركيبات الثابتة ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Technology of Operative 1",
+          "ar": "تقنية العلاج التحفظي ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "أدب عربي",
+          "ar": "أدب عربي",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Basics of Orthodontics",
+          "ar": "أساسيات تقويم الأسنان",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Oral pathology 1",
+          "ar": "باثولوجي الفم ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Oral histology 1",
+          "ar": "أنسجة الفم ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Technology of Removable prosthodontics 1",
+          "ar": "تقنية التركيبات المتحركة ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        }
+      ]
+    },
+    {
+      "year": 4,
+      "stage": "clinical (المرحلة الإكلينيكية)",
+      "subjects": [
+        {
+          "en": "Oral Surgery 1",
+          "ar": "جراحة الفم ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Removable prosthodontics 1",
+          "ar": "التركيبات المتحركة ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "General Surgery 1",
+          "ar": "الجراحة العامة ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "ENT & Ophthalmology 1",
+          "ar": "الأنف والأذن والعيون ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Orthodontics 1",
+          "ar": "تقويم الأسنان ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Oral Radiology",
+          "ar": "أشعة الفم",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Oral hygiene & preventive 1",
+          "ar": "صحة الفم والوقاية ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Operative Dentistry 1",
+          "ar": "العلاج التحفظي ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Internal Medicine 1 & Dermatology 1",
+          "ar": "الباطنة والجلدية ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        }
+      ]
+    },
+    {
+      "year": 5,
+      "stage": "clinical (المرحلة الإكلينيكية)",
+      "subjects": [
+        {
+          "en": "Oral Surgery 3",
+          "ar": "جراحة الفم ٣",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Removable prosthodontics 3",
+          "ar": "التركيبات المتحركة ٣",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Oral Medicine 1",
+          "ar": "طب الفم ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Endodontics 1",
+          "ar": "علاج الجذور ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Periodontology 1",
+          "ar": "أمراض اللثة ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Fixed Prosthodontics 1",
+          "ar": "التركيبات الثابتة ١",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Operative Dentistry 3",
+          "ar": "العلاج التحفظي ٣",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        },
+        {
+          "en": "Pediatric Dentistry 3",
+          "ar": "طب أسنان الأطفال ٣",
+          "term": 1,
+          "type": "major",
+          "chapters": 0,
+          "code": "",
+          "reference": ""
+        }
+      ]
+    }
+  ]
+}

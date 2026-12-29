@@ -1,0 +1,1611 @@
+[
+ {
+  "ar": "حقوق الإنسان",
+  "en": "Human rights",
+  "definition": "المزايا والضمانات اللازمة للإنسان لمجرد كونه إنسانًا، بلا نظر لجنسه أو دينه أو لونه.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The advantages and guarantees a human being is entitled to simply for being human, regardless of sex, religion or colour."
+ },
+ {
+  "ar": "الكرامة",
+  "en": "Dignity",
+  "definition": "هي حقوق مرتبطة بالكرامة الإنسانية، وليست مرتبطة بجنسية أو عقد.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "They are rights tied to human dignity, not to a nationality or a contract."
+ },
+ {
+  "ar": "الخصائص",
+  "en": "Characteristics",
+  "definition": "الخصائص: العالمية والأصالة وعدم التصرف وعدم التجزئة والإلزام — خمس كلمات بتوصف حقوق الإنسان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The characteristics: universality, primacy, non-disposability, indivisibility and binding force — five words that describe human rights."
+ },
+ {
+  "ar": "العالمية",
+  "en": "Universality",
+  "definition": "العالمية لا تعني تجاهل الخصوصيات الثقافية، لكنها تعني أن الحد الأدنى من الكرامة غير قابل للتفاوض.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Universality does not mean ignoring cultural particularities; it means that the minimum of dignity is not negotiable."
+ },
+ {
+  "ar": "عدم التجزئة",
+  "en": "Indivisibility",
+  "definition": "عدم التجزئة: الحقوق كل لا يتجزأ؛ حق التعليم والصحة وحرية التعبير مترابطة، ومفيش معنى لحماية بعضها وإهمال الباقي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Indivisibility: the rights are one whole; the right to education, to health and to freedom of expression are interlinked, and protecting some while neglecting the rest means nothing."
+ },
+ {
+  "ar": "عدم القابلية للتصرف",
+  "en": "Inalienability",
+  "definition": "عدم القابلية للتصرف: لا يستطيع الإنسان التنازل عن حقوقه الأساسية تنازلًا صحيحًا، ولا يجوز لغيره سلبها.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Inalienability: a person cannot validly give up his basic rights, and no one else may take them away."
+ },
+ {
+  "ar": "الترابط",
+  "en": "Interdependence",
+  "definition": "الترابط: الحقوق كل لا يتجزأ؛ حق التعليم والصحة وحرية التعبير مترابطة، ولا معنى لحماية بعضها وإهمال الباقي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Interdependence: the rights are one whole; the right to education, to health and to freedom of expression are interlinked, and protecting some while neglecting the rest means nothing."
+ },
+ {
+  "ar": "المصادر الاحتياطية",
+  "en": "Subsidiary sources",
+  "definition": "نسيان المصادر الاحتياطية عند ذكر مصادر حقوق الإنسان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Forgetting the subsidiary sources when the sources of human rights are listed."
+ },
+ {
+  "ar": "المصادر الوطنية",
+  "en": "National sources",
+  "definition": "المصادر الوطنية: الدستور أولًا ثم التشريعات؛ في مصر دستور 2014 المعدل 2019.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "National sources: the constitution first, then legislation; in Egypt the 2014 constitution as amended in 2019."
+ },
+ {
+  "ar": "المصادر الدولية",
+  "en": "International sources",
+  "definition": "المصادر الدولية: نصوص المعاهدات والإعلانات الدولية، وأهمها الإعلان العالمي لحقوق الإنسان والعهدان الدوليان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "International sources: the texts of international treaties and declarations, chief among them the Universal Declaration of Human Rights and the two international covenants."
+ },
+ {
+  "ar": "الإعلان العالمي لحقوق الإنسان",
+  "en": "Universal Declaration of Human Rights",
+  "definition": "الشابتر ده مبني على نصوص رسمية: الإعلان العالمي لحقوق الإنسان، والعهدان الدوليان، والدستور المصري وتعديلاته، فكل تاريخ ورقم مادة فيه له مصدر.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "This chapter is built on official texts: the Universal Declaration of Human Rights, the two international covenants, and the Egyptian constitution and its amendments, so every date and article number in it has a source."
+ },
+ {
+  "ar": "العهد الدولي الخاص بالحقوق المدنية والسياسية",
+  "en": "ICCPR",
+  "definition": "العهد الدولي الخاص بالحقوق المدنية والسياسية: معاهدة دولية تعاقدية وملزمة لمن صادق عليها، وبتغطي الحقوق المدنية والسياسية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The International Covenant on Civil and Political Rights: a contractual international treaty, binding on those who ratify it, covering civil and political rights."
+ },
+ {
+  "ar": "العهد الدولي الخاص بالحقوق الاقتصادية والاجتماعية والثقافية",
+  "en": "ICESCR",
+  "definition": "العهد الدولي الخاص بالحقوق الاقتصادية والاجتماعية والثقافية: معاهدة دولية تعاقدية بتغطي العمل والصحة والتعليم والسكن والضمان الاجتماعي والمشاركة في الحياة الثقافية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The International Covenant on Economic, Social and Cultural Rights: a contractual international treaty covering work, health, education, housing, social security and participation in cultural life."
+ },
+ {
+  "ar": "الشرعة الدولية",
+  "en": "International Bill of Human Rights",
+  "definition": "الإعلان والعهدان معًا تُسمّى الشرعة الدولية لحقوق الإنسان.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The Declaration and the two covenants together are called the International Bill of Human Rights."
+ },
+ {
+  "ar": "الحقوق الجماعية",
+  "en": "Collective rights",
+  "definition": "الحقوق الجماعية (حقوق الشعوب): زي تقرير المصير والتصرف في الثروات والموارد الطبيعية والتنمية والسلام والبيئة السليمة.",
+  "chapters": [
+   1
+  ],
+  "syn": [
+   "Rights of peoples"
+  ],
+  "definitionEn": "Collective rights (the rights of peoples): such as self-determination, disposing of wealth and natural resources, development, peace and a sound environment."
+ },
+ {
+  "ar": "الحقوق الفردية",
+  "en": "Individual rights",
+  "definition": "الحقوق الفردية: حقوق مدنية وسياسية (الحياة والكرامة والحرية الشخصية والمحاكمة العادلة وحرية التعبير والمشاركة السياسية) وحقوق اقتصادية واجتماعية وثقافية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Individual rights: civil and political rights (life, dignity, personal liberty, a fair trial, freedom of expression and political participation) and economic, social and cultural rights."
+ },
+ {
+  "ar": "الحقوق المدنية",
+  "en": "Civil rights",
+  "definition": "الحقوق المدنية: زي الحياة والكرامة والحرية الشخصية والمحاكمة العادلة، وبتُذكر مع الحقوق السياسية في العهد المدني والسياسي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Civil rights: such as life, dignity, personal liberty and a fair trial, and they are mentioned with political rights in the civil and political covenant."
+ },
+ {
+  "ar": "الحقوق السياسية",
+  "en": "Political rights",
+  "definition": "الحقوق السياسية: حقوق مدنية وسياسية كالحياة والكرامة والحرية الشخصية والمحاكمة العادلة وحرية التعبير والمشاركة السياسية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Political rights: civil and political rights such as life, dignity, personal liberty, a fair trial, freedom of expression and political participation."
+ },
+ {
+  "ar": "الحقوق الاقتصادية",
+  "en": "Economic rights",
+  "definition": "الحقوق الاقتصادية: زي العمل والسكن والضمان الاجتماعي، وبتُذكر مع الاجتماعية والثقافية في عهدها.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Economic rights: such as work, housing and social security, and they are mentioned with social and cultural rights in their covenant."
+ },
+ {
+  "ar": "الحقوق الاجتماعية",
+  "en": "Social rights",
+  "definition": "الحقوق الاجتماعية: الحقوق الاقتصادية والاجتماعية والثقافية كالعمل والصحة والتعليم والسكن والضمان الاجتماعي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Social rights: economic, social and cultural rights such as work, health, education, housing and social security."
+ },
+ {
+  "ar": "الحقوق الثقافية",
+  "en": "Cultural rights",
+  "definition": "الحقوق الثقافية: حق المشاركة في الحياة الثقافية، وتُذكر مع الحقوق الاقتصادية والاجتماعية في العهد الدولي.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Cultural rights: the right to take part in cultural life, mentioned with economic and social rights in the international covenant."
+ },
+ {
+  "ar": "الموافقة المستنيرة",
+  "en": "Informed consent",
+  "definition": "الموافقة المستنيرة: موافقة المريض بعد ما يتشرح له التشخيص والعلاج والبدائل والمخاطر، من غير إكراه. (المصدر: NCBI Bookshelf, StatPearls — Informed Consent, NBK430827)",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Informed consent: the patient's consent after the diagnosis, the treatment, the alternatives and the risks have been explained to him, without coercion. (Source: NCBI Bookshelf, StatPearls — Informed Consent, NBK430827)"
+ },
+ {
+  "ar": "الخصوصية",
+  "en": "Privacy",
+  "definition": "التحليل: الخصوصية والكرامة حقان مقرران، والموافقة على العلاج ليست موافقة على النشر.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The analysis: privacy and dignity are established rights, and consenting to treatment is not consenting to publication."
+ },
+ {
+  "ar": "السرية",
+  "en": "Confidentiality",
+  "definition": "السرية: إن بيانات المريض تفضل في حدود من يحتاجها للعلاج، ومتتقالش لغيره من غير إذنه. (المصدر: NCBI Bookshelf, StatPearls — Patient Confidentiality, NBK519540)",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Confidentiality: that the patient's data stays within the circle of those who need it for treatment, and is not passed to anyone else without his permission. (Source: NCBI Bookshelf, StatPearls — Patient Confidentiality, NBK519540)"
+ },
+ {
+  "ar": "عدم التمييز",
+  "en": "Non-discrimination",
+  "definition": "عدم التمييز: إن الرعاية تتقدم على أساس الحاجة الطبية، من غير تفرقة بسبب الجنس أو الدين أو اللون أو الأصل أو الوضع الاجتماعي. (المصدر: NCBI Bookshelf, StatPearls — Diversity and Discrimination in Health Care, NBK568721)",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Non-discrimination: that care is given on the basis of medical need, with no distinction by sex, religion, colour, origin or social standing. (Source: NCBI Bookshelf, StatPearls — Diversity and Discrimination in Health Care, NBK568721)"
+ },
+ {
+  "ar": "المساواة أمام القانون",
+  "en": "Equality before the law",
+  "definition": "الحقوق المدنية والسياسية، مثل الحياة والحرية والمساواة أمام القانون وحرية التعبير والمشاركة في الانتخابات.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Civil and political rights, such as life, liberty, equality before the law, freedom of expression and taking part in elections."
+ },
+ {
+  "ar": "عصبة الأمم",
+  "en": "League of Nations",
+  "definition": "بعد الحرب العالمية الأولى ظهرت عصبة الأمم، وارتبطت بالعمل الدولي في حقوق الإنسان من خلال نظام الانتداب وحماية بعض الفئات، لكنها لم تكن منظمة حقوق إنسان بالمعنى الحديث، وضعفها ظهر في فشلها في منع الحرب الثانية.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "After the First World War the League of Nations appeared, and it was tied to international work in human rights through the mandate system and the protection of certain groups, but it was not a human rights organisation in the modern sense, and its weakness showed in its failure to prevent the Second World War."
+ },
+ {
+  "ar": "الجمعية العامة",
+  "en": "General Assembly",
+  "definition": "ثم اعتمدت الجمعية العامة الإعلان العالمي لحقوق الإنسان في باريس في 10 ديسمبر 1948 بالقرار 217 ألف (د-3)، ووصفته بأنه المعيار المشترك الذي ينبغي أن تستهدفه كافة الشعوب والأمم.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Then the General Assembly adopted the Universal Declaration of Human Rights in Paris on 10 December 1948 by Resolution 217 A (III), and described it as the common standard that all peoples and nations should aim at."
+ },
+ {
+  "ar": "الاعتماد",
+  "en": "Accreditation",
+  "definition": "المصادقة: إجراء رسمي تقبله الدولة على معاهدة دولية فتصبح ملزمة لها، وباكتمالها يدخل العهد حيز النفاذ. اعتماد اتفاقية الأمم المتحدة لمكافحة الفساد هو الإقرار الرسمي بها، ويورِد الفصل تاريخه في 31 أكتوبر 2003.",
+  "chapters": [
+   1,
+   2
+  ],
+  "definitionEn": "Accreditation: a formal step a state accepts for an international treaty, so that it becomes binding on it, and with its completion the covenant enters into force. Adopting the United Nations Convention against Corruption is the formal acknowledgement of it, and the chapter gives its date as 31 October 2003."
+ },
+ {
+  "ar": "التحفظات",
+  "en": "Reservations",
+  "definition": "والتحفظات المرفوعة على معاهدات حقوق الإنسان تُراقب لأنها قد تفرغ الحماية من مضمونها.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Reservations made to human rights treaties are watched, because they can empty the protection of its content."
+ },
+ {
+  "ar": "الالتزام بالاحترام والحماية والوفاء",
+  "en": "Respect, protect, fulfil",
+  "definition": "الالتزام بالاحترام والحماية والوفاء: ثلاث التزامات على الدولة: ألا تعتدي على الحق، وأن تحمي الأفراد من اعتداء غيرهم، وأن تتخذ خطوات فعلية لتحقيقه.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The duty to respect, protect and fulfil: three duties on the state — not to attack the right, to protect individuals from attack by others, and to take actual steps to realise it."
+ },
+ {
+  "ar": "الميثاق العربي لحقوق الإنسان",
+  "en": "Arab Charter on Human Rights",
+  "definition": "الميثاق العربي لحقوق الإنسان: معاهدة عربية أُقرّت 2004، تنص في مادتها الخامسة على أن الحق في الحياة ملازم لكل شخص.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The Arab Charter on Human Rights: an Arab treaty adopted in 2004, which states in its fifth article that the right to life is inherent in every person."
+ },
+ {
+  "ar": "الميثاق الأفريقي",
+  "en": "African Charter",
+  "definition": "الخلاصة في سطر: الميثاق الأفريقي للأسرة (م18)، والعربي للحياة (م5) والتعبير (م32) — والأرقام دي هي اللي بتتسأل.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "The summary in one line: the African charter for the family (art. 18), the Arab one for life (art. 5) and expression (art. 32) — and these numbers are what gets asked."
+ },
+ {
+  "ar": "تقرير المصير",
+  "en": "Self-determination",
+  "definition": "تقرير المصير: حق الشعوب في تقرير مصيرها، والعهدان الدوليان بيقررانه في مادتهما الأولى.",
+  "chapters": [
+   1
+  ],
+  "syn": [
+   "Right to self-determination"
+  ],
+  "definitionEn": "Self-determination: the right of peoples to decide their own destiny, and the two international covenants establish it in their first article."
+ },
+ {
+  "ar": "الفساد",
+  "en": "Corruption",
+  "definition": "عشان الفساد مش «كلام سياسة»، هو سلوك يومي بيقابلك في مكان الدراسة والشغل والعيادة، وله تعريف قانوني وله صور محددة وأرقام مواد.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Because corruption is not «politics talk»: it is daily behaviour you meet in the place of study, work and the clinic, and it has a legal definition, specific forms and article numbers."
+ },
+ {
+  "ar": "إساءة استخدام السلطة",
+  "en": "Abuse of power",
+  "definition": "إساءة استخدام السلطة: التعريف الأشهر للفساد هو «إساءة استخدام السلطة المؤتمنة من أجل تحقيق منفعة خاصة»، وبيغطي القطاع العام والخاص.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Abuse of power: the best-known definition of corruption is «the abuse of entrusted power for private gain», and it covers the public and the private sector."
+ },
+ {
+  "ar": "السلطة المؤتمنة",
+  "en": "Entrusted power",
+  "definition": "السلطة المؤتمنة: السلطة اللي بتبقى في إيد الموظف أو المدير أو الطبيب أو أستاذ الجامعة، وإساءة استخدامها لمنفعة خاصة هي الفساد.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Entrusted power: the power in the hands of the employee, the manager, the doctor or the university professor, and abusing it for private gain is corruption."
+ },
+ {
+  "ar": "المنفعة الخاصة",
+  "en": "Private gain",
+  "definition": "المنفعة الخاصة: ما يحصل عليه شخص من استخدام سلطة مؤتمنة، وهي جوهر تعريف الشفافية الدولية للفساد.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Private gain: what a person obtains from the use of entrusted power, and it is the heart of Transparency International's definition of corruption."
+ },
+ {
+  "ar": "الرشوة",
+  "en": "Bribery",
+  "definition": "الرشوة ليست صورة واحدة: قد تكون نقدًا، أو هدية، أو خدمة، أو وعدًا بمستقبل.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Bribery is not one form: it may be cash, a gift, a service, or a promise about the future."
+ },
+ {
+  "ar": "الاختلاس",
+  "en": "Embezzlement",
+  "definition": "الاختلاس: أخذ مال عام تحت اليد بسبب الوظيفة بغير حق؛ والفرق بينه وبين الرشوة إن المال هنا تحت تصرف الموظف أصلًا.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Embezzlement: taking public money that is under one's hand because of the post, without right; the difference between it and bribery is that here the money is already at the employee's disposal."
+ },
+ {
+  "ar": "استغلال النفوذ",
+  "en": "Trading in influence",
+  "definition": "استغلال النفوذ: استخدام صلة أو جاه أو نفوذ حقيقي أو مزعوم للحصول على منفعة، حتى بدون رشوة مباشرة، وصيغته في الاتفاقية اختيارية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Trading in influence: using a connection, standing or real or supposed influence to obtain a benefit, even without a direct bribe, and its form in the convention is optional."
+ },
+ {
+  "ar": "الكسب غير المشروع",
+  "en": "Illicit enrichment",
+  "definition": "الكسب غير المشروع: زيادة كبيرة في الثروة لا تتناسب مع مصادر الدخل، ولا يستطيع صاحبها إثبات مصدرها.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "Illicit enrichment: a large increase in wealth that does not match the sources of income, and whose owner cannot prove where it came from."
+ },
+ {
+  "ar": "تضارب المصالح",
+  "en": "Conflict of interest",
+  "definition": "نسيان أن تضارب المصالح قائم حتى لو مفيش منفعة متحققة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Forgetting that a conflict of interest exists even when no benefit has actually been realised."
+ },
+ {
+  "ar": "التزوير",
+  "en": "Forgery",
+  "definition": "تغيير حقيقة في محرر رسمي.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Changing a fact in an official document."
+ },
+ {
+  "ar": "غسل الأموال",
+  "en": "Money laundering",
+  "definition": "غسل الأموال: إخفاء مصدر عائدات الجريمة بتحويلها إلى أموال تبدو مشروعة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Money laundering: hiding the source of the proceeds of crime by turning them into money that looks legitimate."
+ },
+ {
+  "ar": "عرقلة العدالة",
+  "en": "Obstruction of justice",
+  "definition": "عرقلة العدالة: من الجرائم الإلزامية في اتفاقية مكافحة الفساد مع الرشوة والاختلاس وغسل العائدات، يعني الدولة ملزمة بتجريمها.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Obstruction of justice: one of the mandatory offences in the anti-corruption convention, with bribery, embezzlement and the laundering of proceeds, meaning the state is obliged to criminalise it."
+ },
+ {
+  "ar": "الفساد الكبير",
+  "en": "Grand corruption",
+  "definition": "الفساد الكبير: فساد في المستويات العليا، يحدث في صفقات كبرى وقرارات سياسية واقتصادية، وأثره واسع.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Grand corruption: corruption at the higher levels, happening in large deals and political and economic decisions, with a wide effect."
+ },
+ {
+  "ar": "الفساد الإداري",
+  "en": "Administrative corruption",
+  "definition": "الفساد الإداري: فساد داخل الأجهزة الإدارية اليومية، كتعطيل مصلحة أو محاباة أو تجاوز إجراءات.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Administrative corruption: corruption inside the daily administrative bodies, such as holding up someone's business, favouritism or going around procedures."
+ },
+ {
+  "ar": "الفساد الصغير",
+  "en": "Petty corruption",
+  "definition": "الفساد الصغير: مثل «إكرامية» لتسريع معاملة أو واسطة لتخطي دور، وأثره في تعطيل الثقة اليومية.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Petty corruption: such as a «tip» to speed up a transaction or a connection to skip a queue, and its effect is in wearing away daily trust."
+ },
+ {
+  "ar": "النزاهة",
+  "en": "Integrity",
+  "definition": "النص ربط بين المكافحة وتعزيز قيم النزاهة والشفافية، والمكافحة وحدها بلا تثقيف تبقى حلولاً مؤقتة، لأن السلوك يتكرر لو لم تتغير الثقافة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The text linked fighting corruption with promoting the values of integrity and transparency, and fighting alone without education stays a temporary fix, because the behaviour repeats if the culture does not change."
+ },
+ {
+  "ar": "الشفافية",
+  "en": "Transparency",
+  "definition": "الشفافية: إتاحة المعلومات والقرارات؛ والاتفاقية بتربط المكافحة بتعزيز النزاهة والشفافية، لأن المكافحة لوحدها تفضل حلول مؤقتة.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "Transparency: making information and decisions available; the convention links fighting corruption with promoting integrity and transparency, because fighting alone remains a temporary fix."
+ },
+ {
+  "ar": "المساءلة",
+  "en": "Accountability",
+  "definition": "ضعف المساءلة، وتعدد الجهات دون تنسيق، وبطء الإجراءات، وعدم إتاحة المعلومات.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "Weak accountability, many bodies without coordination, slow procedures, and information that is not made available."
+ },
+ {
+  "ar": "المال العام",
+  "en": "Public funds",
+  "definition": "يهدر المال العام، ويقلل جودة الخدمات، ويطرد الاستثمار، ويرفع التكلفة على المواطن.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "It wastes public money, lowers the quality of services, drives investment away, and raises the cost on the citizen."
+ },
+ {
+  "ar": "الوظيفة العامة",
+  "en": "Public office",
+  "definition": "الوظيفة العامة: العمل في الجهاز الإداري للدولة، وحسن أدائها وحماية المال العام هدفان لمكافحة الفساد.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Public office: working in the state's administrative body, and performing it well and protecting public money are two goals of fighting corruption."
+ },
+ {
+  "ar": "الموظف العام",
+  "en": "Public official",
+  "definition": "الراشي (المعطي)، والمرتشي (الموظف العام)، والوسيط الذي ييسّر الاتصال.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The briber (the giver), the bribe-taker (the public official), and the intermediary who facilitates the contact."
+ },
+ {
+  "ar": "إقرار الذمة المالية",
+  "en": "Financial disclosure",
+  "definition": "إقرار الذمة المالية: بيان بمصادر دخل الموظف وثروته، تنظمه مصر بقانون خاص، ويُستخدم للكشف لا للاتهام.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Financial disclosure: a statement of the employee's sources of income and his wealth, organised in Egypt by a special law, and used to reveal, not to accuse."
+ },
+ {
+  "ar": "المناقصة",
+  "en": "Public tender",
+  "definition": "التلاعب في مواصفات أو شروط المناقصة لصالح مورد بعينه، أو تسريب معلومات.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Tampering with the specifications or conditions of a tender in favour of one supplier, or leaking information."
+ },
+ {
+  "ar": "المورد",
+  "en": "Supplier",
+  "definition": "المورد: الطرف اللي بيتعامل مع الجهة في التوريد والمناقصات؛ ولو ثبت اتفاقه مع الموظف دخلت الصورة في استغلال النفوذ أو الرشوة حسب الوقائع.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The supplier: the party dealing with the body in supply and tenders; if an agreement with the employee is proven, the picture becomes trading in influence or bribery according to the facts."
+ },
+ {
+  "ar": "الجهاز الرقابي",
+  "en": "Oversight body",
+  "definition": "التصرف الصح: طلب مواصفات فنية عامة تسمح بالمنافسة، وتوثيق المقارنة بين العروض، ومراجعة الجهاز الرقابي المختص، والإبلاغ عند وجود شبهة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The right move: asking for general technical specifications that allow competition, documenting the comparison between the offers, referring to the competent oversight body, and reporting when there is a suspicion."
+ },
+ {
+  "ar": "الاستراتيجية الوطنية لمكافحة الفساد",
+  "en": "National anti-corruption strategy",
+  "definition": "الدستور في المادة 218 أوجب وضع ومتابعة تنفيذ الاستراتيجية الوطنية لمكافحة الفساد بالمشاركة مع الهيئات المعنية، أي أن المكافحة ليست عمل جهاز واحد، بل خطة دولة بمشاركة مؤسسات.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "Article 218 of the constitution required the national anti-corruption strategy to be set and its implementation followed up in partnership with the bodies concerned, meaning that fighting corruption is not the work of one body but a state plan with institutions taking part."
+ },
+ {
+  "ar": "اتفاقية الأمم المتحدة لمكافحة الفساد",
+  "en": "UNCAC",
+  "definition": "اتفاقية الأمم المتحدة لمكافحة الفساد لم تضع تعريفًا جامعًا واحدًا للفساد، لكنها عدّدت الأفعال وطلبت من الدول تجريمها في قوانينها الداخلية.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "The United Nations Convention against Corruption did not set one comprehensive definition of corruption, but listed the acts and asked states to criminalise them in their domestic laws."
+ },
+ {
+  "ar": "منظمة الشفافية الدولية",
+  "en": "Transparency International",
+  "definition": "منظمة الشفافية الدولية: المنظمة اللي تعريفها هو الأشهر المتداول للفساد — إساءة استخدام السلطة المؤتمنة من أجل منفعة خاصة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Transparency International: the organisation whose definition of corruption is the most widely used — the abuse of entrusted power for private gain."
+ },
+ {
+  "ar": "الواسطة",
+  "en": "Favouritism",
+  "definition": "ثقافة الواسطة، والتسامح الاجتماعي مع بعض الصور الصغيرة، وغياب المعرفة بالحقوق.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "The culture of connections, social tolerance of some small forms, and the absence of knowledge of one's rights."
+ },
+ {
+  "ar": "الغش",
+  "en": "Cheating",
+  "definition": "مخالفة قواعد التقييم، مثل الغش في امتحان أو تقييم.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "Breaking the rules of assessment, such as cheating in an exam or an assessment."
+ },
+ {
+  "ar": "الجزاء الرادع",
+  "en": "Deterrent penalty",
+  "definition": "الجزاء الرادع: عقوبة قوية تردع عن الفساد، وهي العلاج المقابل لضعف المساءلة.",
+  "chapters": [
+   2
+  ],
+  "definitionEn": "A deterrent penalty: a strong punishment that deters from corruption, and it is the remedy matching weak accountability."
+ },
+ {
+  "ar": "ثقافة النزاهة",
+  "en": "Culture of integrity",
+  "definition": "اقتراح أنسب الحلول للقضاء على مظاهر الفساد، والتوصيات الخاصة بنشر ثقافة النزاهة والشفافية.",
+  "chapters": [
+   2,
+   3
+  ],
+  "definitionEn": "Proposing the most suitable solutions to end the forms of corruption, and the recommendations for spreading a culture of integrity and transparency."
+ },
+ {
+  "ar": "وسائل مجابهة الفساد",
+  "en": "Anti-corruption measures",
+  "definition": "وسائل مجابهة الفساد: أدوات الوقاية والمكافحة كالشفافية والإفصاح والرقمنة وحماية المبلغين والتوعية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The means of confronting corruption: the tools of prevention and fighting such as transparency, disclosure, digitisation, protecting whistleblowers and awareness."
+ },
+ {
+  "ar": "الإطار التشريعي",
+  "en": "Legislative framework",
+  "definition": "السلايد كتبت الإطار التشريعي الوطني كقائمة قوانين بأرقامها وسنواتها، وده اللي بيتسأل بالنص:",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The slide wrote the national legislative framework as a list of laws with their numbers and years, and that is what gets asked word for word."
+ },
+ {
+  "ar": "اتفاقية الاتحاد الأفريقي",
+  "en": "AU Convention on Preventing and Combating Corruption",
+  "definition": "صفحة اتفاقية الاتحاد الأفريقي على موقع الاتحاد الأفريقي: تاريخ الاعتماد والنفاذ.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The African Union convention's page on the African Union site: the dates of adoption and entry into force."
+ },
+ {
+  "ar": "الاتفاقية العربية لمكافحة الفساد",
+  "en": "Arab Convention against Corruption",
+  "definition": "إمتى اعتمدت الاتفاقية العربية لمكافحة الفساد وأين؟ في القاهرة في 21 ديسمبر 2010.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "When was the Arab Anti-Corruption Convention adopted and where? In Cairo on 21 December 2010."
+ },
+ {
+  "ar": "التدابير الوقائية",
+  "en": "Preventive measures",
+  "definition": "التدابير الوقائية: أول ركائز اتفاقية الأمم المتحدة لمكافحة الفساد، وبتشمل شفافية وإفصاح ورقمنة وحماية للمبلغين وتوعية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Preventive measures: the first pillar of the United Nations Convention against Corruption, and it includes transparency, disclosure, digitisation, protecting whistleblowers and awareness."
+ },
+ {
+  "ar": "التجريم وإنفاذ القانون",
+  "en": "Criminalization and law enforcement",
+  "definition": "التجريم وإنفاذ القانون: الركيزة التانية في الاتفاقية — تجريم الأفعال وتنظيم الذمة المالية وإنفاذ القانون.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Criminalisation and law enforcement: the second pillar of the convention — criminalising the acts, organising financial disclosure and enforcing the law."
+ },
+ {
+  "ar": "التعاون الدولي",
+  "en": "International cooperation",
+  "definition": "التعاون الدولي: الركيزة التالتة، لأن الفساد بينقل الأموال خارج الحدود فبيحتاج تنسيق بين الدول.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "International cooperation: the third pillar, because corruption moves money across borders, so coordination between states is needed."
+ },
+ {
+  "ar": "استرداد الأموال",
+  "en": "Asset recovery",
+  "definition": "استرداد الأموال: الركيزة الرابعة اللي ميّزت اتفاقية الأمم المتحدة، لأن العقوبة بلا استرداد تبقى بلا فائدة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Asset recovery: the fourth pillar that distinguished the United Nations convention, because punishment without recovery is of no use."
+ },
+ {
+  "ar": "التعاون القضائي",
+  "en": "Judicial cooperation",
+  "definition": "لأن كل مستوى يعالج ما لا يعالجه الآخر: العالمية تعطي معيارًا مشتركًا، والإقليمية تسهّل التعاون القضائي بين دول الجوار واللغة الواحدة، والوطنية تنفّذ فعلًا داخل الدولة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Because each level deals with what the other does not: the international level gives a shared standard, the regional level eases judicial cooperation between neighbouring states with one language, and the national level actually implements inside the state."
+ },
+ {
+  "ar": "تسليم المتهمين",
+  "en": "Extradition",
+  "definition": "أضافت بعدًا إقليميًا للتعاون القضائي وتسليم المتهمين واسترداد الأموال بين الدول العربية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "It added a regional dimension to judicial cooperation, the handing over of accused persons and the recovery of assets between Arab states."
+ },
+ {
+  "ar": "هيئة الرقابة الإدارية",
+  "en": "Administrative Control Authority",
+  "definition": "هيئة الرقابة الإدارية: الجهة الرقابية المختصة بالتحري والمنع.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The Administrative Control Authority: the oversight body competent for investigation and prevention."
+ },
+ {
+  "ar": "الجهاز المركزي للمحاسبات",
+  "en": "Central Auditing Organization",
+  "definition": "الجهاز المركزي للمحاسبات: الجهة الرقابية المختصة بالرقابة المالية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The Central Auditing Organization: the oversight body competent for financial oversight."
+ },
+ {
+  "ar": "النيابة الإدارية",
+  "en": "Administrative Prosecution",
+  "definition": "النيابة الإدارية: الجهة المختصة بالتحقيق، والجزاء بعدها للمحاكم التأديبية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The Administrative Prosecution: the body competent for investigation, and the penalty after it belongs to the disciplinary courts."
+ },
+ {
+  "ar": "المحاكم التأديبية",
+  "en": "Disciplinary courts",
+  "definition": "قانون إعادة تنظيم النيابة الإدارية والمحاكم التأديبية رقم 117 لسنة 1958 وتعديلاته.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The law reorganising the Administrative Prosecution and the disciplinary courts, number 117 of 1958 and its amendments."
+ },
+ {
+  "ar": "الجهاز المركزي للتنظيم والإدارة",
+  "en": "Central Agency for Organization and Administration",
+  "definition": "الجهاز المركزي للتنظيم والإدارة: جهاز ينظم الوظيفة العامة ويدير الموارد البشرية في الجهاز الإداري.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The Central Agency for Organization and Administration: an agency that organises public office and manages human resources in the administrative body."
+ },
+ {
+  "ar": "الاستقلال الفني والمالي والإداري",
+  "en": "Technical, financial and administrative independence",
+  "definition": "الاستقلال الفني والمالي والإداري: صفة للهيئات المستقلة والأجهزة الرقابية بموجب المادة 215، مع شخصية اعتبارية ورأي يُؤخذ في القوانين.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Technical, financial and administrative independence: a quality of the independent bodies and oversight agencies under Article 215, with a legal personality and an opinion that is taken on laws."
+ },
+ {
+  "ar": "قانون العقوبات",
+  "en": "Penal Code",
+  "definition": "الشهادات والتقارير: أي تعديل على محرر رسمي يقع تحت قانون العقوبات، وتحت لوائح الكلية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Certificates and reports: any change to an official document falls under the penal code and under the faculty regulations."
+ },
+ {
+  "ar": "التنسيق بين الأجهزة",
+  "en": "Inter-agency coordination",
+  "definition": "وأي خلل في طبقة يضعف الباقي، ولهذا تتحدث المادة 218 عن التنسيق بين الأجهزة وعن تعزيز قيم النزاهة، لا عن العقاب وحده.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Any weakness in one layer weakens the rest, which is why Article 218 speaks of coordination between the bodies and of promoting the values of integrity, not of punishment alone."
+ },
+ {
+  "ar": "الإفصاح",
+  "en": "Disclosure",
+  "definition": "الهدايا من شركات المستلزمات: الإفصاح عنها أو رفضها أفضل من السكوت، لأنها قد تُقرأ كتضارب مصالح.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Gifts from supply companies: disclosing them or refusing them is better than silence, because they may be read as a conflict of interest."
+ },
+ {
+  "ar": "الرقمنة",
+  "en": "Digitization",
+  "definition": "الرقمنة: ميكنة الإجراءات لتقليل اللقاء المباشر بين الموظف والمواطن، فتقلّ فرص «الإكرامية».",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Digitisation: automating procedures to reduce direct contact between the employee and the citizen, so the chances of a «tip» fall."
+ },
+ {
+  "ar": "حماية المبلغين",
+  "en": "Whistleblower protection",
+  "definition": "حماية المبلغين: حماية من يبلّغ عن الفساد من الانتقام؛ شاهد خائف يعني فسادًا مستمرًا، وهي شرط فعالية لا كرم.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Whistleblower protection: protecting the person who reports corruption from revenge; a frightened witness means corruption that continues, and it is a condition of effectiveness, not a favour."
+ },
+ {
+  "ar": "الجزاء التأديبي",
+  "en": "Disciplinary penalty",
+  "definition": "الجزاء التأديبي: عقوبة توقعها جهة الإدارة على الموظف العام في المخالفات الإدارية، في حدود سلطاتها (المادة 197).",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The disciplinary penalty: a punishment the administration imposes on the public employee for administrative violations, within the limits of its powers (Article 197)."
+ },
+ {
+  "ar": "المخالفة المالية",
+  "en": "Financial violation",
+  "definition": "الخلاصة في سطر: الرقابة المالية على الشركات اللي شخص عام أو شركة أو بنك قطاع عام بيملك 25% أو أكتر من رأسمالها، وتلات مجالات، وفرق واضح بين المخالفة المالية والإدارية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The summary in one line: financial oversight of companies in which a public person, a company or a public-sector bank owns 25% or more of the capital, three fields, and a clear difference between a financial and an administrative violation."
+ },
+ {
+  "ar": "التحري",
+  "en": "Investigation (fact-finding)",
+  "definition": "تختص بمنع الفساد والكشف عنه في الوحدات الإدارية والجهات العامة، وبالتحري عن شبهات الفساد، وبالتوعية وبناء قيم النزاهة.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "It is competent to prevent and uncover corruption in the administrative units and public bodies, to investigate suspicions of corruption, and for awareness and building the values of integrity."
+ },
+ {
+  "ar": "الرقابة المالية",
+  "en": "Financial oversight",
+  "definition": "يختص بالرقابة المالية والمحاسبية على الأموال العامة والجهات الخاضعة لرقابته، ويراجع الحسابات ويعد تقاريره.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "It is competent for financial and accounting oversight of public money and the bodies subject to its oversight, and it reviews the accounts and prepares its reports."
+ },
+ {
+  "ar": "الضبطية القضائية",
+  "en": "Judicial arrest authority",
+  "definition": "سلطة الضبطية القضائية في جميع أنحاء الجمهورية في حدود الاختصاصات المخولة بالقانون، وتعني التحري وجمع الاستدلالات عن جرائم المال العام والموظف العام.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "Judicial arrest authority throughout the Republic within the limits of the powers granted by law, meaning investigating and gathering evidence on offences against public money and the public employee."
+ },
+ {
+  "ar": "اللجنة الوطنية التنسيقية",
+  "en": "National Coordinating Committee",
+  "definition": "السلايد بتذكر لجنتين: اللجنة الوطنية التنسيقية للوقاية من الفساد ومكافحته، واللجنة الفرعية التنسيقية.",
+  "chapters": [
+   3
+  ],
+  "definitionEn": "The slide names two committees: the National Coordinating Committee for the Prevention and Combating of Corruption, and the sub coordinating committee."
+ },
+ {
+  "ar": "القانون الداخلي",
+  "definition": "الإطار القانوني الوطني الذي يقرر الحقوق ويحميها ويمنح صاحبها وسائل المطالبة بها أمام القضاء.",
+  "chapters": [
+   1
+  ],
+  "en": "Domestic law",
+  "definitionEn": "The national legal framework that establishes the rights, protects them and gives their holder the means to claim them before the courts."
+ },
+ {
+  "ar": "القانون الدولي",
+  "definition": "المجال الذي تكون فيه حقوق الإنسان التزامات على الدول تجاه الأفراد، ومصدرها المعاهدات والعرف الدولي والمبادئ العامة.",
+  "chapters": [
+   1
+  ],
+  "en": "International law",
+  "definitionEn": "The field in which human rights are obligations on states towards individuals, and their source is treaties, international custom and general principles."
+ },
+ {
+  "ar": "العرف الدولي",
+  "definition": "مصدر من مصادر الالتزامات الدولية في حقوق الإنسان، يذكره الفصل إلى جانب المعاهدات والمبادئ العامة.",
+  "chapters": [
+   1
+  ],
+  "en": "International custom",
+  "definitionEn": "One of the sources of international obligations in human rights, which the chapter mentions beside treaties and general principles."
+ },
+ {
+  "ar": "الإلزام",
+  "definition": "التزام الدولة باحترام الحق وحماية الأفراد من الاعتداء عليه واتخاذ خطوات فعلية لتحقيقه.",
+  "chapters": [
+   1
+  ],
+  "en": "Obligation",
+  "definitionEn": "The state's duty to respect the right, protect individuals from attack on it, and take actual steps to realise it."
+ },
+ {
+  "ar": "العبودية",
+  "definition": "مثال على حق أساسي لا يصح التنازل عنه أو سلبه حتى بموافقة الشخص.",
+  "chapters": [
+   1
+  ],
+  "en": "Slavery",
+  "definitionEn": "An example of a basic right that cannot validly be given up or taken away even with the person's consent."
+ },
+ {
+  "ar": "الماجنا كارتا",
+  "definition": "وثيقة إنجليزية سنة 1215 حدّت من سلطان الملك لصالح النبلاء والأحرار.",
+  "chapters": [
+   1
+  ],
+  "en": "Magna Carta",
+  "definitionEn": "An English document of 1215 that limited the king's power in favour of the nobles and free men."
+ },
+ {
+  "ar": "الالتماس الحقوقي",
+  "definition": "وثيقة أو إجراء حقوقي إنجليزي ظهر سنة 1628 ضمن التطور التاريخي للضمانات القانونية.",
+  "chapters": [
+   1
+  ],
+  "en": "Petition of Right",
+  "definitionEn": "An English legal document or step that appeared in 1628 within the historical development of legal guarantees."
+ },
+ {
+  "ar": "قانون هابياس كوربوس",
+  "definition": "قانون إنجليزي صدر سنة 1679 لحماية الحرية الشخصية من الاعتقال بلا سبب.",
+  "chapters": [
+   1
+  ],
+  "en": "Habeas Corpus Act",
+  "definitionEn": "An English law issued in 1679 to protect personal liberty from arrest without cause."
+ },
+ {
+  "ar": "وثيقة الحقوق",
+  "definition": "وثيقة إنجليزية سنة 1689 قررت ضمانات للبرلمان والأفراد.",
+  "chapters": [
+   1
+  ],
+  "en": "Bill of Rights",
+  "definitionEn": "An English document of 1689 that established guarantees for parliament and individuals."
+ },
+ {
+  "ar": "إعلان الاستقلال",
+  "definition": "إعلان أمريكي سنة 1776 قرر المساواة والحقوق التي لا يجوز التخلي عنها، وربط شرعية الحكم بموافقة المحكومين.",
+  "chapters": [
+   1
+  ],
+  "en": "Declaration of Independence",
+  "definitionEn": "An American declaration of 1776 that established equality and rights that may not be given up, and tied the legitimacy of rule to the consent of the governed."
+ },
+ {
+  "ar": "السيادة للأمة",
+  "definition": "مبدأ قرره إعلان حقوق الإنسان والمواطن الفرنسي، ومفاده أن السيادة تكون للأمة.",
+  "chapters": [
+   1
+  ],
+  "en": "Sovereignty of the nation",
+  "definitionEn": "A principle established by the French declaration of the rights of man and of the citizen: that sovereignty belongs to the nation."
+ },
+ {
+  "ar": "نظام الانتداب",
+  "definition": "آلية ارتبطت بعمل عصبة الأمم في حقوق الإنسان وبحماية بعض الفئات.",
+  "chapters": [
+   1
+  ],
+  "en": "Mandate system",
+  "definitionEn": "A mechanism tied to the League of Nations' work in human rights and to the protection of certain groups."
+ },
+ {
+  "ar": "ميثاق الأمم المتحدة",
+  "definition": "وثيقة سنة 1945 جعلت تعزيز احترام حقوق الإنسان هدفًا من أهداف المنظمة.",
+  "chapters": [
+   1
+  ],
+  "en": "United Nations Charter",
+  "definitionEn": "A document of 1945 that made promoting respect for human rights one of the organisation's goals."
+ },
+ {
+  "ar": "المعيار المشترك",
+  "definition": "الوصف الذي أطلقه الإعلان العالمي لحقوق الإنسان على نفسه باعتباره معيارًا ينبغي أن تستهدفه الشعوب والأمم.",
+  "chapters": [
+   1
+  ],
+  "en": "Common standard",
+  "definitionEn": "The description the Universal Declaration of Human Rights gave itself as a standard that peoples and nations should aim at."
+ },
+ {
+  "ar": "المصادر التاريخية",
+  "definition": "الإعلانات والمواثيق التاريخية، من الماجنا كارتا إلى الإعلان الفرنسي، إضافة إلى الدساتير الوطنية.",
+  "chapters": [
+   1
+  ],
+  "en": "Historical sources",
+  "definitionEn": "The historical declarations and charters, from Magna Carta to the French declaration, in addition to national constitutions."
+ },
+ {
+  "ar": "التشريعات",
+  "definition": "نصوص قانونية تأتي بعد الدستور ضمن المصادر الوطنية للحقوق.",
+  "chapters": [
+   1
+  ],
+  "en": "Legislation",
+  "definitionEn": "Legal texts that come after the constitution among the national sources of rights."
+ },
+ {
+  "ar": "الفقه",
+  "definition": "شرح القانون وتفسيره، ويُستخدم مصدرًا احتياطيًا عند غياب نص صريح أو غموضه.",
+  "chapters": [
+   1
+  ],
+  "en": "Jurisprudence",
+  "definitionEn": "The explanation and interpretation of the law, used as a subsidiary source when there is no explicit text or it is ambiguous."
+ },
+ {
+  "ar": "أحكام المحاكم",
+  "definition": "قرارات قضائية تُعد من المصادر الاحتياطية وتُستخدم عند غياب نص صريح أو غموضه.",
+  "chapters": [
+   1
+  ],
+  "en": "Court judgments",
+  "definitionEn": "Judicial decisions counted among the subsidiary sources and used when there is no explicit text or it is ambiguous."
+ },
+ {
+  "ar": "التقادم",
+  "definition": "مدة قانونية لا تسقط بانقضائها جريمة التعذيب وفق العبارة الدستورية الواردة في الفصل.",
+  "chapters": [
+   1
+  ],
+  "en": "Statute of limitations",
+  "definitionEn": "A legal period after which the crime of torture does not lapse, according to the constitutional wording given in the chapter."
+ },
+ {
+  "ar": "الحض على الكراهية",
+  "definition": "سلوك يصفه النص الدستوري بأنه جريمة إلى جانب التمييز.",
+  "chapters": [
+   1
+  ],
+  "en": "Incitement to hatred",
+  "definitionEn": "Behaviour the constitutional text describes as a crime, alongside discrimination."
+ },
+ {
+  "en": "progressive realisation",
+  "definition": "المصطلح الإنجليزي الوارد في الفصل للتنفيذ التدريجي للحقوق بحسب الموارد.",
+  "chapters": [
+   1
+  ],
+  "ar": "التنفيذ التدريجي",
+  "definitionEn": "The English term given in the chapter for the progressive realisation of rights according to resources."
+ },
+ {
+  "ar": "اللجان التعاهدية",
+  "en": "treaty body",
+  "definition": "لجان كوّنتها المعاهدات الأممية الأساسية لحقوق الإنسان لمتابعة تنفيذ الدول واستقبال التقارير وإصدار الملاحظات.",
+  "chapters": [
+   1
+  ],
+  "definitionEn": "Committees formed by the core United Nations human rights treaties to follow up states' implementation, receive reports and issue observations."
+ },
+ {
+  "ar": "مجلس حقوق الإنسان",
+  "definition": "مجلس تابع للأمم المتحدة يراجع سجل كل دولة مراجعة دورية شاملة ويستقبل الشكاوى ويصدر التوصيات.",
+  "chapters": [
+   1
+  ],
+  "en": "Human Rights Council",
+  "definitionEn": "A council of the United Nations that reviews each state's record in a universal periodic review, receives complaints and issues recommendations."
+ },
+ {
+  "ar": "التقرير الوطني الدوري",
+  "definition": "وثيقة تعدها الدول عدة أشهر في إطار متابعة آليات الحماية الدولية.",
+  "chapters": [
+   1
+  ],
+  "en": "National periodic report",
+  "definitionEn": "A document states prepare over several months within the follow-up of the international protection mechanisms."
+ },
+ {
+  "ar": "الشهادة الكاذبة",
+  "definition": "شهادة يوقعها الشخص لطالب غير حاضر، وقد تصبح جريمة إذا ارتبطت بتقييم أو امتحان وفق لائحة الكلية والقانون.",
+  "chapters": [
+   1
+  ],
+  "en": "False certificate",
+  "definitionEn": "A certificate a person signs for a student who is not present, and it may become a crime if it is tied to an assessment or an exam under the faculty regulations and the law."
+ },
+ {
+  "ar": "بيانات صحية",
+  "definition": "بيانات تكشفها صورة حالة المريضة، ويعد نشرها بلا إذن اعتداءً على الخصوصية.",
+  "chapters": [
+   1
+  ],
+  "en": "Health data",
+  "definitionEn": "Data revealed by a photograph of the patient's condition, and publishing it without permission is an attack on privacy."
+ },
+ {
+  "ar": "بيانات حساسة",
+  "definition": "وصف يطلقه الفصل على البيانات الصحية التي تكشفها صورة المريضة.",
+  "chapters": [
+   1
+  ],
+  "en": "Sensitive data",
+  "definitionEn": "The description the chapter gives to the health data revealed by the patient's photograph."
+ },
+ {
+  "ar": "الشخصية القانونية",
+  "definition": "صفة يذكر الفصل أنها مقررة في القانون المدني وقوانين الأحوال المدنية، وليست نصًا دستوريًا في دستور 2014.",
+  "chapters": [
+   1
+  ],
+  "en": "Legal personality",
+  "definitionEn": "A quality the chapter says is established in the civil code and the civil status laws, and is not a constitutional text in the 2014 constitution."
+ },
+ {
+  "ar": "التوعية والتثقيف السياسي",
+  "definition": "إحدى ضمانتي الحق في الانتخابات الواردتين في الفصل، إلى جانب توفير البنية التشريعية الضامنة.",
+  "chapters": [
+   1
+  ],
+  "en": "Political awareness and education",
+  "definitionEn": "One of the two guarantees of the right to elections given in the chapter, beside providing the protective legislative structure."
+ },
+ {
+  "ar": "الضمانة",
+  "definition": "وسيلة تمنع الاعتداء على الحق أو تصلحه إذا وقع، مثل القضاء المستقل والإجراءات القانونية والرقابة.",
+  "chapters": [
+   1
+  ],
+  "en": "Guarantee",
+  "definitionEn": "A means that prevents an attack on the right or repairs it if it happens, such as an independent judiciary, legal procedures and oversight."
+ },
+ {
+  "ar": "اتفاقية فيينا",
+  "definition": "اتفاقية يذكرها الفصل في سياق تعريف التحفظات وقواعد التعديل بالمثل بين أطراف المعاهدات.",
+  "chapters": [
+   1
+  ],
+  "en": "Vienna Convention",
+  "definitionEn": "A convention the chapter mentions in defining reservations and the rules of amendment in like manner between the parties to treaties."
+ },
+ {
+  "ar": "المعاملة بالمثل",
+  "definition": "قاعدة بين الدول في قانون المعاهدات العام، يوضح الفصل أنها لا تنطبق بالطريقة نفسها على العهد المدني والسياسي لأنه يحمي أفرادًا لا دولًا.",
+  "chapters": [
+   1
+  ],
+  "en": "Reciprocity",
+  "definitionEn": "A rule between states in the general law of treaties; the chapter explains that it does not apply in the same way to the civil and political covenant because that covenant protects individuals, not states."
+ },
+ {
+  "ar": "لجنة حقوق الإنسان",
+  "definition": "لجنة يذكر الفصل أنها توضح أن المعاملة بالمثل بين الدول ليست منطق العهد الدولي للحقوق المدنية والسياسية.",
+  "chapters": [
+   1
+  ],
+  "en": "Human Rights Committee",
+  "definitionEn": "A committee the chapter says makes clear that reciprocity between states is not the logic of the International Covenant on Civil and Political Rights."
+ },
+ {
+  "ar": "إساءة استعمال الوظائف",
+  "definition": "صورة اختيارية من أفعال الفساد تنظر الدولة في اعتماد تجريمها ضمن القيود المذكورة.",
+  "chapters": [
+   2
+  ],
+  "en": "Abuse of functions",
+  "definitionEn": "An optional form of corrupt acts whose criminalisation the state considers adopting within the limits mentioned."
+ },
+ {
+  "en": "shall consider adopting",
+  "definition": "صيغة تعني أن اعتماد التجريم متروك لاختيار الدولة في الأساس.",
+  "chapters": [
+   2
+  ],
+  "ar": "تنظر كل دولة في اعتماد",
+  "definitionEn": "A wording meaning that adopting the criminalisation is left to the state's choice in the first place."
+ },
+ {
+  "ar": "الفساد السياسي",
+  "definition": "استخدام المنصب لتحقيق مكاسب أو البقاء في السلطة، بما يشمل شراء الأصوات والتلاعب في النتائج.",
+  "chapters": [
+   2
+  ],
+  "en": "Political corruption",
+  "definitionEn": "Using office to gain advantages or stay in power, including buying votes and tampering with results."
+ },
+ {
+  "ar": "الشهادة المرضية",
+  "definition": "محرر يُحتج به لتبرير الغياب، ويصبح تزويرًا إذا حُرر على غير الحقيقة.",
+  "chapters": [
+   2
+  ],
+  "en": "Sick leave certificate",
+  "definitionEn": "A document relied on to justify absence, and it becomes forgery if it is made up."
+ },
+ {
+  "ar": "محرر",
+  "definition": "وثيقة يُحتج بها لتبرير الغياب، وقد تكون محل تزوير إذا حُررت على غير الحقيقة.",
+  "chapters": [
+   2
+  ],
+  "en": "Instrument",
+  "definitionEn": "A document relied on to justify absence, and it may be the subject of forgery if it is made up."
+ },
+ {
+  "ar": "مدونات السلوك المهني",
+  "definition": "مدونات تعالج فساد القطاع الصحي بصرامة لحماية الثقة في المهنة.",
+  "chapters": [
+   2
+  ],
+  "en": "Professional codes of conduct",
+  "definitionEn": "Codes that deal with corruption in the health sector firmly, to protect trust in the profession."
+ },
+ {
+  "ar": "ترسية عقود",
+  "definition": "إسناد عقود في المستويات العليا، ويذكر النص أنها قد تكون من صور الفساد الكبير عند اقترانها بقرارات أو أموال عامة.",
+  "chapters": [
+   2
+  ],
+  "en": "Awarding contracts",
+  "definitionEn": "Awarding contracts at the higher levels, and the text says it may be a form of grand corruption when it is tied to decisions or public money."
+ },
+ {
+  "ar": "المنافسة",
+  "definition": "إتاحة المجال لأكثر من مورد للتقدم في المناقصة بدل القضاء عليهم بمواصفات مخصصة.",
+  "chapters": [
+   2
+  ],
+  "en": "Competition",
+  "definitionEn": "Allowing more than one supplier to come forward in the tender instead of ruling them out with tailored specifications."
+ },
+ {
+  "ar": "الخطأ الإداري",
+  "definition": "اجتهاد خاطئ أو إهمال بلا منفعة يؤدي إلى ضرر إداري ويكون جزاؤه غالبًا تأديبيًا.",
+  "chapters": [
+   2
+  ],
+  "en": "Administrative error",
+  "definitionEn": "A wrong judgement or neglect without benefit that leads to administrative harm, and its penalty is usually disciplinary."
+ },
+ {
+  "ar": "الركن المادي",
+  "definition": "الجانب المتمثل في إعطاء أو طلب أو قبول مال أو منفعة مقابل عمل وظيفي أو الامتناع عنه أو الإخلال به.",
+  "chapters": [
+   2
+  ],
+  "en": "Material element",
+  "definitionEn": "The element consisting of giving, requesting or accepting money or a benefit in return for an official act, for refraining from it, or for failing in it."
+ },
+ {
+  "ar": "الركن المعنوي",
+  "definition": "الجانب القائم على القصد الجنائي، أي علم الطرف بعدم مشروعية المقابل الوظيفي.",
+  "chapters": [
+   2
+  ],
+  "en": "Mens rea",
+  "aliases": [
+   "moral element"
+  ],
+  "definitionEn": "The element based on criminal intent, meaning the party's knowledge that the return for the official act is unlawful."
+ },
+ {
+  "ar": "القصد الجنائي",
+  "definition": "علم الطرف بأن ما يقدمه مقابل عمل وظيفي غير مشروع.",
+  "chapters": [
+   2
+  ],
+  "en": "Criminal intent",
+  "definitionEn": "The party's knowledge that what he gives in return for an official act is unlawful."
+ },
+ {
+  "ar": "الراشي",
+  "definition": "الطرف المعطي في جريمة الرشوة.",
+  "chapters": [
+   2
+  ],
+  "en": "Briber",
+  "definitionEn": "The giving party in the crime of bribery."
+ },
+ {
+  "ar": "المرتشي",
+  "definition": "الموظف العام الذي يمثل الطرف المرتبط بتلقي المقابل في جريمة الرشوة.",
+  "chapters": [
+   2
+  ],
+  "en": "Bribe-taker",
+  "definitionEn": "The public official who is the party tied to receiving the return in the crime of bribery."
+ },
+ {
+  "ar": "الوسيط",
+  "definition": "الشخص الذي ييسر الاتصال بين أطراف جريمة الرشوة، ولا يُعفى لمجرد كونه واسطة.",
+  "chapters": [
+   2
+  ],
+  "en": "Intermediary",
+  "definitionEn": "The person who eases the contact between the parties to the crime of bribery, and is not exempt merely for being a go-between."
+ },
+ {
+  "ar": "النفاذ",
+  "definition": "نفاذ الاتفاقية هو بدء سريانها، ويورِد الفصل تاريخه في 14 ديسمبر 2005.",
+  "chapters": [
+   2
+  ],
+  "en": "Entry into force",
+  "definitionEn": "The entry into force of the convention is the start of its application, and the chapter gives its date as 14 December 2005."
+ },
+ {
+  "ar": "مؤشر مدركات الفساد",
+  "definition": "مؤشر تنشره منظمة الشفافية الدولية سنويًا لقياس انطباعات الخبراء ورجال الأعمال عن فساد القطاع العام، لا الجرائم المثبتة.",
+  "chapters": [
+   2
+  ],
+  "en": "Corruption Perceptions Index",
+  "definitionEn": "An index published yearly by Transparency International to measure experts' and business people's impressions of public-sector corruption, not proven crimes."
+ },
+ {
+  "ar": "مؤشرات الحوكمة",
+  "definition": "نوع من المؤشرات التي يذكرها النص ضمن المؤشرات الأخرى إلى جانب تقارير الأجهزة الرقابية وبيانات الشفافية والإفصاح.",
+  "chapters": [
+   2
+  ],
+  "en": "Governance indicators",
+  "definitionEn": "One kind of indicator the text mentions among the other indicators, beside the reports of the oversight bodies and the transparency and disclosure data."
+ },
+ {
+  "ar": "تقرير رقابي",
+  "definition": "تقرير رسمي يميّزه النص عن المؤشر الانطباعي، إذ يقيس واقعة لا انطباعًا.",
+  "chapters": [
+   2
+  ],
+  "en": "Audit report",
+  "definitionEn": "An official report the text distinguishes from the impression-based indicator, because it measures an event, not an impression."
+ },
+ {
+  "ar": "البلاغ الكاذب",
+  "definition": "بلاغ يُقدم بغرض الإضرار، وتترتب عليه مسؤولية قانونية.",
+  "chapters": [
+   2
+  ],
+  "en": "False report",
+  "definitionEn": "A report made with the purpose of causing harm, and it carries legal liability."
+ },
+ {
+  "ar": "فساد معلوماتي",
+  "definition": "وصف يطلقه النص على الاعتداء على خصوصية ملف المريض بالاطلاع عليه بلا سبب أو بيعه لجهة تسويق.",
+  "chapters": [
+   2
+  ],
+  "en": "Information corruption",
+  "definitionEn": "The description the text gives to an attack on the privacy of a patient's file by looking at it without cause or selling it to a marketing body."
+ },
+ {
+  "ar": "الحوكمة",
+  "definition": "إطار من القواعد والممارسات المرتبطة بإدارة الشأن العام، يربطه الفصل بمكافحة الفساد والقطاع الخاص والمجتمع المدني.",
+  "chapters": [
+   3
+  ],
+  "en": "Governance",
+  "definitionEn": "A framework of rules and practices tied to managing public affairs, which the chapter links to fighting corruption along with the private sector and civil society."
+ },
+ {
+  "ar": "المجتمع المدني",
+  "definition": "المنظمات والجهات المجتمعية التي يذكر الفصل ارتباطها بمكافحة الفساد، ثم يصف دورها بتقديم التقارير ورصد الحالات والتثقيف.",
+  "chapters": [
+   3
+  ],
+  "en": "Civil society",
+  "definitionEn": "The organisations and community bodies the chapter links to fighting corruption, then describes their role as providing reports, monitoring cases and educating."
+ },
+ {
+  "ar": "الهيئات المستقلة",
+  "definition": "جهات يحددها الدستور ضمن الهيئات والأجهزة الرقابية وتتمتع بالاستقلال والشخصية الاعتبارية وفق النص المذكور.",
+  "chapters": [
+   3
+  ],
+  "en": "Independent bodies",
+  "definitionEn": "Bodies the constitution names among the oversight bodies and agencies, enjoying independence and legal personality according to the text mentioned."
+ },
+ {
+  "ar": "الشخصية الاعتبارية",
+  "definition": "صفة قانونية يقررها النص للهيئات والأجهزة الرقابية إلى جانب استقلالها الفني والمالي والإداري.",
+  "chapters": [
+   3
+  ],
+  "en": "Corporate personality",
+  "definitionEn": "A legal quality the text establishes for the oversight bodies and agencies beside their technical, financial and administrative independence."
+ },
+ {
+  "ar": "قانون الإجراءات الجنائية",
+  "definition": "قانون وطني يورده الفصل ضمن قائمة القوانين التشريعية، ورقمه 150 لسنة 1950 وتعديلاته.",
+  "chapters": [
+   3
+  ],
+  "en": "Criminal Procedure Code",
+  "definitionEn": "A national law the chapter gives in its list of legislative laws, number 150 of 1950 and its amendments."
+ },
+ {
+  "ar": "قانون إعادة تنظيم النيابة الإدارية والمحاكم التأديبية",
+  "definition": "قانون ينظم النيابة الإدارية والمحاكم التأديبية، ورقمه 117 لسنة 1958 وتعديلاته.",
+  "chapters": [
+   3
+  ],
+  "en": "Law reorganising the Administrative Prosecution and Disciplinary Courts",
+  "definitionEn": "A law organising the Administrative Prosecution and the disciplinary courts, number 117 of 1958 and its amendments."
+ },
+ {
+  "ar": "قانون إعادة تنظيم هيئة الرقابة الإدارية",
+  "definition": "قانون ينظم هيئة الرقابة الإدارية، ورقمه 54 لسنة 1964 وتعديلاته.",
+  "chapters": [
+   3
+  ],
+  "en": "Law reorganising the Administrative Control Authority",
+  "definitionEn": "A law organising the Administrative Control Authority, number 54 of 1964 and its amendments."
+ },
+ {
+  "ar": "قانون هيئة الشرطة",
+  "definition": "قانون وطني يورده الفصل ضمن قائمة القوانين، ورقمه 109 لسنة 1971 وتعديلاته.",
+  "chapters": [
+   3
+  ],
+  "en": "Police Authority Law",
+  "definitionEn": "A national law the chapter gives in its list of laws, number 109 of 1971 and its amendments."
+ },
+ {
+  "ar": "قانون السلطة القضائية",
+  "definition": "قانون وطني يورده الفصل ضمن قائمة القوانين، ورقمه 46 لسنة 1972 وتعديلاته.",
+  "chapters": [
+   3
+  ],
+  "en": "Judicial Authority Law",
+  "definitionEn": "A national law the chapter gives in its list of laws, number 46 of 1972 and its amendments."
+ },
+ {
+  "ar": "الجرائم الماسة بالوظيفة العامة",
+  "definition": "جرائم يعالجها قانون العقوبات لأنها تمس أداء الوظيفة العامة والمال العام، ومن أمثلتها الرشوة والاختلاس واستغلال النفوذ والتزوير.",
+  "chapters": [
+   3
+  ],
+  "en": "Offences against the public office",
+  "definitionEn": "Offences the penal code deals with because they touch the performance of public office and public money, such as bribery, embezzlement, trading in influence and forgery."
+ },
+ {
+  "ar": "الاستيلاء",
+  "definition": "أخذ المال العام أو السيطرة عليه، ويصنفه الفصل ضمن جرائم العدوان على المال العام.",
+  "chapters": [
+   3
+  ],
+  "en": "Appropriation",
+  "definitionEn": "Taking public money or taking control of it, which the chapter classifies among the offences against public money."
+ },
+ {
+  "ar": "تسهيل الاستيلاء على المال العام",
+  "definition": "تمكين الغير من الاستيلاء على المال العام، ويورده الفصل ضمن جرائم العدوان على المال العام.",
+  "chapters": [
+   3
+  ],
+  "en": "Facilitating the appropriation of public funds",
+  "definitionEn": "Enabling another to take public money, which the chapter gives among the offences against public money."
+ },
+ {
+  "ar": "الإضرار بالمال العام",
+  "definition": "إحداث ضرر بالمال العام عمدًا أو بإهمال، ويصنفه الفصل ضمن جرائم العدوان على المال العام.",
+  "chapters": [
+   3
+  ],
+  "en": "Damage to public funds",
+  "definitionEn": "Causing harm to public money deliberately or by neglect, which the chapter classifies among the offences against public money."
+ },
+ {
+  "ar": "الغش في عقود التوريد",
+  "definition": "غش يقع في العقود الخاصة بتوريد الاحتياجات، ويذكره الفصل ضمن جرائم العدوان على المال العام.",
+  "chapters": [
+   3
+  ],
+  "en": "Fraud in supply contracts",
+  "definitionEn": "Fraud in the contracts for supplying needs, which the chapter mentions among the offences against public money."
+ },
+ {
+  "ar": "الاتجار بالوظيفة العامة",
+  "definition": "مجموعة من الجرائم التي تستغل الوظيفة العامة لتحقيق منفعة، ويذكر الفصل منها الرشوة واستغلال النفوذ.",
+  "chapters": [
+   3
+  ],
+  "en": "Trading in public office",
+  "definitionEn": "A group of offences that exploit public office to obtain a benefit; the chapter names bribery and trading in influence among them."
+ },
+ {
+  "ar": "التزوير في المحررات الرسمية",
+  "definition": "تغيير أو اصطناع غير مشروع في وثائق رسمية، ويصنفه الفصل مجموعة مستقلة من الجرائم.",
+  "chapters": [
+   3
+  ],
+  "en": "Forgery in official documents",
+  "definitionEn": "Unlawful change or fabrication in official documents, which the chapter classifies as a separate group of offences."
+ },
+ {
+  "ar": "التربح",
+  "definition": "تحقيق منفعة أو ربح غير مشروع، ويورده الفصل ضمن جرائم الكسب غير المشروع.",
+  "chapters": [
+   3
+  ],
+  "en": "Profiteering",
+  "definitionEn": "Obtaining a benefit or an unlawful profit, which the chapter gives among the offences of illicit gain."
+ },
+ {
+  "ar": "التهرب الضريبي",
+  "definition": "التهرب الضريبي: من الجرائم الإضافية الخمس في السلايد، مع التهرب الجمركي وغسل الأموال والغش التجاري وجرائم الصحة العامة.",
+  "chapters": [
+   3
+  ],
+  "en": "Tax evasion",
+  "definitionEn": "Tax evasion: one of the five additional offences on the slide, with customs evasion, money laundering, commercial fraud and public health offences."
+ },
+ {
+  "ar": "التهرب الجمركي",
+  "definition": "التهرب الجمركي: جريمة إضافية في السلايد، بجانب التهرب الضريبي وغسل الأموال والغش التجاري وجرائم الصحة العامة.",
+  "chapters": [
+   3
+  ],
+  "en": "Customs evasion",
+  "definitionEn": "Customs evasion: an additional offence on the slide, beside tax evasion, money laundering, commercial fraud and public health offences."
+ },
+ {
+  "ar": "الغش التجاري",
+  "definition": "جريمة إضافية يذكرها الفصل ضمن الجرائم التي تتعامل معها الرقابة الإدارية.",
+  "chapters": [
+   3
+  ],
+  "en": "Commercial fraud",
+  "definitionEn": "An additional offence the chapter mentions among the offences the Administrative Control Authority deals with."
+ },
+ {
+  "ar": "المخالفات الإدارية",
+  "definition": "مخالفات تتعلق بعدم تقديم المستندات أو عدم الرد على ملاحظات الجهاز أو عدم إخطاره بالقرارات في المواعيد.",
+  "chapters": [
+   3
+  ],
+  "en": "Administrative violations",
+  "definitionEn": "Violations relating to not providing documents, not answering the agency's observations, or not notifying it of decisions on time."
+ },
+ {
+  "ar": "تنفيذ الخطة وتقويم الأداء",
+  "definition": "مجال رقابي يتابع تنفيذ الخطة ويقيّم مستوى الأداء.",
+  "chapters": [
+   3
+  ],
+  "en": "Plan implementation and performance appraisal",
+  "definitionEn": "An oversight field that follows up the implementation of the plan and assesses the level of performance."
+ },
+ {
+  "ar": "الرقابة القانونية على القرارات",
+  "definition": "فحص قانونية القرارات الصادرة بشأن المخالفات المالية.",
+  "chapters": [
+   3
+  ],
+  "en": "Legal review of decisions",
+  "definitionEn": "Examining the legality of the decisions issued about financial violations."
+ },
+ {
+  "ar": "الموازنة العامة",
+  "definition": "الإطار المالي العام الذي يحدد الفصل أن مخالفة قواعد تنفيذه تعد مخالفة مالية.",
+  "chapters": [
+   3
+  ],
+  "en": "General budget",
+  "definitionEn": "The general financial framework whose rules of implementation the chapter says that violating them is a financial violation."
+ },
+ {
+  "ar": "الاعتماد المالي",
+  "definition": "توافر مخصص مالي يجري التحقق منه قبل القرار أو الصرف ضمن الرقابة السابقة.",
+  "chapters": [
+   3
+  ],
+  "en": "Financial appropriation",
+  "definitionEn": "The availability of a financial appropriation, which is checked before the decision or the payment within prior oversight."
+ },
+ {
+  "ar": "الرقابة السابقة",
+  "definition": "رقابة تتم قبل القرار أو الصرف، مثل مراجعة شروط المناقصة واعتماد المواصفات والتحقق من الاعتماد المالي لمنع الضرر قبل وقوعه.",
+  "chapters": [
+   3
+  ],
+  "en": "Prior review",
+  "definitionEn": "Oversight that happens before the decision or the payment, such as reviewing the tender conditions, approving the specifications and checking the financial appropriation, to prevent harm before it happens."
+ },
+ {
+  "ar": "الرقابة اللاحقة",
+  "definition": "رقابة تتم بعد التنفيذ من خلال مراجعة الحسابات والتفتيش والتحقيق لكشف ما وقع.",
+  "chapters": [
+   3
+  ],
+  "en": "Subsequent review",
+  "definitionEn": "Oversight that happens after implementation, through reviewing the accounts, inspection and investigation, to uncover what happened."
+ },
+ {
+  "ar": "مؤشرات الوقاية",
+  "definition": "مقاييس تتابع مدى تبسيط الإجراءات ورقمنة الخدمات ووضوح قواعد التعاقد وإتاحة المعلومات لتقليل فرص الفساد.",
+  "chapters": [
+   3
+  ],
+  "en": "Prevention indicators",
+  "definitionEn": "Measures that follow how far procedures are simplified, services digitised, contracting rules made clear and information made available, to reduce the chances of corruption."
+ },
+ {
+  "ar": "مؤشرات الثقة",
+  "definition": "مقاييس لثقة المواطن في الجهات الرقابية وعدالة الإجراءات.",
+  "chapters": [
+   3
+  ],
+  "en": "Trust indicators",
+  "definitionEn": "Measures of the citizen's trust in the oversight bodies and in the fairness of procedures."
+ },
+ {
+  "ar": "الاعتمادات المسبقة",
+  "definition": "موافقات مالية أو إجرائية تحصل قبل التنفيذ، ويعرضها الفصل كوسيلة تقلل الحاجة إلى الرقابة اللاحقة.",
+  "chapters": [
+   3
+  ],
+  "en": "Prior approvals",
+  "definitionEn": "Financial or procedural approvals obtained before implementation, which the chapter presents as a means that reduces the need for later oversight."
+ }
+]
