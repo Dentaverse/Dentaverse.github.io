@@ -24,11 +24,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - uses: actions/setup-python@v5
         with:
@@ -46,7 +46,7 @@ jobs:
           DV_STAMP: vmci${{ github.run_number }}
         run: |
           cd build
-          node build.mjs 2>&1 | tail -5
+          node build.mjs
           test -f /tmp/site2/BUILD.txt
           cat /tmp/site2/BUILD.txt
           ls /tmp/site2 | wc -l
