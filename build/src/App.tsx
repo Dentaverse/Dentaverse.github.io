@@ -5709,7 +5709,7 @@ function PomodoroPage() {
 function WordPage() {
     /* One word per day: the table is 185 KB and only this page reads it, so it arrives with the
        page instead of with every chapter. */
-    const [words, setWords] = useState<{ term: string; ar: string; subjectAr?: string; subjectEn?: string; chapter?: string; definition?: string; definitionEn?: string }[]>([]);
+    const [words, setWords] = useState<{ en: string; ar: string; def: string; subject?: string }[]>([]);
     useEffect(() => {
         let live = true;
         import('./content/word-of-day').then((mod) => { if (live) setWords(mod.WORD_OF_DAY as never); }).catch(() => {});
@@ -5732,20 +5732,22 @@ function WordPage() {
         <section className="dv-tool">
             <div className="dv-tool-head">
                 <span className="dv-tool-h" dir="ltr">{today}</span>
-                <span className="dv-tool-note">{word.subject}</span>
+                <span className="dv-tool-note">{word.subject || 'From the library'}</span>
             </div>
             <div className="dv-word">
                 <p className="dv-word-en" dir="ltr">{word.en}</p>
                 <p className="dv-word-ar" dir="rtl">{word.ar}</p>
                 <p className="dv-word-def" dir="rtl">{word.def}</p>
             </div>
-            <p className="dv-tool-legend">The word, its Arabic and the definition are taken word for word from the {word.subject} glossary in this library, not written for this page.</p>
+            <p className="dv-tool-legend">{word.subject
+                ? <>The word, its Arabic and the definition are taken word for word from the {word.subject} glossary in this library, not written for this page.</>
+                : <>The word, its Arabic and the definition are taken word for word from the library's glossaries, not written for this page.</>}</p>
         </section>
         <section className="dv-tool">
             <div className="dv-tool-head"><span className="dv-tool-h">Tomorrow</span></div>
             <p className="dv-word-next" dir="ltr">{next.en}</p>
             <p className="dv-word-next-ar" dir="rtl">{next.ar}</p>
-            <p className="dv-tool-legend">{words.length} terms are set out for the year, one for each day, drawn by an even stride through the ten glossaries so the days move between subjects.</p>
+            <p className="dv-tool-legend">{words.length} terms are set out for the year, one for each day, drawn by an even stride through the library's glossaries so the days move between subjects.</p>
         </section>
     </>;
 }
