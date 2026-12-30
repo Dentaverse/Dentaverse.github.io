@@ -1,0 +1,1431 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b3b57">
+<title>لوحة الطالب — مكتبة دنتافرس | Dentaverse Dashboard</title>
+<meta name="description" content="تابع تقدمك في كل مادة، اكتشف أضعف المواضيع من محاولاتك، واعرف الحاجة الواحدة اللي تذاكرها النهاردة.">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<style>
+:root {
+  --navy: #0b3b57;
+  --navy-deep: #07283c;
+  --blue: #1575b8;
+  --cyan: #1ea4d9;
+  --cyan-soft: #e6f5fb;
+  --bg: #f3f9fc;
+  --card: #ffffff;
+  --border: #d0e2ee;
+  --border-soft: #e4eff6;
+  --text: #0f2534;
+  --muted: #536b7c;
+  --muted-light: #768e9f;
+  --ok: #137a55;
+  --ok-bg: #e6f6ef;
+  --warn: #a66208;
+  --warn-bg: #fef4e2;
+  --bad: #b42318;
+  --bad-bg: #fdeceb;
+  --radius: 16px;
+  --shadow: 0 4px 18px rgba(11, 59, 87, 0.06);
+  --shadow-strong: 0 10px 28px rgba(11, 59, 87, 0.14);
+  --font: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 2.5px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 14px calc(48px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Top Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-in {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+.brand img {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  flex-shrink: 0;
+  background: var(--navy);
+}
+.brand-txt { min-width: 0; }
+.brand-ar {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.25;
+  white-space: normal;
+}
+.brand-en {
+  font-size: 11px;
+  color: var(--muted);
+  direction: ltr;
+  text-align: right;
+  line-height: 1.1;
+}
+.top-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--navy);
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .topbar-in { padding: 9px 12px; gap: 8px; }
+  .brand { gap: 7px; }
+  .brand img { width: 32px; height: 32px; }
+  .brand-ar { font-size: 13.5px; }
+  .brand-en { display: none; }
+  .top-links { gap: 5px; }
+  .btn-ghost { padding: 0 9px; font-size: 12px; min-height: 38px; }
+}
+.btn-ghost:hover { background: var(--cyan-soft); border-color: var(--cyan); }
+
+/* Demo banner */
+.demo-banner {
+  display: none;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--warn-bg);
+  border: 1px solid #f4cf8d;
+  color: #6f4204;
+  font-size: 13px;
+  font-weight: 600;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.demo-banner.show { display: flex; }
+
+/* Greeting */
+.greet {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 0 12px;
+  flex-wrap: wrap;
+}
+.greet h1 {
+  margin: 0 0 3px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.25;
+}
+.greet p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.streak-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+  white-space: nowrap;
+}
+.streak-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--cyan);
+}
+
+/* Hero: One Thing to Study Today */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #0e5887 60%, var(--cyan) 100%);
+  color: #fff;
+  border-radius: 20px;
+  padding: 18px 18px 16px;
+  box-shadow: var(--shadow-strong);
+  margin-bottom: 14px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  left: -40px;
+  top: -40px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.16);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.hero-title {
+  margin: 0 0 4px;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+.hero-en {
+  font-size: 12.5px;
+  opacity: 0.88;
+  direction: ltr;
+  text-align: right;
+  margin-bottom: 8px;
+}
+.hero-reason {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  opacity: 0.95;
+  line-height: 1.55;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: 0;
+  background: #ffffff;
+  color: var(--navy);
+  font-size: 14.5px;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+}
+.btn-primary:hover { background: #ecf8fd; }
+.btn-hero-sec {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+.btn-hero-sec:hover { background: rgba(255, 255, 255, 0.2); }
+
+/* KPI Grid */
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-bottom: 16px;
+}
+.kpi {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 10px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.kpi-val {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.2;
+  direction: ltr;
+  text-align: right;
+}
+.kpi-lbl {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+  font-weight: 600;
+}
+.kpi-sub {
+  font-size: 11px;
+  color: var(--muted-light);
+  margin-top: 3px;
+}
+.bar-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: #e4eff6;
+  overflow: hidden;
+  margin-top: 8px;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--blue), var(--cyan));
+  transition: width 0.35s ease;
+}
+.bar-fill.ok { background: var(--ok); }
+.bar-fill.warn { background: #d9880b; }
+.bar-fill.bad { background: var(--bad); }
+
+/* Section Headings */
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 18px 0 10px;
+  flex-wrap: wrap;
+}
+.sec-head h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--navy);
+}
+.sec-head span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px;
+}
+
+/* Weakest Topics */
+.weak-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.weak-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: #fafdff;
+}
+.weak-info { min-width: 0; flex: 1; }
+.weak-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.weak-meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.acc-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  direction: ltr;
+}
+.acc-badge.bad { background: var(--bad-bg); color: var(--bad); }
+.acc-badge.warn { background: var(--warn-bg); color: var(--warn); }
+.acc-badge.ok { background: var(--ok-bg); color: var(--ok); }
+
+.empty-state {
+  text-align: center;
+  padding: 18px 10px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+.empty-state strong {
+  display: block;
+  color: var(--navy);
+  font-size: 14.5px;
+  margin-bottom: 4px;
+}
+
+/* Filter bar */
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+  scrollbar-width: none;
+}
+.filters::-webkit-scrollbar { display: none; }
+.chip {
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.chip.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+/* Search */
+.search-wrap {
+  position: relative;
+  margin-bottom: 10px;
+}
+.search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  font-size: 16px;
+  font-family: inherit;
+}
+.search-input:focus {
+  border-color: var(--cyan);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(30, 164, 217, 0.14);
+}
+
+/* Subjects Grid */
+.subjects {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 680px) {
+  .subjects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .greet h1 { font-size: 26px; }
+  .hero { padding: 22px 24px 20px; }
+  .hero-title { font-size: 22px; }
+  .kpi { padding: 15px 14px; }
+  .kpi-val { font-size: 24px; }
+}
+
+.subj-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.subj-top {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 14px;
+  text-align: right;
+  display: block;
+}
+.subj-top:hover { background: #f8fcfe; }
+.subj-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.subj-name { min-width: 0; }
+.subj-ar {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.3;
+}
+.subj-en {
+  font-size: 11.5px;
+  color: var(--muted);
+  direction: ltr;
+  text-align: right;
+}
+.subj-pct {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--blue);
+  direction: ltr;
+  flex-shrink: 0;
+}
+.subj-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+.subj-pills {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.mini-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.mini-pill.ok { background: var(--ok-bg); color: var(--ok); }
+.mini-pill.warn { background: var(--warn-bg); color: var(--warn); }
+.mini-pill.info { background: var(--cyan-soft); color: var(--navy); }
+.mini-pill.bad { background: var(--bad-bg); color: var(--bad); }
+
+.subj-body {
+  display: none;
+  border-top: 1px solid var(--border-soft);
+  padding: 10px 12px 12px;
+  background: #f9fcfe;
+}
+.subj-card.open .subj-body { display: block; }
+.subj-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.subj-open-link {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--blue);
+  padding: 4px 0;
+}
+.ch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+.ch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  font-size: 12.5px;
+}
+.ch-row:hover { border-color: var(--cyan); }
+.ch-name {
+  min-width: 0;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text);
+  font-weight: 600;
+}
+.ch-status {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #cfdce5;
+}
+.ch-status.s1 { background: var(--cyan); }
+.ch-status.s2 { background: #d9880b; }
+.ch-status.s3 { background: var(--ok); }
+
+/* Quick Links */
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+@media (min-width: 680px) {
+  .quick-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.quick-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 60px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.quick-link:hover { border-color: var(--cyan); background: #f8fcfe; }
+.quick-ar { font-size: 13.5px; font-weight: 800; color: var(--navy); }
+.quick-en { font-size: 11px; color: var(--muted); direction: ltr; text-align: right; }
+
+/* Footer */
+.foot {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.foot-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.demo-toggle {
+  background: transparent;
+  border: 1px dashed var(--border);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.demo-toggle:hover { border-color: var(--cyan); color: var(--navy); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/">
+      <img src="data:image/png;base64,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" alt="Dentaverse" width="34" height="34">
+      <div class="brand-txt">
+        <div class="brand-ar">لوحة الطالب — دنتافرس</div>
+        <div class="brand-en">Dentaverse Student Dashboard</div>
+      </div>
+    </a>
+    <div class="top-links">
+      <a class="btn-ghost" href="/progress/">التقدم</a>
+      <a class="btn-ghost" href="/">الرئيسية</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="demo-banner" id="demoBanner" role="status">
+    <span>وضع معاينة تجريبية — الأرقام المعروضة للمعاينة فقط وليست بياناتك الحقيقية.</span>
+    <button type="button" class="btn-ghost" id="exitDemoBtn">العودة لبياناتي الحقيقية</button>
+  </div>
+
+  <section class="greet">
+    <div>
+      <h1 id="greetTitle">أهلًا بيك في مكتبة دنتافرس</h1>
+      <p id="greetSub">كل تقدمك بيتحفظ على جهازك من غير تسجيل دخول ولا باسورد.</p>
+    </div>
+    <div class="streak-pill" id="streakPill">
+      <span class="streak-dot"></span>
+      <span id="streakText">0 يوم متواصل</span>
+    </div>
+  </section>
+
+  <!-- One Thing to Study Today -->
+  <section class="hero" aria-labelledby="heroHeading">
+    <div class="hero-kicker" id="heroKicker">ذاكر إيه النهاردة؟</div>
+    <h2 class="hero-title" id="heroHeading">المصطلحات التشريحية</h2>
+    <div class="hero-en" id="heroEn">Anatomy — Terminology</div>
+    <p class="hero-reason" id="heroReason">ابدأ من هنا لو دي أول مرة تفتح المكتبة، وهتظهرلك توصية أدق أول ما تبدأ تحل أسئلة.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" id="heroCta" href="/anatomy/anatomy-ch01/">ابدأ الشابتر الآن</a>
+      <a class="btn-hero-sec" id="heroAlt" href="/today/">خطة اليوم</a>
+    </div>
+  </section>
+
+  <!-- KPI Summary -->
+  <section class="kpis" aria-label="ملخص التقدم">
+    <div class="kpi">
+      <div class="kpi-val" id="kpiDone">0 / 101</div>
+      <div class="kpi-lbl">شابتر مكتمل</div>
+      <div class="bar-track"><div class="bar-fill" id="kpiDoneBar" style="width:0%"></div></div>
+      <div class="kpi-sub" id="kpiDonePct">0% من المتاح</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val" id="kpiAcc">—</div>
+      <div class="kpi-lbl">دقة الحل</div>
+      <div class="bar-track"><div class="bar-fill ok" id="kpiAccBar" style="width:0%"></div></div>
+      <div class="kpi-sub" id="kpiAttempts">0 سؤال محلول</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val" id="kpiReview">0</div>
+      <div class="kpi-lbl">محتاج مراجعة</div>
+      <div class="bar-track"><div class="bar-fill warn" id="kpiReviewBar" style="width:0%"></div></div>
+      <div class="kpi-sub" id="kpiStarted">0 شابتر جاري</div>
+    </div>
+  </section>
+
+  <!-- Weakest Topics -->
+  <section aria-labelledby="weakHeading">
+    <div class="sec-head">
+      <h2 id="weakHeading">أضعف المواضيع عندك</h2>
+      <span id="weakSub">مرتّبة من الأقل دقة للأعلى حسب محاولاتك</span>
+    </div>
+    <div class="card">
+      <div class="weak-list" id="weakList"></div>
+    </div>
+  </section>
+
+  <!-- Subject Progress -->
+  <section aria-labelledby="subjHeading">
+    <div class="sec-head">
+      <h2 id="subjHeading">تقدمك في كل مادة</h2>
+      <span id="subjCount">9 مواد · 101 شابتر</span>
+    </div>
+
+    <div class="filters" id="yearFilters" aria-label="السنوات الدراسية" style="display:none"></div>
+
+    <div class="filters" id="statusFilters" role="tablist" aria-label="تصفية المواد">
+      <button class="chip active" data-filter="all" type="button">الكل</button>
+      <button class="chip" data-filter="started" type="button">قيد الدراسة</button>
+      <button class="chip" data-filter="review" type="button">محتاج مراجعة</button>
+      <button class="chip" data-filter="todo" type="button">لم يبدأ بعد</button>
+      <button class="chip" data-filter="done" type="button">مكتمل</button>
+    </div>
+
+    <div class="search-wrap">
+      <input class="search-input" id="searchInput" type="search" placeholder="ابحث عن مادة أو شابتر بالعربي أو الإنجليزي...">
+    </div>
+
+    <div class="subjects" id="subjectsGrid"></div>
+  </section>
+
+
+  <!-- Conversion: Share Library + Sponsors -->
+  <section aria-labelledby="shareHeading" style="margin-top:16px">
+    <div class="card" style="background:linear-gradient(135deg,#e6f5fb 0%,#ffffff 100%);border-color:#b8dcef">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <div style="min-width:0;flex:1">
+          <div id="shareHeading" style="font-size:15px;font-weight:800;color:var(--navy)">ابعت المكتبة لزميلك في الدفعة</div>
+          <div style="font-size:12.5px;color:var(--muted);margin-top:2px">مكتبة دنتافرس مجانية بالكامل — 9 مواد، 101 شابتر، و2,969 سؤال اختيار من متعدد.</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button type="button" class="btn-ghost" id="shareLibBtn" style="background:var(--navy);color:#fff;border-color:var(--navy)">مشاركة الرابط</button>
+          <a class="btn-ghost" href="/sponsors/">للرعاة والشركات</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section aria-labelledby="quickHeading">
+    <div class="sec-head">
+      <h2 id="quickHeading">اختصارات سريعة</h2>
+      <span>روابط رسمية من مكتبة دنتافرس</span>
+    </div>
+    <div class="quick-grid">
+      <a class="quick-link" href="/exam/">
+        <span class="quick-ar">بنك الأسئلة والامتحانات</span>
+        <span class="quick-en">Exam Bank</span>
+      </a>
+      <a class="quick-link" href="/cards/">
+        <span class="quick-ar">كروت المراجعة</span>
+        <span class="quick-en">Flashcards</span>
+      </a>
+      <a class="quick-link" href="/tools/instruments/">
+        <span class="quick-ar">أدوات طب الأسنان</span>
+        <span class="quick-en">Dental Instruments</span>
+      </a>
+      <a class="quick-link" href="/today/">
+        <span class="quick-ar">خطة مذاكرة اليوم</span>
+        <span class="quick-en">Today Plan</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-row">
+      <span>الموقع الرسمي: <a href="/" style="color:var(--blue);font-weight:700">dentaverse.github.io</a> · د. عبدالله السباعي</span>
+      <button type="button" class="demo-toggle" id="demoToggle">معاينة شكل اللوحة ببيانات تجريبية</button>
+    </div>
+  </footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+
+  var CATALOG = [{"id":"anatomy","year":1,"ar":"التشريح","en":"Anatomy","url":"/anatomy/","chapters":[{"id":"anatomy-ch01","n":1,"ar":"المصطلحات التشريحية","en":"Terminology","url":"/anatomy/anatomy-ch01/"},{"id":"anatomy-ch02","n":2,"ar":"الأوضاع والمستويات التشريحية (Anatomical Terms (Positions and Planes))","en":"","url":"/anatomy/anatomy-ch02/"},{"id":"anatomy-ch03","n":3,"ar":"مصطلحات الحركة","en":"Terms of Movement","url":"/anatomy/anatomy-ch03/"},{"id":"anatomy-ch04","n":4,"ar":"العضلات","en":"Muscles","url":"/anatomy/anatomy-ch04/"},{"id":"anatomy-ch05","n":5,"ar":"الجهاز الهيكلي (العظم) (Skeletal System (Bone))","en":"","url":"/anatomy/anatomy-ch05/"},{"id":"anatomy-ch06","n":6,"ar":"المفاصل","en":"Joints","url":"/anatomy/anatomy-ch06/"},{"id":"anatomy-ch07","n":7,"ar":"تخطيط الجهاز العصبي","en":"Topography of the Nervous System","url":"/anatomy/anatomy-ch07/"},{"id":"anatomy-ch08","n":8,"ar":"الجهاز التنفسي","en":"Respiratory System","url":"/anatomy/anatomy-ch08/"},{"id":"anatomy-ch09","n":9,"ar":"الجهاز الدوري واللمفاوي","en":"Cardiovascular and Lymphatic System","url":"/anatomy/anatomy-ch09/"},{"id":"anatomy-ch10","n":10,"ar":"فروة الرأس","en":"Scalp","url":"/anatomy/anatomy-ch10/"},{"id":"anatomy-ch11","n":11,"ar":"الوجه","en":"Face","url":"/anatomy/anatomy-ch11/"},{"id":"anatomy-ch12","n":12,"ar":"الغدة النكفية","en":"Parotid Gland","url":"/anatomy/anatomy-ch12/"},{"id":"anatomy-ch13","n":13,"ar":"مثلثات الرقبة","en":"Triangles of the Neck","url":"/anatomy/anatomy-ch13/"},{"id":"anatomy-ch14","n":14,"ar":"تجويف الجمجمة","en":"Cranial Cavity","url":"/anatomy/anatomy-ch14/"},{"id":"anatomy-ch15","n":15,"ar":"تطور الوجه (الأجنة) (Development of the Face (Embryology))","en":"","url":"/anatomy/anatomy-ch15/"},{"id":"anatomy-ch16","n":16,"ar":"الجهاز الهضمي","en":"Digestive System","url":"/anatomy/anatomy-ch16/"},{"id":"anatomy-ch17","n":17,"ar":"الجهاز البولي","en":"Urinary System","url":"/anatomy/anatomy-ch17/"},{"id":"anatomy-ch18","n":18,"ar":"الجهاز التناسلي","en":"Reproductive System","url":"/anatomy/anatomy-ch18/"},{"id":"anatomy-ch19","n":19,"ar":"عظام ومفاصل الطرف العلوي","en":"Bones and Joints of the Upper Limb","url":"/anatomy/anatomy-ch19/"},{"id":"anatomy-ch20","n":20,"ar":"عظام ومفاصل الطرف السفلي","en":"Bones and Joints of the Lower Limb","url":"/anatomy/anatomy-ch20/"},{"id":"anatomy-ch21","n":21,"ar":"العملي: عشر جلسات","en":"Practical: Ten Sessions","url":"/anatomy/anatomy-ch21/"}]},{"id":"physiology","year":1,"ar":"الفسيولوجيا","en":"Physiology","url":"/physiology/","chapters":[{"id":"physiology-ch01","n":1,"ar":"مقدمة في علم وظائف الأعضاء","en":"Introduction","url":"/physiology/physiology-ch01/"},{"id":"physiology-ch02","n":2,"ar":"أساسيات فسيولوجيا الخلية","en":"Basis of Cell Physiology","url":"/physiology/physiology-ch02/"},{"id":"physiology-ch03","n":3,"ar":"الجهاز العصبي الذاتي","en":"Autonomic Nervous System","url":"/physiology/physiology-ch03/"},{"id":"physiology-ch04","n":4,"ar":"الدم","en":"Blood","url":"/physiology/physiology-ch04/"},{"id":"physiology-ch05","n":5,"ar":"فسيولوجيا العصب","en":"Physiology of the Nerve","url":"/physiology/physiology-ch05/"},{"id":"physiology-ch06","n":6,"ar":"فسيولوجيا العضلات","en":"Physiology of the Muscle","url":"/physiology/physiology-ch06/"},{"id":"physiology-ch07","n":7,"ar":"فسيولوجيا الجهاز الدوري","en":"Cardiovascular Physiology","url":"/physiology/physiology-ch07/"},{"id":"physiology-ch08","n":8,"ar":"قواعد المعمل واحتياطات الدم","en":"Lab Rules and Blood Precautions","url":"/physiology/physiology-ch08/"},{"id":"physiology-ch09","n":9,"ar":"الهيماتوكريت (PCV) (Hematocrit (PCV))","en":"","url":"/physiology/physiology-ch09/"},{"id":"physiology-ch10","n":10,"ar":"تقدير الهيموجلوبين بطريقة ساهلي","en":"Hemoglobin by Sahli Method","url":"/physiology/physiology-ch10/"},{"id":"physiology-ch11","n":11,"ar":"عدّ الكرات الحمراء","en":"RBC Counting","url":"/physiology/physiology-ch11/"},{"id":"physiology-ch12","n":12,"ar":"تحديد فصيلة الدم ABO وRh (Blood Grouping (ABO and Rh))","en":"","url":"/physiology/physiology-ch12/"},{"id":"physiology-ch13","n":13,"ar":"سرعة ترسيب الكرات الحمراء (ESR) (Erythrocyte Sedimentation Rate (ESR))","en":"","url":"/physiology/physiology-ch13/"},{"id":"physiology-ch14","n":14,"ar":"زمن النزيف وزمن التجلط","en":"Bleeding Time and Clotting Time","url":"/physiology/physiology-ch14/"},{"id":"physiology-ch15","n":15,"ar":"النبض","en":"Pulse","url":"/physiology/physiology-ch15/"},{"id":"physiology-ch16","n":16,"ar":"ضغط الدم الشرياني","en":"Arterial Blood Pressure","url":"/physiology/physiology-ch16/"},{"id":"physiology-ch17","n":17,"ar":"تخطيط القلب الكهربائي (ECG) (Electrocardiogram (ECG))","en":"","url":"/physiology/physiology-ch17/"},{"id":"physiology-ch18","n":18,"ar":"فهارس الدم وصورة الدم الكاملة","en":"Blood Indices and CBC","url":"/physiology/physiology-ch18/"},{"id":"physiology-ch19","n":19,"ar":"الكرات البيضاء","en":"White Blood Cells","url":"/physiology/physiology-ch19/"}]},{"id":"biology","year":1,"ar":"الأحياء","en":"Biology","url":"/biology/","chapters":[{"id":"biology-ch01","n":1,"ar":"مقدمة في الأحياء العامة والوراثة","en":"Introduction to General Biology and Genetics","url":"/biology/biology-ch01/"},{"id":"biology-ch02","n":2,"ar":"أساسيات بيولوجيا الخلية","en":"Cell Biology Basics","url":"/biology/biology-ch02/"},{"id":"biology-ch03","n":3,"ar":"نوعا الخلايا وتصنيف الكائنات","en":"Two Basic Types of Cells and Classification of Living Organisms","url":"/biology/biology-ch03/"},{"id":"biology-ch04","n":4,"ar":"الخلايا بدائية النواة","en":"Prokaryotic Cells","url":"/biology/biology-ch04/"},{"id":"biology-ch05","n":5,"ar":"الخلايا حقيقية النواة","en":"Eukaryotic Cells","url":"/biology/biology-ch05/"},{"id":"biology-ch06","n":6,"ar":"دورة الخلية وانقسامها","en":"Cell Cycle and Cell Division","url":"/biology/biology-ch06/"},{"id":"biology-ch07","n":7,"ar":"الوراثة والحمض النووي","en":"Genetics and DNA","url":"/biology/biology-ch07/"},{"id":"biology-ch08","n":8,"ar":"الانقسام الميتوزي والميوزي","en":"Mitosis and Meiosis","url":"/biology/biology-ch08/"},{"id":"biology-ch09","n":9,"ar":"الشذوذات الكروموسومية","en":"Chromosomal Abnormalities","url":"/biology/biology-ch09/"},{"id":"biology-ch10","n":10,"ar":"تضاعف الحمض النووي","en":"DNA Replication","url":"/biology/biology-ch10/"},{"id":"biology-ch11","n":11,"ar":"التعبير الجيني","en":"Gene Expression","url":"/biology/biology-ch11/"},{"id":"biology-ch12","n":12,"ar":"الطفرات","en":"Mutations","url":"/biology/biology-ch12/"},{"id":"biology-ch13","n":13,"ar":"الأيض","en":"Metabolism","url":"/biology/biology-ch13/"},{"id":"biology-ch14","n":14,"ar":"الإنزيمات","en":"Enzymes","url":"/biology/biology-ch14/"},{"id":"biology-ch15","n":15,"ar":"التطور الجنيني المبكر","en":"Human Early Development: From Zygote to Fetus","url":"/biology/biology-ch15/"},{"id":"biology-ch16","n":16,"ar":"أسئلة المراجعة والامتحان","en":"Quiz and Exam Questions","url":"/biology/biology-ch16/"}]},{"id":"histology","year":1,"ar":"الهيستولوجي","en":"Histology","url":"/histology/","chapters":[{"id":"histology-ch01","n":1,"ar":"الفحص المجهري وتحضير الأنسجة","en":"Microscopy and Tissue Preparation","url":"/histology/histology-ch01/"},{"id":"histology-ch02","n":2,"ar":"الخلية","en":"The Cell","url":"/histology/histology-ch02/"},{"id":"histology-ch03","n":3,"ar":"النسيج الطلائي","en":"Epithelial Tissue","url":"/histology/histology-ch03/"},{"id":"histology-ch04","n":4,"ar":"النسيج الضام","en":"Connective Tissue","url":"/histology/histology-ch04/"},{"id":"histology-ch05","n":5,"ar":"الغضروف","en":"Cartilage","url":"/histology/histology-ch05/"},{"id":"histology-ch06","n":6,"ar":"العظم","en":"Bone Tissue","url":"/histology/histology-ch06/"},{"id":"histology-ch07","n":7,"ar":"الدم","en":"Blood","url":"/histology/histology-ch07/"},{"id":"histology-ch08","n":8,"ar":"النسيج العضلي","en":"Muscle Tissue","url":"/histology/histology-ch08/"},{"id":"histology-ch09","n":9,"ar":"النسيج العصبي","en":"Nervous Tissue","url":"/histology/histology-ch09/"},{"id":"histology-ch10","n":10,"ar":"الجهاز الدوري","en":"Circulatory System","url":"/histology/histology-ch10/"},{"id":"histology-ch11","n":11,"ar":"الجلد","en":"Skin","url":"/histology/histology-ch11/"},{"id":"histology-ch12","n":12,"ar":"الجهاز اللمفاوي","en":"Lymphatic System","url":"/histology/histology-ch12/"},{"id":"histology-ch13","n":13,"ar":"المراجعة النهائية للعملي","en":"Final Practical Revision","url":"/histology/histology-ch13/"}]},{"id":"biochemistry","year":1,"ar":"الكيمياء الحيوية","en":"Biochemistry","url":"/biochemistry/","chapters":[{"id":"biochemistry-ch01","n":1,"ar":"كيمياء الكربوهيدرات","en":"Carbohydrate Chemistry","url":"/biochemistry/biochemistry-ch01/"},{"id":"biochemistry-ch02","n":2,"ar":"كيمياء الدهون","en":"Lipid Chemistry","url":"/biochemistry/biochemistry-ch02/"},{"id":"biochemistry-ch03","n":3,"ar":"كيمياء البروتينات","en":"Protein Chemistry","url":"/biochemistry/biochemistry-ch03/"},{"id":"biochemistry-ch04","n":4,"ar":"الإنزيمات","en":"Enzymes","url":"/biochemistry/biochemistry-ch04/"},{"id":"biochemistry-ch05","n":5,"ar":"الفيتامينات","en":"Vitamins","url":"/biochemistry/biochemistry-ch05/"},{"id":"biochemistry-ch06","n":6,"ar":"البيولوجيا الجزيئية","en":"Molecular Biology","url":"/biochemistry/biochemistry-ch06/"},{"id":"biochemistry-ch07","n":7,"ar":"المعمل: السلامة والأجهزة والفحوص الكيميائية","en":"The Laboratory: Safety, Instruments and Biochemical Tests","url":"/biochemistry/biochemistry-ch07/"},{"id":"biochemistry-ch08","n":8,"ar":"تحليل البول: العينة والفحص الظاهري والمكونات غير الطبيعية","en":"Urine Analysis: Specimen, Physical Examination and Abnormal Constituents","url":"/biochemistry/biochemistry-ch08/"},{"id":"biochemistry-ch09","n":9,"ar":"المحلّيات والبوليمرات السنية: الألجينات والكيتوزان","en":"Sweeteners and Dental Polysaccharides: Alginate and Chitosan","url":"/biochemistry/biochemistry-ch09/"},{"id":"biochemistry-ch10","n":10,"ar":"إنزيمات البلازما والتقنيات المعملية","en":"Plasma Enzymes and Laboratory Techniques","url":"/biochemistry/biochemistry-ch10/"}]},{"id":"english","year":1,"ar":"المصطلحات الطبية السنية","en":"Dental Medical Terminology","url":"/english/","chapters":[{"id":"english-ch01","n":1,"ar":"أقسام الكلام في اللغة الإنجليزية","en":"Parts of Speech","url":"/english/english-ch01/"},{"id":"english-ch02","n":2,"ar":"الغذاء وصحة الفم ونظام الفعل الإنجليزي","en":"Nutrition and Oral Health, and the English Verb System","url":"/english/english-ch02/"},{"id":"english-ch03","n":3,"ar":"الفيروسات في ممارسة طب الأسنان والأزمنة الحاضرة","en":"Viruses in Dental Practice, and the Present Tenses","url":"/english/english-ch03/"},{"id":"english-ch04","n":4,"ar":"تجميل الأسنان: الفن والعلم والأزمنة الماضية","en":"Cosmetic Dentistry: Art and Science, and the Past Tenses","url":"/english/english-ch04/"},{"id":"english-ch05","n":5,"ar":"الفراعنة: أول جراحي أسنان والأزمنة المستقبلة","en":"Pharaohs: The First Dental Surgeons, and the Future Tenses","url":"/english/english-ch05/"},{"id":"english-ch06","n":6,"ar":"الأزمنة في السياق والخطابات والأيميلات الطبية","en":"Verb Tenses in Context, and Business Letters and Emails","url":"/english/english-ch06/"},{"id":"english-ch07","n":7,"ar":"الاختصارات الطبية والسنية: الجزء الأول","en":"Medical & Dental Abbreviations: Part One","url":"/english/english-ch07/"}]},{"id":"hospital-management","year":1,"ar":"إدارة المستشفيات","en":"Hospital Management","url":"/hospital-management/","chapters":[{"id":"hospital-management-ch01","n":1,"ar":"أنواع المستشفيات ووظائفها","en":"Hospital Types and Functions","url":"/hospital-management/hospital-management-ch01/"},{"id":"hospital-management-ch02","n":2,"ar":"إدارة الرعاية الصحية: المفاهيم والمبادئ والوظائف","en":"Healthcare Management: Concepts, Principles and Functions","url":"/hospital-management/hospital-management-ch02/"},{"id":"hospital-management-ch03","n":3,"ar":"التخطيط في منظمات الرعاية الصحية","en":"Planning in Healthcare Organizations","url":"/hospital-management/hospital-management-ch03/"},{"id":"hospital-management-ch04","n":4,"ar":"اتخاذ القرار وحل المشكلات في منظمات الرعاية الصحية","en":"Decision-Making and Problem-Solving in Healthcare Organizations","url":"/hospital-management/hospital-management-ch04/"},{"id":"hospital-management-ch05","n":5,"ar":"إدارة الموارد البشرية في منظمات الرعاية الصحية","en":"Human Resources Management in Healthcare Organizations","url":"/hospital-management/hospital-management-ch05/"},{"id":"hospital-management-ch06","n":6,"ar":"نظم معلومات الرعاية الصحية (Healthcare Information Systems (HCIS))","en":"","url":"/hospital-management/hospital-management-ch06/"},{"id":"hospital-management-ch07","n":7,"ar":"إدارة جودة الرعاية الصحية وسلامة المرضى","en":"Healthcare Quality Management & Patient Safety","url":"/hospital-management/hospital-management-ch07/"}]},{"id":"quality-in-dentistry","year":1,"ar":"الجودة في طب الأسنان","en":"Quality in Dentistry","url":"/quality-in-dentistry/","chapters":[{"id":"quality-ch01","n":1,"ar":"مقدمة في الجودة: التاريخ والتعريف والتكلفة","en":"Introduction to Quality: History, Definition and Cost","url":"/quality-in-dentistry/quality-ch01/"},{"id":"quality-ch02","n":2,"ar":"عملاء الرعاية الصحية وأبعاد الجودة ومبادئها","en":"Customers, Dimensions and Principles of Healthcare Quality","url":"/quality-in-dentistry/quality-ch02/"},{"id":"quality-ch03","n":3,"ar":"العمليات والأنظمة في ممارسة طب الأسنان","en":"Processes and Systems in Dental Practice","url":"/quality-in-dentistry/quality-ch03/"},{"id":"quality-ch04","n":4,"ar":"قياس الجودة وتحسينها وأدوات التحسين","en":"Quality Measurement, Improvement and Tools","url":"/quality-in-dentistry/quality-ch04/"},{"id":"quality-ch05","n":5,"ar":"سلامة المريض وأنواع الأخطاء","en":"Patient Safety and Types of Error","url":"/quality-in-dentistry/quality-ch05/"}]},{"id":"human-rights","year":1,"ar":"حقوق الإنسان","en":"Human Rights","url":"/human-rights/","chapters":[{"id":"human-rights-ch01","n":1,"ar":"النظام القانوني لقواعد حماية حقوق الإنسان","en":"The Legal System of Human Rights Protection","url":"/human-rights/human-rights-ch01/"},{"id":"human-rights-ch02","n":2,"ar":"مكافحة الفساد: المفهوم والأنواع والأسباب والآثار","en":"Anti-Corruption: Concept, Types, Causes and Effects","url":"/human-rights/human-rights-ch02/"},{"id":"human-rights-ch03","n":3,"ar":"وسائل مجابهة الفساد","en":"Tools for Confronting Corruption","url":"/human-rights/human-rights-ch03/"}]}];
+
+  // Build quick lookup maps
+  var CH_MAP = Object.create(null);
+  var SUBJ_MAP = Object.create(null);
+  CATALOG.forEach(function (s) {
+    SUBJ_MAP[s.id] = s;
+    s.chapters.forEach(function (c) {
+      CH_MAP[c.id] = { id: c.id, n: c.n, ar: c.ar, en: c.en, url: c.url, subject: s };
+    });
+  });
+
+  function safeParse(str) {
+    if (!str) return null;
+    try {
+      var v = JSON.parse(str);
+      return v && typeof v === "object" ? v : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function getLS(k) {
+    try { return window.localStorage.getItem(k); } catch (e) { return null; }
+  }
+
+  function readStudentName() {
+    var u = safeParse(getLS("dentaverse-user.v1"));
+    if (u && typeof u.name === "string" && u.name.trim()) return u.name.trim();
+    var v = getLS("dv-visitor-name");
+    if (v && v.trim()) return v.trim();
+    return "";
+  }
+
+  function mergeProgress(dst, src) {
+    if (!src || typeof src !== "object") return;
+    if (src.chapters && typeof src.chapters === "object") {
+      Object.keys(src.chapters).forEach(function (cid) {
+        var item = src.chapters[cid];
+        if (!item || typeof item !== "object") return;
+        var s = Number(item.s);
+        if (!Number.isFinite(s)) return;
+        s = Math.max(0, Math.min(3, Math.round(s)));
+        var prev = dst.chapters[cid];
+        if (!prev || s > prev.s || (item.at && (!prev.at || item.at >= prev.at))) {
+          dst.chapters[cid] = {
+            s: s,
+            at: typeof item.at === "string" ? item.at : (prev ? prev.at : ""),
+            ok: Number.isFinite(Number(item.ok)) ? Number(item.ok) : (prev ? prev.ok : undefined),
+            total: Number.isFinite(Number(item.total)) ? Number(item.total) : (prev ? prev.total : undefined)
+          };
+        }
+      });
+    }
+    if (Array.isArray(src.days)) {
+      src.days.forEach(function (d) {
+        if (typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d)) dst.daysSet[d] = true;
+      });
+    }
+    if (typeof src.last === "string" && (!dst.last || src.last > dst.last)) dst.last = src.last;
+    if (src.exams && typeof src.exams === "object") {
+      Object.keys(src.exams).forEach(function (eid) {
+        var e = src.exams[eid];
+        if (e && Number.isFinite(Number(e.ok)) && Number.isFinite(Number(e.total)) && Number(e.total) > 0) {
+          dst.exams[eid] = { ok: Number(e.ok), total: Number(e.total), at: typeof e.at === "string" ? e.at : "" };
+        }
+      });
+    }
+    if (Array.isArray(src.runs)) {
+      src.runs.forEach(function (r) {
+        if (!r || typeof r.s !== "string") return;
+        var ok = Number(r.ok), total = Number(r.total);
+        if (!Number.isFinite(ok) || !Number.isFinite(total) || total <= 0) return;
+        var key = r.s + "|" + (r.at || "") + "|" + ok + "|" + total;
+        if (dst.seenRuns[key]) return;
+        dst.seenRuns[key] = true;
+        dst.runs.push(r);
+      });
+    }
+  }
+
+  function readRealProgress(userName) {
+    var out = { chapters: {}, daysSet: {}, last: "", exams: {}, runs: [], seenRuns: {} };
+    var keys = [
+      "dv-store.dentaverse-progress.core.v1",
+      "dv-store.dentaverse-progress.answers.v1",
+      "dv-store.dentaverse-progress.v3:guest-v1",
+      "dv-store.dentaverse-progress.v2:guest-v1",
+      "dentaverse-progress.v3:guest-v1"
+    ];
+    if (userName && userName !== "زائر") {
+      keys.push("dv-store.dentaverse-progress.v3:" + userName);
+      keys.push("dv-store.dentaverse-progress.v2:" + userName);
+      keys.push("dentaverse-progress.v3:" + userName);
+    }
+    keys.forEach(function (k) { mergeProgress(out, safeParse(getLS(k))); });
+
+    // Also scan any extra dv-store.dentaverse-progress.v3:* keys in case user renamed
+    try {
+      for (var i = 0; i < window.localStorage.length; i++) {
+        var k = window.localStorage.key(i);
+        if (k && /^dv-store\.dentaverse-progress\.v[23]:/.test(k) && keys.indexOf(k) === -1) {
+          mergeProgress(out, safeParse(getLS(k)));
+        }
+      }
+    } catch (e) {}
+
+    out.days = Object.keys(out.daysSet).sort();
+    return out;
+  }
+
+  function buildDemoProgress() {
+    var today = new Date();
+    function iso(offsetDays) {
+      var d = new Date(today.getTime() - offsetDays * 86400000);
+      return d.toISOString().slice(0, 10);
+    }
+    return {
+      chapters: {
+        "anatomy-ch01": { s: 3, at: iso(4), ok: 18, total: 20 },
+        "anatomy-ch02": { s: 3, at: iso(3), ok: 14, total: 20 },
+        "anatomy-ch03": { s: 2, at: iso(1), ok: 8, total: 18 },
+        "anatomy-ch04": { s: 1, at: iso(0) },
+        "physiology-ch01": { s: 3, at: iso(5), ok: 16, total: 20 },
+        "physiology-ch02": { s: 2, at: iso(2), ok: 9, total: 20 },
+        "physiology-ch03": { s: 1, at: iso(1) },
+        "histology-ch01": { s: 3, at: iso(2), ok: 17, total: 20 },
+        "histology-ch02": { s: 2, at: iso(1), ok: 11, total: 18 },
+        "biology-ch01": { s: 3, at: iso(6), ok: 15, total: 20 },
+        "biochemistry-ch01": { s: 1, at: iso(0) }
+      },
+      days: [iso(5), iso(4), iso(3), iso(2), iso(1), iso(0)],
+      last: iso(0),
+      exams: {},
+      runs: [
+        { s: "anatomy", ok: 40, total: 58, at: iso(1), ch: { "anatomy-ch03": [8, 18], "anatomy-ch02": [14, 20], "anatomy-ch01": [18, 20] } },
+        { s: "physiology", ok: 25, total: 40, at: iso(2), ch: { "physiology-ch02": [9, 20], "physiology-ch01": [16, 20] } },
+        { s: "histology", ok: 28, total: 38, at: iso(1), ch: { "histology-ch02": [11, 18], "histology-ch01": [17, 20] } }
+      ]
+    };
+  }
+
+  function calcStreak(days) {
+    if (!days || !days.length) return 0;
+    var set = Object.create(null);
+    days.forEach(function (d) { set[d] = true; });
+    var d = new Date();
+    var today = d.toISOString().slice(0, 10);
+    var yesterday = new Date(d.getTime() - 86400000).toISOString().slice(0, 10);
+    var cur = set[today] ? today : (set[yesterday] ? yesterday : null);
+    if (!cur) return 0;
+    var streak = 0;
+    var t = new Date(cur + "T12:00:00Z");
+    while (set[t.toISOString().slice(0, 10)]) {
+      streak++;
+      t = new Date(t.getTime() - 86400000);
+    }
+    return streak;
+  }
+
+  function computeStats(progress, selectedYear) {
+    var subjects = CATALOG.filter(function (s) { return selectedYear === "all" || s.year === selectedYear; });
+    var chAcc = Object.create(null);
+    var subjAcc = Object.create(null);
+
+    function addChAcc(cid, ok, total) {
+      if (!cid || !Number.isFinite(ok) || !Number.isFinite(total) || total <= 0) return;
+      if (!chAcc[cid]) chAcc[cid] = { ok: 0, total: 0 };
+      chAcc[cid].ok += ok;
+      chAcc[cid].total += total;
+    }
+    function addSubjAcc(sid, ok, total) {
+      if (!sid || !Number.isFinite(ok) || !Number.isFinite(total) || total <= 0) return;
+      if (!subjAcc[sid]) subjAcc[sid] = { ok: 0, total: 0 };
+      subjAcc[sid].ok += ok;
+      subjAcc[sid].total += total;
+    }
+
+    // From runs (preferred because runs track per-chapter [ok, total])
+    var usedRunCh = Object.create(null);
+    progress.runs.forEach(function (r) {
+      addSubjAcc(r.s, Number(r.ok), Number(r.total));
+      if (r.ch && typeof r.ch === "object") {
+        Object.keys(r.ch).forEach(function (cid) {
+          var pair = r.ch[cid];
+          if (Array.isArray(pair) && pair.length >= 2) {
+            addChAcc(cid, Number(pair[0]), Number(pair[1]));
+            usedRunCh[cid] = true;
+          }
+        });
+      }
+    });
+
+    // Also include per-chapter ok/total if not already covered by runs
+    Object.keys(progress.chapters).forEach(function (cid) {
+      var c = progress.chapters[cid];
+      if (!usedRunCh[cid] && Number.isFinite(c.ok) && Number.isFinite(c.total) && c.total > 0) {
+        addChAcc(cid, c.ok, c.total);
+        if (CH_MAP[cid]) addSubjAcc(CH_MAP[cid].subject.id, c.ok, c.total);
+      }
+    });
+
+    var totalCh = 0, doneCh = 0, startedCh = 0, reviewCh = 0;
+    var totalOk = 0, totalQ = 0;
+    var subjStats = subjects.map(function (s) {
+      var sd = 0, ss = 0, sr = 0;
+      s.chapters.forEach(function (c) {
+        var st = (progress.chapters[c.id] && progress.chapters[c.id].s) || 0;
+        if (st === 3) sd++;
+        else if (st === 2) sr++;
+        else if (st === 1) ss++;
+      });
+      totalCh += s.chapters.length;
+      doneCh += sd;
+      startedCh += ss;
+      reviewCh += sr;
+      var sa = subjAcc[s.id] || null;
+      if (sa) { totalOk += sa.ok; totalQ += sa.total; }
+      var status = sd === s.chapters.length ? "done" : (sr > 0 ? "review" : (sd > 0 || ss > 0 ? "started" : "todo"));
+      return {
+        subject: s,
+        done: sd,
+        started: ss,
+        review: sr,
+        total: s.chapters.length,
+        pct: s.chapters.length ? Math.round((sd / s.chapters.length) * 100) : 0,
+        acc: sa ? Math.round((sa.ok / sa.total) * 100) : null,
+        attempts: sa ? sa.total : 0,
+        status: status
+      };
+    });
+
+    // Include exams in overall accuracy if present
+    Object.keys(progress.exams || {}).forEach(function (eid) {
+      var e = progress.exams[eid];
+      totalOk += e.ok;
+      totalQ += e.total;
+    });
+
+    // Weakest topics list (from per-chapter accuracy, or fallback to subjects)
+    var weak = [];
+    Object.keys(chAcc).forEach(function (cid) {
+      var info = CH_MAP[cid];
+      if (!info) return;
+      if (selectedYear !== "all" && info.subject.year !== selectedYear) return;
+      var a = chAcc[cid];
+      weak.push({
+        title: info.subject.ar + " — " + info.ar,
+        en: info.en,
+        url: info.url,
+        ok: a.ok,
+        total: a.total,
+        pct: Math.round((a.ok / a.total) * 100),
+        chapterId: cid
+      });
+    });
+    weak.sort(function (a, b) { return a.pct - b.pct || b.total - a.total; });
+
+    // Pick ONE thing to study today
+    var rec = null;
+    if (weak.length && weak[0].pct < 75) {
+      var w = weak[0];
+      rec = {
+        kicker: "الأولوية رقم ١ النهاردة · موضوع محتاج تقوية",
+        title: w.title,
+        en: w.en,
+        reason: "دقتك في الشابتر ده " + w.pct + "% (" + w.ok + " من " + w.total + "). راجعه سريع وحل أسئلته تاني علشان تقفله.",
+        url: w.url,
+        cta: "راجع الشابتر ده"
+      };
+    }
+    if (!rec) {
+      // Look for chapter marked s === 2 (needs review)
+      for (var i = 0; i < subjects.length && !rec; i++) {
+        for (var j = 0; j < subjects[i].chapters.length; j++) {
+          var ch = subjects[i].chapters[j];
+          var st = progress.chapters[ch.id] ? progress.chapters[ch.id].s : 0;
+          if (st === 2) {
+            rec = {
+              kicker: "الأولوية رقم ١ النهاردة · جاهز للمراجعة",
+              title: subjects[i].ar + " — " + ch.ar,
+              en: ch.en,
+              reason: "علّمت الشابتر ده إنه محتاج مراجعة. خُد فيه 15 دقيقة النهاردة وحوّله لمكتمل.",
+              url: ch.url,
+              cta: "افتح الشابتر"
+            };
+            break;
+          }
+        }
+      }
+    }
+    if (!rec) {
+      // Look for chapter in progress (s === 1)
+      for (var i2 = 0; i2 < subjects.length && !rec; i2++) {
+        for (var j2 = 0; j2 < subjects[i2].chapters.length; j2++) {
+          var ch2 = subjects[i2].chapters[j2];
+          var st2 = progress.chapters[ch2.id] ? progress.chapters[ch2.id].s : 0;
+          if (st2 === 1) {
+            rec = {
+              kicker: "كمّل اللي بدأته النهاردة",
+              title: subjects[i2].ar + " — " + ch2.ar,
+              en: ch2.en,
+              reason: "الشابتر ده قيد الدراسة حاليًا. كمّله وحل عليه شوية أسئلة لتثبيت المعلومات.",
+              url: ch2.url,
+              cta: "كمّل الشابتر"
+            };
+            break;
+          }
+        }
+      }
+    }
+    if (!rec) {
+      // First unstarted chapter
+      var first = (subjects[0] && subjects[0].chapters[0]) || CATALOG[0].chapters[0];
+      var fsubj = CH_MAP[first.id].subject;
+      rec = {
+        kicker: "نقطة البداية النهاردة",
+        title: fsubj.ar + " — " + first.ar,
+        en: fsubj.en + " — " + first.en,
+        reason: "ابدأ من أول شابتر في المكتبة أو اختار أي مادة تحت؛ اللوحة هتحدّثلك أضعف المواضيع تلقائي أول ما تحل.",
+        url: first.url,
+        cta: "ابدأ الشابتر الآن"
+      };
+    }
+
+    return {
+      totalCh: totalCh,
+      doneCh: doneCh,
+      startedCh: startedCh,
+      reviewCh: reviewCh,
+      donePct: totalCh ? Math.round((doneCh / totalCh) * 100) : 0,
+      overallAcc: totalQ ? Math.round((totalOk / totalQ) * 100) : null,
+      totalOk: totalOk,
+      totalQ: totalQ,
+      streak: calcStreak(progress.days),
+      subjStats: subjStats,
+      weak: weak.slice(0, 5),
+      rec: rec
+    };
+  }
+
+  function esc(s) {
+    return String(s || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function accClass(pct) {
+    if (pct < 60) return "bad";
+    if (pct < 80) return "warn";
+    return "ok";
+  }
+
+  var state = {
+    demo: false,
+    year: "all",
+    filter: "all",
+    q: "",
+    openSubjs: Object.create(null)
+  };
+
+  function renderYearFilters() {
+    var years = [];
+    CATALOG.forEach(function (s) {
+      if (years.indexOf(s.year) === -1) years.push(s.year);
+    });
+    var el = document.getElementById("yearFilters");
+    if (years.length <= 1) {
+      el.style.display = "none";
+      return;
+    }
+    el.style.display = "flex";
+    var html = '<button class="chip ' + (state.year === "all" ? "active" : "") + '" data-year="all" type="button">كل السنوات</button>';
+    years.sort().forEach(function (y) {
+      html += '<button class="chip ' + (state.year === y ? "active" : "") + '" data-year="' + y + '" type="button">سنة ' + y + '</button>';
+    });
+    el.innerHTML = html;
+  }
+
+  function render() {
+    var name = readStudentName();
+    var progress = state.demo ? buildDemoProgress() : readRealProgress(name);
+    var stats = computeStats(progress, state.year);
+
+    // Demo banner
+    document.getElementById("demoBanner").classList.toggle("show", state.demo);
+    document.getElementById("demoToggle").textContent = state.demo
+      ? "إيقاف المعاينة التجريبية"
+      : "معاينة شكل اللوحة ببيانات تجريبية";
+
+    // Greeting
+    var gTitle = document.getElementById("greetTitle");
+    if (state.demo) gTitle.textContent = "أهلًا يا طالب دنتافرس (معاينة)";
+    else if (name && name !== "زائر") gTitle.textContent = "أهلًا يا " + name;
+    else gTitle.textContent = "أهلًا بيك في مكتبة دنتافرس";
+
+    document.getElementById("streakText").textContent =
+      stats.streak === 1 ? "يوم واحد متواصل" :
+      stats.streak === 2 ? "يومين متواصلين" :
+      stats.streak + " أيام متواصلة";
+
+    // Hero
+    document.getElementById("heroKicker").textContent = stats.rec.kicker;
+    document.getElementById("heroHeading").textContent = stats.rec.title;
+    document.getElementById("heroEn").textContent = stats.rec.en || "";
+    document.getElementById("heroReason").textContent = stats.rec.reason;
+    var cta = document.getElementById("heroCta");
+    cta.textContent = stats.rec.cta;
+    cta.setAttribute("href", stats.rec.url);
+
+    // KPIs
+    document.getElementById("kpiDone").textContent = stats.doneCh + " / " + stats.totalCh;
+    document.getElementById("kpiDoneBar").style.width = stats.donePct + "%";
+    document.getElementById("kpiDonePct").textContent = stats.donePct + "% من المتاح";
+
+    document.getElementById("kpiAcc").textContent = stats.overallAcc === null ? "—" : stats.overallAcc + "%";
+    var accBar = document.getElementById("kpiAccBar");
+    accBar.style.width = (stats.overallAcc === null ? 0 : stats.overallAcc) + "%";
+    accBar.className = "bar-fill " + (stats.overallAcc === null ? "" : accClass(stats.overallAcc));
+    document.getElementById("kpiAttempts").textContent = stats.totalQ + " سؤال محلول";
+
+    document.getElementById("kpiReview").textContent = stats.reviewCh;
+    var revPct = stats.totalCh ? Math.round((stats.reviewCh / stats.totalCh) * 100) : 0;
+    document.getElementById("kpiReviewBar").style.width = revPct + "%";
+    document.getElementById("kpiStarted").textContent = stats.startedCh + " شابتر جاري";
+
+    // Weakest topics
+    var weakEl = document.getElementById("weakList");
+    if (!stats.weak.length) {
+      weakEl.innerHTML =
+        '<div class="empty-state">' +
+        '<strong>لسه مفيش محاولات أسئلة متسجّلة على جهازك</strong>' +
+        'أول ما تحل أسئلة في أي شابتر، هتظهرلك هنا أضعف المواضيع مرتبة عشان تركز عليها الأول.' +
+        '<div style="margin-top:10px"><a class="btn-ghost" href="/exam/">ابدأ حل أسئلة</a></div>' +
+        '</div>';
+    } else {
+      weakEl.innerHTML = stats.weak.map(function (w) {
+        var cls = accClass(w.pct);
+        return (
+          '<a class="weak-row" href="' + esc(w.url) + '">' +
+          '<div class="weak-info">' +
+          '<div class="weak-title">' + esc(w.title) + '</div>' +
+          '<div class="weak-meta">' + w.ok + ' صح من ' + w.total + ' سؤال</div>' +
+          '</div>' +
+          '<span class="acc-badge ' + cls + '">' + w.pct + '%</span>' +
+          '</a>'
+        );
+      }).join("");
+    }
+
+    // Subjects grid
+    var q = state.q.trim().toLowerCase();
+    var filtered = stats.subjStats.filter(function (st) {
+      if (state.filter !== "all" && st.status !== state.filter) return false;
+      if (!q) return true;
+      if (st.subject.ar.toLowerCase().indexOf(q) !== -1) return true;
+      if (st.subject.en.toLowerCase().indexOf(q) !== -1) return true;
+      return st.subject.chapters.some(function (c) {
+        return c.ar.toLowerCase().indexOf(q) !== -1 || c.en.toLowerCase().indexOf(q) !== -1;
+      });
+    });
+
+    document.getElementById("subjCount").textContent =
+      filtered.length + " مادة · " + stats.totalCh + " شابتر";
+
+    var grid = document.getElementById("subjectsGrid");
+    if (!filtered.length) {
+      grid.innerHTML = '<div class="card empty-state" style="grid-column:1/-1"><strong>مفيش مواد مطابقة للبحث أو الفلتر ده</strong>جرّب اختيار «الكل» أو امسح كلمة البحث.</div>';
+      return;
+    }
+
+    grid.innerHTML = filtered.map(function (st) {
+      var s = st.subject;
+      var isOpen = !!state.openSubjs[s.id];
+      var pills = '';
+      if (st.review > 0) pills += '<span class="mini-pill warn">' + st.review + ' مراجعة</span>';
+      if (st.started > 0) pills += '<span class="mini-pill info">' + st.started + ' جاري</span>';
+      if (st.acc !== null) pills += '<span class="mini-pill ' + accClass(st.acc) + '">دقة ' + st.acc + '%</span>';
+      if (!pills) pills = '<span class="mini-pill info">لم يبدأ بعد</span>';
+
+      var chRows = s.chapters.map(function (c) {
+        if (q && s.ar.toLowerCase().indexOf(q) === -1 && s.en.toLowerCase().indexOf(q) === -1) {
+          if (c.ar.toLowerCase().indexOf(q) === -1 && c.en.toLowerCase().indexOf(q) === -1) return "";
+        }
+        var cs = (progress.chapters[c.id] && progress.chapters[c.id].s) || 0;
+        var stLabel = cs === 3 ? "مكتمل" : cs === 2 ? "مراجعة" : cs === 1 ? "جاري" : "لم يبدأ";
+        return (
+          '<a class="ch-row" href="' + esc(c.url) + '" title="' + esc(stLabel) + '">' +
+          '<span class="ch-status s' + cs + '" aria-hidden="true"></span>' +
+          '<span class="ch-name">' + c.n + '. ' + esc(c.ar) + '</span>' +
+          '<span style="font-size:11px;color:var(--muted-light);flex-shrink:0">' + stLabel + '</span>' +
+          '</a>'
+        );
+      }).join("");
+
+      return (
+        '<article class="subj-card' + (isOpen ? " open" : "") + '">' +
+        '<button type="button" class="subj-top" data-toggle-subj="' + esc(s.id) + '" aria-expanded="' + (isOpen ? "true" : "false") + '">' +
+        '<div class="subj-head">' +
+        '<div class="subj-name">' +
+        '<div class="subj-ar">' + esc(s.ar) + '</div>' +
+        '<div class="subj-en">' + esc(s.en) + '</div>' +
+        '</div>' +
+        '<div class="subj-pct">' + st.done + '/' + st.total + '</div>' +
+        '</div>' +
+        '<div class="bar-track"><div class="bar-fill' + (st.pct === 100 ? " ok" : "") + '" style="width:' + st.pct + '%"></div></div>' +
+        '<div class="subj-meta">' +
+        '<div class="subj-pills">' + pills + '</div>' +
+        '<span>' + (isOpen ? "إخفاء الشباتر ▲" : "عرض الشباتر ▼") + '</span>' +
+        '</div>' +
+        '</button>' +
+        '<div class="subj-body">' +
+        '<div class="subj-actions">' +
+        '<a class="subj-open-link" href="' + esc(s.url) + '">فتح صفحة المادة كاملة ←</a>' +
+        '</div>' +
+        '<div class="ch-list">' + chRows + '</div>' +
+        '</div>' +
+        '</article>'
+      );
+    }).join("");
+  }
+
+  // Events
+  document.getElementById("statusFilters").addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-filter]");
+    if (!btn) return;
+    state.filter = btn.getAttribute("data-filter");
+    Array.prototype.forEach.call(this.querySelectorAll(".chip"), function (c) {
+      c.classList.toggle("active", c === btn);
+    });
+    render();
+  });
+
+  document.getElementById("yearFilters").addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-year]");
+    if (!btn) return;
+    var y = btn.getAttribute("data-year");
+    state.year = y === "all" ? "all" : Number(y);
+  
+  var shareBtn = document.getElementById("shareLibBtn");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", function () {
+      var shareUrl = "https://dentaverse.github.io/";
+      var shareText = "مكتبة دنتافرس المجانية لطلاب طب الأسنان (9 مواد، 101 شابتر، و2,969 سؤال): " + shareUrl;
+      if (navigator.share) {
+        navigator.share({ title: "مكتبة دنتافرس", text: shareText, url: shareUrl }).catch(function () {});
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(function () {
+          shareBtn.textContent = "تم نسخ الرابط ✓";
+          setTimeout(function () { shareBtn.textContent = "مشاركة الرابط"; }, 2200);
+        }).catch(function () {
+          window.open("https://wa.me/?text=" + encodeURIComponent(shareText), "_blank", "noopener");
+        });
+        return;
+      }
+      window.open("https://wa.me/?text=" + encodeURIComponent(shareText), "_blank", "noopener");
+    });
+  }
+
+  renderYearFilters();
+    render();
+  });
+
+  document.getElementById("searchInput").addEventListener("input", function () {
+    state.q = this.value;
+    render();
+  });
+
+  document.getElementById("subjectsGrid").addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-toggle-subj]");
+    if (!btn) return;
+    var id = btn.getAttribute("data-toggle-subj");
+    state.openSubjs[id] = !state.openSubjs[id];
+    render();
+  });
+
+  document.getElementById("demoToggle").addEventListener("click", function () {
+    state.demo = !state.demo;
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  document.getElementById("exitDemoBtn").addEventListener("click", function () {
+    state.demo = false;
+    render();
+  });
+
+  renderYearFilters();
+  render();
+})();
+</script>
+</body>
+</html>
