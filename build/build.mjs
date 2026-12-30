@@ -298,7 +298,7 @@ try { fs.writeFileSync("/tmp/metafile.json", JSON.stringify(result.metafile)); }
    deliberately left out — they are the weight, and they stay on demand. */
 {
   const SUBJECT_YEAR = { histology: 1, anatomy: 1, physiology: 1, biology: 1, biochemistry: 1,
-    'hospital-management': 1, 'human-rights': 1, 'quality-in-dentistry': 1, english: 1, chemistry: 1 };
+    'hospital-management': 1, 'human-rights': 1, 'quality-in-dentistry': 1, english: 1 };
   const years = {};
   for (const [file, info] of Object.entries(result.metafile.outputs)) {
     if (!file.endsWith('.js')) continue;

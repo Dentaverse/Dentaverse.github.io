@@ -74,6 +74,5 @@ export {
     humanRightsList,
     qualityList,
     englishList,
-    chemistryList,
     subjectChapterLists,
 } from './content/generated';
