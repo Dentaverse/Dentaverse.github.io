@@ -3278,8 +3278,12 @@ html body .dv-headline { font-size: clamp(24px, 6.4vw, 34px) !important; line-he
 html:not([data-theme="dark"]) body .dv-intro-line { font-size: 14px !important; line-height: 1.9 !important; color: #4c5a53 !important; }
 html:not([data-theme="dark"]) body .dv-hello { color: #65e2ff !important; font-weight: 700; }
 
-/* tables inside a chapter scroll instead of squeezing on a phone */
-html body .dv-sheet table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; }
+/* tables inside a chapter scroll instead of squeezing on a phone — and only on a phone:
+   outside this breakpoint the table stays a table, so its columns fill the width instead of
+   leaving an empty strip inside the frame (the block box shrank to its content). */
+@media (max-width: 520px) {
+    html body .dv-sheet table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; }
+}
 html body .dv-sheet th, html body .dv-sheet td { font-size: 13.5px !important; line-height: 1.8 !important; }
 
 /* quiet motion */
