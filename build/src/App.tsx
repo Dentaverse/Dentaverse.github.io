@@ -5100,7 +5100,7 @@ function LoginScreen({ onDone, compact = false, nameOnly = true, onPreview, reas
                 {sendError && <p className="dv-gate-problem">{sendError}</p>}
 
                 {/* One line, and it says the truth: where the record goes, and that nothing else is taken. */}
-                <p className="dv-gate-note">اسمك وتقدّمك محفوظين على جهازك بس. وبنسجّل الصفحات اللي بتتفتح مع معرّف جهاز عشوائي (من غير اسمك) عشان نطوّر المكتبة، وفي قياس استخدام مجمّع بـGoogle Tag Manager وMicrosoft Clarity. مفيش إعلانات ولا بيع بيانات.</p>
+                <p className="dv-gate-note">اسمك وتقدّمك محفوظين على جهازك بس. وبنسجّل الصفحات اللي بتتفتح مع معرّف جهاز عشوائي (من غير اسمك) عشان نطوّر المكتبة، وفي إحصائيات استخدام مجمّعة بـGoogle Tag Manager بس، من غير تسجيل جلسات. مفيش إعلانات ولا بيع بيانات.</p>
 
                 <div className="dv-gate-foot">
                     <button type="button" className="dv-gate-btn is-solid" disabled={sending} onClick={() => { void finish(); }}>{sending ? t('بيسجّل…', 'Saving…') : sendError ? t('جرّب تاني', 'Try again') : compact ? t('سجّل وابدأ', 'Register and start') : t('ادخل المكتبة', 'Enter the library')}</button>
@@ -7369,6 +7369,6 @@ export function App() {
             <Route path="/homework/*" element={<WaitsForLibrary><HomeworkPage /></WaitsForLibrary>} />
         </RoutesAt>
         <SiteFooter />
-        <div className="dv-closing-wrap"><Closing>اسمك وتقدّمك محفوظين على جهازك بس. وبنسجّل الصفحات اللي بتتفتح مع معرّف جهاز عشوائي (من غير اسمك) عشان نطوّر المكتبة، وفي قياس استخدام مجمّع بـGoogle Tag Manager وMicrosoft Clarity. مفيش إعلانات ولا بيع بيانات.</Closing></div>
+        <div className="dv-closing-wrap"><Closing>اسمك وتقدّمك محفوظين على جهازك بس. وبنسجّل الصفحات اللي بتتفتح مع معرّف جهاز عشوائي (من غير اسمك) عشان نطوّر المكتبة، وفي إحصائيات استخدام مجمّعة بـGoogle Tag Manager بس، من غير تسجيل جلسات. مفيش إعلانات ولا بيع بيانات.</Closing></div>
     </FileCard>;
 }

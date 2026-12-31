@@ -345,9 +345,9 @@ const withAuthor = (title) => {
   const base = String(title).replace(/\s*—\s*Dentaverse Library\s*$/, '').replace(/\s*—\s*Dr\. Abdullah El-Sebaey\s*$/, '').trim();
   return `${base} — ${AUTHOR}`;
 };
-/* The owner's tracking, ported from his 2026-12-27 commit: Google Tag Manager and Microsoft
-   Clarity in the head of every page, exactly as he wrote them. */
-const TRACKING = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ7SX52N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zyqjry6xxz");</script>`;
+/* Privacy decision 2026-12-31: ordinary aggregate statistics only (Google Tag Manager).
+   Microsoft Clarity session recording is removed and must not be re-added. */
+const TRACKING = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ7SX52N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>`;
 
 /* The nine subject pages are read in English by default: the subject name, the title and the
    description are English, and the Arabic comes back with the translation button. The shell stays

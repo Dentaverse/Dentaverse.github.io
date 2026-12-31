@@ -27,9 +27,7 @@
     // شكله: G-XXXXXXXXXX
     GA4_MEASUREMENT_ID: '',
 
-    // Microsoft Clarity: من clarity.microsoft.com ← Settings ← Setup
-    // شكله: سلسلة قصيرة مثل abcdef1234
-    CLARITY_PROJECT_ID: '',
+    // Microsoft Clarity session recording removed by privacy decision 2026-12-31; do not re-add.
 
     // Sentry: من sentry.io ← Project ← Settings ← Client Keys (DSN)
     // شكله: https://xxxx@o000000.ingest.sentry.io/0000000
@@ -61,19 +59,6 @@
     window.gtag('config', CONFIG.GA4_MEASUREMENT_ID, {
       anonymize_ip: true,
     });
-  }
-
-  // ---- Microsoft Clarity (خرائط حرارة وتسجيل جلسات) ----------------------
-  if (CONFIG.CLARITY_PROJECT_ID && !doNotTrack) {
-    window.clarity =
-      window.clarity ||
-      function () {
-        (window.clarity.q = window.clarity.q || []).push(arguments);
-      };
-    loadScript(
-      'https://www.clarity.ms/tag/' +
-        encodeURIComponent(CONFIG.CLARITY_PROJECT_ID)
-    );
   }
 
   // ---- Sentry (تتبع أخطاء الجافاسكربت) ------------------------------------
