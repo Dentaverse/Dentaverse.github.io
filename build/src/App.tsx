@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
     Bullets,
     ButtonLink,
@@ -3327,9 +3328,8 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
     const labelRows = Array.isArray(figure.labels) ? figure.labels.filter((item) => item && typeof item === 'object' && (item.ar || item.en)) : [];
     return <figure className="dv-unit-figure">
         <div
-            className={`dv-zoom${zoomed ? ' is-zoomed' : ''}`}
+            className="dv-zoom"
             style={figure.maxWidth ? { maxWidth: `${figure.maxWidth}px`, margin: '0 auto' } : figure.narrow ? { maxWidth: '68%', margin: '0 auto' } : undefined}
-            onClick={() => { if (zoomed) setZoomed(false); }}
         >
             {source ? <img
                 className="dv-figure"
@@ -3339,7 +3339,7 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 alt={englishView && enCaption ? enCaption : captionText}
                 loading="lazy"
                 decoding="async"
-                onClick={() => setZoomed((value) => !value)}
+                onClick={() => setZoomed(true)}
             /> : null}
             {!zoomed && figure.marks?.map((mk) => <span key={mk.n} className="dv-pin" style={{ left: `${mk.x}%`, top: `${mk.y}%` }}>{arDigits(mk.n)}</span>)}
         </div>
@@ -3366,7 +3366,25 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 <span className="dv-key-en">{item.en}</span>
             </li>)}
         </ol>}
-    </figure>;
+            {/* Tapping a drawing opens it full screen instead of growing the column it sits in: the old
+            in-place zoom pushed every line below it down the page and still could not show a wide
+            drawing at a readable size on a phone. The overlay is portalled to the body so the
+            reader's own overflow cannot clip it, and nothing moves in the page underneath. */}
+        {typeof document !== 'undefined' && zoomed && source ? createPortal(
+            <div
+                className="dv-figure-zoom"
+                role="dialog"
+                aria-modal="true"
+                aria-label={englishView ? 'Figure, full screen' : 'الشكل بالحجم الكامل'}
+                onClick={() => setZoomed(false)}
+                onKeyDown={(event) => { if (event.key === 'Escape') setZoomed(false); }}
+            >
+                <button type="button" autoFocus className="dv-figure-zoom-close" aria-label={englishView ? 'Close' : 'إغلاق'} onClick={() => setZoomed(false)}>✕</button>
+                <img src={source} alt={englishView && enCaption ? enCaption : captionText} onClick={(event) => event.stopPropagation()} />
+            </div>,
+            document.body,
+        ) : null}
+</figure>;
 }
 
 /** Inline markdown the content pass uses: **bold** only, plus latin numbers and ranges kept
@@ -3981,7 +3999,7 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 aria-expanded={idxOpen}
                 aria-controls="dv-secbar-list"
                 onClick={() => setIdxOpen(open => !open)}
-            >{arabicChapter ? 'في الشابتر' : 'In this chapter'} — {dvNum(indexLabels.length)} <span aria-hidden="true">{idxOpen ? '▲' : '▼'}</span></button>}
+            ><span className="dv-idx-words">{arabicChapter ? 'في الشابتر' : 'In this chapter'} — </span>{dvNum(indexLabels.length)} <span aria-hidden="true">{idxOpen ? '▲' : '▼'}</span></button>}
             {indexLabels.length > 0 && <div id="dv-secbar-list" className={`dv-secbar-list${idxOpen ? ' is-open' : ''}`}>
                 {indexLabels.map((label, position) => <button
                     key={position}
@@ -3990,6 +4008,8 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                     onClick={() => {
                         const target = document.getElementById(`${arabicChapter ? 'sec' : 'en-sec'}-${position}`);
                         if (target) target.scrollIntoView({ block: 'start' });
+                        /* picking a section closes the panel: the reader wants the section, not the list */
+                        setIdxOpen(false);
                     }}
                 >{dvNum(position + 1)}. {label}</button>)}
             </div>}

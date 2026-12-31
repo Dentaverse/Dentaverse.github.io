@@ -5208,3 +5208,44 @@ html.dv-reel-mode body, html.dv-reel-mode #root { overflow-x: clip !important; o
   /* a jump into a section must clear the pinned strip, which is one row now, not three */
   html body .dv-sheet[id^="sec-"], html body .dv-sheet[id^="en-sec-"] { scroll-margin-top: 64px; }
 }
+
+/* ---- a drawing opens full screen on a tap ---------------------------------------------------- */
+html body .dv-figure-zoom {
+    position: fixed; inset: 0; z-index: 90;
+    background: rgba(6,16,24,.95);
+    display: flex; align-items: center; justify-content: center;
+    padding: 14px; box-sizing: border-box;
+    overflow: auto; -webkit-overflow-scrolling: touch;
+}
+html body .dv-figure-zoom img {
+    max-width: 100%; max-height: calc(100vh - 28px); width: auto; height: auto;
+    display: block; margin: auto; background: #fff; border-radius: 6px;
+}
+html body .dv-figure-zoom-close {
+    position: fixed; top: 10px; inset-inline-end: 10px;
+    width: 44px; height: 44px; min-width: 44px; min-height: 44px;
+    border-radius: 999px; border: 1px solid rgba(255,255,255,.4);
+    background: rgba(10,24,34,.9); color: #fff; font-size: 19px; line-height: 1;
+    display: inline-flex; align-items: center; justify-content: center; cursor: pointer; z-index: 91;
+}
+@media print { html body .dv-figure-zoom { display: none !important; } }
+
+/* ---- the section index comes back on a phone, behind a fifth chip ------------------------------ */
+@media (max-width: 899px) {
+    /* The panel hangs below the strip instead of growing it, so the strip keeps one row and one
+       height while it is closed. The strip itself must not clip it, so it stops scrolling sideways
+       and the chips that used to overflow lose their words instead. */
+    html.dv-reel-mode .dv-secbar { overflow: visible !important; }
+    html body .dv-idx-toggle { display: inline-flex !important; align-items: center; gap: 6px; }
+    html body .dv-idx-words { display: none; }
+    html body .dv-back-btn { min-width: 44px; font-size: 0 !important; }
+    html body .dv-back-btn span { font-size: 17px !important; }
+    html body .dv-secbar-list { display: none !important; }
+    html body .dv-secbar-list.is-open {
+        display: flex !important; position: absolute; top: 100%; left: 0; right: 0; z-index: 33;
+        flex-wrap: wrap !important; gap: 6px !important; overflow-x: hidden !important; overflow-y: auto !important;
+        max-height: 55vh; padding: 8px !important; margin: 0 !important; background: #fff;
+        border-bottom: 1px solid var(--dv-line); box-shadow: 0 14px 26px rgba(8,20,30,.22);
+    }
+    html[data-theme="dark"] body .dv-secbar-list.is-open { background: #0d1f2e; border-color: rgba(126,163,181,.35); }
+}
