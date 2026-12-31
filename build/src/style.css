@@ -3197,13 +3197,24 @@ html body .dv-sheet p { margin: 0 0 12px !important; }
 html body .dv-unit-figure, html body .dv-figure-wrap { margin: 16px 0 12px !important; }
 html body .dv-points, html body .dv-points-en { margin: 10px 0 12px !important; }
 html body .dv-summary, html body .dv-more-p { margin: 10px 0 12px !important; }
-html body .dv-sheet h2, html body .dv-section-h, html body .dv-sheet h3 {
+html body .dv-sheet h2, html body .dv-section-h {
     font-family: var(--ds-font-display) !important;
     font-size: 21px !important;
     line-height: 1.5 !important;
     margin: 26px 0 12px !important;
     padding-inline-start: 10px;
     border-inline-start: 3px solid #2a85d6;
+    color: #14130f !important;
+}
+/* a sub-heading has to look like a sub-heading: the same rule used to give h3 the h2 size,
+   so on a chapter with a hundred headings a section and its subsection read as equals. */
+html body .dv-sheet h3 {
+    font-family: var(--ds-font-display) !important;
+    font-size: 18px !important;
+    line-height: 1.55 !important;
+    margin: 22px 0 10px !important;
+    padding-inline-start: 9px;
+    border-inline-start: 2px solid #2a85d6;
     color: #14130f !important;
 }
 html body .dv-sheet h2:first-child, html body .dv-sheet h3:first-child { margin-top: 0 !important; }
