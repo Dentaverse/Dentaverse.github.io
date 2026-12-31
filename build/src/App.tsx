@@ -6296,7 +6296,10 @@ function PageH1({ route }: { route: string }) {
 }
 
 function PrintRich({ subjectKey, id }: { subjectKey: string; id: string }) {
-    const [arabic, setArabic] = useState(false);
+    /* The printed copy follows the reading that asked for it: an English reader's PDF is the
+       English document and an Arabic reader's is the Arabic one, instead of every reader getting
+       whichever language this sheet happened to default to. */
+    const [arabic, setArabic] = useState(() => readLangPref());
     const [enReady, setEnReady] = useState(false);
     useEffect(() => {
         if (arabic) return undefined;
@@ -6315,6 +6318,18 @@ function PrintRich({ subjectKey, id }: { subjectKey: string; id: string }) {
         return () => { live = false; };
     }, [subjectKey, id]);
     const data = allChapterMaps[subjectKey]?.[id];
+    /* The tab, the saved PDF's own title and the language the sheet declares all follow the
+       language it is printed in. The shell sets the Arabic print title for every print route, so
+       this runs one tick later and wins; the Arabic string is the one already in routes.json. */
+    useEffect(() => {
+        if (!data) return undefined;
+        const timer = window.setTimeout(() => {
+            const suffix = ` — ${OWNER_NAME}`;
+            document.title = arabic ? `${data.titleAr} — نسخة للطباعة${suffix}` : `${data.titleEn} — Print copy${suffix}`;
+            document.documentElement.setAttribute('lang', arabic ? 'ar' : 'en');
+        }, 0);
+        return () => window.clearTimeout(timer);
+    }, [arabic, data?.titleAr, data?.titleEn]);
     if (!data) return <p className="dv-empty">الشابتر مش موجود.</p>;
     /* the printed copy puts each figure in the same section the reader shows it in */
     const figures = data.figures ?? [];
