@@ -11,8 +11,8 @@
  },
  {
   "path": "/anatomy",
-  "title": "التشريح — Dentaverse Library",
-  "description": "شباتر التشريح (Anatomy) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Anatomy — Dentaverse Library",
+  "description": "Anatomy chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/anatomy/anatomy-ch01",
@@ -136,8 +136,8 @@
  },
  {
   "path": "/biochemistry",
-  "title": "الكيمياء الحيوية — Dentaverse Library",
-  "description": "شباتر الكيمياء الحيوية (Biochemistry) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Biochemistry — Dentaverse Library",
+  "description": "Biochemistry chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/biochemistry/bank",
@@ -206,8 +206,8 @@
  },
  {
   "path": "/biology",
-  "title": "الأحياء — Dentaverse Library",
-  "description": "شباتر الأحياء (Biology) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Biology — Dentaverse Library",
+  "description": "Biology chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/biology/bank",
@@ -316,8 +316,8 @@
  },
  {
   "path": "/english",
-  "title": "المصطلحات الطبية السنية — Dentaverse Library",
-  "description": "شباتر المصطلحات الطبية السنية (Medico-Dental Terminology / English for Dentistry (1)) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Medical & Dental English — Dentaverse Library",
+  "description": "English chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/english/bank",
@@ -396,8 +396,8 @@
  },
  {
   "path": "/histology",
-  "title": "الهيستولوجي — Dentaverse Library",
-  "description": "شباتر الهيستولوجي (Histology) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Histology — Dentaverse Library",
+  "description": "Histology chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/histology/bank",
@@ -486,8 +486,8 @@
  },
  {
   "path": "/hospital-management",
-  "title": "إدارة المستشفيات — Dentaverse Library",
-  "description": "شباتر إدارة المستشفيات (Hospital Management) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Hospital Management — Dentaverse Library",
+  "description": "Hospital management chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/hospital-management/bank",
@@ -541,8 +541,8 @@
  },
  {
   "path": "/human-rights",
-  "title": "حقوق الإنسان — Dentaverse Library",
-  "description": "شباتر حقوق الإنسان (Human Rights) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Human Rights — Dentaverse Library",
+  "description": "Human rights chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/human-rights/bank",
@@ -576,8 +576,8 @@
  },
  {
   "path": "/physiology",
-  "title": "الفسيولوجيا — Dentaverse Library",
-  "description": "شباتر الفسيولوجيا (Physiology) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Physiology — Dentaverse Library",
+  "description": "Physiology chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/physiology/bank",
@@ -1206,8 +1206,8 @@
  },
  {
   "path": "/quality-in-dentistry",
-  "title": "الجودة في طب الأسنان — Dentaverse Library",
-  "description": "شباتر الجودة في طب الأسنان (Quality in Dentistry) مشروحة بالإنجليزي مع ترجمة عربية ومصطلحات وأسئلة."
+  "title": "Quality in Dentistry — Dentaverse Library",
+  "description": "Quality in dentistry chapters: every chapter is explained in English, with the Arabic one tap away, figures with numbered keys, the terms, questions and the sources."
  },
  {
   "path": "/quality-in-dentistry/bank",

@@ -665,11 +665,11 @@ function YearPage({ year }: { year: number }) {
             <div className="dv-year-subjects">
                 {list.map((subject) => <div key={subject.en + subject.code} className="dv-year-subject">
                     <div className="dv-year-subject-head">
-                        <span className="dv-year-subject-ar">{subject.ar || subject.en}</span>
+                        <span className="dv-year-subject-ar">{subject.en || subject.ar}</span>
                         <span className={`dv-year-tag is-${subject.type === 'major' ? 'major' : 'minor'}`}>{subject.type === 'major' ? 'تخصصية' : 'عامة'}</span>
                         <span className="dv-year-wip">تحت الإنشاء</span>
                     </div>
-                    <span className="dv-year-subject-en">{subject.en}{subject.code ? ` · ${subject.code}` : ''}</span>
+                    <span className="dv-year-subject-en">{subject.ar || ''}{subject.code ? `${subject.ar ? ' · ' : ''}${subject.code}` : ''}</span>
                     {subject.reference && <span className="dv-year-ref">المرجع: {subject.reference}</span>}
                     <span className="dv-year-count">{subject.chapters ? `${dvNum(subject.chapters)} شابتر متوقع` : 'عدد الشباتر لسه مش محدد'}</span>
                 </div>)}
@@ -799,7 +799,7 @@ function ChapterSearch() {
                         >
                             <span className="dv-search-hit-ar">{hit.term}</span>
                             <span className="dv-search-hit-en">{row?.en ?? hit.chapterId}</span>
-                            <span className="dv-search-hit-sub">{subject?.subject.ar ?? hit.subjectKey}{hit.heading ? ` · جوه: ${hit.heading}` : ''}</span>
+                            <span className="dv-search-hit-sub">{subject?.subject.en ?? hit.subjectKey}{hit.heading ? ` · جوه: ${hit.heading}` : ''}</span>
                         </Link>;
                     })}
                     {places.length > 0 && (hits.length > 0 || terms.length > 0) && <p className="dv-search-group">الشابتر والمسرد</p>}
@@ -4556,8 +4556,10 @@ function SubjectHome({ subjectKey, list, extras, wip }: { subjectKey: string; li
                     .replace('سنة تالتة', 'Third year').replace('سنة رابعة', 'Fourth year')
                     .replace('سنة خامسة', 'Fifth year');
             })()}</span>
-            <h1 className="dv-cover-ar">{en}</h1>
-            <span className="dv-cover-en">{ar}</span>
+            {/* The subject name is English on a fresh visit; the Arabic name comes back with the
+                translation button, and then it is the one that leads. */}
+            <h1 className="dv-cover-ar">{arabicPage ? ar : en}</h1>
+            {arabicPage && <span className="dv-cover-en" dir="ltr">{en}</span>}
             <div className="dv-cover-progress">
                 <span className="dv-cover-count">{t('خلصت', 'Finished')} <bdi>{dvNum(doneCount)}</bdi> {t('من', 'of')} <bdi>{dvNum(list.length)}</bdi> {t('شابتر', 'chapters')}</span>
                 <span className="dv-cover-pct"><bdi dir="ltr">{dvNum(percent)}%</bdi></span>
@@ -4565,7 +4567,7 @@ function SubjectHome({ subjectKey, list, extras, wip }: { subjectKey: string; li
             <div className="dv-cover-bar"><span style={{ width: `${percent}%` }} /></div>
             <p className="dv-cover-line" dir={arabicPage ? 'rtl' : 'ltr'}>{arabicPage
                 ? `${plural(list.length, 'فصل واحد', 'فصلين', 'فصول', 'فصل')} · شرح بالإنجليزي والعربي جنبه · صور بمفاتيح مرقّمة`
-                : `${dvNum(list.length)} chapters · explained in Arabic with the English terms · figures with numbered keys`}</p>
+                : `${dvNum(list.length)} chapters · explained in English, with the Arabic one tap away · figures with numbered keys`}</p>
         </div>
         <p><button
             type="button"
@@ -4644,7 +4646,7 @@ function SubjectHome({ subjectKey, list, extras, wip }: { subjectKey: string; li
                 </div>
                 <Caption>{arabicPage
                     ? `${plural(theory.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة')} نظرية · شرح بالإنجليزي والعربي جنبه.`
-                    : `${dvNum(theory.length)} theory lectures · explained in Arabic with the English terms.`}</Caption>
+                    : `${dvNum(theory.length)} theory lectures · explained in English, with the Arabic one tap away.`}</Caption>
             </Group>
 
             <Group label="Practical" heading={t('تجارب المعمل', 'Lab sessions')}>

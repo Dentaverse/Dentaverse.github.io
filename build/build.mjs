@@ -349,8 +349,13 @@ const withAuthor = (title) => {
    Clarity in the head of every page, exactly as he wrote them. */
 const TRACKING = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TJ7SX52N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zyqjry6xxz");</script>`;
 
+/* The nine subject pages are read in English by default: the subject name, the title and the
+   description are English, and the Arabic comes back with the translation button. The rest of the
+   site keeps the Arabic shell. */
+const EN_SUBJECT_ROOTS = new Set(['/anatomy', '/histology', '/physiology', '/biology', '/biochemistry', '/hospital-management', '/human-rights', '/quality-in-dentistry', '/english']);
+const langFor = (routePath) => (EN_SUBJECT_ROOTS.has(routePath) ? { lang: 'en', dir: 'ltr' } : {});
 const page = (title, description, url, options = {}) => `<!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="${options.lang || 'ar'}" dir="${options.dir || 'rtl'}">
 <head>
 <meta charset="utf-8">${TRACKING}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -603,12 +608,12 @@ for (const route of routes) {
     fs.writeFileSync(path.join(dir, 'index.html'), hopPage(target));
     continue;
   }
-  fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
+  fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
   /* The print views are linked without a trailing slash, and a folder answered that address with a
      301 to the slashed one. A sibling document serves it as it was written, so the saved-PDF link
      answers 200 in one hop. */
   if (route.path.startsWith('/print/') || route.path === '/exam/papers') {
-    fs.writeFileSync(path.join(outRoot, route.path.replace(/^\//, '') + '.html'), page(route.title, route.description, canonicalUrl, { noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
+    fs.writeFileSync(path.join(outRoot, route.path.replace(/^\//, '') + '.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
   }
 }
 
