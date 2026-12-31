@@ -3459,6 +3459,13 @@ html body .dv-sheet .dv-unit-figure .dv-figure-credit, html body .dv-unit-figure
     margin: 4px 0 0 !important; font-size: 11.5px !important; line-height: 1.7 !important;
     color: #6b6b6b !important; text-align: right;
 }
+/* the credit under a figure follows the page direction like the caption above it: on the English
+   page it inherited direction:rtl from the English section wrapper, which flipped the line to
+   "Source · author · licence" and hung it off the right edge while the caption sat on the left */
+html[dir="ltr"] body .dv-sheet .dv-unit-figure .dv-figure-credit,
+html[dir="ltr"] body .dv-unit-figure .dv-figure-credit {
+    direction: ltr !important; text-align: left !important;
+}
 
 /* tables on a phone: fit the column instead of forcing a 520px canvas that scrolls sideways,
    with tighter cells so three columns of Arabic still read */
