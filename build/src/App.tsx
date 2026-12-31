@@ -1538,7 +1538,7 @@ function GlossaryBody({ terms, subjectAr, subjectKey }: { terms: GlossTerm[]; su
         <h1 className="dv-extra-h">{t('المسرد', 'Glossary')}</h1>
         <p className="dv-extra-note">{arabic
             ? `${subjectAr} · ${arDigits(terms.length)} مصطلح، بالعربي وجنبه اللاتيني أو الإنجليزي${defined === terms.length ? ' وتعريفه' : `، و${arDigits(defined)} منهم بتعريف من نص الشابتر`}، وكل مصطلح مربوط بالشابتر اللي جاي منه.`
-            : `${subjectOf(subjectKey)?.subject.en ?? subjectKey} · ${dvNum(terms.length)} terms, English with the Arabic beside it${defined === terms.length ? ' and a definition' : `, ${dvNum(defined)} of them with a definition from the chapter`}, each one linked to the chapter it comes from.`}</p>
+            : `${subjectOf(subjectKey)?.subject.en ?? subjectKey} · ${dvNum(terms.length)} terms in English; the Arabic names are behind the translation button${defined === terms.length ? ' and a definition' : `, ${dvNum(defined)} of them with a definition from the chapter`}, each one linked to the chapter it comes from.`}</p>
         <SheetLangChip arabic={arabic} onToggle={() => setArabic(!arabic)} />
         <div className="dv-search">
             <input
@@ -1565,7 +1565,7 @@ function GlossaryBody({ terms, subjectAr, subjectKey }: { terms: GlossTerm[]; su
                 {/* English first, and the Arabic stands in wherever the English is missing, so a
                     term never shows an empty head or an empty definition. */}
                 <p className="dv-gloss-head">{arabic ? arTerm : (enTerm ?? arTerm)}</p>
-                {(term.aliases || []).length > 0 && <p className="dv-gloss-alias">{t('ويُسمى كمان: ', 'Also called: ')}{(term.aliases || []).join(' · ')}</p>}
+                {arabic && (term.aliases || []).length > 0 && <p className="dv-gloss-alias">ويُسمى كمان: {(term.aliases || []).join(' · ')}</p>}
                 {arabic ? arDef : (enDef ?? arDef)}
                 <p className="dv-gloss-ch">{(term.chapters || []).map((number, position) => <span key={number}>{position > 0 ? ' · ' : null}<Link to={`/${subjectKey}/${subjectKey}-ch${String(number).padStart(2, '0')}`}>{t(`شابتر ${arDigits(number)}`, `Chapter ${dvNum(number)}`)}</Link></span>)}</p>
             </div>;
@@ -2649,6 +2649,41 @@ const arNumbers = (text: string) => text.split(RUN).map((piece, index) => {
     return <React.Fragment key={index}>{piece}</React.Fragment>;
 });
 
+
+/* Abdullah's rule, 31 Dec: the explanation is English by default without exception, and the
+   Arabic names in a glossary table live behind the translation button only. The English
+   table therefore drops a column that is Arabic names (its header says so, or its cells are
+   Arabic-dominant) and strips any Arabic run left inside a mixed cell, keeping the English
+   beside it. Nothing is deleted: the Arabic panel under the section still renders the
+   original table whole. */
+const ARABIC_RUN = /[\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+)*/g;
+const englishCell = (cell: string): string => {
+    let out = String(cell ?? '').replace(ARABIC_RUN, ' ');
+    out = out.replace(/«\s*»/g, ' ').replace(/\(\s*\)/g, ' ');
+    out = out.replace(/\s+/g, ' ').replace(/\s+([,.;:!?])/g, '$1').trim();
+    out = out.replace(/^[—–\-/·\s]+/, '').replace(/[—–\-/·\s]+$/, '').trim();
+    if (/^\((.+)\)$/.test(out)) out = out.slice(1, -1).trim();
+    out = out.replace(/\b(called|is|as|it)\s+and\s+the\s+\w+\s+is$/i, '').trim();
+    out = out.replace(/\b(called|is|as|it)$/i, '').trim();
+    return out || '—';
+};
+const englishTableRows = (rows: string[][]): string[][] => {
+    if (!rows.length) return rows;
+    const width = Math.max(...rows.map((row) => row.length));
+    const keep: number[] = [];
+    for (let col = 0; col < width; col += 1) {
+        const header = String(rows[0]?.[col] ?? '');
+        const body = rows.slice(1).map((row) => String(row[col] ?? ''));
+        const arabicLetters = body.join(' ').match(/[\u0600-\u06FF]/g)?.length ?? 0;
+        const latinLetters = body.join(' ').match(/[A-Za-z]/g)?.length ?? 0;
+        if (/arabic/i.test(header)) continue;
+        if (arabicLetters > 0 && arabicLetters > latinLetters && width > 1) continue;
+        keep.push(col);
+    }
+    const cols = keep.length ? keep : rows[0].map((_, col) => col);
+    return rows.map((row) => cols.map((col) => englishCell(String(row[col] ?? ''))));
+};
+
 const renderBold = (text: string) => text.split(/\*\*(.+?)\*\*/g).map((part, index) => (
     index % 2 === 1 ? <b key={index}>{arNumbers(part)}</b> : <span key={index}>{arNumbers(part)}</span>
 ));
@@ -2796,10 +2831,10 @@ function EnglishBody({ id, arabic, figures = [], titleAr = '', titleEn = '' }: {
                                     /* the wrapper is what keeps a wide table inside the page: without it the
                                        table drew 413px wide inside a 328px column and ran off the screen */
                                     ? <div className="dv-table-wrap is-en" dir="ltr"><table className="dv-en-table"><tbody>
-                                        {(block.rows ?? []).map((row, rowIndex) => <tr key={rowIndex}>
+                                        {englishTableRows(block.rows ?? []).map((row, rowIndex, rows) => <tr key={rowIndex}>
                                             {row.map((cell, cellIndex) => rowIndex === 0
                                                 ? <th key={cellIndex}>{renderBold(cell)}</th>
-                                                : <td key={cellIndex} data-label={(block.rows?.[0] ?? []).length > 2 && cellIndex > 0 ? String(block.rows?.[0]?.[cellIndex] ?? '') : undefined}>{renderBold(cell)}</td>)}
+                                                : <td key={cellIndex} data-label={(rows[0] ?? []).length > 2 && cellIndex > 0 ? String(rows[0]?.[cellIndex] ?? '') : undefined}>{renderBold(cell)}</td>)}
                                         </tr>)}
                                     </tbody></table></div>
                                     : <p className={`dv-en-text${kind === 'bullet' ? ' is-bullet' : ''}`} dir="ltr">{renderBold(block.text ?? '')}</p>}
