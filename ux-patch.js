@@ -32,6 +32,13 @@
       var on = isBookmarked(window.location.pathname);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
       btn.querySelector(".dv-bookmark-label").textContent = on ? "محفوظ" : "احفظ الشابتر";
+      /* The chip keeps one width in both states: on a phone the words made it grow from 86px to
+         109px and pushed the index chip off the screen. Icon only, filled when saved, and the
+         label stays for screen readers through aria-label and title. */
+      btn.setAttribute("aria-label", on ? "محفوظ" : "احفظ الشابتر");
+      btn.setAttribute("title", on ? "محفوظ" : "احفظ الشابتر");
+      var icon = btn.querySelector("svg");
+      if (icon) icon.setAttribute("fill", on ? "currentColor" : "none");
     }
     var BM_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
     var MOON_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>';
