@@ -2,7 +2,7 @@
  {
   "key": "anatomy-1",
   "subject": "anatomy",
-  "title": "Anatomy 1",
+  "title": "Anatomy",
   "essays": [
    {
     "chapter": "anatomy-ch01",
@@ -511,7 +511,7 @@
  {
   "key": "biochemistry-1",
   "subject": "biochemistry",
-  "title": "Biochemistry 1",
+  "title": "Biochemistry",
   "essays": [
    {
     "chapter": "biochemistry-ch01",
@@ -3565,7 +3565,7 @@
  {
   "key": "physiology-1",
   "subject": "physiology",
-  "title": "Physiology 1",
+  "title": "Physiology",
   "essays": [
    {
     "chapter": "physiology-ch01",

@@ -1702,6 +1702,14 @@ function ExamPapers() {
     useEffect(() => { setShown([]); setPicked({}); }, [openKey]);
 
     if (papers === null) return <p className="dv-exam-lead">Preparing the papers…</p>;
+    /* A paper's label is its subject's name. Three papers carried a leftover number in their title
+       ("Anatomy 1") from the days when a subject had two papers; the number belongs to the key, not
+       to the label, so a title that is only "<subject> <number>" is shown as the subject. */
+    const paperLabel = (item: Paper) => {
+        const name = subjectOf(item.subject)?.subject.en ?? '';
+        const numbered = item.title.match(/^(.*?)\s+\d+$/);
+        return numbered && name && numbered[1] === name ? name : item.title;
+    };
 
     const paper = papers.find((item) => item.key === openKey);
     if (!paper) {
@@ -1714,7 +1722,7 @@ function ExamPapers() {
             <p className="dv-exam-lead">{arabic ? 'كل ورقة عشرين سؤالًا مقاليًا بإجابتها وعشرين سؤال اختيار من متعدد، والأسئلة ثابتة بترتيبها، وكل سؤال مكتوب جنبه الشابتر اللي بيجاوب عليه.' : 'Each paper has twenty essay questions with their answers and twenty multiple-choice questions, in a fixed order, each one naming the chapter that answers it.'}</p>
             <div className="dv-exam-subjects">
                 {papers.map((item) => <button key={item.key} type="button" className="dv-exam-subject" onClick={() => setOpenKey(item.key)}>
-                    <span className="dv-exam-subject-h">{item.title}</span>
+                    <span className="dv-exam-subject-h">{paperLabel(item)}</span>
                     <span className="dv-exam-subject-t">{arabic ? `${plural(item.essays.length, 'سؤال مقالي واحد', 'سؤالين مقاليين', 'أسئلة مقالية', 'سؤال مقالي')} و${plural(item.mcq.length, 'سؤال اختيار واحد', 'سؤالين اختيار', 'أسئلة اختيار', 'سؤال اختيار')}` : `${dvNum(item.essays.length)} essay questions and ${dvNum(item.mcq.length)} multiple-choice`}</span>
                 </button>)}
             </div>
@@ -1724,7 +1732,7 @@ function ExamPapers() {
     const subject = subjectOf(paper.subject)?.subject;
     return <>
         <div className="dv-chapter-head dv-plain">
-            <h1 className="dv-chapter-title">{paper.title}</h1>
+            <h1 className="dv-chapter-title">{paperLabel(paper)}</h1>
             <span className="dv-chapter-sub">{subject ? (arabic ? subject.ar : subject.en) : paper.subject}</span>
         </div>
         {chip}
@@ -6270,7 +6278,7 @@ function PrintRich({ subjectKey, id }: { subjectKey: string; id: string }) {
        left-to-right, so the sources and the answers line up the way an English sheet should. */
     return <div className="dv-print" dir={arabic ? 'rtl' : 'ltr'}>
         <div className="dv-print-bar">
-            <Link className="file-button is-compact" data-variant="secondary" to={`/${subjectKey}/${id}`}>{arabic ? 'رجوع للشابتر' : 'Back to the chapter'}</Link>
+            <Link className="file-button is-compact" data-variant="secondary" to={`/${subjectKey}/${id}`}>رجوع للشابتر</Link>
             <button type="button" className="dv-secbar-chip dv-lang-chip" aria-pressed={arabic} onClick={() => setArabic(!arabic)}>{arabic ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</button>
             <PrintButton />
         </div>
