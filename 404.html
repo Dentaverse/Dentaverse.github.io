@@ -67,9 +67,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/vmci30/main.css">
-<link rel="preload" as="font" type="font/woff" href="/vmci30/assets/cairo-ZBML3OID.woff" crossorigin>
-<link rel="preload" as="font" type="font/woff" href="/vmci30/assets/plexar-regular-4K4VODSN.woff" crossorigin></head>
+<link rel="stylesheet" href="/vmci31/main.css">
+<link rel="preload" as="font" type="font/woff" href="/vmci31/assets/cairo-ZBML3OID.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff" href="/vmci31/assets/plexar-regular-4K4VODSN.woff" crossorigin></head>
 <body>
 <div id="root"></div><style>#root:not(:empty)~#dv-home-fallback{display:none}</style><div id="dv-home-fallback" style="font-family:system-ui;direction:rtl;padding:40px 20px;text-align:center"><p style="font-size:17px;margin:0 0 14px">بنودّيك للرئيسية…</p><p style="margin:0"><a href="/" style="display:inline-block;padding:12px 22px;border-radius:12px;background:#0b3b57;color:#fff;text-decoration:none;font-size:15px">الرئيسية</a></p></div>
 <script>
@@ -106,7 +106,7 @@ window.addEventListener("error", function (e) {
 setTimeout(dvShowLoadFailure, 12000);
 window.addEventListener("unhandledrejection", function (e) { try { console.warn("unhandled", e.reason); } catch (err) {} });
 </script>
-<script type="module" src="/vmci30/main.js"></script>
+<script type="module" src="/vmci31/main.js"></script>
 <script>
 /* Keep the shell on the device: a second visit or a lost signal opens the library instead of a
    blank page. Hashed files never change, so they are served from the cache; a page request
@@ -159,7 +159,7 @@ if ('serviceWorker' in navigator) {
    tag. They used to be requested alongside the bundle; now they arrive after the page is up, so
    the first screen is not waiting on them. */
 window.addEventListener('load', function () {
-  var later = ['/visitor.js?v=10', '/ux-patch.js?v=2', '/vmci30/analytics.js'];
+  var later = ['/visitor.js?v=10', '/ux-patch.js?v=2', '/vmci31/analytics.js'];
   var i = 0;
   var next = function () {
     if (i >= later.length) return;
