@@ -4556,9 +4556,11 @@ function SubjectHome({ subjectKey, list, extras, wip }: { subjectKey: string; li
                     style={{ objectPosition: subjectCover.focus ?? '50% 50%' }} />
                 {/* the picture carries the subject's name, so the card under it does not repeat it */}
                 <span className="dv-subject-hero-shade" aria-hidden="true" />
+                {/* The picture carries the subject's name in English on a fresh visit; the Arabic
+                    name on the hero comes back with the translation button, like the one below it. */}
                 <div className="dv-subject-hero-title">
-                    <span className="dv-subject-hero-en">{en}</span>
-                    <span className="dv-subject-hero-ar">{ar}</span>
+                    <span className="dv-subject-hero-en">{arabicPage ? ar : en}</span>
+                    {arabicPage && <span className="dv-subject-hero-ar" dir="ltr">{en}</span>}
                 </div>
             </div>
             <figcaption><span className="dv-subject-hero-credit">{subjectCover.credit}</span></figcaption>
