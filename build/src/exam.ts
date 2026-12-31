@@ -18,9 +18,12 @@ export const examPool = (subjectKey: string): ExamQuestion[] => {
                 key: `${chapterId}-mcq-${index}`,
                 kind: 'mcq',
                 q: item.q,
+                qEn: item.qEn,
                 options: item.options,
+                optionsEn: item.optionsEn,
                 answer: item.answer,
                 why: item.why,
+                whyEn: item.whyEn,
                 chapter: chapterId,
                 subject: subjectKey,
             });
@@ -91,9 +94,11 @@ export const buildPaper = (options: {
     count: number;
     seed: number;
     withFigures?: boolean;
+    englishOnly?: boolean;
 }): ExamQuestion[] => {
-    const { subjects, chapters, count, seed, withFigures = false } = options;
-    const pool = chapterPool(subjects, chapters, withFigures);
+    const { subjects, chapters, count, seed, withFigures = false, englishOnly = false } = options;
+    const pool = chapterPool(subjects, chapters, withFigures)
+        .filter((item) => !englishOnly || Boolean(item.qEn && item.optionsEn && item.optionsEn.length >= item.options.length && item.optionsEn.every(Boolean) && item.whyEn));
     if (!withFigures) return shuffle(pool, seed).slice(0, Math.min(count, pool.length));
     const figures = shuffle(pool.filter((item) => item.kind === 'figure'), seed + 7);
     const mcqs = shuffle(pool.filter((item) => item.kind === 'mcq'), seed + 11);

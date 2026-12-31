@@ -8,9 +8,12 @@ export type ExamQuestion = {
     key: string;
     kind: 'mcq' | 'figure';
     q: string;
+    qEn?: string;
     options: string[];
+    optionsEn?: string[];
     answer: number;
     why: string;
+    whyEn?: string;
     chapter: string;
     subject: string;
     figure?: { url: string; caption: string };
@@ -167,13 +170,18 @@ export const figureQuestions = (chapterId: string, chapter: ExamChapter, subject
                 const options = shuffle([entry.ar, ...pickDistractors(others, entry.ar, 3)], entry.n + figureIndex + 1);
                 const answer = options.indexOf(entry.ar);
                 if (answer < 0) return;
+                const enOf = (ar: string) => key.find((item) => item.ar === ar)?.en ?? '';
+                const optionsEn = options.map(enOf);
                 out.push({
                     key: `${chapterId}-fig${figureIndex}-n${entry.n}`,
                     kind: 'figure',
                     q: `إيه اللي بيشير له الرقم ${arDigits(entry.n)} في الصورة؟`,
+                    qEn: `What does number ${entry.n} point to in the picture?`,
                     options,
+                    optionsEn: optionsEn.every(Boolean) ? optionsEn : undefined,
                     answer,
                     why: `${arDigits(entry.n)} = ${entry.ar}${entry.en ? ` (${entry.en})` : ''}`,
+                    whyEn: entry.en ? `${entry.n} = ${entry.en}` : undefined,
                     chapter: chapterId,
                     subject: subjectKey,
                     figure: shown,
