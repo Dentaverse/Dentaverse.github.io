@@ -742,6 +742,10 @@ input::placeholder, textarea::placeholder { color: #7ea3b5 !important; }
 .dv-opener-rule { display: block; width: 64px; height: 2px; background: #2a85d6; margin: 14px 0 10px; }
 .dv-opener-count { font-size: 12.5px; color: #a6c9d9; display: block; margin-bottom: 22px; }
 .dv-toc { margin: 0 0 18px; }
+/* a chapter with 35 sections puts a 1,464px contents list before the first line of the
+   chapter. Capping it keeps the list open and usable but lets the reader reach the text:
+   a short contents list never reaches the cap, so nothing changes there. */
+.dv-toc { max-height: 52vh; overflow-y: auto; overscroll-behavior: contain; }
 /* the contents list folds: a 36-line list above the first paragraph is a wall, not a welcome */
 .dv-toc > summary { cursor: pointer; list-style: none; }
 .dv-toc > summary::-webkit-details-marker { display: none; }
