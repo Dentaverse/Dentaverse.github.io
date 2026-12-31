@@ -627,6 +627,9 @@ const sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http:
   /* Print views and the «quality» alias stay out of the sitemap: each chapter has one address
      that a search engine should see, and the print view points at it. */
   .concat(routes.filter((route) => !/^\/quality(\/|$)/.test(route.path) && !route.path.startsWith('/print/')).map((route) => `  <url><loc>${SITE}${route.path === '/' ? '/' : route.path + '/'}</loc><lastmod>${buildDate}</lastmod></url>`))
+  /* The public static pages are not routes, so they were missing from the sitemap even though
+     the site links to them and none of them asks to stay out of the index. */
+  .concat(['/dashboard/', '/sponsors/', '/apk/'].map((path) => `  <url><loc>${SITE}${path}</loc><lastmod>${buildDate}</lastmod></url>`))
   .concat(['</urlset>', ''])
   .join('\n');
 fs.writeFileSync(path.join(outRoot, 'sitemap.xml'), sitemap);
