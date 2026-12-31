@@ -3515,7 +3515,8 @@ function MindMap({ lines, terms, idPrefix }: { lines: string[]; terms: { ar: str
 function EssayCard({ item, terms, idPrefix, en = false }: { item: { q: string; a: string; qEn?: string; aEn?: string }; terms: { ar: string; en: string }[]; idPrefix: string; en?: boolean }) {
     const q = en ? (item.qEn || item.q) : item.q;
     const a = en ? (item.aEn || item.a) : item.a;
-    return <details className="dv-essay">
+    /* the explanation is the product: an essay answer opens with the page, not behind a tap */
+    return <details className="dv-essay" open>
         <summary>
             <span className="dv-essay-q" dir={en ? 'ltr' : undefined}>{richText(q, terms, `${idPrefix}-q`)}</span>
             <span className="dv-essay-open">{en ? 'Show the answer' : 'اعرض الإجابة'}</span>

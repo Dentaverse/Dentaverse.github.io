@@ -5290,3 +5290,10 @@ html body .dv-secbar-list-title {
    a flex item may not exceed its container unless it refuses to shrink. */
 html body .dv-figure-zoom img { flex: 0 0 auto !important; }
 html body .dv-figure-zoom { justify-content: flex-start !important; }
+
+/* The saved chip is one width in both states on a phone, so the row can never overflow when the
+   chapter is saved: the words go, the icon stays and fills in. */
+@media (max-width: 899px) {
+    html body .dv-bookmark-btn { width: 44px !important; min-width: 44px !important; padding: 0 !important; justify-content: center !important; }
+    html body .dv-bookmark-btn .dv-bookmark-label { display: none !important; }
+}
