@@ -5106,3 +5106,16 @@ html body .dv-land .dv-hero-credit {
     padding: 3px 10px; border-radius: 999px; font-size: 10px;
     -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
 }
+
+/* the cover credit is a small chip at the picture's end corner, not a full-width white bar:
+   an older rule paints it edge to edge with !important, so each box property is restated here */
+html body .dv-land .dv-hero-credit {
+    inset-inline: auto !important; left: auto !important; right: 12px !important;
+    top: auto !important; bottom: 10px !important;
+    display: inline-block !important; width: auto !important; max-width: calc(100% - 24px) !important;
+    padding: 3px 10px !important; border-radius: 999px !important;
+    background: rgba(7, 19, 27, 0.62) !important; color: #f2f7fa !important;
+    font-size: 10px !important; line-height: 1.6 !important;
+    text-align: right !important; direction: ltr !important;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
