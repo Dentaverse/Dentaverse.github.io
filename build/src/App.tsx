@@ -4151,7 +4151,9 @@ function PageMissing() {
 }
 
 function PrintMissing() {
-    return <div className="dv-print">
+    /* The printed sheet reads in the language it is printed in: English sets the page
+       left-to-right, so the sources and the answers line up the way an English sheet should. */
+    return <div className="dv-print" dir={arabic ? 'rtl' : 'ltr'}>
         <header className="dv-print-head">
             <span className="dv-print-mark">Dentaverse Library</span>
             <h1>الشابتر مش موجود في العنوان ده</h1>
@@ -4171,7 +4173,9 @@ function PrintChapter({ id }: { id: string }) {
     const chaptersContent = useLazyTable<Record<string, { sections?: Section[] }>>('chapters', () => import('./chapter').then((m) => m.chaptersContent as never), {});
     const sections = chaptersContent[id] ?? [];
     const chapter = chapters.find((item) => item.id === id);
-    return <div className="dv-print">
+    /* The printed sheet reads in the language it is printed in: English sets the page
+       left-to-right, so the sources and the answers line up the way an English sheet should. */
+    return <div className="dv-print" dir={arabic ? 'rtl' : 'ltr'}>
         <div className="dv-print-head">
             <span className="dv-print-brand">Dentaverse Library</span>
             <h1 className="dv-print-title">{chapter ? `${chapter.en} — ${chapter.ar}` : 'Histology'}</h1>
@@ -6223,7 +6227,9 @@ function PrintRich({ subjectKey, id }: { subjectKey: string; id: string }) {
         const after = Math.round(((position + 1) * untagged.length) / data.sections.length);
         return [...tagged, ...untagged.slice(before, after)];
     };
-    return <div className="dv-print">
+    /* The printed sheet reads in the language it is printed in: English sets the page
+       left-to-right, so the sources and the answers line up the way an English sheet should. */
+    return <div className="dv-print" dir={arabic ? 'rtl' : 'ltr'}>
         <div className="dv-print-bar">
             <Link className="file-button is-compact" data-variant="secondary" to={`/${subjectKey}/${id}`}>{arabic ? 'رجوع للشابتر' : 'Back to the chapter'}</Link>
             <button type="button" className="dv-secbar-chip dv-lang-chip" aria-pressed={arabic} onClick={() => setArabic(!arabic)}>{arabic ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</button>
