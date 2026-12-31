@@ -722,11 +722,13 @@ if (fs.existsSync(STATIC)) {
       if (entry.isDirectory()) { fixAssets(full); continue; }
       if (!entry.name.endsWith('.html')) continue;
       const before = fs.readFileSync(full, 'utf8');
-      const after = before.replace(/\/(?:vm[a-z0-9]+)\/(main\.(?:css|js))/g, '/' + stamp + '/$1');
+      const after = before
+        .replace(/\/(?:vm[a-z0-9]+)\/(main\.(?:css|js))/g, '/' + stamp + '/$1')
+        .replace(/__BUILD_STAMP__/g, stamp);
       if (after !== before) fs.writeFileSync(full, after);
     }
   };
-  for (const dir of ['coming-soon', 'tools']) {
+  for (const dir of ['coming-soon', 'tools', 'dashboard', 'sponsors']) {
     if (fs.existsSync(path.join(outRoot, dir))) fixAssets(path.join(outRoot, dir));
   }
   /* The static sheets (the tool pages and the «coming soon» ones) are not written by page(), so

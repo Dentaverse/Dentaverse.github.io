@@ -319,6 +319,8 @@ function Brand({ onEditProfile, onSignup }: { onEditProfile?: () => void; onSign
                         <li><a href="/apk/">نزّل التطبيق</a></li>
                         <li><Link to="/sources" onClick={() => setOpen(false)}>المصادر</Link></li>
                         <li><Link to="/about" onClick={() => setOpen(false)}>عن المشروع</Link></li>
+                        <li><Link to="/dashboard" onClick={() => setOpen(false)}>لوحة الطالب</Link></li>
+                        <li><Link to="/sponsors" onClick={() => setOpen(false)}>للرعاة والشراكات</Link></li>
                     </ul>
                     {onEditProfile && <>
                         <p className="dv-menu-group">بياناتك</p>
@@ -5235,7 +5237,7 @@ function SiteFooter() {
         <p className="dv-sitefoot-badge">محتوى تعليمي، مش بديل عن المرجع الرسمي أو الاستشارة السريرية.</p>
         <p className="dv-sitefoot-author"><bdi dir="ltr">{AUTHOR_NAME}</bdi></p>
         <p className="dv-sitefoot-meta">الإصدار {arDigits(SITE_VERSION)} · صدرت في {arabicDate(CONTENT_UPDATED)}</p>
-        <p className="dv-sitefoot-links"><Link to="/about">عن المشروع</Link> · <Link to="/sources">المصادر</Link></p>
+        <p className="dv-sitefoot-links"><Link to="/about">عن المشروع</Link> · <Link to="/sources">المصادر</Link> · <Link to="/dashboard">لوحة الطالب</Link> · <Link to="/sponsors">للرعاة والشراكات</Link></p>
     </footer>;
 }
 
