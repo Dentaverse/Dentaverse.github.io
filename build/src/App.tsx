@@ -4022,7 +4022,11 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                     paragraph two and a half screens down a phone. The strip at the top of the page
                     opens it in one tap, and the two readings now start the same way. */}
                 <details className="dv-toc">
-                    <summary className="dv-toc-h">في الشابتر · {plural(data.sections.length, 'قسم', 'قسمين', 'أقسام', 'قسم')}</summary>
+                    {/* The header follows its own rows: an Arabic header over forty-one English rows
+                        reads as an unfinished block. Nothing else in the chrome changes. */}
+                    <summary className="dv-toc-h">{arabicChapter
+                        ? <>في الشابتر · {plural(data.sections.length, 'قسم', 'قسمين', 'أقسام', 'قسم')}</>
+                        : <>In this chapter · {dvNum(data.sections.length)} {data.sections.length === 1 ? 'section' : 'sections'}</>}</summary>
                     <ul>
                         {data.sections.map((section, position) => <li key={position}>
                             <a className="dv-toc-row" href={arabicChapter ? `#sec-${position}` : `#en-sec-${position}`}>
