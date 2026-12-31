@@ -1936,7 +1936,9 @@ html body .dv-today-en { font-size: 11.5px; color: #6b6b6b; direction: ltr; text
 /* plain page heads (exam, today): ink on paper, right aligned */
 html body .dv-plain .dv-chapter-title { color: #0b0b0b !important; font-family: var(--ds-font-display) !important; font-weight: 800 !important; font-size: 26px !important; }
 html body .dv-plain .dv-chapter-sub { color: #6b6b6b !important; }
-html body .dv-plain, html body .dv-exam-lead, html body .dv-today-row, html body .dv-today-sub { text-align: right !important; }
+/* `start` rather than `right`: these blocks carry English text when the page is read in English
+   (the exam lead is one), and a fixed right alignment pushed that English line to the right edge. */
+html body .dv-plain, html body .dv-exam-lead, html body .dv-today-row, html body .dv-today-sub { text-align: start !important; }
 html body .dv-plain { padding: 18px 16px 4px; }
 /* figure stack: image, one caption line, a smaller credit line, then the key — nothing overlapping */
 html body figure.dv-unit-figure { display: block; margin: 18px 0 22px; }
