@@ -2444,7 +2444,9 @@ html body .dv-print-answers { break-before: page; page-break-before: always; }
 /* a block that exists only on paper: the answer key of the page a student prints himself */
 html body .dv-only-print { display: none !important; }
 @media print { html body .dv-only-print { display: block !important; } }
-html body .dv-print-answer-list { margin: 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 6px; }
+/* The answer carries its own number in bold at the start of the line, so the list marker is off:
+   otherwise every answer reads "1. 1. …", which the left-to-right English sheet shows plainly. */
+html body .dv-print-answer-list { margin: 0; padding-inline-start: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
 html body .dv-print-answer-list > li { break-inside: avoid; page-break-inside: avoid; }
 html body .dv-print-answer-right { display: block; font-weight: 700; font-size: 13.5px; }
 html body .dv-print-answer-why { display: block; font-size: 12.5px; line-height: 1.7; color: #2a2a2a; margin-top: 2px; }
