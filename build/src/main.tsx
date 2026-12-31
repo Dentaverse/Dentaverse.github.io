@@ -15,19 +15,22 @@ const FAVICON = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYY
    the title the page came with. */
 if (!document.title || document.title === 'Dentaverse Library' || document.title === TITLE) document.title = TITLE;
 
-const meta = (attr: 'name' | 'property', key: string, content: string) => {
+/* A tag the static page came with is the page's own: the subject pages carry their English
+   description and their own social tags, and booting must not replace them with the site-wide
+   Arabic one. The site-wide value only fills a tag the page arrived without. */
+const meta = (attr: 'name' | 'property', key: string, content: string, keepPage = false) => {
     let tag = document.head.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
     if (!tag) { tag = document.createElement('meta'); tag.setAttribute(attr, key); document.head.append(tag); }
-    tag.content = content;
+    if (!keepPage || !tag.content) tag.content = content;
 };
-meta('name', 'description', DESCRIPTION);
+meta('name', 'description', DESCRIPTION, true);
 meta('name', 'theme-color', '#000000');
-meta('name', 'application-name', 'Dentaverse Library — Dr. Abdullah El-Sebaey');
-meta('property', 'og:title', TITLE);
-meta('property', 'og:description', DESCRIPTION);
-meta('property', 'og:type', 'website');
-meta('property', 'og:locale', 'ar_EG');
-meta('property', 'og:site_name', 'Dr. Abdullah El-Sebaey');
+meta('name', 'application-name', 'Dentaverse Library — Dr. Abdullah El-Sebaey', true);
+meta('property', 'og:title', TITLE, true);
+meta('property', 'og:description', DESCRIPTION, true);
+meta('property', 'og:type', 'website', true);
+meta('property', 'og:locale', 'ar_EG', true);
+meta('property', 'og:site_name', 'Dr. Abdullah El-Sebaey', true);
 
 for (const rel of ['icon', 'apple-touch-icon']) {
     const link = document.createElement('link');
