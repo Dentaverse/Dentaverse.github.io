@@ -338,3 +338,89 @@
     setTimeout(add, 1500); setTimeout(add, 3500);
   } catch (e) {}
 })();
+
+/* Dentaverse global chapter redesign (2027-01-01): shared reading template layer.
+   Applies to EVERY chapter page automatically via the shared ux-patch bundle;
+   scientific content is untouched - presentation only. */
+(function () {
+  try {
+    if (!/^\/[a-z-]+\/[a-z0-9-]*ch\d+\/?$/.test(window.location.pathname)) return;
+    var root = document.documentElement;
+    root.classList.add("dv-chapter-redesign");
+    var css = [
+      "html.dv-chapter-redesign{--dv-bg:#F8FAFC;--dv-card:#FFFFFF;--dv-ink:#1E293B;--dv-muted:#64748B;--dv-teal:#0D9488;--dv-teal-soft:rgba(13,148,136,.10);--dv-line:rgba(15,23,42,.08);--dv-shadow:0 1px 2px rgba(15,23,42,.05),0 8px 24px rgba(15,23,42,.06)}",
+      "html.dv-chapter-redesign[data-theme=dark]{--dv-bg:#0B1220;--dv-card:#111C2E;--dv-ink:#E2E8F0;--dv-muted:#94A3B8;--dv-teal:#2DD4BF;--dv-teal-soft:rgba(45,212,191,.14);--dv-line:rgba(148,163,184,.16);--dv-shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35)}",
+      "html.dv-chapter-redesign body{background:var(--dv-bg);color:var(--dv-ink);font-family:Inter,'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans Arabic',sans-serif;-webkit-font-smoothing:antialiased}",
+      "html.dv-chapter-redesign main{max-width:760px;margin-inline:auto;padding-inline:18px}",
+      "html.dv-chapter-redesign main p{font-size:16px;line-height:1.6;color:var(--dv-ink);margin:0 0 14px;max-width:68ch}",
+      "html.dv-chapter-redesign main h1{font-size:clamp(26px,6vw,38px);line-height:1.2;letter-spacing:-.02em;font-weight:800;margin:18px 0 14px}",
+      "html.dv-chapter-redesign main h2{font-size:clamp(20px,4.6vw,26px);line-height:1.3;letter-spacing:-.01em;font-weight:750;margin:30px 0 12px;padding-inline-start:12px;border-inline-start:4px solid var(--dv-teal)}",
+      "html.dv-chapter-redesign main h3{font-size:17px;line-height:1.4;font-weight:700;color:var(--dv-teal);margin:22px 0 8px}",
+      "html.dv-chapter-redesign main strong,html.dv-chapter-redesign main b{background:var(--dv-teal-soft);color:inherit;border-radius:6px;padding:0 5px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}",
+      "html.dv-chapter-redesign main ul,html.dv-chapter-redesign main ol{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px}",
+      "html.dv-chapter-redesign main li{background:var(--dv-card);border:1px solid var(--dv-line);border-radius:14px;box-shadow:var(--dv-shadow);padding:13px 16px;font-size:15.5px;line-height:1.6}",
+      "html.dv-chapter-redesign main table{display:block;overflow-x:auto;background:var(--dv-card);border:1px solid var(--dv-line);border-radius:16px;box-shadow:var(--dv-shadow);padding:6px;margin:0 0 18px;border-collapse:separate}",
+      "html.dv-chapter-redesign main th{background:var(--dv-teal-soft);color:var(--dv-teal);font-weight:750;text-align:start;padding:10px 12px;border-radius:10px}",
+      "html.dv-chapter-redesign main td{padding:10px 12px;border-top:1px solid var(--dv-line);font-size:15px;line-height:1.55;vertical-align:top}",
+      "html.dv-chapter-redesign main img{border-radius:16px;box-shadow:var(--dv-shadow);max-width:100%;height:auto}",
+      "html.dv-chapter-redesign .dv-callout{background:var(--dv-teal-soft);border:1px solid var(--dv-line);border-inline-start:4px solid var(--dv-teal);border-radius:14px;padding:14px 16px;margin:0 0 16px}",
+      "html.dv-chapter-redesign .dv-callout::before{content:attr(data-dv-badge);display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--dv-teal);margin-bottom:6px}",
+      "#dv-reading-progress{position:fixed;top:0;inset-inline:0;height:3px;background:transparent;z-index:9999}",
+      "#dv-reading-progress>i{display:block;height:100%;width:0;background:var(--dv-teal);transition:width .12s linear}",
+      "#dv-chapter-mini{position:sticky;top:0;z-index:999;background:color-mix(in srgb,var(--dv-bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--dv-line);padding:9px 18px;font-size:13px;font-weight:700;color:var(--dv-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+      "@media (max-width:640px){html.dv-chapter-redesign main{padding-inline:14px}html.dv-chapter-redesign main p{font-size:15.5px}html.dv-chapter-redesign main li{padding:12px 14px}}",
+      "@media (prefers-reduced-motion:reduce){#dv-reading-progress>i{transition:none}}"
+    ].join("\n");
+    var style = document.createElement("style");
+    style.id = "dv-chapter-redesign-css";
+    style.textContent = css;
+    document.head.appendChild(style);
+
+    function badgeFor(text) {
+      var t = text.trim().toLowerCase();
+      if (/^(why does this matter|ليه ده مهم|لماذا)/.test(t)) return "Why it matters";
+      if (/(exam|امتحان|الغلطة اللي بتكلف)/.test(t.slice(0, 60))) return "Exam Tip";
+      if (/(high yield|احفظها|مهم جدًا)/.test(t.slice(0, 60))) return "High Yield";
+      if (/^(quick summary|summary|الخلاصة|ملخص)/.test(t)) return "Quick Summary";
+      if (/^(tip|note|ملحوظة|تنبيه)/.test(t)) return "Note";
+      return null;
+    }
+    function decorate() {
+      var main = document.querySelector("main");
+      if (!main) return;
+      if (!document.getElementById("dv-reading-progress")) {
+        var bar = document.createElement("div");
+        bar.id = "dv-reading-progress";
+        bar.setAttribute("aria-hidden", "true");
+        bar.innerHTML = "<i></i>";
+        document.body.appendChild(bar);
+        var mini = document.createElement("div");
+        mini.id = "dv-chapter-mini";
+        mini.textContent = (document.title || "").replace(/\s*[—-]\s*Dentaverse Library.*$/, "");
+        main.parentNode.insertBefore(mini, main);
+        var fill = bar.firstChild;
+        var onScroll = function () {
+          var h = document.documentElement;
+          var max = h.scrollHeight - h.clientHeight;
+          fill.style.width = (max > 0 ? Math.min(100, (h.scrollTop / max) * 100) : 0) + "%";
+        };
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+      }
+      var blocks = main.querySelectorAll("p, blockquote, section > div");
+      for (var i = 0; i < blocks.length; i++) {
+        var el = blocks[i];
+        if (el.classList.contains("dv-callout") || el.querySelector("ul,ol,table")) continue;
+        var badge = badgeFor(el.textContent || "");
+        if (badge && (el.textContent || "").trim().length > 12) {
+          el.classList.add("dv-callout");
+          el.setAttribute("data-dv-badge", badge);
+        }
+      }
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", decorate);
+    else decorate();
+    setTimeout(decorate, 1200);
+    setTimeout(decorate, 3000);
+  } catch (e) { /* reading first */ }
+})();
