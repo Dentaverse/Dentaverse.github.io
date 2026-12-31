@@ -66,4 +66,7 @@ export const libraryStats = () => ({
     figures: libraryCounts.figures,
     /* Counted from the same list the books page draws, so the footer can never drift from the shelf. */
     books: openBooks.length,
+    /* Practice questions and terms, counted by the build from the chapter files and the banks. */
+    questions: libraryCounts.questions ?? 0,
+    terms: libraryCounts.terms ?? 0,
 });

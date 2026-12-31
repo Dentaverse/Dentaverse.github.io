@@ -4974,3 +4974,135 @@ html body .dv-bank-src { margin: 8px 0 2px; padding-top: 6px; border-top: 1px da
     letter-spacing: 0.01em;
     color: var(--ds-ink-2);
 }
+
+/* ==========================================================================
+   The landing — the same homepage, made to lead with the promise on a phone.
+   The dark base and the cyan the daily card already carries are the brand:
+   one headline, the counts as proof, one button that opens the subjects, and
+   the cover photograph as the visual underneath them.
+   ========================================================================== */
+html body .dv-land {
+    position: relative;
+    margin: 0;
+    padding: 20px 16px 0;
+    border-radius: 0 0 26px 26px;
+    overflow: hidden;
+    background: linear-gradient(165deg, #07131b 0%, #0b1b26 42%, #10333f 100%);
+    color: #fff;
+}
+html body .dv-land-copy { display: flex; flex-direction: column; align-items: stretch; gap: 10px; padding-bottom: 18px; }
+html body .dv-land .dv-eyebrow { color: rgba(255, 255, 255, 0.72); font-size: 11.5px; font-weight: 700; letter-spacing: 0.03em; }
+html body .dv-land .dv-eyebrow-square { background: var(--dv-app-cyan); }
+html body .dv-land-h1 {
+    margin: 0; font-family: var(--ds-font-display) !important; font-weight: 800;
+    font-size: clamp(25px, 7.2vw, 38px); line-height: 1.3; color: #fff; text-align: right;
+}
+html body .dv-land-hook {
+    margin: 0; font-family: var(--ds-font-display) !important; font-weight: 700;
+    font-size: clamp(15px, 4.4vw, 19px); line-height: 1.65; color: #9fe4fb; text-align: right;
+}
+html body .dv-land-proof {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
+    margin-top: 4px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+html body .dv-land-stat { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; }
+html body .dv-land-stat b { font-family: var(--ds-font-display) !important; font-size: 19px; font-weight: 800; color: #fff; line-height: 1.2; }
+html body .dv-land-stat span { font-size: 10.5px; line-height: 1.35; color: rgba(255, 255, 255, 0.70); text-align: center; }
+html body .dv-land-cta {
+    display: flex; align-items: center; justify-content: center; width: 100%;
+    min-height: 54px; margin-top: 6px; border-radius: 16px;
+    background: var(--dv-app-cyan); color: var(--dv-app-cyan-ink) !important;
+    font-family: var(--ds-font-display) !important; font-size: 16px; font-weight: 800;
+    text-decoration: none; box-shadow: 0 6px 0 #0e8fbd;
+}
+html body .dv-land-cta:active { transform: translateY(2px); box-shadow: 0 4px 0 #0e8fbd; }
+/* the cover photograph is the visual of the landing: full width under the copy, its top edge
+   melting into the panel and its bottom edge closing the section */
+html body .dv-land .dv-hero {
+    width: auto !important; margin: 0 -16px !important; height: 232px !important;
+    border-radius: 0 !important; box-shadow: none !important; background: #07131b;
+}
+html body .dv-land .dv-hero-img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 232px !important; }
+html body .dv-land .dv-hero-shade {
+    background: linear-gradient(180deg, #0b1b26 0%, rgba(11, 27, 38, 0.55) 22%, rgba(7, 19, 27, 0.08) 50%, rgba(7, 19, 27, 0.52) 100%);
+}
+html body .dv-land .dv-hero-credit { color: rgba(255, 255, 255, 0.74) !important; }
+/* the button above lands on the subject rail, clear of the sticky header */
+html body #subjects { scroll-margin-top: 92px; }
+
+/* the rest of the library: one grid of small tiles instead of a column of full-width blocks */
+html body .dv-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 8px 16px 4px; }
+html body .dv-tools .dv-exam-entry,
+html body .dv-tools .dv-today-entry {
+    margin: 0 !important; padding: 12px 13px !important; border-radius: 16px !important;
+    min-height: 96px; justify-content: flex-start;
+}
+html body .dv-tools .dv-books-entry { grid-column: 1 / -1; min-height: 0; }
+
+/* the subject shelf on a phone: two across, a short cover, so all nine subjects are on one
+   screenful instead of a four-screen column of full-width photographs */
+@media (max-width: 899px) {
+    html body .dv-rail-list {
+        display: grid !important; grid-template-columns: 1fr 1fr; gap: 10px;
+        padding: 0 16px 6px;
+    }
+    html body .dv-rail-list .dv-rail-card {
+        width: auto !important; border-radius: 14px;
+        box-shadow: 0 3px 10px rgba(11, 11, 11, 0.06);
+    }
+    html body .dv-rail-list .dv-rail-cover { aspect-ratio: 16 / 10; }
+    html body .dv-rail-list .dv-rail-name {
+        padding: 9px 11px 0 !important; font-size: 12.5px !important;
+        white-space: normal !important; line-height: 1.35;
+    }
+    html body .dv-rail-list .dv-rail-count { padding: 3px 11px 11px !important; font-size: 10.5px !important; }
+}
+/* the cover credit sits on a photograph of unknown brightness: keep it legible on any of them */
+html body .dv-land .dv-hero-credit { text-shadow: 0 1px 4px rgba(0, 0, 0, 0.92), 0 0 2px rgba(0, 0, 0, 0.85); }
+
+/* the rescue block's button is a secondary now: the landing carries the one loud action, so this
+   one is quiet paper with an outline instead of a second full-width cyan bar */
+html body .dv-day-actions-quiet { padding: 0 16px 4px; justify-content: flex-start; }
+html body .dv-day-actions-quiet .dv-day-btn.is-ghost {
+    flex: 0 0 auto; padding: 0 20px; min-height: 44px;
+    background: #fff !important; color: #0b1b26 !important;
+    border: 1px solid rgba(11, 27, 38, 0.18) !important; box-shadow: none !important;
+    font-size: 13.5px; font-weight: 700;
+}
+/* one grid, one surface: the tool tiles read as a set instead of a mix of dark and white blocks */
+html body .dv-tools .dv-exam-entry,
+html body .dv-tools .dv-today-entry {
+    background: #fff !important; border: 1px solid var(--dv-line) !important;
+    box-shadow: 0 3px 10px rgba(11, 11, 11, 0.05); min-height: 104px; justify-content: flex-start;
+}
+html body .dv-tools .dv-today-entry .dv-exam-entry-h { color: #0b0b0b !important; }
+html body .dv-tools .dv-today-entry .dv-exam-entry-t { color: #6b6b6b !important; }
+/* the year pills wrap instead of clipping the last one at the screen edge */
+html body .dv-years { flex-wrap: wrap !important; overflow: visible !important; row-gap: 8px !important; }
+
+/* the same landing on a wide screen: a column that holds its shape instead of a full-width bar */
+@media (min-width: 900px) {
+    html body .dv-land { padding: 30px 24px 0; border-radius: 0 0 32px 32px; }
+    html body .dv-land-copy { max-width: 1080px; margin: 0 auto; padding-bottom: 26px; gap: 12px; }
+    html body .dv-land-h1 { font-size: 44px; line-height: 1.24; max-width: 24ch; }
+    html body .dv-land-hook { font-size: 20px; }
+    html body .dv-land-proof { max-width: 660px; margin-top: 6px; }
+    html body .dv-land-stat b { font-size: 22px; }
+    html body .dv-land-stat span { font-size: 11.5px; }
+    html body .dv-land-cta { width: auto; min-width: 300px; align-self: flex-start; padding: 0 44px; }
+    html body .dv-land .dv-hero { height: 330px !important; margin: 0 -24px !important; }
+    html body .dv-land .dv-hero-img { height: 330px !important; }
+}
+/* the credit sits on the photograph's darkest strip, with a shadow behind the letters, so it stays
+   readable whichever cover the day picks */
+html body .dv-land .dv-hero-shade {
+    background: linear-gradient(180deg, #0b1b26 0%, rgba(11, 27, 38, 0.50) 20%, rgba(7, 19, 27, 0.06) 46%, rgba(7, 19, 27, 0.62) 84%, rgba(7, 19, 27, 0.86) 100%);
+}
+html body .dv-land .dv-hero-credit { color: #f2f7fa !important; text-shadow: 0 1px 5px rgba(0, 0, 0, 0.95); }
+/* the credit reads as a small dark chip on the photograph: legible on a bright cover and on a dark
+   one, without a box that competes with the picture */
+html body .dv-land .dv-hero-credit {
+    background: rgba(7, 19, 27, 0.62); color: #f2f7fa !important;
+    padding: 3px 10px; border-radius: 999px; font-size: 10px;
+    -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
+}

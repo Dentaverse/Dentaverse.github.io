@@ -1069,37 +1069,56 @@ function Home({ user, canStore }: { user: User | null; canStore: boolean }) {
     const yearSubjects = current ? readySubjects.length : (plan ? plan.subjects.length : 0);
 
     return <>
-        <DailyCard />
+        {/* The landing: the promise, the proof and one way in, then the photograph. Everything the
+            page already said, in the order a student on a phone needs it: what this is, how big it
+            is, and one button that opens the subjects. */}
+        <section className="dv-land">
+            <div className="dv-land-copy">
+                <span className="dv-eyebrow"><i className="dv-eyebrow-square" aria-hidden="true" />كتب وملخصات لطلبة طب الأسنان</span>
+                <h1 className="dv-land-h1">مكتبة طب أسنان سنة أولى — شرح ومصادر وأسئلة</h1>
+                <h2 className="dv-land-hook">بتصوّر السلايدات<br />وترجع البيت مش فاهم حاجة؟</h2>
+                {/* the counts, each one counted by the build from the chapter files and the banks */}
+                <div className="dv-land-proof">
+                    <span className="dv-land-stat"><b>{dvNum(homeStats.chapters)}</b><span>شابتر مشروح</span></span>
+                    <span className="dv-land-stat"><b>{dvNum(homeStats.subjects)}</b><span>مادة</span></span>
+                    <span className="dv-land-stat"><b>{Number(homeStats.questions).toLocaleString('en-US')}</b><span>سؤال للمراجعة</span></span>
+                    <span className="dv-land-stat"><b>{dvNum(homeStats.figures)}</b><span>صورة بمفاتيح</span></span>
+                </div>
+                <a className="dv-land-cta" href="#subjects">ابدأ المذاكرة</a>
+            </div>
 
-        <div className="dv-hero">
-            <img
-                key={hero.label}
-                className="dv-hero-img is-active"
-                src={hero.image}
-                alt={hero.alt}
-                loading="eager"
-                fetchPriority="high"
-                decoding="async"
-            />
-            <span className="dv-hero-shade" aria-hidden="true" />
-            <span className="dv-hero-credit">{hero.credit}</span>
-        </div>
-
-        <div className="dv-intro">
-            <span className="dv-eyebrow"><i className="dv-eyebrow-square" aria-hidden="true" />كتب وملخصات لطلبة طب الأسنان</span>
-                <h1 className="dv-hero-h1">مكتبة طب أسنان سنة أولى — شرح ومصادر وأسئلة</h1>
-                <h2 className="dv-headline">بتصوّر السلايدات<br />وترجع البيت مش فاهم حاجة؟</h2>
-        </div>
+            <div className="dv-hero">
+                <img
+                    key={hero.label}
+                    className="dv-hero-img is-active"
+                    src={hero.image}
+                    alt={hero.alt}
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
+                />
+                <span className="dv-hero-shade" aria-hidden="true" />
+                <span className="dv-hero-credit">{hero.credit}</span>
+            </div>
+        </section>
 
         <ChapterSearch />
 
-        <SubjectRail subjects={live} />
+        {/* the short way to a chapter: the button above lands here */}
+        <div id="subjects" className="dv-land-anchor">
+            <SubjectRail subjects={live} />
+        </div>
+
+        {/* a brand-new reader gets one chapter picked for him, and a returning one gets his own
+            panel: the two never show together */}
+        <StartCard />
+        <DailyCard />
 
         {/* The Friday addition, on the front page: a reader who never opens a chapter still finds it. */}
         <Group label="قبل السكشن" heading="أنقذني قبل السكشن">
             <p className="dv-progress-sub">صفحة واحدة لكل شابتر: أهم ٥ نقط، أشهر غلطة، وسؤالين بييجوا كتير — كلها من نص الشابتر نفسه.</p>
-            <div className="dv-day-actions">
-                <Link className="dv-day-btn" to="/rescue">افتح الصفحة</Link>
+            <div className="dv-day-actions dv-day-actions-quiet">
+                <Link className="dv-day-btn is-ghost" to="/rescue">افتح الصفحة</Link>
             </div>
         </Group>
 
@@ -1130,18 +1149,18 @@ function Home({ user, canStore }: { user: User | null; canStore: boolean }) {
                     : `${yearLabel} طب أسنان: ${plural(yearSubjects, 'مادة واحدة', 'مادتين', 'مواد', 'مادة')} في اللائحة${yearPlanned > 0 ? `، و${plural(yearPlanned, 'شابتر واحد', 'شابترين', 'شابتر', 'شابتر')} متوقع` : ''}، ولسه مفيش شابتر جاهز فيها. اللي جاهز للقراءة دلوقتي ${plural(homeStats.chapters, 'شابتر واحد', 'شابترين', 'شابتر', 'شابتر')} في سنة أولى.`}</span>
                         </div>
 
-        <div className="dv-stats">
+        {year !== 1 && <div className="dv-stats">
             <span className="dv-stat"><b>{dvNum(yearSubjects)}</b><span>مادة في {yearLabel}</span></span>
             <span className="dv-stat"><b>{dvNum(yearReady)}</b><span>شابتر جاهز</span></span>
             {yearReady === 0 && yearPlanned > 0 && <span className="dv-stat"><b>{dvNum(yearPlanned)}</b><span>شابتر متوقع</span></span>}
             <span className="dv-stat"><b>{dvNum(homeStats.sources)}</b><span>مصدر في المكتبة</span></span>
             <span className="dv-stat"><b>{dvNum(openBooks.length)}</b><span>كتاب في المواد</span></span>
-        </div>
+        </div>}
 
         <ProgressStrip />
 
-        <ContinueCard />
-
+        {/* the rest of the library, one compact grid instead of a column of full-width blocks */}
+        <div className="dv-tools">
         <Link className="dv-today-entry" to="/today">
             <span className="dv-exam-entry-h">خطة المذاكرة</span>
             <span className="dv-exam-entry-t">حدّد يوم الامتحان والساعات، والخطة تقولك شباتر النهاردة.</span>
@@ -1173,6 +1192,7 @@ function Home({ user, canStore }: { user: User | null; canStore: boolean }) {
             <span className="dv-exam-entry-h">الكتب</span>
             <span className="dv-exam-entry-t">{dvNum(openBooks.length)} كتاب على الرف، تنزيل PDF من موقع الناشر مباشرة.</span>
         </Link>
+        </div>
 
         <div className="dv-clinical">
             <span className="dv-clinical-h">المواد السريرية</span>
@@ -7252,7 +7272,10 @@ export function App() {
         {/* The strip sits under the subject cards on the home page, where the reference puts it,
             and stays at the top everywhere else. */}
         {baseRoute !== '/' && !baseRoute.startsWith('/c/') && <ProgressStrip />}
-        {baseRoute === '/' && <StartCard />}
+        {/* The «ابدأ من هنا» card used to sit here, above the tab bar, where it took the top of
+            the first screen on a phone. It is the same card, drawn inside the home page under the
+            subject rail: the landing leads with the promise and one button, and a new reader still
+            gets a chapter picked for him one short scroll down. */}
         <TabBar route={baseRoute} />
         <RoutesAt location={{ ...location, pathname: baseRoute }}>
             <Route path="/" element={<Home user={viewer} canStore={canStore} />} />

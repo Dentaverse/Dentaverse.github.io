@@ -234,7 +234,34 @@ console.log('cue search', search.terms, 'terms in', search.chapters, 'chapters,'
     } catch { /* a file that does not parse is reported by the build that reads it properly */ }
   }
   const counts = JSON.parse(fs.readFileSync(path.join(src, 'src/content/sources-count.json'), 'utf8'));
-  const stats = { subjects: subjects.length, chapters, sources: counts.sources, figures };
+  /* Practice questions, counted once each: a question that sits in a chapter's own quiz and again in
+     the subject's bank is one question, so the home page can print the real total and not a sum of
+     two lists that overlap. Keyed on the stem with punctuation and case folded away. */
+  const fold = (s) => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+  const stems = new Set();
+  let terms = 0;
+  for (const file of fs.readdirSync(jsonDir).filter((f) => f.endsWith('.json'))) {
+    const key = file.replace(/\.json$/, '');
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(jsonDir, file), 'utf8'));
+      for (const chapter of Object.values(data)) {
+        for (const q of (chapter?.quiz ?? [])) stems.add(fold(q?.qEn || q?.q));
+        for (const q of (chapter?.essays ?? [])) stems.add(fold(q?.qEn || q?.q));
+        terms += (chapter?.terms ?? []).length;
+      }
+      const bankFile = path.join(src, 'src/content', `${key}-question-bank.json`);
+      if (fs.existsSync(bankFile)) {
+        const bank = JSON.parse(fs.readFileSync(bankFile, 'utf8'));
+        for (const chapter of Object.values(bank)) {
+          for (const q of (chapter?.mcq ?? [])) stems.add(fold(q?.stemEn || q?.stem));
+          for (const q of (chapter?.essays ?? [])) stems.add(fold(q?.qEn || q?.q));
+        }
+      }
+    } catch { /* a file that does not parse is reported by the build that reads it properly */ }
+  }
+  stems.delete('');
+  const questions = stems.size;
+  const stats = { subjects: subjects.length, chapters, sources: counts.sources, figures, questions, terms };
   fs.writeFileSync(path.join(src, 'src/content/stats.json'), JSON.stringify(stats));
   console.log('library stats', JSON.stringify(stats));
 }
