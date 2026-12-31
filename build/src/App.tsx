@@ -3956,6 +3956,15 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                     else window.location.assign('/');
                 }}
             ><span aria-hidden="true">→</span> رجوع</button>
+            {/* A chapter is sixty screens long; this chip lives in the strip that stays at the top,
+                so getting back up never depends on a floating button that covers the text. */}
+            <button
+                type="button"
+                className="dv-secbar-chip dv-top-btn"
+                aria-label="فوق"
+                title="فوق"
+                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            ><span aria-hidden="true">↑</span></button>
             {hasEnglish && <button
                 type="button"
                 className="dv-secbar-chip dv-lang-chip"

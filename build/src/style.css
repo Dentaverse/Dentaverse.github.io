@@ -5158,3 +5158,15 @@ html body .dv-top-mark-en, html body .dv-top-mark-author { white-space: nowrap; 
     html body .dv-signup-jump { font-size: 10px; padding: 0 4px; }
     html body .dv-top-actions { gap: 4px; }
 }
+
+/* The chapter strip stays at the top for the whole chapter, so the way back up and the way back
+   into the contents are always one tap away, in the strip itself rather than in a floating button
+   that would sit over the text. */
+html.dv-reel-mode .dv-secbar { position: sticky !important; top: 50px !important; z-index: 32; }
+html body .dv-top-btn {
+    min-width: 44px; min-height: 44px; padding: 0 !important;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 17px !important; font-weight: 700; flex: 0 0 auto;
+}
+/* a jump into a section must not land under the sticky strip */
+html body .dv-sheet[id^="sec-"], html body .dv-sheet[id^="en-sec-"] { scroll-margin-top: 112px; }
