@@ -54,7 +54,6 @@ import { subjectCovers, coverImage, loadCover, loadCovers } from './covers';
 import clinicHero from './photos/clinic-hero.webp';
 import clinicRamatGan from './photos/clinic-ramat-gan.webp';
 import clinicDubai from './photos/clinic-dubai.webp';
-import clinicFranklin from './photos/clinic-franklin.webp';
 import clinicNcChair from './photos/clinic-nc-chair.webp';
 import clinicWindowChair from './photos/clinic-window-chair.webp';
 import clinicKarelia from './photos/clinic-karelia.webp';
@@ -861,12 +860,15 @@ function visitIndex(): number {
 }
 
 /* One wide photograph of a dental treatment room, licensed CC BY-SA 3.0 and credited under the
-   picture. The reference screen opens on exactly this: one clinic, then the words. */
+   picture. The reference screen opens on exactly this: one clinic, then the words.
+   Every slide is a real treatment room or real equipment. Nothing whose subject is a business's
+   shopfront, fascia or logo goes in here: a storefront with a dental chain's name across it reads
+   as an advert for that company, not as a place to study. (One Aspen Dental storefront was in the
+   rotation until 1 Jan and was taken out for exactly that reason.) */
 const heroSlides = [
     { image: clinicHero, label: 'عيادة أسنان', alt: 'غرفة علاج في عيادة أسنان جامعية: كراسي وأجهزة وحوض', credit: 'Valentin · CC BY-SA 3.0 · Wikimedia Commons' },
     { image: clinicRamatGan, label: 'عيادة أسنان', alt: 'غرفة علاج في عيادة أسنان: كرسي ووحدة وأجهزة على المنضدة', credit: 'Rakoon · CC0 · Wikimedia Commons' },
     { image: clinicDubai, label: 'عيادة أسنان', alt: 'غرفة علاج حديثة بكرسيين وأجهزة تعقيم', credit: 'Challiyan · CC BY-SA 4.0 · Wikimedia Commons' },
-    { image: clinicFranklin, label: 'عيادة أسنان', alt: 'مدخل عيادة أسنان وممر السيارات أمامها', credit: 'Harrison Keely · CC BY 4.0 · Wikimedia Commons' },
     { image: clinicNcChair, label: 'عيادة أسنان', alt: 'غرفة علاج بكرسي مغطى وخزائن خشبية', credit: 'Harrison Keely · CC BY 4.0 · Wikimedia Commons' },
     { image: clinicWindowChair, label: 'عيادة أسنان', alt: 'كرسي أسنان جانب الشباك وأجهزة على حاملة', credit: 'Shixart1985 · CC BY 2.0 · Wikimedia Commons' },
     { image: clinicKarelia, label: 'عيادة أسنان', alt: 'غرفة علاج بكرسيين ومصباح وأجهزة على المنضدة', credit: 'Igor Georgievskiy · CC BY-SA 4.0 · Wikimedia Commons' },
