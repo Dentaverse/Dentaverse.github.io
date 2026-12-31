@@ -5272,3 +5272,16 @@ html body [id^="sec-"], html body [id^="en-sec-"] { scroll-margin-top: 74px !imp
 html body .dv-figure-zoom { align-items: flex-start; justify-content: center; padding: 58px 14px 16px; }
 /* the reader caps every figure at the column width with !important, so the zoom has to outrank it */
 html body .dv-figure-zoom img { max-width: none !important; max-height: none !important; width: auto !important; min-width: 100% !important; height: auto !important; }
+
+/* ---- the full-screen drawing takes the whole width, and goes to its own size on a double tap --- */
+html body .dv-figure-zoom { padding: 0 !important; align-items: flex-start !important; }
+html body .dv-figure-zoom img {
+    width: 100% !important; min-width: 100% !important; max-width: none !important;
+    height: auto !important; max-height: none !important; border-radius: 0 !important;
+}
+html body .dv-figure-zoom img.is-actual { width: auto !important; min-width: 0 !important; }
+html body .dv-figure-zoom { padding-top: 58px !important; }
+html body .dv-secbar-list-title {
+    flex: 1 1 100%; display: block; font-size: 12.5px; font-weight: 700;
+    color: var(--dv-muted); padding: 2px 4px 6px; text-align: start;
+}

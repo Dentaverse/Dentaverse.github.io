@@ -3380,7 +3380,14 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 onKeyDown={(event) => { if (event.key === 'Escape') setZoomed(false); }}
             >
                 <button type="button" autoFocus className="dv-figure-zoom-close" aria-label={englishView ? 'Close' : 'إغلاق'} onClick={() => setZoomed(false)}>✕</button>
-                <img src={source} alt={englishView && enCaption ? enCaption : captionText} onClick={(event) => event.stopPropagation()} />
+                {/* a double tap swaps between fitting the screen and the drawing's own size, where
+                    the smallest label in a chart is finally readable and the overlay pans */}
+                <img
+                    src={source}
+                    alt={englishView && enCaption ? enCaption : captionText}
+                    onClick={(event) => event.stopPropagation()}
+                    onDoubleClick={(event) => { event.currentTarget.classList.toggle('is-actual'); }}
+                />
             </div>,
             document.body,
         ) : null}
@@ -4009,6 +4016,8 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 onClick={() => setIdxOpen(open => !open)}
             ><span className="dv-idx-words">{arabicChapter ? 'في الشابتر' : 'In this chapter'} — </span>{dvNum(indexLabels.length)} <span aria-hidden="true">{idxOpen ? '▲' : '▼'}</span></button>}
             {indexLabels.length > 0 && <div id="dv-secbar-list" className={`dv-secbar-list${idxOpen ? ' is-open' : ''}`}>
+                {/* the bar carries no title on a phone, so the panel says which chapter this is */}
+                <span className="dv-secbar-list-title">{arabicChapter ? (chapter?.ar ?? data.titleAr) : (chapter?.en ?? data.titleEn)}</span>
                 {indexLabels.map((label, position) => <button
                     key={position}
                     type="button"
