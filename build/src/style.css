@@ -5249,3 +5249,19 @@ html body .dv-figure-zoom-close {
     }
     html[data-theme="dark"] body .dv-secbar-list.is-open { background: #0d1f2e; border-color: rgba(126,163,181,.35); }
 }
+
+/* ---- one bar at the top of a chapter, not two ------------------------------------------------ */
+/* A PWA patch pins its own 38px chapter title strip at top 0 with z-index 999, right on top of the
+   chapter toolbar: the five controls were in the DOM at the right size and completely covered, and
+   the title was the thing that truncated to «Dr. Abdullah El-Se…». On a phone the toolbar is the
+   only bar; the title is already the running head at the top of every page of the chapter. */
+@media (max-width: 899px) {
+    html #dv-chapter-mini { display: none !important; }
+}
+/* A jump into a section must clear the bar, in both readings. The English sections are their own
+   element (.dv-en-sec), which the old rule never matched, so an English jump landed the heading at
+   top 0 under the bar. */
+html body [id^="sec-"], html body [id^="en-sec-"] { scroll-margin-top: 74px !important; }
+@media (min-width: 900px) {
+    html body [id^="sec-"], html body [id^="en-sec-"] { scroll-margin-top: 112px !important; }
+}

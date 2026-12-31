@@ -3981,7 +3981,15 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 className="dv-secbar-chip dv-top-btn"
                 aria-label="فوق"
                 title="فوق"
-                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                onClick={() => {
+                    /* instant, and on the element that actually scrolls: a smooth scroll read
+                       straight after the tap looked like a half-screen jump, and the scroller here
+                       is the document, not necessarily the window */
+                    const scroller = (document.scrollingElement || document.documentElement) as HTMLElement;
+                    scroller.scrollTop = 0;
+                    document.body.scrollTop = 0;
+                    window.scrollTo(0, 0);
+                }}
             ><span aria-hidden="true">↑</span></button>
             {hasEnglish && <button
                 type="button"
