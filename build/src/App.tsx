@@ -1287,23 +1287,27 @@ function NightSheetBody({ rows, subjectAr, source = 'histology' }: { rows: [stri
         {rows.map(([id, sheet]) => <details className="dv-extra-card" key={id}>
             <summary className="dv-extra-sum">
                 <span className="dv-extra-n">{arDigits(sheet.chapter_number)}</span>
-                <span className="dv-extra-t">{arabic ? sheet.title_ar : sheet.title_en}</span>
+                <span className="dv-extra-t">{arabic ? sheet.title_ar : (sheet.title_en || sheet.title_ar)}</span>
             </summary>
             <h4 className="dv-extra-sub">{t('النقط', 'The points')}</h4>
             {arabic
                 ? <ul className="dv-extra-list">{sheet.points.map((point, index) => <li key={index}>{point}</li>)}</ul>
                 : enReady
-                    ? <ul className="dv-extra-list" dir="ltr">{englishPoints(id).map((point, index) => <li key={index}>{point}</li>)}</ul>
+                    ? (englishPoints(id).length > 0
+                        ? <ul className="dv-extra-list" dir="ltr">{englishPoints(id).map((point, index) => <li key={index}>{point}</li>)}</ul>
+                        /* A sheet with no English mind map keeps its Arabic points: nothing disappears
+                           from a sheet because it was written in one language only. */
+                        : <ul className="dv-extra-list" dir="rtl">{sheet.points.map((point, index) => <li key={index}>{point}</li>)}</ul>)
                     : <p className="dv-loading-note">Preparing the English sheet…</p>}
-            {arabic && sheet.numbers.length > 0 && <>
+            {sheet.numbers.length > 0 && <>
                 <h4 className="dv-extra-sub">{t('أرقام لازم تحفظها', 'Numbers worth memorising')}</h4>
                 <ul className="dv-extra-list">{sheet.numbers.map((item, index) => <li key={index}>{item}</li>)}</ul>
             </>}
-            {arabic && sheet.traps.length > 0 && <>
+            {sheet.traps.length > 0 && <>
                 <h4 className="dv-extra-sub">{t('أخطاء بتتكرر', 'Mistakes that repeat')}</h4>
                 <ul className="dv-extra-list is-trap">{sheet.traps.map((item, index) => <li key={index}>{item}</li>)}</ul>
             </>}
-            {arabic && sheet.final_line && <p className="dv-extra-final">{sheet.final_line}</p>}
+            {sheet.final_line && <p className="dv-extra-final" dir="rtl">{sheet.final_line}</p>}
         </details>)}
     </div>;
 }
@@ -1343,24 +1347,24 @@ function BankBody({ rows, subjectAr }: { rows: [string, BankChapter][]; subjectA
         {rows.map(([id, chapter]) => <section className="dv-extra-card is-open" key={id}>
             <h2 className="dv-extra-chapter"><span className="dv-extra-n">{arabic ? arDigits(chapter.chapter_number) : dvNum(chapter.chapter_number)}</span> {arabic ? chapter.title_ar : (chapter.title_en || chapter.title_ar)}</h2>
             {chapter.mcq.map((item, index) => <div className="dv-bank-q" key={index}>
-                <p className="dv-bank-stem" dir={arabic ? undefined : 'ltr'}>{dvNum(index + 1)}. {arabic ? item.stem : item.stemEn}</p>
+                <p className="dv-bank-stem" dir={arabic ? undefined : 'ltr'}>{dvNum(index + 1)}. {arabic ? item.stem : (item.stemEn || item.stem)}</p>
                 <ol className="dv-bank-options">{item.options.map((option, at) => <li key={at} dir={arabic ? undefined : 'ltr'}>
-                    {arabic ? option : item.optionsEn?.[at]}
+                    {arabic ? option : (item.optionsEn?.[at] || option)}
                 </li>)}</ol>
                 <details className="dv-bank-answer">
                     <summary>{t('الإجابة', 'Answer')}</summary>
-                    <p className="dv-bank-right" dir={arabic ? undefined : 'ltr'}>{arabic ? (item.answer_text ?? item.options[item.answer_index]) : item.optionsEn?.[item.answer_index]}</p>
-                    <p className="dv-bank-why" dir={arabic ? undefined : 'ltr'}>{arabic ? item.explanation : item.explanationEn}</p>
+                    <p className="dv-bank-right" dir={arabic ? undefined : 'ltr'}>{arabic ? (item.answer_text ?? item.options[item.answer_index]) : (item.optionsEn?.[item.answer_index] || item.answer_text || item.options[item.answer_index])}</p>
+                    <p className="dv-bank-why" dir={arabic ? undefined : 'ltr'}>{arabic ? item.explanation : (item.explanationEn || item.explanation)}</p>
                     {item.source && (arabic || item.source.quoteEn) && <p className="dv-bank-src" dir={arabic ? undefined : 'ltr'}>{t('المصدر', 'Source')}: {item.source.section === null || item.source.section === undefined ? '' : `${t('القسم', 'section')} ${arDigits(item.source.section + 1)} — `}«{arabic ? item.source.quote : item.source.quoteEn}»</p>}
                 </details>
             </div>)}
             {(chapter.essays?.length ?? 0) > 0 && <>
                 <h3 className="dv-extra-sub">{t('أسئلة مقالية', 'Essay questions')}</h3>
                 {chapter.essays!.map((essay, index) => <div className="dv-bank-q" key={`e-${index}`}>
-                    <p className="dv-bank-stem" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.q : essay.qEn}</p>
+                    <p className="dv-bank-stem" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.q : (essay.qEn || essay.q)}</p>
                     <details className="dv-bank-answer">
                         <summary>{t('الإجابة', 'Answer')}</summary>
-                        <p className="dv-bank-why" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.a : essay.aEn}</p>
+                        <p className="dv-bank-why" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.a : (essay.aEn || essay.a)}</p>
                     </details>
                 </div>)}
             </>}
@@ -1558,9 +1562,11 @@ function GlossaryBody({ terms, subjectAr, subjectKey }: { terms: GlossTerm[]; su
             const arDef = (term.definition || '').trim().length > 0 ? <p className="dv-gloss-def">{term.definition}</p> : null;
             const enDef = (term.definitionEn || '').trim().length > 0 ? <p className="dv-gloss-def" dir="ltr">{term.definitionEn}</p> : null;
             return <div className="dv-gloss-row" key={index}>
-                <p className="dv-gloss-head">{arabic ? arTerm : enTerm}</p>
-                {arabic && (term.aliases || []).length > 0 && <p className="dv-gloss-alias">ويُسمى كمان: {(term.aliases || []).join(' · ')}</p>}
-                {arabic ? arDef : enDef}
+                {/* English first, and the Arabic stands in wherever the English is missing, so a
+                    term never shows an empty head or an empty definition. */}
+                <p className="dv-gloss-head">{arabic ? arTerm : (enTerm ?? arTerm)}</p>
+                {(term.aliases || []).length > 0 && <p className="dv-gloss-alias">{t('ويُسمى كمان: ', 'Also called: ')}{(term.aliases || []).join(' · ')}</p>}
+                {arabic ? arDef : (enDef ?? arDef)}
                 <p className="dv-gloss-ch">{(term.chapters || []).map((number, position) => <span key={number}>{position > 0 ? ' · ' : null}<Link to={`/${subjectKey}/${subjectKey}-ch${String(number).padStart(2, '0')}`}>{t(`شابتر ${arDigits(number)}`, `Chapter ${dvNum(number)}`)}</Link></span>)}</p>
             </div>;
         })}
@@ -1729,10 +1735,10 @@ function ExamPapers() {
             <p className="dv-sim-t">{arabic ? 'جاوب الأول وبعدين افتح الإجابة.' : 'Answer first, then open the answer.'}</p>
             <ol className="dv-paper-list">
                 {paper.essays.map((item, index) => <li key={index} className="dv-paper-q">
-                    <p className="dv-paper-stem" dir={arabic ? undefined : 'ltr'}>{arabic ? item.question : item.questionEn}</p>
+                    <p className="dv-paper-stem" dir={arabic ? undefined : 'ltr'}>{arabic ? item.question : (item.questionEn || item.question)}</p>
                     <p className="dv-paper-ch">{item.chapter}</p>
                     {shown.includes(index)
-                        ? <p className="dv-paper-answer" dir={arabic ? undefined : 'ltr'}>{arabic ? item.answer : item.answerEn}</p>
+                        ? <p className="dv-paper-answer" dir={arabic ? undefined : 'ltr'}>{arabic ? item.answer : (item.answerEn || item.answer)}</p>
                         : <button type="button" className="dv-sim-chip" onClick={() => setShown((old) => [...old, index])}>{arabic ? 'الإجابة' : 'Answer'}</button>}
                 </li>)}
             </ol>
@@ -1743,14 +1749,14 @@ function ExamPapers() {
             <p className="dv-sim-t">{arabic ? 'اختار إجابة، والصحيح بيتعلّم لوحده.' : 'Pick an answer; the correct one marks itself.'}</p>
             <ol className="dv-paper-list">
                 {paper.mcq.map((item, index) => <li key={index} className="dv-paper-q">
-                    <p className="dv-paper-stem" dir={arabic ? undefined : 'ltr'}>{arabic ? item.stem : item.stemEn}</p>
+                    <p className="dv-paper-stem" dir={arabic ? undefined : 'ltr'}>{arabic ? item.stem : (item.stemEn || item.stem)}</p>
                     <p className="dv-paper-ch">{item.chapter}</p>
                     <div className="dv-paper-opts">
                         {item.options.map((option, optIndex) => {
                             const letter = 'abcd'[optIndex] ?? '';
                             const state = picked[index] === undefined ? '' : letter === item.answer ? ' is-right' : picked[index] === letter ? ' is-wrong' : '';
                             return <button key={optIndex} type="button" className={`dv-sim-chip${state}`} onClick={() => setPicked((old) => ({ ...old, [index]: letter }))}>
-                                <span dir={arabic ? undefined : 'ltr'}>{arabic ? option : item.optionsEn?.[optIndex]}</span>
+                                <span dir={arabic ? undefined : 'ltr'}>{arabic ? option : (item.optionsEn?.[optIndex] || option)}</span>
                             </button>;
                         })}
                     </div>
@@ -2150,10 +2156,10 @@ function Exam({ preset }: { preset?: string }) {
                         const right = answers[position] === item.answer;
                         return <li key={item.key} className={right ? 'is-right' : 'is-wrong'}>
                             <span className="dv-quiz-mark">{right ? '✓' : '✗'}</span>
-                            <span className="dv-quiz-review-q" dir={arabic ? undefined : 'ltr'}>{arabic ? item.q : item.qEn}</span>
-                            {!right && <span className="dv-quiz-answer">{arabic ? 'إجابتك: ' : 'Your answer: '}{answers[position] >= 0 ? (arabic ? item.options[answers[position]] : item.optionsEn?.[answers[position]]) : (arabic ? 'مش محددة' : 'not chosen')}</span>}
-                            <span className="dv-quiz-correct">{arabic ? 'الصح: ' : 'Correct: '}{arabic ? item.options[item.answer] : item.optionsEn?.[item.answer]}</span>
-                            <span className="dv-quiz-why" dir={arabic ? undefined : 'ltr'}>{arabic ? item.why : item.whyEn}</span>
+                            <span className="dv-quiz-review-q" dir={arabic ? undefined : 'ltr'}>{arabic ? item.q : (item.qEn || item.q)}</span>
+                            {!right && <span className="dv-quiz-answer">{arabic ? 'إجابتك: ' : 'Your answer: '}{answers[position] >= 0 ? (arabic ? item.options[answers[position]] : (item.optionsEn?.[answers[position]] || item.options[answers[position]])) : (arabic ? 'مش محددة' : 'not chosen')}</span>}
+                            <span className="dv-quiz-correct">{arabic ? 'الصح: ' : 'Correct: '}{arabic ? item.options[item.answer] : (item.optionsEn?.[item.answer] || item.options[item.answer])}</span>
+                            <span className="dv-quiz-why" dir={arabic ? undefined : 'ltr'}>{arabic ? item.why : (item.whyEn || item.why)}</span>
                             <Link className="dv-quiz-back" to={`/${item.subject}/${item.chapter}`}>{chapterName(item.subject, item.chapter)}</Link>
                         </li>;
                     })}
@@ -2186,7 +2192,7 @@ function Exam({ preset }: { preset?: string }) {
             <img className="dv-figure" src={figureInline[question.figure.url] ?? question.figure.url} alt={question.figure.caption} loading="lazy" decoding="async" />
         </div>}
         {langChip}
-        <p className="dv-quiz-q" dir={arabic ? undefined : 'ltr'}>{arabic ? question.q : question.qEn}</p>
+        <p className="dv-quiz-q" dir={arabic ? undefined : 'ltr'}>{arabic ? question.q : (question.qEn || question.q)}</p>
         <div className="dv-quiz-opts">
             {question.options.map((option, position) => <button
                 key={position}
@@ -2199,7 +2205,7 @@ function Exam({ preset }: { preset?: string }) {
                     /* the exam records the choice for item analysis; grading is untouched */
                     recordAttempt(question.key, position);
                 }}
-            >{arabic ? option : question.optionsEn?.[position]}</button>)}
+            >{arabic ? option : (question.optionsEn?.[position] || option)}</button>)}
         </div>
         <div className="dv-done-row">
             <button type="button" className="dv-done-btn is-no" disabled={index === 0} onClick={() => setIndex(index - 1)}>السابق</button>
@@ -3276,7 +3282,8 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
         <figcaption className="dv-figure-caption">
             {enCaption && englishView && <span className="dv-figure-caption-en" dir="ltr">{enCaption}</span>}
             {/* English view prints the English caption only; the bilingual key below keeps both languages. */}
-            {!englishView && <span dir="rtl">{captionText}</span>}
+            {/* A figure with no English caption keeps its Arabic one instead of going blank. */}
+            {(!englishView || !enCaption) && <span dir="rtl">{captionText}</span>}
         </figcaption>
         {creditShown && <span className="dv-figure-credit">{creditShown}{creditSource ? <> · <a className="dv-figure-credit-link" href={creditSource} target="_blank" rel="noopener noreferrer">{creditLinkLabel}</a></> : null}</span>}
         {labelRows.length > 0 && <ul className="dv-figure-labels">
@@ -3289,7 +3296,7 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                     className="dv-key-n"
                     onClick={() => setHot((value) => (value === item.n ? null : item.n))}
                 >{arDigits(item.n)}</button>
-                {!englishView && <span className="dv-key-ar">{item.ar}</span>}
+                {(!englishView || !item.en) && <span className="dv-key-ar">{item.ar}</span>}
                 <span className="dv-key-en">{item.en}</span>
             </li>)}
         </ol>}
@@ -4251,7 +4258,7 @@ function Quiz() {
         />
         <Group label="السؤال" heading>
             <p><button type="button" className="dv-secbar-chip dv-lang-chip" aria-pressed={arabic} onClick={() => setArabic(!arabic)}>{arabic ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</button></p>
-            <div className="dv-question" dir={arabic ? undefined : 'ltr'}>{arabic ? question.q : question.qEn}</div>
+            <div className="dv-question" dir={arabic ? undefined : 'ltr'}>{arabic ? question.q : (question.qEn || question.q)}</div>
             <div className="dv-options">
                 {question.options.map((option, optionIndex) => {
                     const state = picked === null
@@ -4267,12 +4274,12 @@ function Quiz() {
                         className="dv-option"
                         data-state={state}
                         onClick={() => choose(optionIndex)}
-                    >{arabic ? option : question.optionsEn?.[optionIndex]}</button>;
+                    >{arabic ? option : (question.optionsEn?.[optionIndex] || option)}</button>;
                 })}
             </div>
             {picked !== null && <div className="dv-feedback" data-correct={picked === question.answer} role="status">
                 <strong>{picked === question.answer ? 'صح' : 'غلط'}</strong>
-                <p dir={arabic ? undefined : 'ltr'}>{arabic ? question.why : question.whyEn}</p>
+                <p dir={arabic ? undefined : 'ltr'}>{arabic ? question.why : (question.whyEn || question.why)}</p>
             </div>}
             {picked !== null && <div className="dv-actions-row">
                 <button type="button" className="file-button is-compact dv-primary" onClick={next}>
@@ -6257,8 +6264,8 @@ function PrintRich({ subjectKey, id }: { subjectKey: string; id: string }) {
                 himself on. */}
             <ol className="dv-print-quiz">
                 {(data.quiz ?? []).map((item, position) => <li key={position}>
-                    <p className="dv-print-q" dir={arabic ? undefined : 'ltr'}>{arabic ? item.q : (item as { qEn?: string }).qEn}</p>
-                    <ol className="dv-print-opts">{item.options.map((option, index) => <li key={index} dir={arabic ? undefined : 'ltr'}>{arabic ? option : (item as { optionsEn?: string[] }).optionsEn?.[index]}</li>)}</ol>
+                    <p className="dv-print-q" dir={arabic ? undefined : 'ltr'}>{arabic ? item.q : (item as { qEn?: string }).qEn || item.q}</p>
+                    <ol className="dv-print-opts">{item.options.map((option, index) => <li key={index} dir={arabic ? undefined : 'ltr'}>{arabic ? option : ((item as { optionsEn?: string[] }).optionsEn?.[index] || option)}</li>)}</ol>
                 </li>)}
             </ol>
         </section>}
@@ -6266,7 +6273,7 @@ function PrintRich({ subjectKey, id }: { subjectKey: string; id: string }) {
             <h2>{arabic ? 'أسئلة مقالية' : 'Essay questions'}</h2>
             <ol className="dv-print-quiz">
                 {(data.essays ?? []).map((essay, position) => <li key={position}>
-                    <p className="dv-print-q" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.q : (essay as { qEn?: string }).qEn}</p>
+                    <p className="dv-print-q" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.q : (essay as { qEn?: string }).qEn || essay.q}</p>
                 </li>)}
             </ol>
         </section>}
@@ -6274,22 +6281,24 @@ function PrintRich({ subjectKey, id }: { subjectKey: string; id: string }) {
             <h2>{arabic ? 'المصطلحات' : 'Terms'}</h2>
             <ul className="dv-print-terms">{(data.terms ?? []).map((term, index) => <li key={index}>{arabic ? <><b>{term.ar}</b>{(term.aliases || []).length > 0 && <span className="dv-term-alias"> (ويُسمى كمان: {(term.aliases || []).join(' · ')})</span>}</> : <span dir="ltr">{term.en}</span>}</li>)}</ul>
         </section>}
-        {arabic && (data.sources?.length ?? 0) > 0 && <section className="dv-print-sec">
-            <h2>المصادر</h2>
+        {/* A printed chapter keeps its sources in either language: a sheet without them is not
+            a chapter he can hand in. */}
+        {(data.sources?.length ?? 0) > 0 && <section className="dv-print-sec">
+            <h2>{arabic ? 'المصادر' : 'Sources'}</h2>
             <ul className="dv-print-sources">{(data.sources ?? []).map((source, index) => <li key={index}>{source.title}{(source.url ?? '').trim() ? <> — <span dir="ltr">{source.url}</span></> : null}</li>)}</ul>
         </section>}
         {((data.quiz?.length ?? 0) > 0 || (data.essays?.length ?? 0) > 0) && <section className="dv-print-sec dv-print-answers">
             <h2>{arabic ? 'الإجابات' : 'Answers'}</h2>
             {(data.quiz?.length ?? 0) > 0 && <ol className="dv-print-answer-list">
                 {(data.quiz ?? []).map((item, position) => <li key={position}>
-                    <span className="dv-print-answer-right" dir={arabic ? undefined : 'ltr'}>{dvNum(position + 1)}. {arabic ? item.options[item.answer] : (item as { optionsEn?: string[] }).optionsEn?.[item.answer]}</span>
-                    {(arabic ? item.why : (item as { whyEn?: string }).whyEn) && <span className="dv-print-answer-why" dir={arabic ? undefined : 'ltr'}>{arabic ? item.why : (item as { whyEn?: string }).whyEn}</span>}
+                    <span className="dv-print-answer-right" dir={arabic ? undefined : 'ltr'}>{dvNum(position + 1)}. {arabic ? item.options[item.answer] : ((item as { optionsEn?: string[] }).optionsEn?.[item.answer] || item.options[item.answer])}</span>
+                    {(arabic ? item.why : ((item as { whyEn?: string }).whyEn || item.why)) && <span className="dv-print-answer-why" dir={arabic ? undefined : 'ltr'}>{arabic ? item.why : ((item as { whyEn?: string }).whyEn || item.why)}</span>}
                 </li>)}
             </ol>}
             {(data.essays?.length ?? 0) > 0 && <ol className="dv-print-answer-list">
                 {(data.essays ?? []).map((essay, position) => <li key={position}>
-                    <span className="dv-print-answer-right" dir={arabic ? undefined : 'ltr'}>{dvNum(position + 1)}. {arabic ? essay.q : (essay as { qEn?: string }).qEn}</span>
-                    <span className="dv-print-answer-why" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.a : (essay as { aEn?: string }).aEn}</span>
+                    <span className="dv-print-answer-right" dir={arabic ? undefined : 'ltr'}>{dvNum(position + 1)}. {arabic ? essay.q : (essay as { qEn?: string }).qEn || essay.q}</span>
+                    <span className="dv-print-answer-why" dir={arabic ? undefined : 'ltr'}>{arabic ? essay.a : (essay as { aEn?: string }).aEn || essay.a}</span>
                 </li>)}
             </ol>}
         </section>}
