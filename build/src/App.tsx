@@ -3740,7 +3740,9 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
         if (!Number.isFinite(at) || at < 0) return;
         let tries = 0;
         const jump = () => {
-            const target = document.getElementById(`sec-${at}`);
+            /* The Arabic body numbers its sections `sec-N` and the English body `en-sec-N`, so the
+               address has to find whichever one the chapter is showing. */
+            const target = document.getElementById(`sec-${at}`) ?? document.getElementById(`en-sec-${at}`);
             if (target) {
                 /* The reader's own bar sits over the top of the page, so the section starts just
                    under it instead of behind it. */
