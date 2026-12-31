@@ -5170,3 +5170,12 @@ html body .dv-top-btn {
 }
 /* a jump into a section must not land under the sticky strip */
 html body .dv-sheet[id^="sec-"], html body .dv-sheet[id^="en-sec-"] { scroll-margin-top: 112px; }
+
+/* the translation pill keeps its words on one line: wrapped inside the rounded black pill the
+   second line read as a broken word at phone width */
+html body .dv-en-head { gap: 8px; }
+html body .dv-en-title { flex: 0 0 auto; }
+html body .dv-en-toggle { white-space: nowrap; flex: 0 0 auto; }
+@media (max-width: 430px) {
+    html body .dv-en-toggle { font-size: 12px; padding: 8px 12px; }
+}
