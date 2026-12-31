@@ -322,7 +322,7 @@
       var nav = document.createElement("nav");
       nav.id = "dv-dashboard-link";
       nav.setAttribute("dir", "rtl");
-      nav.setAttribute("aria-label", "لوحة الطالب والرعاة");
+      nav.setAttribute("aria-label", "لوحة الطالب");
       nav.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:14px 12px;margin:18px auto;max-width:640px;font-family:inherit";
       function link(label, href) {
         var a = document.createElement("a");
