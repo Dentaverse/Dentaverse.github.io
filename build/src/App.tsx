@@ -3279,17 +3279,19 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
             /> : null}
             {!zoomed && figure.marks?.map((mk) => <span key={mk.n} className="dv-pin" style={{ left: `${mk.x}%`, top: `${mk.y}%` }}>{arDigits(mk.n)}</span>)}
         </div>
-        <figcaption className="dv-figure-caption">
+        <figcaption className="dv-figure-caption" dir={englishView ? 'ltr' : 'rtl'}>
             {enCaption && englishView && <span className="dv-figure-caption-en" dir="ltr">{enCaption}</span>}
             {/* English view prints the English caption only; the bilingual key below keeps both languages. */}
             {/* A figure with no English caption keeps its Arabic one instead of going blank. */}
             {(!englishView || !enCaption) && <span dir="rtl">{captionText}</span>}
         </figcaption>
         {creditShown && <span className="dv-figure-credit">{creditShown}{creditSource ? <> · <a className="dv-figure-credit-link" href={creditSource} target="_blank" rel="noopener noreferrer">{creditLinkLabel}</a></> : null}</span>}
-        {labelRows.length > 0 && <ul className="dv-figure-labels">
+        {/* The labels follow the language of the view: in the English page the two columns fill
+            left to right, so the list reads in the same order as the figure it labels. */}
+        {labelRows.length > 0 && <ul className="dv-figure-labels" dir={englishView ? 'ltr' : 'rtl'}>
             {labelRows.map((item, position) => <li key={position}>{!englishView && <span className="dv-figure-label-ar">{arNumbers(item.ar)}</span>}{item.en ? <span className="dv-figure-label-en" dir="ltr">{item.en}</span> : null}</li>)}
         </ul>}
-        {keyRows.length > 0 && <ol className="dv-key">
+        {keyRows.length > 0 && <ol className="dv-key" dir={englishView ? 'ltr' : 'rtl'}>
             {keyRows.map((item) => <li key={item.n} id={`${idPrefix}-k${item.n}`} className={hot === item.n ? 'is-hot' : undefined}>
                 <button
                     type="button"

@@ -1853,6 +1853,10 @@ html body .dv-figure-caption, html body .dv-sheet .dv-caption, html body .dv-she
     margin: 6px 0 0 !important; font-size: 11.5px !important; line-height: 1.75 !important;
     color: #6b6b6b !important; text-align: right; direction: rtl;
 }
+/* An English page keeps its figures left-to-right: the caption and the label list follow the
+   page, so the labels read in the same order as the drawing they belong to. */
+html[dir="ltr"] body .dv-figure-caption, html[dir="ltr"] body .dv-sheet figcaption { text-align: left; direction: ltr; }
+html[dir="ltr"] body .dv-figure-labels, html[dir="ltr"] body .dv-key { direction: ltr; text-align: left; }
 /* neutral tints that used to be green */
 html body .dv-table th { background: #f4f4f4 !important; color: #0b0b0b !important; }
 html body .dv-table th, html body .dv-table td { color: #1a1a1a !important; }
