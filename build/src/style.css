@@ -3495,6 +3495,8 @@ html body .dv-print, html body .dv-print * {
    the language pill kept the same near-black as its own background and could not be read.
    These keep the colours the pill has everywhere else, in both themes and both states. */
 html body .dv-print .dv-lang-chip { color: #fdfcf8 !important; }
+html body .dv-print .dv-en-toggle { color: #ffffff !important; }
+html[data-theme="dark"] body .dv-print .dv-en-toggle { color: #0b1622 !important; }
 html[data-theme="dark"] body .dv-print .dv-lang-chip { color: #0b1622 !important; }
 html body .dv-print .dv-lang-chip[aria-pressed="true"] { color: #0b1622 !important; }
 html[data-theme="dark"] body .dv-print .dv-lang-chip[aria-pressed="true"] { color: #ffffff !important; }
