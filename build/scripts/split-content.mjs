@@ -83,7 +83,7 @@ ${map(enEntries)}
    in the same commit: cards.ts warns in the console when the two disagree. */
 const GLOSSARY_FILES = [
     'histology-glossary.json', 'anatomy-glossary.json', 'physiology-glossary.json',
-    'biology-glossary.json', 'biochemistry-glossary.json', 'chemistry-glossary.json',
+    'biology-glossary.json', 'biochemistry-glossary.json',
     'hospital-management-glossary.json', 'human-rights-glossary.json',
     'quality-in-dentistry-glossary.json', 'english-glossary.json',
 ];

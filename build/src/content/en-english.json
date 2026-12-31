@@ -866,6 +866,22 @@
     }
    },
    {
+    "headingEn": "Reading: The Human Body — Structure, Systems, and Functions",
+    "blocks": [
+     {
+      "type": "paragraph",
+      "text": "The human body is made of many systems. Each system has an important function. The skeletal system supports the body. The muscular system helps movement. The digestive system breaks down food. The circulatory system moves blood. The respiratory system helps breathing. The nervous system controls body activities. All systems work together. Understanding the body is important for healthcare students."
+     },
+     {
+      "type": "paragraph",
+      "text": "Comprehension: What supports the body? Which system breaks down food? Which system controls body activities? Why is understanding the body important for healthcare students?"
+     }
+    ],
+    "arabic": {
+     "ar": "قراءة: جسم الإنسان — التركيب والأجهزة والوظائف"
+    }
+   },
+   {
     "headingEn": "Chapter mind map",
     "blocks": [
      {
