@@ -2056,6 +2056,10 @@ html body .dv-quiz .dv-quiz-answer { color: #ff8a7a !important; }
 html body .dv-quiz button { color: #eef6fb; }
 /* sources and video lines read as a right-aligned list, not centered text */
 html body .dv-sources, html body .dv-sources ul, html body .dv-video-links { text-align: right; }
+/* The sources list and the video list follow the page: on an English chapter they sit left with
+   their dividers, instead of hugging the right edge the way they do on the Arabic page. */
+html[dir="ltr"] body .dv-sources, html[dir="ltr"] body .dv-sources ul, html[dir="ltr"] body .dv-video-links,
+html[dir="ltr"] body .dv-video-links li, html[dir="ltr"] body .dv-video-more > summary { text-align: left; direction: ltr; }
 html body .dv-sources .dv-video-link, html body .dv-video-links .dv-video-link { display: inline-block; }
 
 /* ---- one search box, thin and quiet, at the top of every index page ------ */
