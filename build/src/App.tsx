@@ -4831,8 +4831,6 @@ function LoginScreen({ onDone, compact = false, nameOnly = true, onPreview, reas
         try { if (localStorage.getItem(LANG_KEY) === 'en') return false; } catch { /* storage refused */ }
         return true;
     });
-    /* The same rule the form itself enforces: two letters at least. */
-    const nameReady = (name.trim().match(/[\p{L}]/gu) ?? []).length >= 2;
     const t = (arText: string, enText: string) => (arabicForm ? arText : enText);
     /* The form comes back filled. A reader who edits his profile, or who reloads the gate, had to
        type his name, email, university, year and governorate again from nothing; the last record
@@ -4850,6 +4848,9 @@ function LoginScreen({ onDone, compact = false, nameOnly = true, onPreview, reas
         } catch { return {}; }
     });
     const [name, setName] = useState(prefill.name ?? '');
+    /* The same rule the form itself enforces: two letters at least. It sits here, after `name`,
+       because it reads it — placed above, the whole gate threw on render. */
+    const nameReady = (name.trim().match(/[\p{L}]/gu) ?? []).length >= 2;
     const [email, setEmail] = useState(prefill.email ?? '');
     const [faculty, setFaculty] = useState(prefill.faculty ?? '');
     const [year, setYear] = useState(prefill.year ?? '');
