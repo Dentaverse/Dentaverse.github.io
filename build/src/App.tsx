@@ -4549,7 +4549,9 @@ function SubjectHome({ subjectKey, list, extras, wip }: { subjectKey: string; li
     const practical = list.filter((item) => (item as { group?: string }).group === 'practical');
     const doneCount = list.filter((item) => progress.isDone(item.id)).length;
     const percent = list.length > 0 ? Math.round((doneCount / list.length) * 100) : 0;
-    return <>
+    /* The page reads in the reader's direction, and the shell around it keeps the site's own:
+       the nav, the top bar and the footer stay right-to-left whatever this page is set to. */
+    return <div className="dv-subject-page" dir={arabicPage ? 'rtl' : 'ltr'} lang={arabicPage ? 'ar' : 'en'}>
         {subjectCover && coverReady && <figure className="dv-subject-hero">
             <div className="dv-subject-hero-frame">
                 <img src={coverImage(coverKey)} alt={subjectCover.alt} width={1200} height={675} loading="eager" decoding="async"
@@ -4682,7 +4684,7 @@ function SubjectHome({ subjectKey, list, extras, wip }: { subjectKey: string; li
             </Group>
         </>}
 
-    </>;
+    </div>;
 }
 
 function Anatomy() {
