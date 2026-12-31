@@ -5179,3 +5179,32 @@ html body .dv-en-toggle { white-space: nowrap; flex: 0 0 auto; }
 @media (max-width: 430px) {
     html body .dv-en-toggle { font-size: 12px; padding: 8px 12px; }
 }
+
+/* ---- the chapter strip really stays at the top on a phone, and stays one row ------------------- */
+/* #root and body carried overflow-x:hidden, which makes overflow-y compute to auto: #root became a
+   scroll container exactly as tall as its content, so the sticky strip stuck to a box that never
+   scrolls and slid away with the page. `clip` still stops sideways scrolling but creates no scroll
+   container, so the strip pins to the real viewport. */
+html.dv-reel-mode body, html.dv-reel-mode #root { overflow-x: clip !important; overflow-y: visible !important; }
+
+@media (max-width: 899px) {
+  /* One row, never three. Wrapped, the strip measured 184px on a 390px phone: pinned as it was,
+     it would have eaten a quarter of the screen. The section index folds away here and the opener's
+     own expanded contents list, one tap up with «↑», carries it. */
+  html.dv-reel-mode .dv-secbar {
+    position: sticky !important; top: 0 !important; z-index: 32;
+    flex-wrap: nowrap !important; overflow-x: auto !important; overflow-y: hidden !important;
+    row-gap: 0 !important; gap: 6px !important; padding: 6px 8px !important;
+    align-items: center !important; margin: 0 !important; border-radius: 0 !important;
+    scrollbar-width: none;
+  }
+  html.dv-reel-mode .dv-secbar::-webkit-scrollbar { display: none; }
+  html body .dv-secbar-chip { flex: 0 0 auto !important; }
+  html body .dv-secbar-h, html body .dv-subject-back { display: none !important; }
+  html body .dv-idx-toggle, html body .dv-secbar-list { display: none !important; }
+  /* every control in the strip is a 44px target */
+  html body .dv-secbar-chip, html body .dv-top-btn, html body .dv-bookmark-btn, html body .dv-lang-chip { min-height: 44px !important; }
+  html body .dv-top-btn { min-width: 44px !important; }
+  /* a jump into a section must clear the pinned strip, which is one row now, not three */
+  html body .dv-sheet[id^="sec-"], html body .dv-sheet[id^="en-sec-"] { scroll-margin-top: 64px; }
+}
