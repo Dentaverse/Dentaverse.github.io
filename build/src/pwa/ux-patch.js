@@ -308,3 +308,36 @@
     setTimeout(add, 1500); setTimeout(add, 3500);
   } catch (e) {}
 })();
+
+/* Dentaverse dashboard + sponsors links (2026-12-31): Abdullah decision within the
+   income plan - connect both pages from the site and keep the sponsors page.
+   The core library stays free; sponsorship is declared and surveys are anonymous.
+   A small link row before the site footer on library pages, defensive like the rest. */
+(function () {
+  try {
+    var path = window.location.pathname.replace(/\/$/, "");
+    if (path === "/dashboard" || path === "/sponsors") return;
+    function add() {
+      if (document.getElementById("dv-dashboard-sponsors-links")) return;
+      var main = document.querySelector("main");
+      if (!main) return;
+      var nav = document.createElement("nav");
+      nav.id = "dv-dashboard-sponsors-links";
+      nav.setAttribute("dir", "rtl");
+      nav.setAttribute("aria-label", "لوحة الطالب والرعاة");
+      nav.style.cssText = "display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:14px 12px;margin:18px auto;max-width:640px;font-family:inherit";
+      function link(label, href) {
+        var a = document.createElement("a");
+        a.textContent = label; a.href = href;
+        a.style.cssText = "padding:10px 16px;border-radius:999px;border:1px solid rgba(0,191,234,.55);color:inherit;text-decoration:none;font-weight:700;font-size:14px";
+        return a;
+      }
+      nav.appendChild(link("لوحة الطالب", "/dashboard/"));
+      nav.appendChild(link("للرعاة والاستطلاعات", "/sponsors/"));
+      var foot = main.querySelector("footer.dv-sitefoot");
+      if (foot) main.insertBefore(nav, foot); else main.appendChild(nav);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
+    setTimeout(add, 1500); setTimeout(add, 3500);
+  } catch (e) {}
+})();
