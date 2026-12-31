@@ -3573,7 +3573,7 @@ function RichBody({ blocks, terms = [], moreDetails = false }: { blocks: RichBlo
                 English one, so a first-year reading Arabic passed nine toggles a chapter without
                 knowing a definition was inside them, and two reviewers reported the notes as
                 missing content. The label stays; the toggle does not. */}
-            <span className="dv-more-label">اقرا أكتر</span>{richText(block.x, terms, `m${position}`)}
+            <span className="dv-more-label">اقرا أكتر</span>{' '}{richText(block.x, terms, `m${position}`)}
         </p>);
         else out.push(<p className="dv-p" key={position}>{richText(block.x, terms, `p${position}`)}</p>);
     });
@@ -3874,8 +3874,11 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
        question bank and the essays). It used to be dropped in the Arabic view, which left the
        Arabic reader without the list the English reader had; it now appears in both, and only
        its explanation of the English body is conditional. */
+    /* The opener stays in both readings. It used to be dropped in the English one, and with it the
+       PDF button and the full «في الشابتر» list went too, so an English reader had neither. Only the
+       Arabic section sheets are dropped there, because the English body is its own sheet. */
     const pages: Page[] = practiceLayer
-        ? everyPage.filter((page) => page.kind !== 'title' && page.kind !== 'sec')
+        ? everyPage.filter((page) => page.kind !== 'sec')
         : everyPage.filter((page) => page.kind !== 'english');
 
     /* The content pass marks its own summary line and its own «اقرا أكتر» paragraph. Use them when
@@ -3991,8 +3994,10 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                     <span className="dv-mark">Dentaverse Library</span>
                     <img className="dv-opener-logo" src={logo} alt="Dentaverse" width={18} height={18} />
                 </div>
-                <h1 className="dv-opener-ar">{data.titleAr}</h1>
-                <span className="dv-opener-en">{data.titleEn}</span>
+                {/* The reading language leads: an English reader opens on the English name with the
+                    Arabic under it, and the Arabic reader the other way round. Same two strings. */}
+                <h1 className="dv-opener-ar">{arabicChapter ? data.titleAr : data.titleEn}</h1>
+                <span className="dv-opener-en">{arabicChapter ? data.titleEn : data.titleAr}</span>
                 <span className="dv-opener-rule" />
                 <ChapterAudioBlock id={id} />
                 <span className="dv-opener-count">{plural(data.sections.length, 'قسم', 'قسمين', 'أقسام', 'قسم')} بالعربي، والمصطلحات بالإنجليزي · {dvNum(pages.length)} صفحة</span>
@@ -4004,12 +4009,15 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                     and that tab lands on the content host with no lease and shows nothing but
                     "Content lease required". Staying inside the app keeps the lease with the page. */}
                 <Link className="dv-pdf-btn" to={`/print/${backTo.replace(/^\//, '')}/${id}`}>تحميل الشابتر PDF</Link>
-                <details className="dv-toc" open={data.sections.length >= 12}>
+                {/* Folded on load in both readings: open, a 41-section list pushed the first
+                    paragraph two and a half screens down a phone. The strip at the top of the page
+                    opens it in one tap, and the two readings now start the same way. */}
+                <details className="dv-toc">
                     <summary className="dv-toc-h">في الشابتر · {plural(data.sections.length, 'قسم', 'قسمين', 'أقسام', 'قسم')}</summary>
                     <ul>
                         {data.sections.map((section, position) => <li key={position}>
-                            <a className="dv-toc-row" href={`#sec-${position}`}>
-                                <span className="dv-toc-ar">{section.ar}</span>
+                            <a className="dv-toc-row" href={arabicChapter ? `#sec-${position}` : `#en-sec-${position}`}>
+                                <span className="dv-toc-ar">{arabicChapter ? section.ar : (indexLabels[position] || section.ar)}</span>
                                 <span className="dv-toc-dots" />
                                 <span className="dv-toc-en">{dvNum(position + 1)}</span>
                             </a>
