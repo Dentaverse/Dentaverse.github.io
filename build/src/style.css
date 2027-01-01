@@ -5569,3 +5569,11 @@ html body .smp-shell .smp-lang-btn { color: #9db9cc !important; }
 html body .smp-shell .smp-lang-btn.is-on { color: #041018 !important; }
 html body .smp-shell .smp-btn-ghost { color: #d8e8f4 !important; }
 html body .smp-shell .smp-btn-cyan { color: #041018 !important; }
+
+/* On the sample route only: the library's light header, progress pill and tab bar are hidden, so the
+   sample is seen as a page rather than as a panel inside the site. Scoped by a class that exists only
+   while /sample is mounted; the footer and its privacy line stay. */
+body.smp-route .dv-brand,
+body.smp-route .dv-strip,
+body.smp-route .dv-tabbar { display: none !important; }
+body.smp-route { background: #05070c !important; }

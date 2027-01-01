@@ -69,6 +69,15 @@ const SampleChapter = () => {
             .catch(() => setFailed(true));
     }, []);
 
+    /* The library's own header, progress pill and tab bar are light, and they sit above this page:
+       a review of a dark design should not be framed by a white strip. The class is put on the body
+       only while this route is mounted and removed when it unmounts, so no other page is affected.
+       The footer, with the privacy line in it, is left exactly where it is. */
+    useEffect(() => {
+        document.body.classList.add('smp-route');
+        return () => document.body.classList.remove('smp-route');
+    }, []);
+
     /* Light motion only, and only for a reader who did not ask the system to stop it. */
     useEffect(() => {
         const root = rootRef.current;
