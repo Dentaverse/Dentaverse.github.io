@@ -5440,3 +5440,10 @@ html body .dv-paren { white-space: nowrap; }
    the unbreakable box is the bracketed Latin group alone, which sits inside it. */
 html body .dv-idea li { width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
 html body .dv-idea li > strong, html body .dv-idea li > span, html body .dv-idea li > bdi { max-width: 100% !important; }
+
+/* The definition list items size themselves to their content, so a long term line propped the card
+   open: 306px inside a 243px list in the Arabic reading. They fill their container now and the text
+   inside them wraps; the bracketed Latin group stays whole inside that. */
+html body .dv-reader li { width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
+html body .dv-points li { width: 100% !important; max-width: 100% !important; }
+html body .dv-reader li > strong, html body .dv-reader li > span, html body .dv-reader li > bdi { max-width: 100% !important; }
