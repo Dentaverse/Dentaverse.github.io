@@ -1,7 +1,7 @@
 /* Written by the build from the glossary files: how many defined terms each subject carries. */
 export const glossaryCounts: Record<string, number> = {
     "anatomy": 1246,
-    "biochemistry": 615,
+    "biochemistry": 617,
     "biology": 901,
     "english": 92,
     "histology": 787,

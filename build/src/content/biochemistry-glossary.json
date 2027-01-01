@@ -5632,5 +5632,23 @@
   ],
   "en": "Oral cancer",
   "definitionEn": "Oral cancer is a disease for which PCR may be used in screening applications in dentistry"
+ },
+ {
+  "ar": "الدقة",
+  "en": "Accuracy",
+  "definition": "قرب القيمة المقاسة من القيمة الحقيقية؛ لو الميزان بيقرأ ٥.٢ كجم ووزنك الحقيقي ٥ كجم يبقى مش دقيق، حتى لو كرر نفس القراءة كل مرة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "How close a measured value is to the true value; a scale reading 5.2 kg for a true 5 kg is inaccurate even if it repeats that reading every time."
+ },
+ {
+  "ar": "التكرارية",
+  "en": "Precision",
+  "definition": "اتفاق القياسات المتكررة مع بعضها؛ ممكن تكون مكررة جدًا وبرضه بعيدة عن القيمة الحقيقية، فالتكرارية مش دقة.",
+  "chapters": [
+   7
+  ],
+  "definitionEn": "How closely repeated measurements agree with each other; a method can be very precise and still far from the true value, so precision is not accuracy."
  }
 ]
