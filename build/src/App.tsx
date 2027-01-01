@@ -1586,8 +1586,8 @@ function GlossaryBody({ terms, subjectAr, subjectKey }: { terms: GlossTerm[]; su
             const hasEn = (term.en || '').trim().length > 0;
             const arTerm = hasAr ? <span className="dv-gloss-ar">{term.ar}</span> : null;
             const enTerm = hasEn ? <span className="dv-gloss-en" dir="ltr">{term.en}</span> : null;
-            const arDef = (term.definition || '').trim().length > 0 ? <p className="dv-gloss-def">{bidiNode(term.definition, `gd${position}`)}</p> : null;
-            const enDef = (term.definitionEn || '').trim().length > 0 ? <p className="dv-gloss-def" dir="ltr">{bidiNode(term.definitionEn, `gde${position}`)}</p> : null;
+            const arDef = (term.definition || '').trim().length > 0 ? <p className="dv-gloss-def">{bidiNode(term.definition, `gd${index}`)}</p> : null;
+            const enDef = (term.definitionEn || '').trim().length > 0 ? <p className="dv-gloss-def" dir="ltr">{bidiNode(term.definitionEn, `gde${index}`)}</p> : null;
             return <div className="dv-gloss-row" key={index}>
                 {/* English first, and the Arabic stands in wherever the English is missing, so a
                     term never shows an empty head or an empty definition. */}
