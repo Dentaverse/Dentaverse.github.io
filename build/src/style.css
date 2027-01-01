@@ -5351,3 +5351,17 @@ html body .dv-lang-short { display: none; }
     html body .dv-strip { min-height: 44px !important; display: inline-flex !important; align-items: center !important; }
     html body .dv-toc-row, html body .dv-src-items a { min-height: 44px !important; display: inline-flex !important; align-items: center !important; }
 }
+
+/* The zoom controls sit together in one corner: − back to fit, + to the drawing's own size, and the
+   close. All three are 44px and stay put at every zoom level. */
+html body .dv-figure-zoom-bar {
+    position: fixed; top: 10px; inset-inline-end: 10px; z-index: 91;
+    display: flex; gap: 8px; align-items: center;
+}
+html body .dv-figure-zoom-bar .dv-figure-zoom-close { position: static !important; }
+html body .dv-figure-zoom-btn {
+    width: 44px; height: 44px; min-width: 44px; min-height: 44px;
+    border-radius: 999px; border: 1px solid rgba(255,255,255,.4);
+    background: rgba(10,24,34,.9); color: #fff; font-size: 22px; line-height: 1;
+    display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+}

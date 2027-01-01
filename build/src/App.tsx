@@ -3268,6 +3268,16 @@ function useLazyTable<T>(key: string, load: () => Promise<T>, empty: T): T {
 /** A figure that opens bigger on tap, with its numbered key wired to the numbers. */
 function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, englishView = false }: { figure: { url: string; urlEn?: string; caption: string; credit?: string; license?: string; source_url?: string; narrow?: boolean; maxWidth?: number; key?: { n: number; ar: string; en: string }[]; labels?: { ar: string; en: string }[]; marks?: { n: number; x: number; y: number }[] }; idPrefix: string; preferEn?: boolean; englishView?: boolean }) {
     const [zoomed, setZoomed] = useState(false);
+    /* Fit or the drawing's own size. A visible + and − step between them; the double tap stays as a
+       shortcut for anyone who finds it, but it is never the only way to reach the detail. */
+    const [zoomActual, setZoomActual] = useState(false);
+    useEffect(() => {
+        if (!zoomed) { setZoomActual(false); return; }
+        /* Escape closes from any zoom level, whatever has focus inside the overlay */
+        const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') setZoomed(false); };
+        document.addEventListener('keydown', onKey);
+        return () => document.removeEventListener('keydown', onKey);
+    }, [zoomed]);
     const [hot, setHot] = useState<number | null>(null);
     const [captionText, splitCredit] = splitCaption(figure.caption);
     /* The English caption table is 102 KB and only a figure needs it, so it is fetched when the
@@ -3379,14 +3389,19 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 onClick={() => setZoomed(false)}
                 onKeyDown={(event) => { if (event.key === 'Escape') setZoomed(false); }}
             >
-                <button type="button" autoFocus className="dv-figure-zoom-close" aria-label={englishView ? 'Close' : 'إغلاق'} onClick={() => setZoomed(false)}>✕</button>
+                <div className="dv-figure-zoom-bar">
+                    <button type="button" className="dv-figure-zoom-btn" aria-label={englishView ? 'Zoom in' : 'تكبير'} onClick={() => setZoomActual(true)}>+</button>
+                    <button type="button" className="dv-figure-zoom-btn" aria-label={englishView ? 'Fit to screen' : 'ملء الشاشة'} onClick={() => setZoomActual(false)}>−</button>
+                    <button type="button" autoFocus className="dv-figure-zoom-close" aria-label={englishView ? 'Close' : 'إغلاق'} onClick={() => setZoomed(false)}>✕</button>
+                </div>
                 {/* a double tap swaps between fitting the screen and the drawing's own size, where
                     the smallest label in a chart is finally readable and the overlay pans */}
                 <img
+                    className={zoomActual ? 'is-actual' : undefined}
                     src={source}
                     alt={englishView && enCaption ? enCaption : captionText}
                     onClick={(event) => event.stopPropagation()}
-                    onDoubleClick={(event) => { event.currentTarget.classList.toggle('is-actual'); }}
+                    onDoubleClick={() => setZoomActual((value) => !value)}
                 />
             </div>,
             document.body,
