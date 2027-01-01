@@ -946,7 +946,7 @@
      "الموقع التجاري"
     ],
     "answer": 0,
-    "why": "الإقامة والتنظيم أساسان.",
+    "why": "التعريف بيقوم على رعاية مقيمة منظمة: أسرّة وفريق متعدد التخصصات وإدارة؛ صيدلية أو طبيب واحد أو موقع تجاري مش مستشفى لوحدهم.",
     "qEn": "One of the elements of the definition of the hospital:",
     "optionsEn": [
      "providing organised inpatient care",
@@ -954,7 +954,7 @@
      "having one doctor",
      "the commercial location"
     ],
-    "whyEn": "Residence and organisation are both essential."
+    "whyEn": "The definition rests on organised inpatient care: beds, a multidisciplinary team and management. A pharmacy, one doctor or a commercial site is not a hospital by itself."
    },
    {
     "q": "المستشفى الذي يخدم تخصصًا واحدًا:",
@@ -965,7 +965,7 @@
      "ابتدائي"
     ],
     "answer": 2,
-    "why": "مثل مستشفى العيون.",
+    "why": "التخصصي بيخدم تخصص واحد زي العيون أو القلب؛ العام بيخدم كل التخصصات، والخيري صفة تمويل مش تخصص.",
     "qEn": "The hospital that serves one specialty:",
     "optionsEn": [
      "general",
@@ -973,7 +973,7 @@
      "specialised",
      "primary"
     ],
-    "whyEn": "Such as an eye hospital."
+    "whyEn": "A specialised hospital serves one specialty such as eyes or heart. The general one covers all specialties, and voluntary describes funding, not a specialty."
    },
    {
     "q": "المستشفى الجامعي يختلف لأنه:",
@@ -984,7 +984,7 @@
      "لا يستقبل مرضى ولا حالات طوارئ"
     ],
     "answer": 1,
-    "why": "أهداف متعددة.",
+    "why": "الجامعي بيجمع تلات أهداف: خدمة علاجية وتعليم طلبة وبحث، وده اللي يفرقه؛ الخدمة موجودة فيه زي أي مستشفى.",
     "qEn": "The university hospital differs because:",
     "optionsEn": [
      "It does not provide treatment to patients",
@@ -992,7 +992,7 @@
      "With no management or organisational structure",
      "It takes no patients and no emergencies"
     ],
-    "whyEn": "Multiple aims."
+    "whyEn": "A teaching hospital carries three aims at once: patient care, teaching students and research. Care is still there; the difference is the other two."
    },
    {
     "q": "أي وظيفة ليست من وظائف المستشفى:",
@@ -1003,7 +1003,7 @@
      "بيع الأدوية بالتقسيط"
     ],
     "answer": 3,
-    "why": "البيع التجاري ليس وظيفة مستشفى.",
+    "why": "بيع الأدوية بالتقسيط عمل تجاري مش وظيفة من وظائف المستشفى؛ الوظائف هي العلاج والوقاية والتعليم والتأهيل.",
     "qEn": "Which function is not one of the functions of the hospital?",
     "optionsEn": [
      "Preventing disease in the community",
@@ -1011,7 +1011,7 @@
      "Rehabilitating the patient after treatment",
      "selling medicines in instalments"
     ],
-    "whyEn": "Commercial selling is not a hospital function."
+    "whyEn": "Selling medicines on instalments is a commercial act, not a hospital function. The functions are treatment, prevention, teaching and rehabilitation."
    },
    {
     "q": "مستشفى يقدم جراحة القلب والزرع يُصنف:",
@@ -1022,7 +1022,7 @@
      "عيادة خارجية بلا إقامة"
     ],
     "answer": 1,
-    "why": "تخصصات دقيقة.",
+    "why": "جراحة القلب والزرع تخصصات دقيقة محتاجة فريق وأجهزة متقدمة، فده ثالثي أو رباعي؛ الثانوي تخصصات عامة والابتدائي رعاية أولية.",
     "qEn": "A hospital that provides cardiac surgery and transplantation is classified as:",
     "optionsEn": [
      "Primary, because it provides first-contact care",
@@ -1030,7 +1030,7 @@
      "Secondary only, because it offers general specialties",
      "An outpatient clinic with no admission"
     ],
-    "whyEn": "Precise specialties."
+    "whyEn": "Cardiac surgery and transplantation need advanced teams and equipment, which puts them in tertiary or quaternary care. Secondary is general specialty care and primary is the first contact."
    },
    {
     "q": "قسم التعقيم المركزي يُعد قسمًا:",
@@ -1041,7 +1041,7 @@
      "فنيًا مساندًا"
     ],
     "answer": 3,
-    "why": "يمكّن الأقسام الطبية.",
+    "why": "التعقيم المركزي قسم فني مساند: بيمد الأقسام الطبية بالأدوات المعقمة، ومش بيعالج مريض بنفسه.",
     "qEn": "The central sterilisation department is a department that is:",
     "optionsEn": [
      "directly medical",
@@ -1049,7 +1049,7 @@
      "financial",
      "technical and supporting"
     ],
-    "whyEn": "It enables the medical departments."
+    "whyEn": "Central sterilisation is a technical support department: it supplies the clinical departments with sterile instruments and does not treat patients itself."
    },
    {
     "q": "الإحالة إلى مستشفى أعلى مستوى تحتاج:",
@@ -1060,7 +1060,7 @@
      "لا شيء"
     ],
     "answer": 0,
-    "why": "مسار إداري موثق.",
+    "why": "الإحالة محتاجة سبب واضح وتوثيق في الملف، عشان المستشفى المستقبل يعرف ليه المريض جاي وإيه اللي اتعمل قبل كده.",
     "qEn": "Referral to a hospital of a higher level needs:",
     "optionsEn": [
      "a clear reason and documentation",
@@ -1068,7 +1068,7 @@
      "the patient's consent only",
      "nothing"
     ],
-    "whyEn": "A documented administrative path."
+    "whyEn": "A referral needs a clear reason and documentation, so the receiving hospital knows why the patient is coming and what has already been done."
    },
    {
     "q": "المستشفى الخيري تحديه الأساسي:",
@@ -1079,7 +1079,7 @@
      "غياب الإدارة"
     ],
     "answer": 2,
-    "why": "يعتمد على التبرعات.",
+    "why": "الخيري بيمول نفسه من التبرعات، فتحديه الأساسي استمرارية التمويل؛ مش قلة التخصصات ولا غياب الإدارة.",
     "qEn": "The main challenge of the charitable hospital:",
     "optionsEn": [
      "always a shortage of specialties",
@@ -1087,7 +1087,7 @@
      "the continuity of funding",
      "the absence of management"
     ],
-    "whyEn": "It depends on donations."
+    "whyEn": "A voluntary hospital runs on donations, so continuity of funding is its main challenge, not a shortage of specialties or of management."
    },
    {
     "q": "مستشفى التأهيل يتميز بـ:",
@@ -1098,7 +1098,7 @@
      "فريق متعدد التخصصات وإقامة أطول"
     ],
     "answer": 3,
-    "why": "استعادة الوظيفة.",
+    "why": "التأهيل بيشتغل بفريق متعدد التخصصات (علاج طبيعي وتخاطب وتأهيل نفسي) وإقامة أطول، لأن الهدف استعادة الوظيفة مش علاج المرض الحاد.",
     "qEn": "The rehabilitation hospital is marked by:",
     "optionsEn": [
      "A very short stay for the patient",
@@ -1106,7 +1106,7 @@
      "Emergencies only, with no other departments",
      "a multidisciplinary team and a longer stay"
     ],
-    "whyEn": "Restoring function."
+    "whyEn": "Rehabilitation works through a multidisciplinary team, physiotherapy, speech and psychological support, with a longer stay, because the goal is restored function rather than cure of an acute illness."
    },
    {
     "q": "المستشفى العام يحتاج تنسيقًا أكبر لأن:",
@@ -1117,7 +1117,7 @@
      "لا يوجد به معمل"
     ],
     "answer": 2,
-    "why": "تعدد الأقسام.",
+    "why": "المستشفى العام فيه أقسام كتير متخصصة، فالتنسيق بينها (تحويلات وأسرة وتعقيم ومعمل) هو اللي بيخليه شغال؛ المشكلة مش قلة الأسرة.",
     "qEn": "The general hospital needs more coordination because:",
     "optionsEn": [
      "its beds are few",
@@ -1125,7 +1125,7 @@
      "its specialties are multiple",
      "it has no laboratory"
     ],
-    "whyEn": "The multiplicity of the departments."
+    "whyEn": "A general hospital holds many specialty departments, so coordination between them, transfers, beds, sterilisation and the laboratory, is what keeps it running. The difficulty is not a shortage of beds."
    },
    {
     "q": "أي مما يلي ليس مستشفى بالمعنى الإداري:",
@@ -1136,7 +1136,7 @@
      "مستشفى حكومي"
     ],
     "answer": 0,
-    "why": "لا رعاية مقيمة متكاملة.",
+    "why": "العيادة المنفردة بتقدم خدمة خارجية، ومفيش فيها رعاية مقيمة منظمة ولا فريق متعدد التخصصات، فمش مستشفى بالمعنى الإداري.",
     "qEn": "Which of the following is not a hospital in the administrative sense?",
     "optionsEn": [
      "a single clinic",
@@ -1144,7 +1144,7 @@
      "a private hospital",
      "a government hospital"
     ],
-    "whyEn": "It has no complete inpatient care."
+    "whyEn": "A single clinic gives outpatient care with no organised inpatient service and no multidisciplinary team, so administratively it is not a hospital."
    },
    {
     "q": "وظيفة الوقاية في المستشفى تشمل:",
@@ -1155,7 +1155,7 @@
      "التوظيف"
     ],
     "answer": 1,
-    "why": "جزء من الصحة العامة.",
+    "why": "الوقاية في المستشفى معناها مكافحة العدوى والتوعية والتطعيم والفحص المبكر؛ الجراحة والفوترة والتوظيف مش وقاية.",
     "qEn": "The function of prevention in the hospital includes:",
     "optionsEn": [
      "the surgical operations only",
@@ -1163,7 +1163,7 @@
      "billing",
      "recruitment"
     ],
-    "whyEn": "Part of public health."
+    "whyEn": "Prevention in a hospital means infection control, health education, vaccination and early screening. Surgery, billing and hiring are not prevention."
    },
    {
     "q": "مؤشر الطاقة الاستيعابية يعني:",
@@ -1174,7 +1174,7 @@
      "عدد سيارات الإسعاف"
     ],
     "answer": 2,
-    "why": "مؤشر إداري أساسي.",
+    "why": "الطاقة الاستيعابية = عدد الأسرّة المتاحة للعلاج، وهي أساس حساب معدل الإشغال ومتوسط مدة الإقامة.",
     "qEn": "The capacity indicator means:",
     "optionsEn": [
      "the number of doctors",
@@ -1182,7 +1182,7 @@
      "the number of available beds",
      "the number of ambulances"
     ],
-    "whyEn": "Bed capacity is measured by the bed-use indicators: the occupancy rate and the average length of stay."
+    "whyEn": "Bed capacity is the number of beds available for care, and it is the base for working out the occupancy rate and the average length of stay."
    },
    {
     "q": "المستشفى الخاص قراره يتأثر أساسًا بـ:",
@@ -1193,7 +1193,7 @@
      "عدد الطلاب"
     ],
     "answer": 0,
-    "why": "الاستمرارية المالية.",
+    "why": "الخاص بيمول نفسه من إيراداته، فقراره بيتأثر بالجدوى الاقتصادية قبل أي حاجة؛ التعليم والبحث أهداف إضافية مش أساس.",
     "qEn": "The decision of the private hospital is affected mainly by:",
     "optionsEn": [
      "the economic feasibility",
@@ -1201,7 +1201,7 @@
      "research only",
      "the number of students"
     ],
-    "whyEn": "Financial continuity."
+    "whyEn": "A private hospital funds itself from its revenue, so its decisions turn on economic feasibility first. Teaching and research are extra aims, not the basis."
    },
    {
     "q": "قسم الأسنان في مستشفى عام يعتمد على:",
@@ -1212,7 +1212,7 @@
      "الأشعة والمعمل والتعقيم"
     ],
     "answer": 3,
-    "why": "عمل متكامل.",
+    "why": "قسم الأسنان بيعتمد على الأشعة والمعمل والتعقيم، لأن التشخيص والتحليل وضمان التعقيم بيجوا من أقسام مساندة.",
     "qEn": "The dental department in a general hospital depends on:",
     "optionsEn": [
      "one management only",
@@ -1220,7 +1220,7 @@
      "the pharmacy alone",
      "the radiology, the laboratory and the sterilisation"
     ],
-    "whyEn": "Integrated work."
+    "whyEn": "A dental department depends on radiology, the laboratory and sterilisation, because diagnosis, analysis and sterile instruments come from supporting departments."
    }
   ],
   "essays": [
@@ -2415,7 +2415,7 @@
      "التوظيف"
     ],
     "answer": 0,
-    "why": "تحدد الأهداف والموارد.",
+    "why": "التخطيط أول وظيفة لأنها اللي بتحدد الأهداف والموارد اللي التنظيم والرقابة بيشتغلوا عليها؛ من غيرها مفيش معيار نقيس بيه.",
     "qEn": "The first management function on which the rest are built:",
     "optionsEn": [
      "planning",
@@ -2423,7 +2423,7 @@
      "directing",
      "staffing"
     ],
-    "whyEn": "It sets the goals and the resources."
+    "whyEn": "Planning comes first because it sets the goals and the resources that organising and controlling work against. Without it there is no standard to measure by."
    },
    {
     "q": "مقارنة الأداء بالمعيار وإصلاح الانحراف:",
@@ -2434,7 +2434,7 @@
      "القيادة"
     ],
     "answer": 2,
-    "why": "وظيفة الرقابة.",
+    "why": "الرقابة هي مقارنة الأداء بالمعيار وإصلاح الانحراف، وده تعريفها بالحرف؛ التخطيط بيحدد المعيار بس ومبيقيسوش.",
     "qEn": "Comparing the performance with the standard and correcting the deviation:",
     "optionsEn": [
      "planning",
@@ -2442,7 +2442,7 @@
      "control",
      "leadership"
     ],
-    "whyEn": "The function of control."
+    "whyEn": "Controlling is comparing actual performance with the standard and correcting the deviation. Planning sets the standard; it does not measure against it."
    },
    {
     "q": "تقسيم العمل وتحديد المسؤوليات:",
@@ -2453,7 +2453,7 @@
      "التحفيز"
     ],
     "answer": 1,
-    "why": "تنظيم الهيكل والصلاحيات.",
+    "why": "التنظيم هو تقسيم العمل وتحديد المسؤوليات والصلاحيات ورسم الهيكل؛ التوجيه بيحرك الناس والرقابة بتقيس النتيجة.",
     "qEn": "Dividing the work and defining the responsibilities:",
     "optionsEn": [
      "directing",
@@ -2461,7 +2461,7 @@
      "control",
      "motivation"
     ],
-    "whyEn": "Organising the structure and the authorities."
+    "whyEn": "Organising divides the work and fixes responsibilities, authority and the structure. Directing moves people and controlling measures the result."
    },
    {
     "q": "الكفاءة تعني:",
@@ -2472,7 +2472,7 @@
      "استخدام الموارد بأقل هدر"
     ],
     "answer": 3,
-    "why": "الطريق إلى الهدف.",
+    "why": "الكفاءة = استخدام الموارد بأقل هدر، وهي الطريق للهدف؛ الفعالية تحقيق الهدف نفسه مهما كانت التكلفة.",
     "qEn": "Efficiency means:",
     "optionsEn": [
      "achieving the goal whatever the cost",
@@ -2480,7 +2480,7 @@
      "reducing the team",
      "using the resources with the least waste"
     ],
-    "whyEn": "The road to the goal."
+    "whyEn": "Efficiency is using resources with the least waste, the route to the goal. Effectiveness is reaching the goal itself, whatever it cost."
    },
    {
     "q": "الفعالية تعني:",
@@ -2491,7 +2491,7 @@
      "تدريب الفريق"
     ],
     "answer": 1,
-    "why": "الوصول إلى النتيجة.",
+    "why": "الفعالية = تحقيق الهدف المطلوب، بغض النظر عن التكلفة؛ تقليل التكلفة لوحده كفاءة مش فعالية.",
     "qEn": "Effectiveness means:",
     "optionsEn": [
      "reducing the cost only",
@@ -2499,7 +2499,7 @@
      "increasing the devices",
      "training the team"
     ],
-    "whyEn": "Reaching the result."
+    "whyEn": "Effectiveness is achieving the intended result regardless of cost. Cutting cost alone is efficiency, not effectiveness."
    },
    {
     "q": "المهارة الأهم في الإدارة العليا:",
@@ -2510,7 +2510,7 @@
      "الفكرية"
     ],
     "answer": 3,
-    "why": "تحليل وتخطيط واتجاه.",
+    "why": "الإدارة العليا شغلها الاتجاه العام والتحليل والقرارات بعيدة المدى، فالمهارة الفكرية هي الأهم؛ الفنية أهم في الإشرافية.",
     "qEn": "The most important skill in top management:",
     "optionsEn": [
      "the direct technical",
@@ -2518,7 +2518,7 @@
      "the arithmetic",
      "the conceptual"
     ],
-    "whyEn": "Analysis, planning and direction."
+    "whyEn": "Top management sets direction and makes long-range decisions, so conceptual skill matters most there. Technical skill matters most at supervisory level."
    },
    {
     "q": "التغذية الراجعة في النظام تخدم:",
@@ -2529,7 +2529,7 @@
      "إلغاء الرقابة"
     ],
     "answer": 0,
-    "why": "نظام يتعلم من نتائجه.",
+    "why": "التغذية الراجعة هي اللي بتخلي النظام يتعلم من نتائجه فيصحح المدخلات والعمليات؛ مش بتغير الهدف كل شوية.",
     "qEn": "Feedback in the system serves:",
     "optionsEn": [
      "correcting the inputs and the processes",
@@ -2537,7 +2537,7 @@
      "always changing the goal",
      "cancelling control"
     ],
-    "whyEn": "A system that learns from its results."
+    "whyEn": "Feedback is what lets the system learn from its own results and correct inputs and processes. It is not a reason to change the goal every time."
    },
    {
     "q": "المنتج في الرعاية الصحية:",
@@ -2548,7 +2548,7 @@
      "مبنى تُقدَّم فيه الخدمة"
     ],
     "answer": 2,
-    "why": "وهذا يغير معايير القرار.",
+    "why": "المنتج في الرعاية الصحية نتيجة صحية على إنسان، فمعايير القرار مختلفة عن السلعة: الجودة والسلامة قبل السعر.",
     "qEn": "The product in healthcare:",
     "optionsEn": [
      "A physical good sold in the market",
@@ -2556,7 +2556,7 @@
      "a health outcome on a human being",
      "A building where the service is delivered"
     ],
-    "whyEn": "And this changes the criteria of the decision."
+    "whyEn": "The product in health care is a health outcome in a person, so the decision criteria differ from a commodity's: quality and safety before price."
    },
    {
     "q": "التخطيط التشغيلي يهتم بـ:",
@@ -2567,7 +2567,7 @@
      "المهام والجداول اليومية"
     ],
     "answer": 3,
-    "why": "تنفيذ يومي.",
+    "why": "التخطيط التشغيلي بيشتغل على المهام والجداول اليومية والأسبوعية؛ الاتجاه لعشر سنوات شغل استراتيجي.",
     "qEn": "Operational planning is concerned with:",
     "optionsEn": [
      "the general direction for ten years",
@@ -2575,7 +2575,7 @@
      "changing the law",
      "the daily tasks and schedules"
     ],
-    "whyEn": "Daily execution."
+    "whyEn": "Operational planning works on daily and weekly tasks and schedules. A ten-year direction is strategic planning."
    },
    {
     "q": "المدير الذي يعمل بنفسه في كل مهمة:",
@@ -2586,7 +2586,7 @@
      "مخطط استراتيجي"
     ],
     "answer": 2,
-    "why": "الإدارة تحقيق الأهداف عبر الآخرين.",
+    "why": "الإدارة تحقيق الأهداف من خلال الآخرين؛ المدير اللي بيعمل كل حاجة بنفسه بيفضل فني ومش بيؤدي وظيفة الإدارة.",
     "qEn": "The manager who does every task himself:",
     "optionsEn": [
      "an ideal manager",
@@ -2594,7 +2594,7 @@
      "does not perform the function of management",
      "a strategic planner"
     ],
-    "whyEn": "Management is achieving the goals through others."
+    "whyEn": "Management is getting results through other people. A manager who does every task himself stays a technician and is not doing the management job."
    },
    {
     "q": "غياب وصف وظيفي واضح ينتج:",
@@ -2605,7 +2605,7 @@
      "تحسن التواصل"
     ],
     "answer": 0,
-    "why": "منطقة رمادية.",
+    "why": "غياب الوصف الوظيفي بيسيب منطقة رمادية، فالمهام تتكرر على ناس وتتسقط من ناس تانية، والمسؤولية تضيع بينهم.",
     "qEn": "The absence of a clear job description produces:",
     "optionsEn": [
      "duplication of the tasks and the dropping of tasks",
@@ -2613,7 +2613,7 @@
      "speed of decision",
      "improved communication"
     ],
-    "whyEn": "A grey area."
+    "whyEn": "Without a job description the tasks fall into a grey zone: some get done twice by two people and others by nobody, and responsibility is lost between them."
    },
    {
     "q": "القرار بشراء جهاز بلا بند صيانة مثال على:",
@@ -2624,7 +2624,7 @@
      "قيادة قوية"
     ],
     "answer": 1,
-    "why": "تكلفة التشغيل جزء من القرار.",
+    "why": "شراء جهاز بلا بند صيانة تخطيط موارد ناقص: تكلفة التشغيل والصيانة جزء من القرار من أول يوم، مش بند يتأجل.",
     "qEn": "The decision to buy a device with no maintenance item is an example of:",
     "optionsEn": [
      "excessive control",
@@ -2632,7 +2632,7 @@
      "excellent organising",
      "strong leadership"
     ],
-    "whyEn": "The operating cost is part of the decision."
+    "whyEn": "Buying equipment with no maintenance line is incomplete resource planning: running and maintenance cost is part of the decision from day one, not a later item."
    },
    {
     "q": "المهارات الإنسانية تعني:",
@@ -2643,7 +2643,7 @@
      "كتابة التقارير فقط"
     ],
     "answer": 2,
-    "why": "أساس الإدارة الوسطى.",
+    "why": "المهارات الإنسانية هي التعامل مع الفريق والتواصل والتحفيز، وهي أساس الإدارة الوسطى؛ إصلاح الأجهزة مهارة فنية.",
     "qEn": "Human skills mean:",
     "optionsEn": [
      "repairing the devices",
@@ -2651,7 +2651,7 @@
      "dealing with the team and communicating",
      "writing the reports only"
     ],
-    "whyEn": "The basis of middle management."
+    "whyEn": "Human skill is working with the team, communicating and motivating, and it is the core of middle management. Repairing equipment is a technical skill."
    },
    {
     "q": "البيئة الخارجية للمستشفى تشمل:",
@@ -2662,7 +2662,7 @@
      "عدد الغرف والأسرّة داخل المستشفى"
     ],
     "answer": 0,
-    "why": "خارج سيطرة الإدارة.",
+    "why": "البيئة الخارجية هي اللي بره سيطرة الإدارة: السياسات والتمويل والطلب والمنافسة؛ ثقافة الفريق والمخزون والأسرّة داخلية.",
     "qEn": "The external environment of the hospital includes:",
     "optionsEn": [
      "the policies, the funding and the demand",
@@ -2670,7 +2670,7 @@
      "The internal stock of supplies",
      "The number of rooms and beds inside the hospital"
     ],
-    "whyEn": "Outside the control of the management."
+    "whyEn": "The external environment is what lies outside management's control: policy, funding, demand and competition. Team culture, stock and beds are internal."
    },
    {
     "q": "أي مما يلي ليس من وظائف الإدارة:",
@@ -2681,7 +2681,7 @@
      "التشخيص الطبي للمريض"
     ],
     "answer": 3,
-    "why": "التشخيص عمل إكلينيكي.",
+    "why": "التشخيص الطبي عمل إكلينيكي بيعمله الطبيب؛ وظائف الإدارة هي التخطيط والتنظيم والتوجيه والرقابة.",
     "qEn": "Which of the following is not one of the functions of management?",
     "optionsEn": [
      "Planning to set the objectives",
@@ -2689,7 +2689,7 @@
      "Organising and distributing tasks",
      "the medical diagnosis of the patient"
     ],
-    "whyEn": "Diagnosis is clinical work."
+    "whyEn": "Medical diagnosis is clinical work done by the doctor. The management functions are planning, organising, directing and controlling."
    },
    {
     "q": "المساءلة (accountability) في التفويض:",
@@ -3968,7 +3968,7 @@
      "الفني"
     ],
     "answer": 0,
-    "why": "ويحدد الوجهة العامة.",
+    "why": "الاستراتيجي بيضعه الإدارة العليا لأنها اللي بتحدد الوجهة العامة والموارد الكبيرة؛ الإشرافية بتشتغل على التنفيذ اليومي.",
     "qEn": "Strategic planning is set by:",
     "optionsEn": [
      "top management",
@@ -3976,7 +3976,7 @@
      "the reception employee",
      "the technician"
     ],
-    "whyEn": "And it defines the general destination."
+    "whyEn": "Strategic planning belongs to top management because it sets the overall direction and the big resources. Supervisory level works on daily execution."
    },
    {
     "q": "التخطيط التشغيلي مدته:",
@@ -3987,7 +3987,7 @@
      "عشر سنوات"
     ],
     "answer": 2,
-    "why": "يومي أو أسبوعي.",
+    "why": "التشغيلي مدته قصيرة: يومي أو أسبوعي أو شهري، وبيترجم الاستراتيجي لمهام؛ خمس وعشر سنوات مدى استراتيجي.",
     "qEn": "The duration of operational planning is:",
     "optionsEn": [
      "long",
@@ -3995,7 +3995,7 @@
      "short",
      "ten years"
     ],
-    "whyEn": "Daily or weekly."
+    "whyEn": "Operational planning runs over days, weeks or a month and turns strategy into tasks. Five and ten years are strategic horizons."
    },
    {
     "q": "أول خطوة في التخطيط:",
@@ -4006,7 +4006,7 @@
      "إعداد التقرير"
     ],
     "answer": 1,
-    "why": "أين نحن الآن.",
+    "why": "أول خطوة هي تحليل الوضع الحالي: أين نحن الآن وإيه الموارد المتاحة؛ الشراء والتعيين بيجوا بعد تحديد الفجوة.",
     "qEn": "The first step in planning:",
     "optionsEn": [
      "buying the devices",
@@ -4014,7 +4014,7 @@
      "appointing employees",
      "preparing the report"
     ],
-    "whyEn": "Where are we now."
+    "whyEn": "The first step is analysing the present situation: where we are now and what resources exist. Buying and hiring come after the gap is known."
    },
    {
     "q": "تحليل الفرص والتهديدات يخص:",
@@ -4025,7 +4025,7 @@
      "البيئة الخارجية"
     ],
     "answer": 3,
-    "why": "خارج سيطرة المنظمة.",
+    "why": "الفرص والتهديدات بتخص البيئة الخارجية اللي بره سيطرة المنظمة؛ نقاط القوة والضعف داخلية.",
     "qEn": "The analysis of the opportunities and the threats concerns:",
     "optionsEn": [
      "the internal structure",
@@ -4033,7 +4033,7 @@
      "the team only",
      "the external environment"
     ],
-    "whyEn": "Outside the control of the organisation."
+    "whyEn": "Opportunities and threats belong to the external environment beyond the organisation's control. Strengths and weaknesses are internal."
    },
    {
     "q": "تحليل الفجوة يقارن:",
@@ -4044,7 +4044,7 @@
      "جهازًا بجهاز"
     ],
     "answer": 1,
-    "why": "لتحديد ما يجب إغلاقه.",
+    "why": "تحليل الفجوة بيقارن الوضع الحالي بالوضع المطلوب، عشان يحدد حجم الفرق والخطوات اللي تقفله.",
     "qEn": "The gap analysis compares:",
     "optionsEn": [
      "a doctor with a doctor",
@@ -4052,7 +4052,7 @@
      "a department with a department",
      "a device with a device"
     ],
-    "whyEn": "To define what must be closed."
+    "whyEn": "Gap analysis compares the present state with the required one, so the size of the difference and the steps that close it become clear."
    },
    {
     "q": "الهدف القابل للقياس لابد أن يكون:",
@@ -4063,7 +4063,7 @@
      "محددًا بزمن ورقم"
     ],
     "answer": 3,
-    "why": "وإلا لا يُتابع.",
+    "why": "الهدف القابل للقياس لازم يكون محدد برقم وزمن، وإلا يبقى نية مش هدف ومش ممكن نتابعه.",
     "qEn": "The measurable objective must be:",
     "optionsEn": [
      "General, with no number and no time",
@@ -4071,7 +4071,7 @@
      "Secret, unknown to the team",
      "defined by a time and a number"
     ],
-    "whyEn": "Otherwise it is not followed up."
+    "whyEn": "A measurable objective must carry a number and a deadline. Without both it is an intention, and nothing can be followed up."
    },
    {
     "q": "خطة بلا بند صيانة وتشغيل:",
@@ -4082,7 +4082,7 @@
      "تنظيم ممتاز"
     ],
     "answer": 0,
-    "why": "التكلفة الكاملة تشمل التشغيل.",
+    "why": "خطة بلا بند صيانة وتشغيل تخطيط موارد ناقص، لأن التكلفة الكاملة للجهاز بتشمل تشغيله وصيانته على مدى سنين.",
     "qEn": "A plan with no maintenance and operation item:",
     "optionsEn": [
      "incomplete resource planning",
@@ -4090,7 +4090,7 @@
      "good control",
      "excellent organising"
     ],
-    "whyEn": "The full cost includes the operation."
+    "whyEn": "A plan with no maintenance and running line is incomplete resource planning, because the full cost of equipment includes operating and servicing it for years."
    },
    {
     "q": "الطاقة الاستيعابية في عيادة الأسنان تحددها:",
@@ -4101,7 +4101,7 @@
      "عدد الموظفين في العيادة"
     ],
     "answer": 2,
-    "why": "ثلاثة عوامل معًا.",
+    "why": "طاقة عيادة الأسنان بتتحدد بثلاثة عوامل مع بعض: عدد الكراسي وساعات العمل ومدة الجلسة؛ الكراسي لوحدها مش كفاية.",
     "qEn": "The capacity in the dental clinic is defined by:",
     "optionsEn": [
      "The number of doctors only, without the chairs",
@@ -4109,7 +4109,7 @@
      "the number of the chairs and the working hours and the session length",
      "The number of staff in the clinic"
     ],
-    "whyEn": "Three factors together."
+    "whyEn": "Dental clinic capacity comes from three factors together: chairs, opening hours and appointment length. Chairs alone do not give the capacity."
    },
    {
     "q": "خطة الطوارئ تُختبر لأن:",
@@ -4120,7 +4120,7 @@
      "الاختبار يكشف الثغرات قبل الأزمة"
     ],
     "answer": 3,
-    "why": "الخطة غير المختبرة غير معروفة.",
+    "why": "الخطة غير المختبرة مجهولة: التمرين بيكشف الثغرات (اتصال وأدوار ومخزون) قبل الأزمة الحقيقية.",
     "qEn": "The emergency plan is tested because:",
     "optionsEn": [
      "testing takes up time",
@@ -4128,7 +4128,7 @@
      "management likes the meetings",
      "testing reveals the gaps before the crisis"
     ],
-    "whyEn": "An untested plan is unknown."
+    "whyEn": "An untested plan is an unknown one. The drill exposes the gaps in communication, roles and stock before the real emergency does."
    },
    {
     "q": "أي مما يلي ليس تخطيطًا:",
@@ -4139,7 +4139,7 @@
      "خطة طوارئ للكوارث"
     ],
     "answer": 2,
-    "why": "التخطيط يحدد أولويات.",
+    "why": "قائمة أمنيات بلا أولويات مش خطة؛ التخطيط بيرتب أولويات ويحدد موارد وزمن لكل خطوة.",
     "qEn": "Which of the following is not planning?",
     "optionsEn": [
      "A stock plan for supplies",
@@ -4147,7 +4147,7 @@
      "a wish list with no priorities",
      "An emergency plan for disasters"
     ],
-    "whyEn": "Planning defines priorities."
+    "whyEn": "A wish list with no priorities is not a plan. Planning ranks priorities and assigns resources and time to each step."
    },
    {
     "q": "مشاركة الفريق في وضع الخطة:",
@@ -4158,7 +4158,7 @@
      "تزيد التكلفة دائمًا"
     ],
     "answer": 0,
-    "why": "من شارك يتحمل المسؤولية.",
+    "why": "اللي شارك في وضع الخطة بيتحمل مسؤولية تنفيذها، فالمشاركة بتسهل التنفيذ مش بتعطله.",
     "qEn": "The participation of the team in setting the plan:",
     "optionsEn": [
      "makes execution easier",
@@ -4166,7 +4166,7 @@
      "cancels responsibility",
      "always increases the cost"
     ],
-    "whyEn": "Whoever took part bears the responsibility."
+    "whyEn": "People who helped write the plan carry its execution, so participation makes implementation easier rather than slowing it."
    },
    {
     "q": "مؤشر معدل الإشغال يقيس:",
@@ -4177,7 +4177,7 @@
      "رضا الفريق"
     ],
     "answer": 1,
-    "why": "مؤشر استخدام.",
+    "why": "معدل الإشغال بيقيس استخدام الأسرّة: المشغولة على المتاحة في فترة، وهو مؤشر تشغيل مش جودة.",
     "qEn": "The occupancy rate indicator measures:",
     "optionsEn": [
      "the number of the doctors",
@@ -4185,7 +4185,7 @@
      "the quality of the sterilisation",
      "the satisfaction of the team"
     ],
-    "whyEn": "An indicator of use."
+    "whyEn": "The occupancy rate measures bed use: beds occupied over beds available in a period. It is an operating measure, not a quality one."
    },
    {
     "q": "الخطة الجيدة تتميز بـ:",
@@ -4196,7 +4196,7 @@
      "الطول وتفصيل كل شيء"
     ],
     "answer": 2,
-    "why": "تتعدل مع المعطيات.",
+    "why": "الخطة الجيدة مرنة وبتتراجع دوريًا مع تغير المعطيات؛ الثبات المطلق والسرية عن العاملين بيعطلوها.",
     "qEn": "The good plan is marked by:",
     "optionsEn": [
      "Absolute stability with no review",
@@ -4204,7 +4204,7 @@
      "flexibility and review",
      "Length and detailing everything"
     ],
-    "whyEn": "It is adjusted with the data."
+    "whyEn": "A good plan is flexible and reviewed as conditions change. Absolute rigidity and keeping it from the staff are what break it."
    },
    {
     "q": "حد إعادة الطلب في المخزون يعني:",
@@ -4215,7 +4215,7 @@
      "اسم المورد المعتمد"
     ],
     "answer": 0,
-    "why": "يمنع النفاد.",
+    "why": "حد إعادة الطلب هو الكمية اللي لما المخزون يوصلها بنطلب تاني، عشان ما ننفدش قبل وصول الطلب.",
     "qEn": "The reorder point in the stock means:",
     "optionsEn": [
      "the quantity at which more is ordered",
@@ -4223,7 +4223,7 @@
      "The price of the item when buying",
      "The name of the approved supplier"
     ],
-    "whyEn": "It prevents the running out."
+    "whyEn": "The reorder level is the quantity at which a new order is placed, so the stock does not run out before the order arrives."
    },
    {
     "q": "ربط الخطة بالميزانية ضروري لأن:",
@@ -4234,7 +4234,7 @@
      "الموارد محدودة"
     ],
     "answer": 3,
-    "why": "خطة بلا تمويل تبقى ورقًا.",
+    "why": "الموارد محدودة، فالخطة لازم تتقيد بالميزانية المتاحة؛ خطة بلا تمويل تبقى ورق.",
     "qEn": "Linking the plan with the budget is necessary because:",
     "optionsEn": [
      "the budget is not read",
@@ -4242,7 +4242,7 @@
      "the law forbids otherwise",
      "the resources are limited"
     ],
-    "whyEn": "A plan with no funding stays paper."
+    "whyEn": "Resources are limited, so the plan has to fit the budget available. A plan with no funding is paper."
    },
    {
     "q": "حرف M في SMART معناه:",
@@ -5403,7 +5403,7 @@
      "يلغي المسؤولية"
     ],
     "answer": 0,
-    "why": "له نتائج أيضًا.",
+    "why": "التأجيل قرار بعدم الفعل، وله نتائج ومسؤولية زي أي قرار؛ مش معناه إن مفيش قرار اتخذ.",
     "qEn": "Postponement in the administrative decision:",
     "optionsEn": [
      "a decision not to act",
@@ -5411,7 +5411,7 @@
      "solves the problem",
      "cancels the responsibility"
     ],
-    "whyEn": "It also has results."
+    "whyEn": "Deferring is a decision not to act, and it carries consequences and responsibility like any other decision."
    },
    {
     "q": "قرار طلب مخزون وصل للحد الأدنى:",
@@ -5422,7 +5422,7 @@
      "أزمة"
     ],
     "answer": 2,
-    "why": "متكرر بإجراء ثابت.",
+    "why": "طلب مخزون عند الحد الأدنى قرار مبرمج: متكرر وليه إجراء ثابت معروف؛ غير المبرمج بيخص موقف جديد.",
     "qEn": "The decision to request stock that reached the minimum limit:",
     "optionsEn": [
      "non-programmed",
@@ -5430,7 +5430,7 @@
      "programmed",
      "a crisis"
     ],
-    "whyEn": "Repeated with a fixed procedure."
+    "whyEn": "Ordering stock at the reorder level is programmed: it repeats and has a fixed procedure. Non-programmed decisions cover new situations."
    },
    {
     "q": "أول خطوة في حل المشكلة:",
@@ -5441,7 +5441,7 @@
      "تغيير الفريق المسؤول"
     ],
     "answer": 1,
-    "why": "قبل البحث عن الحل.",
+    "why": "أول خطوة تحديد المشكلة الحقيقية؛ اختيار الحل قبل فهم المشكلة بيعالج عَرَض مش سبب.",
     "qEn": "The first step in solving the problem:",
     "optionsEn": [
      "Choosing the solution before understanding the problem",
@@ -5449,7 +5449,7 @@
      "Buying a new machine for the problem",
      "Changing the team in charge"
     ],
-    "whyEn": "Before searching for the solution."
+    "whyEn": "The first step is defining the real problem. Choosing a solution before understanding it treats a symptom rather than the cause."
    },
    {
     "q": "معالجة العَرَض:",
@@ -5460,7 +5460,7 @@
      "تعيد المشكلة"
     ],
     "answer": 3,
-    "why": "السبب يبقى.",
+    "why": "معالجة العَرَض بتخفي المشكلة فترة لكن السبب بيفضل، فالمشكلة ترجع تاني؛ الحل لازم يمس السبب الجذري.",
     "qEn": "Treating the symptom:",
     "optionsEn": [
      "solves the cause",
@@ -5468,7 +5468,7 @@
      "cancels the need for the follow-up",
      "brings the problem back"
     ],
-    "whyEn": "The cause remains."
+    "whyEn": "Treating the symptom hides the problem for a while, but the cause is untouched and the problem returns. The fix has to reach the root cause."
    },
    {
     "q": "مبدأ باريتو يعني:",
@@ -5479,7 +5479,7 @@
      "التكلفة تحدد القرار"
     ],
     "answer": 1,
-    "why": "تركيز الجهد.",
+    "why": "باريتو: قليل من الأسباب بينتج معظم الأثر، فتركيز الجهد على الأهم بيدي أعلى عائد.",
     "qEn": "The Pareto principle means:",
     "optionsEn": [
      "all the causes are equal",
@@ -5487,7 +5487,7 @@
      "the majority votes",
      "the cost defines the decision"
     ],
-    "whyEn": "Concentration of the effort."
+    "whyEn": "Pareto: a few causes produce most of the effect, so putting effort on those few gives the largest return."
    },
    {
     "q": "العصف الذهني في مرحلته الأولى:",
@@ -5498,7 +5498,7 @@
      "توليد بلا نقد"
     ],
     "answer": 3,
-    "why": "النقد المبكر يقتل الأفكار.",
+    "why": "في العصف الذهني المرحلة الأولى توليد أفكار بلا نقد، لأن النقد المبكر بيقتل الأفكار؛ التقييم مرحلة تانية.",
     "qEn": "Brainstorming in its first stage:",
     "optionsEn": [
      "we criticise every idea",
@@ -5506,7 +5506,7 @@
      "calculating the cost",
      "generating with no criticism"
     ],
-    "whyEn": "Early criticism kills the ideas."
+    "whyEn": "In brainstorming the first phase generates ideas without criticism, because early criticism kills them. Evaluation is a separate later phase."
    },
    {
     "q": "المشاركة في القرار تزيد:",
@@ -5517,7 +5517,7 @@
      "الغموض"
     ],
     "answer": 0,
-    "why": "من شارك ينفذ بجدية.",
+    "why": "المشاركة في القرار بتزود قبول التنفيذ لأن اللي شارك بيدافع عن القرار؛ مش بتزود التكلفة ولا المخاطر.",
     "qEn": "Participation in the decision increases:",
     "optionsEn": [
      "the acceptance of the execution",
@@ -5525,7 +5525,7 @@
      "the risks",
      "the ambiguity"
     ],
-    "whyEn": "Whoever took part executes seriously."
+    "whyEn": "Involvement raises acceptance at implementation because the people who took part defend the decision. It does not raise cost or risk."
    },
    {
     "q": "قرار يمس الفريق ويُتخذ بلا مشاركة ينتج:",
@@ -5536,7 +5536,7 @@
      "تقليل الشكاوى"
     ],
     "answer": 2,
-    "why": "مشكلة تنفيذ لا قرار.",
+    "why": "قرار يمس الفريق من غير مشاركة بيلاقي مقاومة في التنفيذ، فالمشكلة في التنفيذ مش في القرار نفسه.",
     "qEn": "A decision that touches the team and is taken with no participation produces:",
     "optionsEn": [
      "always greater speed",
@@ -5544,7 +5544,7 @@
      "resistance in the execution",
      "fewer complaints"
     ],
-    "whyEn": "A problem of execution, not of decision."
+    "whyEn": "A decision that affects the team and is taken without them meets resistance at implementation. The failure is in execution, not in the choice."
    },
    {
     "q": "البحث عن المعلومات التي تؤكد القرار المفضل:",
@@ -5555,7 +5555,7 @@
      "تحيز التأكيد"
     ],
     "answer": 3,
-    "why": "يجعل القرار يبدو مدروسًا.",
+    "why": "البحث عن المعلومات اللي تأكد القرار المفضل هو تحيز التأكيد، وبيخلي القرار يبان مدروس وهو مش كذلك.",
     "qEn": "Searching for the information that confirms the preferred decision:",
     "optionsEn": [
      "complete rationality",
@@ -5563,7 +5563,7 @@
      "participation",
      "confirmation bias"
     ],
-    "whyEn": "It makes the decision look well studied."
+    "whyEn": "Looking only for information that confirms the preferred option is confirmation bias: it makes the decision look examined when it was not."
    },
    {
     "q": "قرار في أزمة يحتاج قبل الأزمة:",
@@ -5574,7 +5574,7 @@
      "تصويتًا"
     ],
     "answer": 2,
-    "why": "من يقرر يجب أن يكون معلومًا.",
+    "why": "في الأزمة لازم تكون الصلاحية معروفة قبل الأزمة: مين بيقرر وإلى أي حد، لأن وقت الأزمة مش وقت اتفاق.",
     "qEn": "A decision in a crisis needs, before the crisis:",
     "optionsEn": [
      "a bigger budget",
@@ -5582,7 +5582,7 @@
      "a known authority",
      "a vote"
     ],
-    "whyEn": "Whoever decides must be known."
+    "whyEn": "For a crisis the authority has to be settled before it: who decides and how far. A crisis is not the moment to agree on that."
    },
    {
     "q": "تقييم البدائل يحتاج:",
@@ -5593,7 +5593,7 @@
      "عدد الأصوات"
     ],
     "answer": 0,
-    "why": "وإلا صار القرار عاطفيًا.",
+    "why": "تقييم البدائل محتاج معايير معلنة قبل المقارنة، وإلا القرار يبقى عاطفيًا أو حسب الأقدم.",
     "qEn": "Evaluating the alternatives needs:",
     "optionsEn": [
      "announced criteria",
@@ -5601,7 +5601,7 @@
      "the purchase price only",
      "the number of the votes"
     ],
-    "whyEn": "Otherwise the decision becomes emotional."
+    "whyEn": "Comparing alternatives needs criteria stated in advance. Without them the choice turns on emotion or seniority."
    },
    {
     "q": "تكلفة الفرصة البديلة تعني:",
@@ -5612,7 +5612,7 @@
      "الصيانة السنوية للجهاز"
     ],
     "answer": 1,
-    "why": "كل اختيار يلغي غيره.",
+    "why": "تكلفة الفرصة البديلة هي اللي بنخسره لما نختار بديل بدل التاني؛ مش سعر الشراء المدفوع.",
     "qEn": "The opportunity cost means:",
     "optionsEn": [
      "The purchase price paid",
@@ -5620,7 +5620,7 @@
      "The tax on the purchase",
      "The yearly maintenance of the machine"
     ],
-    "whyEn": "Every choice cancels another."
+    "whyEn": "Opportunity cost is what is given up by choosing one alternative over another, not the price paid."
    },
    {
     "q": "قرار شراء جهاز يحتاج إضافة:",
@@ -5631,7 +5631,7 @@
      "لون الجهاز وشكله"
     ],
     "answer": 2,
-    "why": "التكلفة الكاملة.",
+    "why": "قرار شراء جهاز لازم يشمل الصيانة والتدريب والتشغيل، لأن دي التكلفة الكاملة على مدى سنين.",
     "qEn": "The decision to buy a device needs, in addition:",
     "optionsEn": [
      "The price only, with no other item",
@@ -5639,7 +5639,7 @@
      "the maintenance and the training and the operation",
      "The machine's colour and look"
     ],
-    "whyEn": "The full cost."
+    "whyEn": "An equipment purchase must include maintenance, training and running costs, because that is the full cost over the years."
    },
    {
     "q": "توثيق القرار وسببه يفيد في:",
@@ -5650,7 +5650,7 @@
      "تجنب المتابعة"
     ],
     "answer": 0,
-    "why": "يسمح بمراجعة النتائج.",
+    "why": "توثيق القرار وسببه بيفيد في التعلم والمساءلة: بعد ما تظهر النتائج نراجع ليه اتخذناه.",
     "qEn": "Documenting the decision and its reason is useful in:",
     "optionsEn": [
      "learning and accountability",
@@ -5658,7 +5658,7 @@
      "increasing the time only",
      "avoiding the follow-up"
     ],
-    "whyEn": "It allows the review of the results."
+    "whyEn": "Recording the decision and its reason serves learning and accountability: once results appear, the reasoning can be reviewed."
    },
    {
     "q": "ترتيب قائمة الانتظار يجب أن يقوم على:",
@@ -5669,7 +5669,7 @@
      "الحاجة الطبية والزمن"
     ],
     "answer": 3,
-    "why": "عدالة توزيع الموارد.",
+    "why": "ترتيب قائمة الانتظار لازم يقوم على الحاجة الطبية والزمن، عشان عدالة توزيع الموارد؛ الدفع والمعرفة الشخصية مش معيار.",
     "qEn": "Ordering the waiting list must be based on:",
     "optionsEn": [
      "A personal acquaintance with the patient",
@@ -5677,7 +5677,7 @@
      "The patient's ability to pay",
      "the medical need and the time"
     ],
-    "whyEn": "Fairness in the distribution of the resources."
+    "whyEn": "The waiting list has to be ordered by medical need and time, for fair allocation of resources. Ability to pay or personal acquaintance is not a criterion."
    }
   ],
   "essays": [
@@ -6888,7 +6888,7 @@
      "التقرير السنوي"
     ],
     "answer": 0,
-    "why": "تتحدث عن الوظيفة لا الشخص.",
+    "why": "الوصف الوظيفي بيتكلم عن الوظيفة: مهامها ومسؤولياتها؛ مواصفات شاغل الوظيفة بتتكلم عن الشخص ومؤهلاته.",
     "qEn": "The document that defines the tasks of the job and its responsibilities:",
     "optionsEn": [
      "the job description",
@@ -6896,7 +6896,7 @@
      "the contract only",
      "the annual report"
     ],
-    "whyEn": "It speaks about the job, not the person."
+    "whyEn": "The job description describes the job: its tasks and responsibilities. The job specification describes the person and the qualifications required."
    },
    {
     "q": "مواصفات شاغل الوظيفة تحدد:",
@@ -6907,7 +6907,7 @@
      "سياسة الأجور"
     ],
     "answer": 2,
-    "why": "صفات الشخص المطلوب.",
+    "why": "مواصفات شاغل الوظيفة بتحدد المؤهلات والمهارات والخبرة المطلوبة في الشخص، مش مهام الوظيفة نفسها.",
     "qEn": "The specifications of the job holder define:",
     "optionsEn": [
      "the tasks of the job",
@@ -6915,7 +6915,7 @@
      "the qualifications and the skills of the person",
      "the wage policy"
     ],
-    "whyEn": "The qualities of the required person."
+    "whyEn": "The job specification sets the qualifications, skills and experience the person must have, not the tasks of the job."
    },
    {
     "q": "التدريب يهدف إلى:",
@@ -6926,7 +6926,7 @@
      "زيادة الرواتب"
     ],
     "answer": 1,
-    "why": "والتطوير للمستقبل.",
+    "why": "التدريب بيرفع أداء المهمة الحالية؛ التطوير بيهيئ الموظف لمهام مستقبلية.",
     "qEn": "Training aims at:",
     "optionsEn": [
      "preparing for future tasks",
@@ -6934,7 +6934,7 @@
      "changing the structure",
      "increasing the salaries"
     ],
-    "whyEn": "And development is for the future."
+    "whyEn": "Training improves performance in the current job. Development prepares the employee for future roles."
    },
    {
     "q": "التأهيل الأولي للموظف الجديد:",
@@ -6945,7 +6945,7 @@
      "يمنع أخطاء الأسبوع الأول"
     ],
     "answer": 3,
-    "why": "تعريف بالمكان والسياسات.",
+    "why": "التأهيل الأولي بيعرّف الموظف بالمكان والسياسات والأدوار، فبيمنع أخطاء الأسبوع الأول؛ مش إجراء شكلي.",
     "qEn": "The initial orientation of the new employee:",
     "optionsEn": [
      "a formal procedure",
@@ -6953,7 +6953,7 @@
      "cancels the need for training",
      "prevents the errors of the first week"
     ],
-    "whyEn": "An introduction to the place and the policies."
+    "whyEn": "Orientation introduces the new employee to the place, the policies and the roles, which prevents first-week mistakes. It is not a formality."
    },
    {
     "q": "تقييم الأداء العادل يشترط:",
@@ -6964,7 +6964,7 @@
      "مساواة شكلية بين الجميع"
     ],
     "answer": 1,
-    "why": "وإلا صار ظلمًا.",
+    "why": "التقييم العادل محتاج معيار معلن مسبقًا، وإلا يبقى رأيًا شخصيًا وظلمًا.",
     "qEn": "A fair performance evaluation requires:",
     "optionsEn": [
      "the opinion of the manager alone",
@@ -6972,7 +6972,7 @@
      "judging the last week",
      "a formal equality between all"
     ],
-    "whyEn": "Otherwise it becomes injustice."
+    "whyEn": "Fair appraisal needs a standard declared in advance. Without one it is personal opinion and unfair."
    },
    {
     "q": "المساواة الشكلية في التقييم:",
@@ -6983,7 +6983,7 @@
      "لا تميز بين مجتهد ومقصر"
     ],
     "answer": 3,
-    "why": "خطأ تقييم شائع.",
+    "why": "المساواة الشكلية بتدي نفس التقييم للجميع، فمش بتفرق بين مجتهد ومقصر، وده ظلم مش عدل.",
     "qEn": "Formal equality in the evaluation:",
     "optionsEn": [
      "Absolute fairness in every case",
@@ -6991,7 +6991,7 @@
      "It measures the quality of the work delivered",
      "does not distinguish between the diligent and the negligent"
     ],
-    "whyEn": "A common error of evaluation."
+    "whyEn": "Formal equality gives everyone the same rating, so it cannot tell the hard worker from the negligent one. That is injustice, not fairness."
    },
    {
     "q": "من أسباب دوران العمل:",
@@ -7002,7 +7002,7 @@
      "العدالة في الأجور"
     ],
     "answer": 0,
-    "why": "الناس تترك المدير.",
+    "why": "الناس بتسيب المدير مش المكان: ضعف التقدير وسوء الإدارة من أهم أسباب دوران العمل.",
     "qEn": "Among the causes of turnover:",
     "optionsEn": [
      "the weak appreciation and the bad management",
@@ -7010,7 +7010,7 @@
      "the clarity of the tasks",
      "the fairness in the wages"
     ],
-    "whyEn": "People leave the manager."
+    "whyEn": "People leave the manager more than the place: poor recognition and bad management are among the main causes of turnover."
    },
    {
     "q": "الحوافز المرتبطة بعدد الإجراءات وحدها:",
@@ -7021,7 +7021,7 @@
      "تقلل التكلفة"
     ],
     "answer": 2,
-    "why": "السرعة على حساب الجودة.",
+    "why": "الحوافز على عدد الإجراءات لوحدها بتدفع للسرعة على حساب الجودة، فممكن تضر بالجودة.",
     "qEn": "The incentives linked to the number of the procedures alone:",
     "optionsEn": [
      "guarantee the quality",
@@ -7029,7 +7029,7 @@
      "may harm the quality",
      "reduce the cost"
     ],
-    "whyEn": "Speed at the expense of quality."
+    "whyEn": "Incentives tied to the number of procedures alone push for speed at the expense of quality, so they can damage quality."
    },
    {
     "q": "ثقافة الإبلاغ عن الحوادث تحتاج:",
@@ -7040,7 +7040,7 @@
      "بيئة بلا عقاب على الإبلاغ"
     ],
     "answer": 3,
-    "why": "لتتعلم المنظمة.",
+    "why": "الإبلاغ بلا خوف هو اللي بيخلي المنظمة تتعلم؛ العقاب على الإبلاغ بيخفي الحوادث ويضيع الدروس.",
     "qEn": "The culture of reporting the incidents needs:",
     "optionsEn": [
      "A strict penalty for anyone who reports",
@@ -7048,7 +7048,7 @@
      "Cancelling training to save time",
      "an environment with no punishment for reporting"
     ],
-    "whyEn": "So that the organisation learns."
+    "whyEn": "Reporting without fear is what lets the organisation learn. Punishing the reporter hides incidents and loses the lessons."
    },
    {
     "q": "أول خطوة في تخطيط القوى العاملة:",
@@ -7059,7 +7059,7 @@
      "تحديد الرواتب"
     ],
     "answer": 2,
-    "why": "قبل الوصف والاستقطاب.",
+    "why": "أول خطوة في تخطيط القوى العاملة تحليل العمل: إيه المهام والمسؤوليات، وبعدها الوصف والاستقطاب.",
     "qEn": "The first step in workforce planning:",
     "optionsEn": [
      "publishing an advertisement",
@@ -7067,7 +7067,7 @@
      "job analysis",
      "defining the salaries"
     ],
-    "whyEn": "Before the description and the recruitment."
+    "whyEn": "Workforce planning starts with job analysis: what the tasks and responsibilities are. Description and recruitment come after."
    },
    {
     "q": "الاستقطاب الداخلي:",
@@ -7078,7 +7078,7 @@
      "يمنع الترقية"
     ],
     "answer": 0,
-    "why": "فرصة نمو داخلية.",
+    "why": "الاستقطاب الداخلي بيحفز العاملين لأنه بيدي فرصة ترقي ونمو جوه المنظمة.",
     "qEn": "Internal recruitment:",
     "optionsEn": [
      "motivates the workers",
@@ -7086,7 +7086,7 @@
      "always increases the cost",
      "prevents promotion"
     ],
-    "whyEn": "An opportunity of internal growth."
+    "whyEn": "Internal recruitment motivates staff because it offers a route to promotion and growth inside the organisation."
    },
    {
     "q": "إصابة وخز بالإبرة تحتاج:",
@@ -7097,7 +7097,7 @@
      "إنهاء خدمة العامل فورًا"
     ],
     "answer": 1,
-    "why": "سلامة مهنية وتوثيق.",
+    "why": "وخز الإبرة حادث لازم يتوثق ويتابع طبيًا (تحاليل ومتابعة)، في إطار سلامة مهنية مش عقاب.",
     "qEn": "A needle stick injury needs:",
     "optionsEn": [
      "Hiding the incident from management",
@@ -7105,7 +7105,7 @@
      "Punishing the worker who was injured",
      "Ending the worker's service at once"
     ],
-    "whyEn": "Occupational safety and documentation."
+    "whyEn": "A needlestick is an incident that must be recorded and followed medically with tests and follow-up, as occupational safety, not as punishment."
    },
    {
     "q": "معوقات العمل الجماعي تشمل:",
@@ -7116,7 +7116,7 @@
      "تواصل منتظم"
     ],
     "answer": 2,
-    "why": "يُضعف التكامل.",
+    "why": "الصراع على الصلاحيات بيكسر التكامل بين أعضاء الفريق؛ وضوح الأدوار والهدف المشترك هما اللي بيقووه.",
     "qEn": "The obstacles to teamwork include:",
     "optionsEn": [
      "the clarity of the roles",
@@ -7124,7 +7124,7 @@
      "the conflict over the authorities",
      "regular communication"
     ],
-    "whyEn": "It weakens the integration."
+    "whyEn": "A fight over authority breaks the team's integration. Clear roles and a shared goal are what hold it together."
    },
    {
     "q": "الاحتفاظ بالكفاءات أرخص من:",
@@ -7135,7 +7135,7 @@
      "التدريب المستمر"
     ],
     "answer": 0,
-    "why": "تكلفة الاستبدال عالية.",
+    "why": "الاحتفاظ بالكفاءات أرخص من البحث عن بديل وتدريبه، لأن تكلفة الاستبدال وقت وتدريب وأخطاء في البداية.",
     "qEn": "Retaining the competencies is cheaper than:",
     "optionsEn": [
      "searching for a replacement and training him",
@@ -7143,7 +7143,7 @@
      "improving the environment",
      "continuous training"
     ],
-    "whyEn": "The cost of replacement is high."
+    "whyEn": "Keeping good staff is cheaper than finding and training a replacement, because replacement costs time, training and early mistakes."
    },
    {
     "q": "التحفيز غير المالي يشمل:",
@@ -7154,7 +7154,7 @@
      "التقدير وفرص التعلم"
     ],
     "answer": 3,
-    "why": "المعنى والنمو يحفزان.",
+    "why": "التحفيز غير المالي هو التقدير وفرص التعلم والمسؤولية؛ الراتب والبدلات والمكافأة مالي.",
     "qEn": "Non-financial motivation includes:",
     "optionsEn": [
      "the salary only",
@@ -7162,7 +7162,7 @@
      "the annual bonus only",
      "the appreciation and the opportunities of learning"
     ],
-    "whyEn": "Meaning and growth motivate."
+    "whyEn": "Non-financial motivation is recognition, learning opportunities and responsibility. Salary, allowances and bonuses are financial."
    },
    {
     "q": "مكونات الاحتراق الوظيفي الثلاثة هي:",
@@ -8447,7 +8447,7 @@
      "ورق فقط في الملفات"
     ],
     "answer": 0,
-    "why": "النظام أوسع من البرنامج.",
+    "why": "نظام المعلومات الصحية أوسع من البرنامج: بيانات وأجهزة وأفراد وسياسات وإجراءات بتشتغل مع بعض.",
     "qEn": "The health information system includes:",
     "optionsEn": [
      "data and devices and people and policies",
@@ -8455,7 +8455,7 @@
      "A computer only in the office",
      "Paper only in the files"
     ],
-    "whyEn": "The system is wider than the programme."
+    "whyEn": "A health information system is wider than software: data, hardware, people, policies and procedures working together."
    },
    {
     "q": "أهم ميزة للملف الإلكتروني في السلامة:",
@@ -8466,7 +8466,7 @@
      "سرعته في طباعة التقارير"
     ],
     "answer": 2,
-    "why": "دعم القرار السريري.",
+    "why": "أهم ميزة للملف الإلكتروني في السلامة هي التنبيهات عند الحساسية والتعارض الدوائي، وده دعم قرار سريري.",
     "qEn": "The most important feature of the electronic record in safety:",
     "optionsEn": [
      "Its large size in storage",
@@ -8474,7 +8474,7 @@
      "the alerts at the allergy and the interaction",
      "Its speed in printing reports"
     ],
-    "whyEn": "Support of the clinical decision."
+    "whyEn": "The electronic record's main safety gain is alerts on allergy and drug interaction, which is clinical decision support."
    },
    {
     "q": "أقل صلاحية ممكنة تعني:",
@@ -8485,7 +8485,7 @@
      "إلغاء كلمات المرور"
     ],
     "answer": 1,
-    "why": "مبدأ أمني أساسي.",
+    "why": "أقل صلاحية ممكنة معناها إن كل مستخدم ياخد أقل وصول يكفي شغله، مش منع كل الوصول.",
     "qEn": "The least possible authority means:",
     "optionsEn": [
      "preventing all access",
@@ -8493,7 +8493,7 @@
      "giving all the authorities",
      "cancelling the passwords"
     ],
-    "whyEn": "A basic security principle."
+    "whyEn": "Least privilege means each user gets the smallest access that does their job, not that access is refused altogether."
    },
    {
     "q": "النسخ الاحتياطي الموثوق:",
@@ -8504,7 +8504,7 @@
      "يُختبر استعادته"
     ],
     "answer": 3,
-    "why": "الاختبار يثبت جدواه.",
+    "why": "النسخ الاحتياطي الموثوق هو اللي بنختبر استعادته؛ نسخة مااتجربتش مش مضمونة.",
     "qEn": "The reliable backup:",
     "optionsEn": [
      "is kept on the device itself",
@@ -8512,7 +8512,7 @@
      "is cancelled at the crowding",
      "has its restoration tested"
     ],
-    "whyEn": "The test proves its feasibility."
+    "whyEn": "A backup is only trustworthy once its restore has been tested. An untested copy is not known to work."
    },
    {
     "q": "معايير جودة البيانات تشمل:",
@@ -8542,7 +8542,7 @@
      "عدم تكامل النظم"
     ],
     "answer": 3,
-    "why": "النتيجة لا تظهر في الملف.",
+    "why": "تكرار الفحوص سببه الأساسي عدم تكامل النظم، فالنتيجة اللي عملها طبيب مش ظاهرة للطبيب التاني.",
     "qEn": "The repetition of the investigations is often caused by:",
     "optionsEn": [
      "the large number of the doctors only",
@@ -8550,7 +8550,7 @@
      "the fewness of the patients",
      "the lack of integration of the systems"
     ],
-    "whyEn": "The result does not appear in the file."
+    "whyEn": "Duplicate testing mostly comes from systems that do not integrate: a result one doctor ordered is not visible to the next."
    },
    {
     "q": "التنبيهات الكثيرة غير المهمة تؤدي إلى:",
@@ -8561,7 +8561,7 @@
      "إلغاء الحاجة للتدريب"
     ],
     "answer": 0,
-    "why": "إنهاك التنبيه.",
+    "why": "التنبيهات الكتير غير المهمة بتعمل إنهاك تنبيه، فالناس تتجاهل كل التنبيهات حتى المهم منها.",
     "qEn": "The many unimportant alerts lead to:",
     "optionsEn": [
      "ignoring all the alerts",
@@ -8569,7 +8569,7 @@
      "improving the quality",
      "cancelling the need for training"
     ],
-    "whyEn": "Alert fatigue."
+    "whyEn": "Too many unimportant alerts cause alert fatigue: people start ignoring all of them, including the important ones."
    },
    {
     "q": "الموافقة المستنيرة في الملف:",
@@ -8580,7 +8580,7 @@
      "تُسجل شفويًا فقط"
     ],
     "answer": 2,
-    "why": "دليل مهني وقانوني.",
+    "why": "الموافقة المستنيرة بتتوثق بتاريخها في الملف، وده دليل مهني وقانوني مش حاجة تتذكر شفويًا.",
     "qEn": "The informed consent in the record:",
     "optionsEn": [
      "is left to the memory",
@@ -8588,7 +8588,7 @@
      "is documented with its date",
      "is recorded verbally only"
     ],
-    "whyEn": "A professional and legal proof."
+    "whyEn": "Informed consent is documented with its date in the record. That is professional and legal evidence, not something to recall from memory."
    },
    {
     "q": "أضعف حلقة في أمن المعلومات:",
@@ -8599,7 +8599,7 @@
      "سلوك المستخدم"
     ],
     "answer": 3,
-    "why": "كلمة مرور مشتركة مثلًا.",
+    "why": "أضعف حلقة في أمن المعلومات هي المستخدم: كلمة مرور مشتركة أو تسليم بيانات؛ الجهاز والشبكة أقل خطرًا منها.",
     "qEn": "The weakest link in the information security:",
     "optionsEn": [
      "the device",
@@ -8607,7 +8607,7 @@
      "the programme",
      "the behaviour of the user"
     ],
-    "whyEn": "A shared password for example."
+    "whyEn": "The weakest link in information security is the user: a shared password or handing over data. Hardware and network come second."
    },
    {
     "q": "الأرشفة والإتلاف يخضعان لـ:",
@@ -8618,7 +8618,7 @@
      "عدد المرضى في القسم"
     ],
     "answer": 2,
-    "why": "التزام قانوني وأخلاقي.",
+    "why": "الأرشفة والإتلاف بيحكمهم القانون: مدة حفظ محددة وإتلاف آمن بعدها، مش رأي الموظف.",
     "qEn": "The archiving and the destruction are subject to:",
     "optionsEn": [
      "The opinion of the staff member in charge",
@@ -8626,7 +8626,7 @@
      "the period defined by the law",
      "The number of patients in the department"
     ],
-    "whyEn": "A legal and ethical obligation."
+    "whyEn": "Archiving and disposal are governed by law: a defined retention period and secure destruction after it, not an employee's preference."
    },
    {
     "q": "التطبيق التدريجي للنظام:",
@@ -8637,7 +8637,7 @@
      "يُلغي الحاجة للاختبار"
     ],
     "answer": 0,
-    "why": "البدء بقسم ثم التوسع.",
+    "why": "التطبيق التدريجي (قسم واحد الأول) بيقلل المخاطر ويسمح بتصحيح المشاكل قبل التوسع.",
     "qEn": "The gradual application of the system:",
     "optionsEn": [
      "reduces the risks",
@@ -8645,7 +8645,7 @@
      "prevents the training",
      "cancels the need for testing"
     ],
-    "whyEn": "Starting with one department and then expanding."
+    "whyEn": "A phased rollout, one department first, lowers risk and lets problems be fixed before the system spreads."
    },
    {
     "q": "سجل الوصول إلى الملف يفيد في:",
@@ -8656,7 +8656,7 @@
      "إلغاء الصلاحيات"
     ],
     "answer": 1,
-    "why": "مساءلة وحماية.",
+    "why": "سجل الوصول بيكشف مين فتح الملف وإمتى، فبيكشف الاستخدام غير المبرر ويحمي الخصوصية.",
     "qEn": "The log of the access to the record is useful in:",
     "optionsEn": [
      "increasing the speed of the device",
@@ -8664,7 +8664,7 @@
      "reducing the cost",
      "cancelling the authorities"
     ],
-    "whyEn": "Accountability and protection."
+    "whyEn": "The access log shows who opened the record and when, which reveals unjustified use and protects privacy."
    },
    {
     "q": "التقرير الإداري الجيد:",
@@ -8675,7 +8675,7 @@
      "يُكتب مرة واحدة"
     ],
     "answer": 2,
-    "why": "مركز على قرار.",
+    "why": "التقرير الإداري الجيد بيجاوب عن سؤال محدد ويساعد على قرار؛ مش كل حاجة بلا هدف.",
     "qEn": "The good administrative report:",
     "optionsEn": [
      "shows everything with no aim",
@@ -8683,7 +8683,7 @@
      "answers a defined question",
      "is written once"
     ],
-    "whyEn": "Centred on a decision."
+    "whyEn": "A good management report answers one specific question and supports a decision. It is not everything at once with no purpose."
    },
    {
     "q": "ترحيل البيانات القديمة يحتاج:",
@@ -8694,7 +8694,7 @@
      "تأجيلًا دائمًا"
     ],
     "answer": 0,
-    "why": "نقل الأخطاء يمنحها ثقة زائفة.",
+    "why": "ترحيل البيانات القديمة محتاج تدقيق، لأن نقل الأخطاء بيديها ثقة زائفة في النظام الجديد.",
     "qEn": "Migrating the old data needs:",
     "optionsEn": [
      "auditing",
@@ -8702,7 +8702,7 @@
      "a complete deletion",
      "a permanent postponement"
     ],
-    "whyEn": "Transferring the errors grants them a false confidence."
+    "whyEn": "Migrating old data needs auditing, because carrying the errors over gives them false credibility in the new system."
    },
    {
     "q": "مقاومة الفريق للنظام الجديد تقل بـ:",
@@ -8713,7 +8713,7 @@
      "المشاركة والتدريب"
     ],
     "answer": 3,
-    "why": "المشاركة تزيد القبول.",
+    "why": "المشاركة والتدريب بيقللوا المقاومة لأن الفريق يفهم الفايدة ويشارك في التطبيق؛ الإلزام بلا شرح بيزودها.",
     "qEn": "The resistance of the team to the new system decreases with:",
     "optionsEn": [
      "obligation with no explanation",
@@ -8721,7 +8721,7 @@
      "reducing the technical support",
      "participation and training"
     ],
-    "whyEn": "Participation increases the acceptance."
+    "whyEn": "Participation and training reduce resistance because the team sees the benefit and takes part in the rollout. Imposing it unexplained increases resistance."
    },
    {
     "q": "الفرق الأساسي بين EHR وEMR إن:",
@@ -9972,7 +9972,7 @@
      "حجم المبنى ومساحته"
     ],
     "answer": 0,
-    "why": "ستة أبعاد متوازنة.",
+    "why": "أبعاد الجودة ستة: السلامة والفعالية والتوقيت والكفاءة والعدالة ومحورية المريض؛ السعر والشكل مش أبعاد جودة.",
     "qEn": "The dimensions of quality include:",
     "optionsEn": [
      "safety and effectiveness and timing",
@@ -9980,7 +9980,7 @@
      "The number of machines in the department",
      "The size and area of the building"
     ],
-    "whyEn": "Six balanced dimensions."
+    "whyEn": "Quality has six dimensions: safety, effectiveness, timeliness, efficiency, equity and patient-centredness. Price and appearance are not among them."
    },
    {
     "q": "جهاز التعقيم يُعد من:",
@@ -9991,7 +9991,7 @@
      "المؤشر"
     ],
     "answer": 2,
-    "why": "مورد من موارد المنشأة.",
+    "why": "جهاز التعقيم مورد من موارد المنشأة، فهو بنية (structure)؛ العملية هي خطوات التعقيم نفسها.",
     "qEn": "The sterilisation device is considered among:",
     "optionsEn": [
      "the process",
@@ -9999,7 +9999,7 @@
      "the structure",
      "the indicator"
     ],
-    "whyEn": "A resource of the resources of the facility."
+    "whyEn": "The steriliser is a resource of the facility, so it belongs to structure. Process is the steps of sterilisation itself."
    },
    {
     "q": "خطوات التعقيم الفعلية تُعد من:",
@@ -10010,7 +10010,7 @@
      "الاعتماد"
     ],
     "answer": 1,
-    "why": "طريقة تقديم الخدمة.",
+    "why": "خطوات التعقيم الفعلية هي العملية: طريقة تقديم الخدمة؛ البنية هي الموارد اللي بتشتغل بيها.",
     "qEn": "The actual steps of sterilisation are considered among:",
     "optionsEn": [
      "the structure",
@@ -10018,7 +10018,7 @@
      "the outcome",
      "the accreditation"
     ],
-    "whyEn": "The way of providing the service."
+    "whyEn": "The actual sterilisation steps are process, the way the service is delivered. Structure is the resources it runs on."
    },
    {
     "q": "انخفاض معدل العدوى يُعد:",
@@ -10029,7 +10029,7 @@
      "نتيجة"
     ],
     "answer": 3,
-    "why": "أثر على المريض.",
+    "why": "انخفاض معدل العدوى نتيجة (outcome) لأنه أثر على المريض، مش بنية ولا سياسة ولا مؤشر هيكلي.",
     "qEn": "The drop in the infection rate is considered:",
     "optionsEn": [
      "a structure",
@@ -10037,7 +10037,7 @@
      "a structural indicator",
      "an outcome"
     ],
-    "whyEn": "An effect on the patient."
+    "whyEn": "A falling infection rate is an outcome, because it is an effect on the patient, not a structure, a policy or a structural indicator."
    },
    {
     "q": "الحادثة التي لم تُنتج ضررًا:",
@@ -10048,7 +10048,7 @@
      "تُعاقب"
     ],
     "answer": 1,
-    "why": "إنذار مبكر.",
+    "why": "الحادثة اللي ماوصلتش للمريض (near miss) إنذار مبكر لازم يتدرس، لأن نفس الظرف ممكن يوصل للمريض المرة الجاية.",
     "qEn": "The incident that produced no harm:",
     "optionsEn": [
      "has no value",
@@ -10056,7 +10056,7 @@
      "is hidden",
      "is punished"
     ],
-    "whyEn": "An early warning."
+    "whyEn": "A near miss is an early warning worth studying: the same circumstances could reach the patient next time."
    },
    {
     "q": "الفرق بين الخطأ والضرر:",
@@ -10067,7 +10067,7 @@
      "الخطأ مخالفة إجراء والضرر أثر على المريض"
     ],
     "answer": 3,
-    "why": "مفهومان مختلفان.",
+    "why": "الخطأ مخالفة إجراء، والضرر أثر على المريض؛ ممكن يحدث خطأ بلا ضرر وضرر بلا خطأ معروف.",
     "qEn": "The difference between the error and the harm:",
     "optionsEn": [
      "There is no difference between them in meaning",
@@ -10075,7 +10075,7 @@
      "Error is always more serious than harm",
      "the error is a breach of a procedure and the harm is an effect on the patient"
     ],
-    "whyEn": "Two different concepts."
+    "whyEn": "An error is a departure from procedure and harm is an effect on the patient. There can be an error with no harm, and harm with no identified error."
    },
    {
     "q": "ثقافة السلامة تُقاس بـ:",
@@ -10086,7 +10086,7 @@
      "حجم المستشفى"
     ],
     "answer": 0,
-    "why": "الإبلاغ بلا خوف.",
+    "why": "ثقافة السلامة بتتقاس بما يحدث لمن يبلّغ: لو الإبلاغ آمن الناس هتبلغ، ولو فيه عقاب هتخفي.",
     "qEn": "The safety culture is measured by:",
     "optionsEn": [
      "what happens to whoever reports",
@@ -10094,7 +10094,7 @@
      "the number of the meetings",
      "the size of the hospital"
     ],
-    "whyEn": "Reporting with no fear."
+    "whyEn": "Safety culture is measured by what happens to the person who reports: safe reporting gets reports, punishment gets silence."
    },
    {
     "q": "قائمة التحقق قبل الإجراء تفيد في:",
@@ -10105,7 +10105,7 @@
      "تقليل التدريب المطلوب"
     ],
     "answer": 2,
-    "why": "أرخص أداة جودة.",
+    "why": "قائمة التحقق بتمنع أخطاء الهوية والسن والحساسية قبل الإجراء، وهي أرخص أداة جودة.",
     "qEn": "The checklist before the procedure is useful in:",
     "optionsEn": [
      "Only increasing the time taken",
@@ -10113,7 +10113,7 @@
      "preventing the errors of the identity and the age and the allergy",
      "Reducing the training needed"
     ],
-    "whyEn": "The cheapest tool of quality."
+    "whyEn": "The checklist prevents errors of identity, side and allergy before the procedure, and it is the cheapest quality tool there is."
    },
    {
     "q": "تحليل السبب الجذري يهدف إلى:",
@@ -10124,7 +10124,7 @@
      "إصلاح النظام"
     ],
     "answer": 3,
-    "why": "ليس بحثًا عن مذنب.",
+    "why": "تحليل السبب الجذري بيدور على إصلاح النظام مش على شخص يتلام؛ اللوم بيخفي الأسباب.",
     "qEn": "The root cause analysis aims at:",
     "optionsEn": [
      "finding a person to blame",
@@ -10132,7 +10132,7 @@
      "reducing the team",
      "fixing the system"
     ],
-    "whyEn": "Not a search for a culprit."
+    "whyEn": "Root cause analysis looks for a system fix, not a person to blame. Blame hides the causes."
    },
    {
     "q": "المؤشر الجيد يجب أن يكون:",
@@ -10143,7 +10143,7 @@
      "سريًا عن العاملين"
     ],
     "answer": 2,
-    "why": "وإلا صار ديكورًا.",
+    "why": "المؤشر الجيد لازم يكون قابلًا للتأثير بقرار، وإلا يبقى رقم ديكور مش مؤشر.",
     "qEn": "The good indicator must be:",
     "optionsEn": [
      "Vague and hard to measure",
@@ -10151,7 +10151,7 @@
      "capable of being affected by a decision",
      "Secret from the staff"
     ],
-    "whyEn": "Otherwise it becomes decoration."
+    "whyEn": "A good indicator must be movable by a decision. Otherwise it is decoration, not an indicator."
    },
    {
     "q": "الاعتماد يعني:",
@@ -10162,7 +10162,7 @@
      "إلغاء المراجعة"
     ],
     "answer": 0,
-    "why": "بداية لا نهاية.",
+    "why": "الاعتماد استيفاء معايير خارجية، وهو بداية تحسين مستمر مش نهايته.",
     "qEn": "Accreditation means:",
     "optionsEn": [
      "meeting external standards",
@@ -10170,7 +10170,7 @@
      "increasing the profits",
      "cancelling the review"
     ],
-    "whyEn": "A beginning, not an end."
+    "whyEn": "Accreditation is meeting external standards, and it is the start of continuous improvement rather than the end."
    },
    {
     "q": "رضا المريض وحده:",
@@ -10181,7 +10181,7 @@
      "يقيس العدوى"
     ],
     "answer": 1,
-    "why": "يجب إضافة مؤشرات سلامة.",
+    "why": "رضا المريض لوحده مايكفيش لقياس الجودة؛ لازم تتضاف مؤشرات سلامة ونتائج علاج.",
     "qEn": "The satisfaction of the patient alone:",
     "optionsEn": [
      "is completely enough",
@@ -10189,7 +10189,7 @@
      "measures the safety",
      "measures the infection"
     ],
-    "whyEn": "Safety indicators must be added."
+    "whyEn": "Patient satisfaction alone cannot measure quality. Safety and treatment outcome indicators have to be added."
    },
    {
     "q": "توثيق دورة التعقيم يفيد في:",
@@ -10200,7 +10200,7 @@
      "تقليل التدريب"
     ],
     "answer": 2,
-    "why": "دليل مهني.",
+    "why": "توثيق دورة التعقيم بيثبت إن الأدوات اتعقمت فعلًا وقت الشكوى، فهو دليل مهني مش زيادة استهلاك.",
     "qEn": "Documenting the sterilisation cycle is useful in:",
     "optionsEn": [
      "increasing the consumption",
@@ -10208,7 +10208,7 @@
      "proving the safety when there is a complaint",
      "reducing the training"
     ],
-    "whyEn": "A professional proof."
+    "whyEn": "Documenting the sterilisation cycle proves the instruments were processed when a complaint arises. It is professional evidence."
    },
    {
     "q": "التخلص الآمن من النفايات الحادة يحمي:",
@@ -10219,7 +10219,7 @@
      "السمعة فقط"
     ],
     "answer": 0,
-    "why": "وقاية من الإصابات.",
+    "why": "التخلص الآمن من النفايات الحادة بيحمي الفريق والمرضى من الإصابات والعدوى، مش السمعة بس.",
     "qEn": "The safe disposal of the sharp waste protects:",
     "optionsEn": [
      "the team and the patients",
@@ -10227,7 +10227,7 @@
      "the budget",
      "the reputation only"
     ],
-    "whyEn": "Prevention of the injuries."
+    "whyEn": "Safe sharps disposal protects staff and patients from injury and infection, not just the reputation."
    },
    {
     "q": "دورة التحسين تبدأ بـ:",
@@ -10238,7 +10238,7 @@
      "تحديد المشكلة وقياسها"
     ],
     "answer": 3,
-    "why": "قياس قبل التغيير.",
+    "why": "دورة التحسين بتبدأ بتحديد المشكلة وقياسها، لأن القياس قبل التغيير هو اللي يوريك إن كان فيه تحسن.",
     "qEn": "The cycle of improvement begins with:",
     "optionsEn": [
      "A complete change of the whole system",
@@ -10246,7 +10246,7 @@
      "Changing the whole team",
      "defining the problem and measuring it"
     ],
-    "whyEn": "Measuring before the change."
+    "whyEn": "The improvement cycle starts by defining and measuring the problem, because a measurement before the change is what shows improvement after it."
    },
    {
     "q": "إطار دونابيديان لتقييم الجودة يقوم على ثلاثية:",
