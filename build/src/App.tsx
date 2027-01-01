@@ -1583,8 +1583,8 @@ function GlossaryBody({ terms, subjectAr, subjectKey }: { terms: GlossTerm[]; su
             const hasEn = (term.en || '').trim().length > 0;
             const arTerm = hasAr ? <span className="dv-gloss-ar">{term.ar}</span> : null;
             const enTerm = hasEn ? <span className="dv-gloss-en" dir="ltr">{term.en}</span> : null;
-            const arDef = (term.definition || '').trim().length > 0 ? <p className="dv-gloss-def">{term.definition}</p> : null;
-            const enDef = (term.definitionEn || '').trim().length > 0 ? <p className="dv-gloss-def" dir="ltr">{term.definitionEn}</p> : null;
+            const arDef = (term.definition || '').trim().length > 0 ? <p className="dv-gloss-def">{bidiNode(term.definition, `gd${position}`)}</p> : null;
+            const enDef = (term.definitionEn || '').trim().length > 0 ? <p className="dv-gloss-def" dir="ltr">{bidiNode(term.definitionEn, `gde${position}`)}</p> : null;
             return <div className="dv-gloss-row" key={index}>
                 {/* English first, and the Arabic stands in wherever the English is missing, so a
                     term never shows an empty head or an empty definition. */}
@@ -2720,9 +2720,17 @@ const englishTableRows = (rows: string[][]): string[][] => {
    «transverse , horizontal» becomes «transverse, horizontal». Only a Latin letter, digit or closing
    bracket before the space is touched, so Arabic punctuation keeps its own spacing. */
 const fixLatinPunct = (text: string) => text.replace(/([A-Za-z0-9)]) +([,;:.!?])(?=[\s\u0600-\u06FF]|$)/g, '$1$2');
-const renderBold = (text: string) => fixLatinPunct(text).split(/\*\*(.+?)\*\*/g).map((part, index) => (
-    index % 2 === 1 ? <b key={index}>{arNumbers(part)}</b> : <span key={index}>{arNumbers(part)}</span>
-));
+const renderBold = (text: string) => fixLatinPunct(text).split(/\*\*(.+?)\*\*/g).map((part, index) => {
+    /* a bracketed Latin group in a table cell or a bold run is one unbreakable unit too */
+    const body = /\([^()]*[A-Za-z][^()]*\)/.test(part)
+        ? part.split(/(\([^()]*[A-Za-z][^()]*\):?)/g).map((piece, pieceIndex) => (
+            /^\([^()]*[A-Za-z][^()]*\):?$/.test(piece)
+                ? <bdi key={`b${index}-${pieceIndex}`} dir="ltr" className="dv-paren">{arNumbers(piece)}</bdi>
+                : <React.Fragment key={`t${index}-${pieceIndex}`}>{arNumbers(piece)}</React.Fragment>
+        ))
+        : arNumbers(part);
+    return index % 2 === 1 ? <b key={index}>{body}</b> : <span key={index}>{body}</span>;
+});
 
 /* English body for the chapters that have one, with the chapter's own current Arabic under it on demand.
    Arabic is read from the live chapter data and paired to the English by section title, never by position,
