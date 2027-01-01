@@ -5339,3 +5339,15 @@ html body .dv-lang-short { display: none; }
     html body .dv-idx-label { flex: 1 1 auto !important; min-width: 0; }
     html body .dv-secbar-list-title { padding: 10px 14px 8px !important; border-bottom: 1px solid var(--dv-line); }
 }
+
+/* ---- discrete controls in the reader are 44px targets on a phone ------------------------------- */
+/* The term chips that sit inside a sentence stay as they are: they are inline links in running
+   text, and growing them to 44px would break the line they live in. These are the controls that
+   stand on their own. */
+@media (max-width: 899px) {
+    html body .dv-audio-btn { width: 44px !important; height: 44px !important; min-width: 44px !important; min-height: 44px !important; }
+    html body .dv-en-tr-btn { min-height: 44px !important; }
+    html body .file-button.is-compact { min-height: 44px !important; }
+    html body .dv-strip { min-height: 44px !important; display: inline-flex !important; align-items: center !important; }
+    html body .dv-toc-row, html body .dv-src-items a { min-height: 44px !important; display: inline-flex !important; align-items: center !important; }
+}
