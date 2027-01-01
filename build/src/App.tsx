@@ -4029,7 +4029,7 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                         /* picking a section closes the panel: the reader wants the section, not the list */
                         setIdxOpen(false);
                     }}
-                >{dvNum(position + 1)}. {label}</button>)}
+                ><span className="dv-idx-num">{dvNum(position + 1)}</span><span className="dv-idx-label">{label}</span></button>)}
             </div>}
         </div>
         {pages.map((current, index) => <React.Fragment key={index}>
