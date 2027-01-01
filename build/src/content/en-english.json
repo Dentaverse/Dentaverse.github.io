@@ -2416,19 +2416,19 @@
      "blocks": [
       {
        "t": "p",
-       "x": "**SBAR** بيرتّب الرسالة، لكنه ما بيقولش إيه المعلومات اللي لازم تكون جوّاها. إدارة الصحة في ولاية فيكتوريا (health.vic.gov.au) بتحدد قايمة معلومات إلزامية لأي طلب تحويل لخدمة تخصصية، والسبب مكتوب عندها: التحويل الناقص بيأخّر التشخيص والعلاج، والتحويل الكامل بيوصّل المريض للخدمة الصح أسرع."
+       "x": "**SBAR** بيرتّب الرسالة، لكنه ما بيقولش إيه المعلومات اللي لازم تكون جوّاها. إدارة الصحة في ولاية فيكتوريا (health.vic.gov.au) بتحدد تمانية بنود إلزامية في أي طلب تحويل لخدمة تخصصية حكومية من غير تنويم، والسبب مكتوب عندها: التحويل الناقص بيأخّر التشخيص والعلاج، والكامل بيوصّل المريض للخدمة الصح أسرع. وعندها إن البنود دي إلزامية عشان الطلب يُقبل ويتوجّه للخدمة المناسبة ويتحدد استعجاله."
       },
       {
        "t": "table",
        "rows": [
         [
-         "الجزء",
+         "البند الإلزامي",
          "اللي لازم يكون فيه",
          "الاسم الإنجليزي زي ما بيتكتب"
         ],
         [
          "بيانات المريض",
-         "الاسم الكامل وتاريخ الميلاد والاتصال واللغة ومين يتواصل معاه",
+         "الاسم الكامل وتاريخ الميلاد والاتصال واللغة ومين يتواصل معاه، ومين بياخد قرارات العلاج",
          "patient demographic information"
         ],
         [
@@ -2438,116 +2438,116 @@
         ],
         [
          "سبب التحويل",
-         "تشخيص؟ تقييم؟ خطة علاج؟ ولا رعاية مشتركة مع طبيب المريض",
+         "واحد من أربعة: تشخيص وتقييم وخطة علاج، أو رعاية مشتركة بين المريض وطبيب الأسنان والخدمة المتخصصة، أو تحاليل وأشعة مينفعش تتعمل في الرعاية الأولية، أو طلب علاج أو تدخل",
          "the reason for referral"
         ],
         [
          "المشكلة الحالية",
-         "الأعراض والفحص والمدة",
+         "المشكلة أو التشخيص المبدئي، وهل المريض أخد خدمة قبل كده لنفس المشكلة",
          "the presenting problem"
         ],
         [
          "الخدمة المطلوبة",
-         "أنهي تخصص بالظبط",
+         "العيادة أو الخدمة التخصصية بالاسم",
          "the service(s) requested"
         ],
         [
+         "المطلوب حسب معايير التحويل",
+         "المعلومات اللي معايير الخدمة بتطلبها للمشكلة دي — في تحويل جراحة الفم مثلًا الأشعة (OPG وCBCT) — ومعه تاريخ التحويل، وموافقة المريض على التحويل وعلى مشاركة بياناته، وتقييمك لدرجة الاستعجال",
+         "required referral information specified by statewide or local referral criteria"
+        ],
+        [
          "العلاج الحالي",
-         "الأدوية والخطة اللي ماشية دلوقتي",
+         "العلاج الحالي، والعلاج السابق واستجابة المريض له، وقايمة الأدوية كاملة، والحساسية والأحداث الجانبية السابقة، والتاريخ المرضي المهم، وتاريخ عائلي مهم، وأي عائق بيأثر على وصوله للخدمة",
          "current patient management"
         ],
         [
          "أثر المشكلة على المريض",
-         "بتأثر على الأكل والنوم والشغل إزاي",
+         "أثر على الأكل والنوم والشغل أو الدراسة، وعلى مسؤوليات الرعاية، وعلى نوعية حياته",
          "the impact of the problem on the patient"
-        ],
-        [
-         "الاستعجال والموافقة",
-         "درجة الاستعجال، وموافقة المريض على مشاركة بياناته",
-         "clinical urgency / consent to share information"
         ]
        ]
       },
       {
        "t": "p",
-       "x": "وفيه أربع قواعد من دليل المهارات الأسترالي (GPSA) بتفرّق بين تحويل مقبول وتحويل مرفوض: اكتب سبب التحويل بوضوح، وحدّث التاريخ المرضي وقايمة الأدوية قبل ما تكتب، وبلاش مصطلحات غير قياسية، وما تعملش تحويل بتاريخ قديم. وزيادة عليهم: ما تحطش معلومة حساسة مالها علاقة بالتحويل."
+       "x": "والقواعد الخمسة اللي دليل المهارات الأسترالي (GPSA) بيحطها تحت عنوان «نصايح وأخطاء التدريب»: اكتب سبب التحويل بوضوح، وحدّث التاريخ المرضي وقايمة الأدوية قبل ما تكتب، وابعد عن المصطلحات غير القياسية وعن اللغة اللي فيها تقليل من المريض، وما تكتبش تاريخ قبل اليوم اللي بتكتب فيه، وما تحطش معلومة حساسة مالها علاقة بالتحويل."
       },
       {
        "t": "sum",
-       "x": "**الخلاصة في سطر:** التحويل بيقول مين المريض، ومين بيحوّل، وليه، والمشكلة، والخدمة المطلوبة، والعلاج الحالي، وأثرها على المريض، واستعجالها."
+       "x": "**الخلاصة في سطر:** التحويل بيقول مين المريض، ومين بيحوّل، وليه، والمشكلة، والخدمة المطلوبة، والمطلوب حسب معاييرها، والعلاج الحالي وحساسيته، وأثرها على المريض — وموافقة المريض واستعجاله جزء من البنود مش زيادة."
       },
       {
        "t": "more",
-       "x": "**اقرا أكتر:** دليل GPSA بيعرّف التحويل إنه «نقل مسؤولية جزء من رعاية المريض أو كلها لمقدم رعاية تاني بشكل مؤقت». كلمة «مؤقتًا» هي اللي بتفرّق التحويل عن نقل الرعاية الدائم، وعشان كده سبب التحويل لازم يكون واضح في أول سطرين."
+       "x": "**اقرا أكتر:** دليل GPSA بيعرّف التحويل إنه «نقل مسؤولية جزء من رعاية المريض أو كلها لمقدم رعاية تاني بشكل مؤقت». كلمة «مؤقتًا» هي اللي بتفرّق التحويل عن نقل الرعاية الدائم."
       }
      ]
     },
     "blocks": [
      {
       "type": "paragraph",
-      "text": "**SBAR** orders the message, but it does not say what information has to be inside it. The Department of Health in Victoria lists the information that is mandatory on any referral to a specialist service, and it gives the reason: an incomplete referral delays diagnosis and treatment, while a complete one sends the patient to the right service sooner."
+      "text": "**SBAR** orders the message, but it does not say what information has to be inside it. The Department of Health in Victoria lists eight mandatory items on any referral to a public non-admitted specialist service, and it gives the reason: an incomplete referral delays diagnosis and treatment, while a complete one gets the patient to the right service sooner. It also says why they are mandatory — they are what lets the request be accepted, directed to the right service and clinically prioritised."
      },
      {
       "type": "table",
       "rows": [
        [
-        "Part",
+        "The mandatory item",
         "What it has to carry",
         "The English label it is written under"
        ],
        [
         "Patient details",
-        "Full name, date of birth, contact, language, and who to reach",
+        "Full name, date of birth, contact, language, who to reach, and who makes treatment decisions",
         "patient demographic information"
        ],
        [
         "Referrer details",
-        "Your name, address, phone, email and provider number",
+        "Your name, address, phone, email and registration or licence number",
         "referrer demographic information"
        ],
        [
         "Reason for referral",
-        "Diagnosis? Assessment? A treatment plan? Or shared care with the GP",
+        "One of four: to establish a diagnosis, assess and plan treatment; shared care between the patient, the dentist and the specialist service; tests or investigations that cannot be ordered in primary care; or a treatment or an intervention",
         "the reason for referral"
        ],
        [
         "The presenting problem",
-        "Symptoms, examination findings and how long it has been going on",
+        "The problem or working diagnosis, and whether the patient has had earlier services for the same problem",
         "the presenting problem"
        ],
        [
         "The service requested",
-        "Which specialty, exactly",
+        "The specialist clinic or service, named",
         "the service(s) requested"
        ],
        [
+        "What the referral criteria require",
+        "The clinical information the service's criteria demand for this problem — in an oral surgery referral that is the imaging, the OPG and the CBCT — together with the date of referral, the patient's agreement to the referral and to sharing their information, and your assessment of urgency",
+        "required referral information specified by statewide or local referral criteria"
+       ],
+       [
         "Current management",
-        "Medicines and the plan already running",
+        "Current treatment, previous treatment and the response to it, the full medication list, allergies and previous adverse events, relevant medical history, relevant family history, and any barrier that affects access to the service",
         "current patient management"
        ],
        [
         "Impact on the patient",
-        "How it affects eating, sleeping and work",
+        "Effect on eating, sleeping, work or study, on caring responsibilities, and on quality of life",
         "the impact of the problem on the patient"
-       ],
-       [
-        "Urgency and consent",
-        "How urgent it is, and the patient's agreement to share their information",
-        "clinical urgency / consent to share information"
        ]
       ]
      },
      {
       "type": "paragraph",
-      "text": "Four rules from the Australian GPSA skills guide separate a referral that is accepted from one that comes back: state the reason for referral plainly, bring the history and the medication list up to date before you write, avoid non-standard terminology, and never backdate a referral. One more on top of them: leave out sensitive information that is not relevant to the referral."
+      "text": "Five rules sit in the GPSA guide under the heading teaching tips and traps: be very clear about the reason for referral, update the past history and the medication list before you write, avoid non-standardised terminology and disrespectful language, never backdate a referral, and leave out sensitive patient health information that is not relevant to the referral. Backdating means writing a date earlier than the day you write the letter."
      },
      {
       "type": "note",
-      "text": "What to remember: a referral says who the patient is, who is referring, why, the presenting problem, the service requested, current management, the impact on the patient, and how urgent it is."
+      "text": "What to remember: a referral says who the patient is, who is referring, why, the presenting problem, the service requested, what that service's criteria require, current management including allergies, the impact on the patient, whether the patient has agreed, and how urgent it is."
      },
      {
       "type": "paragraph",
-      "text": "Read more: the GPSA guide defines a referral as the process by which responsibility for part or all of the care of a patient is temporarily transferred to another provider. That word, temporarily, is what separates a referral from a permanent transfer of care, and it is why the reason for referral belongs in the first two lines."
+      "text": "Read more: the GPSA guide defines a referral as the process by which responsibility for part or all of the care of a patient is temporarily transferred to another provider. That word, temporarily, is what separates a referral from a permanent transfer of care."
      }
     ]
    },
@@ -2825,6 +2825,17 @@
          {
           "ar": "وبص على الأزمنة في النموذج، هي نفس درس الوحدة: has had للمدة اللي بدأت في الماضي ولسه لها أثر، وshows للمضارع البسيط في وصف الفحص، وhas been on للمدة المستمرة لحد دلوقتي، والطلب في الآخر بـ Could you عشان يبقى مؤدب ومحدد.",
           "en": "Look at the tenses in the model: they illustrate the lesson of this unit. has had describes a period that began in the past and still matters, shows describes the simple present of a finding, has been on describes a period continuing up to now, and Could you makes the request polite and precise."
+         }
+        ]
+       },
+       {
+        "ar": "الحد الأدنى في التحويل",
+        "en": "The minimum a referral carries",
+        "color": "#8a5a2a",
+        "items": [
+         {
+          "ar": "تمانبة بنود إلزامية: بيانات المريض والمحوِّل، والسبب، والمشكلة، والخدمة، والمطلوب حسب معاييرها، والعلاج الحالي، وأثرها على المريض.",
+          "en": "Eight mandatory items: patient and referrer details, the reason, the problem, the service, what its criteria require, current management, and the impact on the patient."
          }
         ]
        },
