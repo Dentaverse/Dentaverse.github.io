@@ -4004,7 +4004,7 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 className="dv-secbar-chip dv-lang-chip"
                 aria-pressed={arabicChapter}
                 onClick={() => { const next = !arabicChapter; writeLangPref(next); if (next) setArabicChapter(true); else void loadEnglishChapter(subjectKey, id).then(() => setArabicChapter(false)); }}
-            >{arabicChapter ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</button>}
+            ><span className="dv-lang-words">{arabicChapter ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</span><span className="dv-lang-short" aria-hidden="true">{arabicChapter ? 'EN' : 'ع'}</span></button>}
             {/* The index serves both readings: an English reader opens the chapter in English, so an
                 index that only existed in the Arabic view left him with none. The English headings come
                 from the English file and jump to the English sections. */}
