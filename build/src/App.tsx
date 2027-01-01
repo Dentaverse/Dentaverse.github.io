@@ -3953,7 +3953,15 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 el.style.whiteSpace = 'nowrap';
                 const gr = el.getBoundingClientRect();
                 const cr = card.getBoundingClientRect();
-                if (gr.width > 0 && (gr.left < cr.left - 1 || gr.right > cr.right + 1)) el.style.whiteSpace = 'normal';
+                if (gr.width > 0 && (gr.left < cr.left - 1 || gr.right > cr.right + 1)) {
+                    /* A group that cannot fit gets its own line rather than being threaded between
+                       the Arabic words around it: it breaks before and after, wraps at its own
+                       spaces, and the Arabic carries on below. */
+                    el.style.whiteSpace = 'normal';
+                    el.style.display = 'block';
+                } else {
+                    el.style.display = '';
+                }
             });
         };
         fit();
