@@ -5752,3 +5752,15 @@ html body .dv-mm-card .dv-mm-item-en { min-width: 0; overflow-wrap: anywhere; wo
     html body .dv-mm-grid::before { display: none; }
     html body .dv-mm-card::before { display: none; }
 }
+
+/* The rest of the Arabic reading is Arabic first: across a chapter's sheet, 173 of 239 measured
+   blocks carry Arabic alone and the only English-only ones are bibliography lines. The mindmap
+   board was the exception, printing the English line above the Arabic in that reading. It now
+   leads with Arabic there and keeps English first in the English reading; both languages stay. */
+html body .dv-mm-lead { color: #14130f; }
+html body .dv-mm-hub .dv-mm-lead { font: 700 14px/1.15 var(--ds-font-display); font-style: normal; }
+html body .dv-mm-hub .dv-mm-sub { font: 500 10.5px/1.25 var(--ds-font-text); color: rgba(20, 19, 15, 0.62); font-style: normal; }
+html body .dv-mm-tab .dv-mm-lead { font: 700 12.5px/1.25 var(--ds-font-display); width: 100%; }
+html body .dv-mm-tab .dv-mm-sub { font: 500 10px/1.3 var(--ds-font-text); color: rgba(20, 19, 15, 0.62); opacity: 1; width: 100%; }
+html body .dv-mm-items .dv-mm-item-ar.dv-mm-lead { font: 500 11.5px/1.4 var(--ds-font-text); color: #14130f; }
+html body .dv-mm-items .dv-mm-item-en.dv-mm-sub { font: 400 10px/1.4 var(--ds-font-text); color: rgba(20, 19, 15, 0.62); }

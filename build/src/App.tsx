@@ -3479,8 +3479,9 @@ function MindMapBoard({ hub, branches, en = false }: { hub: { ar: string; en: st
         <div className="dv-mm-hub">
             <span className="dv-mm-ring" aria-hidden="true" />
             <span className="dv-mm-hub-text">
-                <b className="dv-mm-hub-en" dir="ltr">{hub.en}</b>
-                {!en && <i className="dv-mm-hub-ar">{hub.ar}</i>}
+                {en
+                    ? <b className="dv-mm-hub-en" dir="ltr">{hub.en}</b>
+                    : <><b className="dv-mm-hub-ar dv-mm-lead">{hub.ar}</b><i className="dv-mm-hub-en dv-mm-sub" dir="ltr">{hub.en}</i></>}
             </span>
         </div>
         <div className="dv-mm-spine" aria-hidden="true" />
@@ -3491,13 +3492,15 @@ function MindMapBoard({ hub, branches, en = false }: { hub: { ar: string; en: st
                 style={{ ['--mm' as string]: branch.color } as React.CSSProperties}
             >
                 <h3 className="dv-mm-tab">
-                    <span className="dv-mm-tab-en" dir="ltr">{branch.en}</span>
-                    {!en && <span className="dv-mm-tab-ar">{branch.ar}</span>}
+                    {en
+                        ? <span className="dv-mm-tab-en" dir="ltr">{branch.en}</span>
+                        : <><span className="dv-mm-tab-ar dv-mm-lead">{branch.ar}</span><span className="dv-mm-tab-en dv-mm-sub" dir="ltr">{branch.en}</span></>}
                 </h3>
                 <ul className="dv-mm-items">
                     {branch.items.map((item, at) => <li key={at}>
-                        <span className="dv-mm-item-en" dir="ltr">{item.en}</span>
-                        {!en && <span className="dv-mm-item-ar">{item.ar}</span>}
+                        {en
+                            ? <span className="dv-mm-item-en" dir="ltr">{item.en}</span>
+                            : <><span className="dv-mm-item-ar dv-mm-lead">{item.ar}</span><span className="dv-mm-item-en dv-mm-sub" dir="ltr">{item.en}</span></>}
                     </li>)}
                 </ul>
             </section>)}
