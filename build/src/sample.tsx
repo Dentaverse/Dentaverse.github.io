@@ -280,6 +280,21 @@ const SampleChapter = () => {
                                     </table>
                                     </div>
                                     </div>
+                                    {/* A table narrower than its card is fine; a table wider than a phone
+                                        slices Arabic words in half, which is unreadable rather than
+                                        scrollable. Below 760 the same rows are stacked: the Latin term
+                                        heads the block, its Arabic labels sit under it label over value. */}
+                                    <div className="smp-rows">
+                                        {rows.map((row, r) => <div className="smp-row" key={r}>
+                                            <p className="smp-row-term" dir="ltr">{row[0]}</p>
+                                            <dl className="smp-row-pairs">
+                                                {row.slice(1).map((cell, c) => <div className="smp-row-pair" key={c}>
+                                                    <dt>{head[c + 1] ?? ''}</dt>
+                                                    <dd>{cell}</dd>
+                                                </div>)}
+                                            </dl>
+                                        </div>)}
+                                    </div>
                                 </div>;
                             }
                             if (KEY_KINDS.has(block.kind)) return <p className="smp-key" key={block.key}>

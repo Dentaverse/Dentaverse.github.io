@@ -5711,3 +5711,27 @@ html body .smp-shell .smp-figure-text p { color: #c8d0d6 !important; }
     html body .smp-shell .smp-figure-media img { flex: 0 0 52%; width: 52%; object-fit: cover; }
     html body .smp-shell .smp-figure-text { flex: 1 1 auto; border-top: 0 !important; border-inline-start: 1px solid rgba(24, 192, 248, .22) !important; display: flex; flex-direction: column; justify-content: center; }
 }
+
+/* Below 760 the comparison tables are stacked rows, not a table that scrolls: a sliced Arabic word
+   is unreadable, and no fade makes it look intentional. Each row keeps the page's card surface, and
+   the rows alternate tone so they still read as one set. The real table returns where the columns fit. */
+html body .smp-shell .smp-rows { display: none; }
+html body .smp-shell .smp-row {
+    background: #0e0e0e; border: 1px solid rgba(255, 255, 255, .07);
+    border-radius: 12px; padding: 12px 14px;
+}
+html body .smp-shell .smp-row:nth-child(even) { background: #141414; }
+html body .smp-shell .smp-row-term { margin: 0 0 8px; font-size: 15.5px; font-weight: 700; color: #18c0f8 !important; letter-spacing: .01em; }
+html body .smp-shell .smp-row-pairs { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+html body .smp-shell .smp-row-pair { display: flex; flex-direction: column; gap: 1px; }
+html body .smp-shell .smp-row-pair dt { font-size: 11.5px; line-height: 1.5; color: #8b949c !important; }
+html body .smp-shell .smp-row-pair dd { margin: 0; font-size: 14.5px; line-height: 1.6; color: #c8d0d6 !important; }
+
+@media (max-width: 759px) {
+    html body .smp-shell .smp-table-frame { display: none !important; }
+    html body .smp-shell .smp-table-hint { display: none !important; }
+    html body .smp-shell .smp-rows { display: flex !important; flex-direction: column; gap: 10px; }
+}
+@media (min-width: 760px) {
+    html body .smp-shell .smp-rows { display: none !important; }
+}
