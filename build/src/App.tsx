@@ -3946,12 +3946,10 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
             document.querySelectorAll<HTMLElement>('.dv-paren').forEach((el) => {
                 const box = el.parentElement;
                 if (!box) return;
-                let size = parseFloat(getComputedStyle(el).fontSize) || 15;
-                el.style.fontSize = '';
-                while (el.getBoundingClientRect().width > box.clientWidth + 1 && size > 10) {
-                    size -= 0.5;
-                    el.style.fontSize = `${size}px`;
-                }
+                /* A group that fits stays on one line. A group that cannot fit wraps instead of
+                   shrinking: smaller type in a paragraph is worse than a wrapped group. */
+                el.style.whiteSpace = 'nowrap';
+                if (el.getBoundingClientRect().width > box.clientWidth + 1) el.style.whiteSpace = 'normal';
             });
         };
         fit();
