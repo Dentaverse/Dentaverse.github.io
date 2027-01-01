@@ -5577,3 +5577,10 @@ body.smp-route .dv-brand,
 body.smp-route .dv-strip,
 body.smp-route .dv-tabbar { display: none !important; }
 body.smp-route { background: #05070c !important; }
+
+/* The bar did not stick: the app root is a scroll container of its own with overflow hidden/auto,
+   so a sticky bar anchored to it scrolls away with the page instead of staying at the top. On this
+   route the bar is fixed to the viewport instead, centred to the sample's own column, and the page
+   starts below it so nothing is covered. */
+body.smp-route .smp-shell { padding-top: 57px; }
+body.smp-route .smp-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 80; max-width: 900px; margin: 0 auto; }
