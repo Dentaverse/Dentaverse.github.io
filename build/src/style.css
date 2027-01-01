@@ -5764,3 +5764,30 @@ html body .dv-mm-tab .dv-mm-lead { font: 700 12.5px/1.25 var(--ds-font-display);
 html body .dv-mm-tab .dv-mm-sub { font: 500 10px/1.3 var(--ds-font-text); color: rgba(20, 19, 15, 0.62); opacity: 1; width: 100%; }
 html body .dv-mm-items .dv-mm-item-ar.dv-mm-lead { font: 500 11.5px/1.4 var(--ds-font-text); color: #14130f; }
 html body .dv-mm-items .dv-mm-item-en.dv-mm-sub { font: 400 10px/1.4 var(--ds-font-text); color: rgba(20, 19, 15, 0.62); }
+
+/* The language control carries its instruction in words, at every width. On a phone it used to
+   shrink to a single letter («ع» / «EN»), which is a letter rather than an instruction and which a
+   first-time reader does not read as «switch to Arabic» (the owner, 2 Jan: clear, large, and the
+   words on it). The words stay, the letter goes, and the button is sized like a control. */
+html body .dv-lang-short { display: none !important; }
+html body .dv-lang-words { display: inline !important; white-space: nowrap; }
+html body .dv-lang-chip {
+    min-height: 44px !important;
+    padding: 10px 16px !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: .01em;
+    white-space: nowrap;
+}
+@media (max-width: 389px) {
+    html body .dv-lang-chip {
+        width: auto !important;
+        min-width: 44px !important;
+        padding: 10px 12px !important;
+        font-size: 13px !important;
+        justify-content: center !important;
+    }
+    html body .dv-lang-words { display: inline !important; }
+    html.dv-reel-mode .dv-secbar { gap: 4px !important; padding: 4px 6px !important; margin: 0 !important; }
+    html body .dv-back-btn { width: 44px !important; min-width: 44px !important; padding: 0 !important; justify-content: center !important; }
+}
