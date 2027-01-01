@@ -57,6 +57,16 @@ const SampleChapter = () => {
     /* The inline figure map starts empty and is filled on demand: reading it before that import
        finishes is what gave every <img> an empty src. The page draws figures only once it is in. */
     const [figuresReady, setFiguresReady] = useState(false);
+    /* The chapter's captions are written in Arabic; the library keeps an English caption for every
+       figure beside them, so the English reading uses that instead of an Arabic line under the image. */
+    const [enCaptions, setEnCaptions] = useState<Record<string, string>>({});
+    useEffect(() => {
+        let live = true;
+        import('./content/figure-captions-en.json')
+            .then((mod) => { if (live) setEnCaptions(((mod as { default?: unknown }).default ?? mod) as Record<string, string>); })
+            .catch(() => { /* a chapter with no English captions keeps its own */ });
+        return () => { live = false; };
+    }, []);
     useEffect(() => {
         let live = true;
         /* A chapter's pictures ship with the chapter, in their own chunk: this fills the map the
@@ -255,7 +265,7 @@ const SampleChapter = () => {
                                 <img src={figureInline[figure.url] ?? ''} alt={figure.caption} loading="lazy" />
                             </div>
                             <figcaption className="smp-figure-text">
-                                <p>{figure.caption}</p>
+                                <p>{arabic ? figure.caption : (enCaptions[figure.url] ?? figure.caption)}</p>
                                 {figure.credit && <span className="smp-credit">{figure.credit}</span>}
                             </figcaption>
                         </figure>)}
