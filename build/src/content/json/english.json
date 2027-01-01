@@ -3528,6 +3528,77 @@
     ]
    },
    {
+    "ar": "الحد الأدنى اللي لازم يكون في التحويل",
+    "blocks": [
+     {
+      "t": "p",
+      "x": "**SBAR** بيرتّب الرسالة، لكنه ما بيقولش إيه المعلومات اللي لازم تكون جوّاها. إدارة الصحة في ولاية فيكتوريا (health.vic.gov.au) بتحدد قايمة معلومات إلزامية لأي طلب تحويل لخدمة تخصصية، والسبب مكتوب عندها: التحويل الناقص بيأخّر التشخيص والعلاج، والتحويل الكامل بيوصّل المريض للخدمة الصح أسرع."
+     },
+     {
+      "t": "table",
+      "rows": [
+       [
+        "الجزء",
+        "اللي لازم يكون فيه",
+        "الاسم الإنجليزي زي ما بيتكتب"
+       ],
+       [
+        "بيانات المريض",
+        "الاسم الكامل وتاريخ الميلاد والاتصال واللغة ومين يتواصل معاه",
+        "patient demographic information"
+       ],
+       [
+        "بيانات المحوِّل",
+        "اسمك وعنوانك وتليفونك وإيميلك ورقم مزاولة المهنة",
+        "referrer demographic information"
+       ],
+       [
+        "سبب التحويل",
+        "تشخيص؟ تقييم؟ خطة علاج؟ ولا رعاية مشتركة مع طبيب المريض",
+        "the reason for referral"
+       ],
+       [
+        "المشكلة الحالية",
+        "الأعراض والفحص والمدة",
+        "the presenting problem"
+       ],
+       [
+        "الخدمة المطلوبة",
+        "أنهي تخصص بالظبط",
+        "the service(s) requested"
+       ],
+       [
+        "العلاج الحالي",
+        "الأدوية والخطة اللي ماشية دلوقتي",
+        "current patient management"
+       ],
+       [
+        "أثر المشكلة على المريض",
+        "بتأثر على الأكل والنوم والشغل إزاي",
+        "the impact of the problem on the patient"
+       ],
+       [
+        "الاستعجال والموافقة",
+        "درجة الاستعجال، وموافقة المريض على مشاركة بياناته",
+        "clinical urgency / consent to share information"
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "x": "وفيه أربع قواعد من دليل المهارات الأسترالي (GPSA) بتفرّق بين تحويل مقبول وتحويل مرفوض: اكتب سبب التحويل بوضوح، وحدّث التاريخ المرضي وقايمة الأدوية قبل ما تكتب، وبلاش مصطلحات غير قياسية، وما تعملش تحويل بتاريخ قديم. وزيادة عليهم: ما تحطش معلومة حساسة مالها علاقة بالتحويل."
+     },
+     {
+      "t": "sum",
+      "x": "**الخلاصة في سطر:** التحويل بيقول مين المريض، ومين بيحوّل، وليه، والمشكلة، والخدمة المطلوبة، والعلاج الحالي، وأثرها على المريض، واستعجالها."
+     },
+     {
+      "t": "more",
+      "x": "**اقرا أكتر:** دليل GPSA بيعرّف التحويل إنه «نقل مسؤولية جزء من رعاية المريض أو كلها لمقدم رعاية تاني بشكل مؤقت». كلمة «مؤقتًا» هي اللي بتفرّق التحويل عن نقل الرعاية الدائم، وعشان كده سبب التحويل لازم يكون واضح في أول سطرين."
+     }
+    ]
+   },
+   {
     "ar": "خريطة الوحدة",
     "blocks": [
      {
@@ -3787,6 +3858,16 @@
     "publisher": "Zagazig National University, Faculty of Dentistry",
     "year": "2027",
     "note": "الكتاب الرسمي للمقرر، وهو المصدر الوحيد للوحدة دي."
+   },
+   {
+    "title": "Department of Health, Victoria — Minimum information for referrals to non-admitted specialist services",
+    "url": "https://www.health.vic.gov.au/patient-care/minimum-information-referrals-non-admitted-specialist-services",
+    "titleEn": "Department of Health, Victoria - Minimum information for referrals to non-admitted specialist services"
+   },
+   {
+    "title": "GPSA — Writing quality referrals (skills consultation guide)",
+    "url": "https://gpsa.org.au/wp-content/uploads/2026/02/CSkills_Writing-quality-referrals_V7.pdf",
+    "titleEn": "GPSA - Writing quality referrals (skills consultation guide)"
    }
   ],
   "videos": [
