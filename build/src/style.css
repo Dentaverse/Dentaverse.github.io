@@ -5584,3 +5584,8 @@ body.smp-route { background: #05070c !important; }
    starts below it so nothing is covered. */
 body.smp-route .smp-shell { padding-top: 57px; }
 body.smp-route .smp-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 80; max-width: 900px; margin: 0 auto; }
+
+/* In the English reading the comparison tables come from the Arabic chapter, so each one says what
+   it is before the reader meets a column of Arabic labels. */
+html body .smp-shell .smp-table-block { display: flex; flex-direction: column; gap: 8px; }
+html body .smp-shell .smp-table-note { margin: 0; font-size: 12.5px; line-height: 1.6; color: #8fb3c9 !important; }

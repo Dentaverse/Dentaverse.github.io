@@ -12,6 +12,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { chapterTextLoaders, chapterEnLoaders } from './content/chapter-loaders';
 import { figureInline } from './content/figures-inline';
+import { ensureFigureInline } from './content/lazy';
 
 type ArBlock = { t?: string; x?: string; rows?: string[][] };
 type ArSection = { ar: string; blocks: ArBlock[] };
@@ -53,6 +54,14 @@ const SampleChapter = () => {
         try { return window.localStorage.getItem(LANG_KEY) === 'ar' ? 'ar' : 'en'; } catch { return 'en'; }
     });
     const [contentsOpen, setContentsOpen] = useState(false);
+    /* The inline figure map starts empty and is filled on demand: reading it before that import
+       finishes is what gave every <img> an empty src. The page draws figures only once it is in. */
+    const [figuresReady, setFiguresReady] = useState(false);
+    useEffect(() => {
+        let live = true;
+        ensureFigureInline().then(() => { if (live) setFiguresReady(true); }).catch(() => { if (live) setFiguresReady(true); });
+        return () => { live = false; };
+    }, []);
     const rootRef = useRef<HTMLDivElement | null>(null);
 
     useEffect(() => {
@@ -198,9 +207,15 @@ const SampleChapter = () => {
             {sections.map((section) => {
                 const heading = arabic ? section.headingAr : section.headingEn;
                 const sectionFigures = figures.filter((figure) => figure.section === section.index);
+                /* The seven comparison tables exist only in the Arabic chapter: the English mirror
+                   carries their words as bullets. A table is worth keeping in both readings, so the
+                   Arabic table is drawn in English too, under a line that says what it is. */
+                const englishTables = section.arBlocks
+                    .filter((block) => block.t === 'table' && block.rows?.length)
+                    .map((block, i) => ({ key: `t${i}`, kind: 'table', text: '', rows: block.rows }));
                 const blocks = arabic
                     ? section.arBlocks.map((block, i) => ({ key: `a${i}`, kind: block.t ?? 'p', text: block.x ?? '', rows: block.rows }))
-                    : section.en.map((block, i) => ({ key: `e${i}`, kind: block.type ?? 'paragraph', text: block.text ?? '', rows: undefined as string[][] | undefined }));
+                    : [...section.en.map((block, i) => ({ key: `e${i}`, kind: block.type ?? 'paragraph', text: block.text ?? '', rows: undefined as string[][] | undefined })), ...englishTables];
                 const lead = blocks.find((block) => block.kind === 'p' || block.kind === 'paragraph');
                 const rest = blocks.filter((block) => block !== lead);
                 return <section className="smp-card" id={`smp-s${section.index}`} key={section.index}>
@@ -213,11 +228,14 @@ const SampleChapter = () => {
                         {rest.map((block) => {
                             if (block.kind === 'table' && block.rows?.length) {
                                 const [head, ...rows] = block.rows;
-                                return <div className="smp-table-wrap" key={block.key}>
+                                return <div className="smp-table-block" key={block.key}>
+                                    {!arabic && <p className="smp-table-note">{arabic ? '' : 'Comparison table — the labels are Arabic, the terms are the Latin you are asked for.'}</p>}
+                                    <div className="smp-table-wrap">
                                     <table className="smp-table">
                                         <thead><tr>{head.map((cell, i) => <th key={i}>{cell}</th>)}</tr></thead>
                                         <tbody>{rows.map((row, r) => <tr key={r}>{row.map((cell, c) => <td key={c}>{cell}</td>)}</tr>)}</tbody>
                                     </table>
+                                    </div>
                                 </div>;
                             }
                             if (KEY_KINDS.has(block.kind)) return <p className="smp-key" key={block.key}>
@@ -230,7 +248,7 @@ const SampleChapter = () => {
                             if (block.kind === 'mindmap') return null;
                             return <p className="smp-p" key={block.key}>{rich(block.text)}</p>;
                         })}
-                        {sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
+                        {figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
                             <div className="smp-figure-media">
                                 <img src={figureInline[figure.url] ?? ''} alt={figure.caption} loading="lazy" />
                             </div>
