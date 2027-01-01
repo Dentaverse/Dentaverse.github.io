@@ -3774,7 +3774,7 @@ function QuizSet({ items, id, lang = 'ar' }: { items: QuizItem[]; id: string; la
                                 recordAttempt(`${id}#${questionIndex}`, optionIndex);
                                 setPicked((value) => ({ ...value, [questionIndex]: optionIndex }));
                             }}
-                        >{bidiNode(en ? (item.optionsEn?.[optionIndex] ?? option) : option, `o${questionIndex}-${optionIndex}`)}</button>;
+                        ><span className="dv-mcq-opt-txt">{bidiNode(en ? (item.optionsEn?.[optionIndex] ?? option) : option, `o${questionIndex}-${optionIndex}`)}</span></button>;
                     })}
                 </div>
                 {chosen !== undefined && <p className="dv-mcq-why" dir={en ? 'ltr' : undefined}>{bidiNode(en ? (item.whyEn ?? item.why) : item.why, `w${questionIndex}`)}</p>}

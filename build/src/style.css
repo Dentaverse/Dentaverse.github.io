@@ -3255,6 +3255,12 @@ html body .dv-mcq-opt {
     transition: border-color .16s ease, background .16s ease;
 }
 html body .dv-mcq-opt:hover { border-color: rgba(56, 169, 167, 0.5) !important; }
+/* An option's words are one block of inline text, not a row of flex items. A bracketed Latin group
+   inside an option became a flex item of its own, and when the option's text plus that group was
+   wider than the button the group was pushed past the button's left edge: ch12's
+   «(retroauricular/cervical)» sat 8px outside the page at 320, its opening bracket clipped. One
+   child means the words wrap the way words wrap, and the group stays inside the button. */
+html body .dv-mcq-opt > .dv-mcq-opt-txt { flex: 1 1 auto; min-width: 0; }
 html body .dv-mcq-opt.is-right {
     border-color: #2a85d6 !important;
     background: #e7f4f3 !important;
