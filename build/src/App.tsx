@@ -1708,7 +1708,7 @@ type PaperMcq = { chapter: string; stem: string; stemEn?: string; options: strin
 type Paper = { key: string; subject: string; title: string; essays: PaperEssay[]; mcq: PaperMcq[] };
 
 function ExamPapers() {
-    const [arabic, setArabic] = useState(false);
+    const [arabic, setArabic] = useSiteLanguage();
     const chip = <p><button type="button" className="dv-secbar-chip dv-lang-chip" aria-pressed={arabic} onClick={() => setArabic(!arabic)}>{arabic ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</button></p>;
     const [openKey, setOpenKey] = useState('');
     const [papers, setPapers] = useState<Paper[] | null>(null);
@@ -1821,7 +1821,7 @@ function Exam({ preset }: { preset?: string }) {
        he is told how many before it is too late to go back. */
     const [askSubmit, setAskSubmit] = useState(false);
     const [review, setReview] = useState(false);
-    const [arabic, setArabic] = useState(false);
+    const [arabic, setArabic] = useSiteLanguage();
     const langChip = <p><button type="button" className="dv-secbar-chip dv-lang-chip" aria-pressed={arabic} onClick={() => setArabic(!arabic)}>{arabic ? 'اقرأ بالإنجليزي' : 'اقرأ بالعربي'}</button></p>;
     const enComplete = (item: ExamQuestion) => Boolean(item.qEn && item.optionsEn && item.optionsEn.length >= item.options.length && item.optionsEn.every(Boolean) && item.whyEn);
     const startedAt = useRef(0);
@@ -3809,6 +3809,15 @@ const writeLangPref = (arabic: boolean) => {
     try { localStorage.setItem(LANG_KEY, arabic ? 'ar' : 'en'); } catch { /* nothing to save */ }
 };
 
+/* The reading language is one setting for the whole site. Every page with its own reader starts
+   from the stored choice and writes it back when it changes, so /exam and the rest no longer open
+   in English for a reader who reads in Arabic. */
+function useSiteLanguage(): [boolean, (next: boolean) => void] {
+    const [arabic, setArabicState] = useState<boolean>(() => readLangPref());
+    const setArabic = (next: boolean) => { writeLangPref(next); setArabicState(next); };
+    return [arabic, setArabic];
+}
+
 function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histology', shelf }: { id: string; data: RichChapter; subject?: string; backTo?: string; shelf?: ShelfEntry[] }) {
     const arabicVideos = useLazyTable<Record<string, { url: string; title: string; titleEn?: string; channel: string; channelEn?: string; duration?: string; note?: string; noteEn?: string; match?: string; also?: { url: string; title: string; titleEn?: string; channel: string; channelEn?: string; note?: string; noteEn?: string }[] }>>('aravideos', () => import('./videos-ar').then((m) => m.arabicVideos as never), {});
     const list: ShelfEntry[] = shelf ?? chapters;
@@ -4370,7 +4379,7 @@ function useQuietClosing() {
 
 function Quiz() {
     useQuietClosing();
-    const [arabic, setArabic] = useState(false);
+    const [arabic, setArabic] = useSiteLanguage();
     const [index, setIndex] = useState(0);
     const [picked, setPicked] = useState<number | null>(null);
     const [score, setScore] = useState(0);
@@ -5914,7 +5923,7 @@ function PomodoroPage() {
 function WordPage() {
     /* One word per day: the table is 185 KB and only this page reads it, so it arrives with the
        page instead of with every chapter. */
-    const [arabic, setArabic] = useState(false);
+    const [arabic, setArabic] = useSiteLanguage();
     const [words, setWords] = useState<{ en: string; ar: string; def: string; defEn?: string; subject?: string }[]>([]);
     useEffect(() => {
         let live = true;

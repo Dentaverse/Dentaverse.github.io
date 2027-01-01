@@ -5420,3 +5420,6 @@ html body .dv-sitefoot-links a { position: relative; display: inline-block; }
 html body .dv-sitefoot-links a::after {
     content: ''; position: absolute; left: -6px; right: -6px; top: -11px; bottom: -11px;
 }
+
+/* The «Source» link is 44px in both directions now: the words stay 17px, the box grows sideways. */
+html body .dv-figure-credit-link { min-width: 44px; text-align: center; }
