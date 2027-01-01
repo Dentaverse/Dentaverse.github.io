@@ -150,7 +150,10 @@ const SampleChapter = () => {
             wraps.forEach((wrap) => wrap.removeEventListener('scroll', update));
             window.removeEventListener('resize', update);
         };
-    }, [sections, lang, figuresReady]);
+    /* The dependency list cannot name `sections`: it is declared below this effect, and reading it
+       here threw before the page could render at all. The chapter and the language are what change
+       the tables, so they are what the effect watches. */
+    }, [ar, en, lang, figuresReady]);
 
     /* One list for both readings: the English section carries its own Arabic copy, so the two
        readings can never show different sections. The Arabic chapter is the fallback for a
