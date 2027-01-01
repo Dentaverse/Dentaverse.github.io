@@ -5423,3 +5423,10 @@ html body .dv-sitefoot-links a::after {
 
 /* The «Source» link is 44px in both directions now: the words stay 17px, the box grows sideways. */
 html body .dv-figure-credit-link { min-width: 44px; text-align: center; }
+
+/* A bracketed group may not push its card wider than the column. Kept unbreakable it measured
+   392px inside a 341px card on anatomy-ch21, which pushed six list items 33px past the left edge
+   and clipped their words. It wraps at its own spaces when it has to; the brackets stay attached to
+   the first and last word, and no group leaves the card. */
+html body .dv-paren { white-space: normal; }
+html body .dv-paren .dv-term-hit-word { white-space: nowrap; }

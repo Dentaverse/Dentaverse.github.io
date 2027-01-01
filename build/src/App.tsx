@@ -2019,7 +2019,7 @@ function Exam({ preset }: { preset?: string }) {
                     <span className="dv-exam-subject-t">{plural(examPool(item.key).filter((question) => question.kind === 'mcq').length, 'سؤال واحد في المحاكي', 'سؤالين في المحاكي', 'أسئلة في المحاكي', 'سؤال في المحاكي')}</span>
                 </button>)}
                 <button type="button" className="dv-exam-subject" onClick={() => { setSubject('all'); setChosen(null); setStage('setup'); }}>
-                    <span className="dv-exam-subject-h">كل المواد</span>
+                    <span className="dv-exam-subject-h">{arabic ? 'كل المواد' : 'All subjects'}</span>
                     <span className="dv-exam-subject-t">امتحان شامل من كل مواد المكتبة</span>
                 </button>
                 <Link className="dv-exam-subject" to="/exam/papers">
@@ -2038,7 +2038,7 @@ function Exam({ preset }: { preset?: string }) {
         const available = pool.length;
         const countChoices: (number | 'all')[] = [...EXAM_COUNTS.filter((value) => value < available), 'all'];
         const effective = countPick === 'all' ? available : Math.min(countPick, available);
-        const total = subject === 'all' ? 'كل المواد' : (subjectOf(subject)?.subject.en ?? '');
+        const total = subject === 'all' ? (arabic ? 'كل المواد' : 'All subjects') : (subjectOf(subject)?.subject.en ?? '');
         return <>
             <div className="dv-chapter-head dv-plain">
                 <h1 className="dv-chapter-title">{arabic ? 'محاكي الامتحان' : 'Exam simulator'}</h1>
@@ -2048,7 +2048,7 @@ function Exam({ preset }: { preset?: string }) {
             <div className="dv-sim">
                 <section className="dv-sim-block">
                     <h2 className="dv-sim-h">{subject === 'all' ? 'المواد' : 'الشباتر'}</h2>
-                    <p className="dv-sim-t">{chosen === null ? `كل ${subject === 'all' ? 'المواد' : 'الشباتر'} داخلين. دوس على أي واحد تشيله.` : `${dvNum(pickedCount)} من ${dvNum(options.length)} داخلين.`}</p>
+                    <p className="dv-sim-t">{chosen === null ? (arabic ? (subject === 'all' ? 'كل المواد داخلين. دوس على أي واحد تشيله.' : 'كل الشباتر داخلين. دوس على أي واحد تشيله.') : (subject === 'all' ? 'Every subject is in. Tap one to leave it out.' : 'Every chapter is in. Tap one to leave it out.')) : `${dvNum(pickedCount)} ${arabic ? 'من' : 'of'} ${dvNum(options.length)} ${arabic ? 'داخلين.' : 'in.'}`}</p>
                     <div className="dv-sim-chips">
                         <button type="button" className={`dv-sim-chip${chosen === null ? ' is-on' : ''}`} onClick={() => setChosen(null)}>الكل</button>
                         {options.map((option) => <button
