@@ -5791,3 +5791,56 @@ html body .dv-lang-chip {
     html.dv-reel-mode .dv-secbar { gap: 4px !important; padding: 4px 6px !important; margin: 0 !important; }
     html body .dv-back-btn { width: 44px !important; min-width: 44px !important; padding: 0 !important; justify-content: center !important; }
 }
+
+/* ---- v3: the reading experience on the sample ---------------------------------------------- */
+html body .smp-shell { font-size: calc(16px * var(--smp-scale, 1)); }
+html body .smp-shell .smp-p, html body .smp-shell .smp-lead { font-size: calc(15.5px * var(--smp-scale, 1)) !important; line-height: 1.85 !important; }
+html body .smp-bar { display: flex; align-items: center; gap: 10px; }
+html body .smp-bar-tools { display: flex; align-items: center; gap: 6px; margin-inline-start: auto; }
+html body .smp-tool {
+    min-height: 34px; min-width: 34px; padding: 0 10px; border-radius: 8px; cursor: pointer;
+    background: #101010; border: 1px solid rgba(255,255,255,.14); color: #c8d0d6;
+    font: 700 12px/1 var(--ds-font-display); white-space: nowrap;
+}
+html body .smp-tool.is-on { background: #18c0f8; border-color: #18c0f8; color: #001018; }
+html body .smp-progress { display: block; position: absolute; inset-inline: 0; bottom: 0; height: 2px; background: rgba(255,255,255,.08); }
+html body .smp-progress i { display: block; height: 100%; background: linear-gradient(90deg, #1080f8, #30d8f8); transition: width .25s ease; }
+html body .smp-contents { display: flex; flex-direction: column; gap: 2px; margin: 10px 12px 0; }
+html body .smp-contents-head { display: flex; justify-content: space-between; font-size: 11.5px; color: #8b949c; margin: 0 0 6px; }
+html body .smp-contents-row { display: flex; align-items: center; gap: 10px; width: 100%; text-align: start; background: #0e0e0e; border: 1px solid rgba(255,255,255,.07); border-radius: 10px; padding: 10px 12px; color: #c8d0d6; cursor: pointer; }
+html body .smp-contents-row.is-here { border-color: rgba(24,192,248,.5); }
+html body .smp-contents-row.is-done .smp-contents-n { color: #30d8f8; }
+html body .smp-contents-n { font: 700 11px/1 var(--ds-font-display); color: #8b949c; min-width: 18px; }
+html body .smp-contents-t { flex: 1; font-size: 13px; }
+html body .smp-contents-m { font: 700 11px/1 var(--ds-font-display); color: #30d8f8; }
+html body .smp-card { scroll-margin-top: 76px; }
+html body .smp-check { margin: 10px 12px 0; border: 1px dashed rgba(24,192,248,.35); border-radius: 12px; background: #0b0b0b; }
+html body .smp-check summary { list-style: none; cursor: pointer; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+html body .smp-check summary::-webkit-details-marker { display: none; }
+html body .smp-check-tag { font: 700 10.5px/1 var(--ds-font-display); letter-spacing: .06em; text-transform: uppercase; color: #30d8f8; }
+html body .smp-check-q { font-size: 13.5px; color: #c8d0d6; }
+html body .smp-check-a { margin: 0; padding: 0 14px 10px; font-size: 14px; color: #ffffff; }
+html body .smp-check-back { margin: 0 14px 12px; background: none; border: 0; color: #18c0f8; font: 600 12.5px/1.4 var(--ds-font-text); cursor: pointer; padding: 0; text-decoration: underline; }
+html body .smp-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 12px 4px; }
+html body .smp-card-min { font-size: 11.5px; color: #8b949c; }
+html body .smp-done { min-height: 36px; padding: 0 14px; border-radius: 9px; cursor: pointer; background: #101010; border: 1px solid rgba(255,255,255,.16); color: #c8d0d6; font: 700 12px/1 var(--ds-font-display); }
+html body .smp-done.is-on { background: rgba(24,192,248,.14); border-color: #18c0f8; color: #30d8f8; }
+html body .smp-end { margin: 18px 12px 8px; padding: 16px; background: #0e0e0e; border: 1px solid rgba(255,255,255,.08); border-radius: 14px; }
+html body .smp-end-h { margin: 0 0 10px; font: 800 17px/1.3 var(--ds-font-display); color: #fff; }
+html body .smp-takeaways { margin: 0 0 14px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+html body .smp-takeaways li { display: flex; flex-direction: column; gap: 3px; border-inline-start: 2px solid #18c0f8; padding-inline-start: 10px; }
+html body .smp-takeaways b { font-size: 12.5px; color: #30d8f8; }
+html body .smp-takeaways span { font-size: 13.5px; color: #c8d0d6; }
+html body .smp-next { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: #101010; border: 1px solid rgba(24,192,248,.28); text-decoration: none; }
+html body .smp-next-tag { font: 700 10.5px/1 var(--ds-font-display); color: #8b949c; }
+html body .smp-next-t { flex: 1; font-size: 14px; color: #fff; }
+html body .smp-next-a { color: #30d8f8; }
+/* Focus mode hides everything but the reading itself: the hero, the map and the footer go. */
+html body .smp-shell.is-focus .smp-hero,
+html body .smp-shell.is-focus .smp-contents,
+html body .smp-shell.is-focus .smp-foot,
+html body .smp-shell.is-focus .smp-end { display: none !important; }
+@media (max-width: 389px) {
+    html body .smp-tool { min-width: 32px; padding: 0 8px; font-size: 11.5px; }
+    html body .smp-contents-row { padding: 9px 10px; }
+}

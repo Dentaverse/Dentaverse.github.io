@@ -32,6 +32,9 @@ const NOTE_KINDS = new Set(['more', 'note']);
 
 /* The chapter text carries the writer's **bold** marks, the way the library's own renderers expect.
    Printing them raw put a row of asterisks in the middle of a sentence, so they become bold here. */
+/* Reading time for a section, from the words it actually carries. */
+const minutesOf = (text: string) => Math.max(1, Math.round((text || '').split(/\s+/).filter(Boolean).length / 200));
+
 const rich = (text: string) => {
     const parts: (string | JSX.Element)[] = [];
     const marks = /\*\*(.+?)\*\*/g;
@@ -75,6 +78,31 @@ const SampleChapter = () => {
         return () => { live = false; };
     }, []);
     const rootRef = useRef<HTMLDivElement | null>(null);
+    /* v3, the reading experience. Which section the reader is in comes from scroll position; which
+       ones they marked done is kept on their device, so a return visit resumes rather than restarts.
+       Minutes are reading time at 200 words a minute, computed from the section's own text. */
+    const [current, setCurrent] = useState(0);
+    const [done, setDone] = useState<Record<number, boolean>>(() => {
+        try { return JSON.parse(window.localStorage.getItem(`dv-sample-done-${CHAPTER}`) || '{}') as Record<number, boolean>; } catch { return {}; }
+    });
+    const [focus, setFocus] = useState(false);
+    const [scale, setScale] = useState(1);
+    useEffect(() => {
+        try { window.localStorage.setItem(`dv-sample-done-${CHAPTER}`, JSON.stringify(done)); } catch { /* private mode */ }
+    }, [done]);
+    useEffect(() => {
+        const onScroll = () => {
+            const cards = Array.from(document.querySelectorAll<HTMLElement>('.smp-card[data-i]'));
+            const at = window.innerHeight * 0.32;
+            let here = 0;
+            for (const card of cards) if (card.getBoundingClientRect().top <= at) here = Number(card.dataset.i ?? 0);
+            setCurrent(here);
+        };
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => window.removeEventListener('scroll', onScroll);
+    }, []);
+
 
     useEffect(() => {
         const loadAr = chapterTextLoaders[`${SUBJECT}/${CHAPTER}`];
@@ -176,6 +204,18 @@ const SampleChapter = () => {
             arBlocks: section.blocks ?? [],
         }));
     }, [ar, en]);
+    /* Reading time per section, and the one-line the checkpoint reveals: both come from the
+       chapter's own words, never from anything written for the sample. */
+    const sectionMinutes = sections.map((section) => {
+        const text = [section.headingAr, ...section.arBlocks.map((b) => b.x ?? ''), ...section.en.map((b) => (b as { text?: string }).text ?? '')].join(' ');
+        return minutesOf(text);
+    });
+    const totalMinutes = sectionMinutes.reduce((sum, m) => sum + m, 0);
+    const keyLine = (index: number) => {
+        const blocks = sections[index]?.arBlocks ?? [];
+        const key = blocks.find((b) => b.t === 'sum' || b.t === 'key_sentence' || b.t === 'more' || b.t === 'note');
+        return key?.x ?? '';
+    };
 
     const figures = ar?.figures ?? [];
     const arabic = lang === 'ar';
@@ -204,7 +244,7 @@ const SampleChapter = () => {
     if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
     if (!ar && !en) return <div className="smp-shell"><p className="smp-state">Loading the chapter…</p></div>;
 
-    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}`} dir={dir} ref={rootRef}>
+    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef}>
         <header className="smp-hero">
             <div className="smp-hero-glow" aria-hidden="true" />
             <div className="smp-hero-inner">
@@ -231,17 +271,31 @@ const SampleChapter = () => {
             <button type="button" className="smp-bar-title" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
                 {title}
             </button>
-            <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
-                <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
-                <button type="button" className={`smp-lang-btn${arabic ? ' is-on' : ''}`} onClick={() => chooseLang('ar')} aria-pressed={arabic}>ع</button>
+            <div className="smp-bar-tools">
+                <button type="button" className={`smp-tool${focus ? ' is-on' : ''}`} onClick={() => setFocus((on) => !on)} aria-pressed={focus} title={arabic ? 'وضع التركيز' : 'Focus mode'}>{arabic ? 'تركيز' : 'Focus'}</button>
+                <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.max(0.9, +(v - 0.1).toFixed(2)))} title={arabic ? 'تصغير الخط' : 'Smaller text'} aria-label={arabic ? 'تصغير الخط' : 'Smaller text'}>A−</button>
+                <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.min(1.4, +(v + 0.1).toFixed(2)))} title={arabic ? 'تكبير الخط' : 'Larger text'} aria-label={arabic ? 'تكبير الخط' : 'Larger text'}>A+</button>
+                <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
+                    <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
+                    <button type="button" className={`smp-lang-btn${arabic ? ' is-on' : ''}`} onClick={() => chooseLang('ar')} aria-pressed={arabic}>ع</button>
+                </div>
             </div>
+            <span className="smp-progress" aria-hidden="true"><i style={{ width: `${Math.round((Object.keys(done).length / Math.max(1, sections.length)) * 100)}%` }} /></span>
         </div>
 
-        {contentsOpen && <nav className="smp-contents" aria-label={arabic ? 'محتوى الشابتر' : 'Chapter contents'}>
-            {sections.map((section) => <button key={section.index} type="button" className="smp-contents-row" onClick={() => jump(section.index)}>
-                <span className="smp-contents-n">{section.index + 1}</span>
-                <span className="smp-contents-t">{arabic ? section.headingAr : section.headingEn}</span>
-            </button>)}
+        {contentsOpen && <nav className="smp-contents" aria-label={arabic ? 'خريطة الشابتر' : 'Section map'}>
+            <p className="smp-contents-head">
+                <span>{arabic ? 'خريطة الشابتر' : 'Section map'}</span>
+                <span>{arabic ? `${sections.length} أقسام · ${totalMinutes} دقيقة` : `${sections.length} sections · ${totalMinutes} min`}</span>
+            </p>
+            {sections.map((section) => {
+                const state = done[section.index] ? 'is-done' : section.index === current ? 'is-here' : section.index < current ? 'is-past' : 'is-next';
+                return <button key={section.index} type="button" className={`smp-contents-row ${state}`} onClick={() => jump(section.index)}>
+                    <span className="smp-contents-n">{done[section.index] ? '✓' : String(section.index + 1).padStart(2, '0')}</span>
+                    <span className="smp-contents-t">{arabic ? section.headingAr : section.headingEn}</span>
+                    <span className="smp-contents-m">{sectionMinutes[section.index]}′</span>
+                </button>;
+            })}
         </nav>}
 
         <main className="smp-flow">
@@ -259,7 +313,7 @@ const SampleChapter = () => {
                     : [...section.en.map((block, i) => ({ key: `e${i}`, kind: block.type ?? 'paragraph', text: block.text ?? '', rows: undefined as string[][] | undefined })), ...englishTables];
                 const lead = blocks.find((block) => block.kind === 'p' || block.kind === 'paragraph');
                 const rest = blocks.filter((block) => block !== lead);
-                return <section className="smp-card" id={`smp-s${section.index}`} key={section.index}>
+                return <section className="smp-card" id={`smp-s${section.index}`} data-i={section.index} key={section.index}>
                     <div className="smp-card-head">
                         <span className="smp-n">{String(section.index + 1).padStart(2, '0')}</span>
                         <h2 className="smp-h">{heading}</h2>
@@ -317,9 +371,43 @@ const SampleChapter = () => {
                             </div>
                         </figure>)}
                     </div>
+                    {keyLine(section.index) && <div className="smp-check">
+                        <details>
+                            <summary>
+                                <span className="smp-check-tag">{arabic ? 'تذكّر سريع' : 'Quick recall'}</span>
+                                <span className="smp-check-q">{arabic ? 'قبل ما تفتح: إيه الفكرة اللي القسم ده بيوصلها؟' : 'Before you open it: what is the idea this section lands on?'}</span>
+                            </summary>
+                            <p className="smp-check-a">{rich(keyLine(section.index))}</p>
+                            <button type="button" className="smp-check-back" onClick={() => jump(section.index)}>{arabic ? 'ارجع للفقرة اللي فيها الإجابة' : 'Back to the paragraph that answers it'}</button>
+                        </details>
+                    </div>}
+                    <div className="smp-card-foot">
+                        <span className="smp-card-min">{sectionMinutes[section.index]}′ {arabic ? 'قراءة' : 'read'}</span>
+                        <button type="button" className={`smp-done${done[section.index] ? ' is-on' : ''}`} aria-pressed={!!done[section.index]} onClick={() => setDone((d) => ({ ...d, [section.index]: !d[section.index] }))}>
+                            {done[section.index] ? (arabic ? '✓ خلصته' : '✓ Done') : (arabic ? 'علّمه كخلاص' : 'Mark done')}
+                        </button>
+                    </div>
                 </section>;
             })}
         </main>
+
+        <section className="smp-end">
+            <h2 className="smp-end-h">{arabic ? 'آخر الشابتر' : 'End of the chapter'}</h2>
+            <ul className="smp-takeaways">
+                {sections.slice(-3).map((section) => <li key={section.index}>
+                    <b>{arabic ? section.headingAr : section.headingEn}</b>
+                    <span>{rich(keyLine(section.index) || (arabic ? '' : ''))}</span>
+                </li>)}
+            </ul>
+            <button type="button" className="smp-btn smp-btn-cyan" onClick={() => setDone(Object.fromEntries(sections.map((x) => [x.index, true])))}>
+                {arabic ? 'علّم الشابتر كامل كخلاص' : 'Mark the chapter complete'}
+            </button>
+            <a className="smp-next" href={`/${SUBJECT}/${SUBJECT}-ch06`}>
+                <span className="smp-next-tag">{arabic ? 'الشابتر اللي بعده' : 'Next chapter'}</span>
+                <span className="smp-next-t">{arabic ? 'الشابتر السادس في التشريح' : 'Anatomy, chapter six'}</span>
+                <span className="smp-next-a" aria-hidden="true">→</span>
+            </a>
+        </section>
 
         <footer className="smp-foot">
             <p>{arabic ? 'نموذج تصميم لشابتر واحد، على مساره الخاص. باقي المكتبة زي ما هي.' : 'A design sample for one chapter, at its own address. The rest of the library is untouched.'}</p>
