@@ -5603,3 +5603,111 @@ html body .smp-shell .smp-table-block.is-scrollable:not(.is-at-end) .smp-table-f
 html body .smp-shell.is-ar .smp-table-block.is-scrollable:not(.is-at-end) .smp-table-frame::after {
     background: linear-gradient(to right, rgba(7, 17, 32, .98), rgba(7, 17, 32, 0));
 }
+
+/* ============================================================================
+   Sample palette, rebuilt from the site's own icon and nothing else.
+   The icon is a cyan tooth on pure black: #1080f8 deep, #18c0f8 body,
+   #30d8f8 highlight. Everything below is black, one neutral step for a raised
+   surface, those three cyans, and cool grey text. No navy, no cream, no beige,
+   no olive anywhere in this route.
+   ========================================================================= */
+html body.smp-route,
+html body.smp-route .file-card,
+html body.smp-route .dv-sitefoot,
+html body.smp-route .dv-closing-wrap { background: #000 !important; }
+
+html body .smp-shell { background: #000 !important; color: #f2f5f7 !important; }
+
+/* the hero: black, with the icon's own cyan as a single soft light and a hairline of the gradient */
+html body .smp-shell .smp-hero {
+    background: #000 !important;
+    border-bottom: 1px solid rgba(24, 192, 248, .22) !important;
+}
+html body .smp-shell .smp-hero::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(120% 90% at 50% -20%, rgba(24, 192, 248, .20) 0%, rgba(16, 128, 248, .10) 38%, rgba(0, 0, 0, 0) 70%);
+}
+html body .smp-shell .smp-hero-glow {
+    background: radial-gradient(circle at 40% 40%, rgba(48, 216, 248, .22), rgba(24, 192, 248, 0) 66%) !important;
+}
+html body .smp-shell .smp-hero-inner::after {
+    content: ''; display: block; height: 2px; margin-top: 26px; border-radius: 2px;
+    background: linear-gradient(90deg, #1080f8, #18c0f8, #30d8f8);
+}
+
+/* type: white body, cool grey second, cyan only where it means something */
+html body .smp-shell .smp-title { color: #ffffff !important; }
+html body .smp-shell .smp-title-sub { color: #8b949c !important; }
+html body .smp-shell .smp-kicker { color: #30d8f8 !important; }
+html body .smp-shell .smp-h { color: #ffffff !important; }
+html body .smp-shell .smp-sub { color: #18c0f8 !important; }
+html body .smp-shell .smp-lead { color: #e9edf0 !important; }
+html body .smp-shell .smp-p, html body .smp-shell .smp-point { color: #c8d0d6 !important; }
+html body .smp-shell .smp-note { color: #a8b2b9 !important; }
+html body .smp-shell .smp-key { color: #eaf6ff !important; }
+html body .smp-shell .smp-key-label { color: #30d8f8 !important; }
+html body .smp-shell .smp-meta b { color: #18c0f8 !important; }
+html body .smp-shell .smp-meta span { color: #8b949c !important; }
+html body .smp-shell .smp-n { color: #18c0f8 !important; }
+html body .smp-shell .smp-foot p { color: #8b949c !important; }
+html body .smp-shell .smp-state { color: #8b949c !important; }
+html body .smp-shell .smp-bar-title { color: #e9edf0 !important; }
+html body .smp-shell .smp-contents-t { color: #c8d0d6 !important; }
+html body .smp-shell .smp-contents-n { color: #18c0f8 !important; }
+html body .smp-shell .smp-lang-btn { color: #8b949c !important; }
+html body .smp-shell .smp-lang-btn.is-on { color: #000000 !important; background: #18c0f8 !important; }
+html body .smp-shell .smp-credit { color: #7d868d !important; }
+
+/* surfaces: true black, one neutral step for a card, hairlines that carry a trace of cyan */
+html body .smp-shell .smp-card {
+    background: #0e0e0e !important;
+    border: 1px solid rgba(255, 255, 255, .07) !important;
+    border-top-color: rgba(24, 192, 248, .22) !important;
+}
+html body .smp-shell .smp-meta li { border: 1px solid rgba(24, 192, 248, .28) !important; background: rgba(24, 192, 248, .06) !important; }
+html body .smp-shell .smp-key { border: 1px solid rgba(24, 192, 248, .34) !important; background: rgba(24, 192, 248, .07) !important; }
+html body .smp-shell .smp-note { border: 1px solid rgba(255, 255, 255, .07) !important; background: #141414 !important; }
+html body .smp-shell .smp-bar { background: rgba(0, 0, 0, .92) !important; border-bottom: 1px solid rgba(24, 192, 248, .16) !important; }
+html body .smp-shell .smp-lang { background: #141414 !important; }
+html body .smp-shell .smp-contents-row { border-bottom: 1px solid rgba(255, 255, 255, .06) !important; }
+
+/* buttons: the gradient for the one primary action, a cyan hairline for the secondary */
+html body .smp-shell .smp-btn-cyan {
+    background: linear-gradient(135deg, #1080f8, #18c0f8) !important;
+    border-color: #18c0f8 !important; color: #000000 !important;
+}
+html body .smp-shell .smp-btn-ghost { background: transparent !important; border: 1px solid rgba(24, 192, 248, .45) !important; color: #e9edf0 !important; }
+
+/* tables: neutral rows, the icon's cyan on the header */
+html body .smp-shell .smp-table-wrap { border: 1px solid rgba(255, 255, 255, .08) !important; }
+html body .smp-shell .smp-table th { background: #141414 !important; color: #18c0f8 !important; }
+html body .smp-shell .smp-table td { color: #c8d0d6 !important; border-top: 1px solid rgba(255, 255, 255, .06) !important; }
+html body .smp-shell .smp-table tbody tr:nth-child(even) td { background: #101010 !important; }
+html body .smp-shell .smp-table-hint { color: #30d8f8 !important; }
+html body .smp-shell .smp-table-note { color: #8b949c !important; }
+html body .smp-shell .smp-table-block.is-scrollable:not(.is-at-end) .smp-table-frame::after {
+    background: linear-gradient(to left, rgba(0, 0, 0, .96), rgba(0, 0, 0, 0)) !important;
+}
+html body .smp-shell.is-ar .smp-table-block.is-scrollable:not(.is-at-end) .smp-table-frame::after {
+    background: linear-gradient(to right, rgba(0, 0, 0, .96), rgba(0, 0, 0, 0)) !important;
+}
+
+/* A figure is a panel, not a white hole: the drawing keeps its own white ground, the panel frames
+   it with the card's radius and a cyan hairline, the caption strip belongs to the panel, and there
+   is no white margin beyond the image itself. The image is never inverted or recoloured. */
+html body .smp-shell .smp-figure { margin: 6px 0 0; display: block; }
+html body .smp-shell .smp-figure-media {
+    background: #0e0e0e !important; border: 1px solid rgba(24, 192, 248, .30) !important;
+    border-radius: 14px !important; overflow: hidden !important; padding: 0 !important;
+}
+html body .smp-shell .smp-figure-media img { display: block; width: 100%; height: auto; background: #ffffff; }
+html body .smp-shell .smp-figure-text {
+    border-top: 1px solid rgba(24, 192, 248, .22) !important; background: #0e0e0e !important;
+    padding: 12px 14px !important;
+}
+html body .smp-shell .smp-figure-text p { color: #c8d0d6 !important; }
+@media (min-width: 760px) {
+    html body .smp-shell .smp-figure-media { display: flex; flex-direction: row; align-items: stretch; }
+    html body .smp-shell .smp-figure-media img { flex: 0 0 52%; width: 52%; object-fit: cover; }
+    html body .smp-shell .smp-figure-text { flex: 1 1 auto; border-top: 0 !important; border-inline-start: 1px solid rgba(24, 192, 248, .22) !important; display: flex; flex-direction: column; justify-content: center; }
+}

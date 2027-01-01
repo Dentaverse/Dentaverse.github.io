@@ -295,11 +295,11 @@ const SampleChapter = () => {
                         {figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
                             <div className="smp-figure-media">
                                 <img src={figureInline[figure.url] ?? ''} alt={figure.caption} loading="lazy" />
+                                <figcaption className="smp-figure-text">
+                                    <p>{arabic ? figure.caption : (enCaptions[figure.url] ?? figure.caption)}</p>
+                                    {figure.credit && <span className="smp-credit">{figure.credit}</span>}
+                                </figcaption>
                             </div>
-                            <figcaption className="smp-figure-text">
-                                <p>{arabic ? figure.caption : (enCaptions[figure.url] ?? figure.caption)}</p>
-                                {figure.credit && <span className="smp-credit">{figure.credit}</span>}
-                            </figcaption>
                         </figure>)}
                     </div>
                 </section>;
