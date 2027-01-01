@@ -110,10 +110,20 @@ const SampleChapter = () => {
     const figureCount = figures.length;
     const tableCount = sections.reduce((n, s) => n + s.arBlocks.filter((b) => b.t === 'table').length, 0);
 
+    /* The contents panel is 52 rows tall, so closing it and scrolling in the same frame scrolled
+       to where the section used to be: the page shrank under the jump and the reader landed about
+       2,300px past the heading he tapped. Close first, then measure once the panel is gone, and
+       stop short of the sticky bar so the heading is not hidden under it. */
     const jump = (index: number) => {
         setContentsOpen(false);
-        const node = document.getElementById(`smp-s${index}`);
-        if (node) node.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        window.setTimeout(() => {
+            const node = document.getElementById(`smp-s${index}`);
+            if (!node) return;
+            const bar = document.querySelector('.smp-bar') as HTMLElement | null;
+            const offset = (bar?.offsetHeight ?? 0) + 10;
+            const top = node.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+        }, 60);
     };
 
     if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
