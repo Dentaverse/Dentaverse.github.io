@@ -3939,7 +3939,23 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
        itself starts where it should; on a phone it stays an open strip, because there is no room to
        spend on a toggle and the strip is the only index the reader has. */
     const [idxOpen, setIdxOpen] = useState(false);
-    /* The unbreakable box is the bracketed group alone, so no runtime fit test is needed. */
+    /* A group that fits its card stays unbreakable. A group that cannot fit wraps at its own spaces
+       instead of shrinking: without this the unbreakable box holds the card's list item open and
+       spills the card out of the page, which is worse than a wrapped group. */
+    useEffect(() => {
+        const fit = () => {
+            document.querySelectorAll<HTMLElement>('.dv-paren').forEach((el) => {
+                const card = el.closest('.dv-sheet, .dv-idea, .dv-gloss-card, td, .dv-reader') as HTMLElement | null;
+                const box = el.parentElement;
+                const limit = Math.min(box ? box.clientWidth : Infinity, card ? card.clientWidth : Infinity);
+                el.style.whiteSpace = 'nowrap';
+                if (el.getBoundingClientRect().width > limit + 1) el.style.whiteSpace = 'normal';
+            });
+        };
+        fit();
+        const id = window.setTimeout(fit, 400);
+        return () => window.clearTimeout(id);
+    });
     /* The English text arrives on demand; this flag re-renders the page once it is here. */
     const [enLoaded, setEnLoaded] = useState(false);
     /* the chapter's own subject, from the address it belongs to: `/anatomy/...` is anatomy */
