@@ -5430,3 +5430,7 @@ html body .dv-figure-credit-link { min-width: 44px; text-align: center; }
    the first and last word, and no group leaves the card. */
 html body .dv-paren { white-space: normal; }
 html body .dv-paren .dv-term-hit-word { white-space: nowrap; }
+
+/* The group never splits: the reader's own pass steps its type down if it cannot fit, which is how
+   a long group stays on one line without pushing its card out of the page. */
+html body .dv-paren { white-space: nowrap; }

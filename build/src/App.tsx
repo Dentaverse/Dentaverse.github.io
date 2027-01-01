@@ -2049,10 +2049,10 @@ function Exam({ preset }: { preset?: string }) {
             {langChip}
             <div className="dv-sim">
                 <section className="dv-sim-block">
-                    <h2 className="dv-sim-h">{subject === 'all' ? 'المواد' : 'الشباتر'}</h2>
+                    <h2 className="dv-sim-h">{arabic ? (subject === 'all' ? 'المواد' : 'الشباتر') : (subject === 'all' ? 'Subjects' : 'Chapters')}</h2>
                     <p className="dv-sim-t">{chosen === null ? (arabic ? (subject === 'all' ? 'كل المواد داخلين. دوس على أي واحد تشيله.' : 'كل الشباتر داخلين. دوس على أي واحد تشيله.') : (subject === 'all' ? 'Every subject is in. Tap one to leave it out.' : 'Every chapter is in. Tap one to leave it out.')) : `${dvNum(pickedCount)} ${arabic ? 'من' : 'of'} ${dvNum(options.length)} ${arabic ? 'داخلين.' : 'in.'}`}</p>
                     <div className="dv-sim-chips">
-                        <button type="button" className={`dv-sim-chip${chosen === null ? ' is-on' : ''}`} onClick={() => setChosen(null)}>الكل</button>
+                        <button type="button" className={`dv-sim-chip${chosen === null ? ' is-on' : ''}`} onClick={() => setChosen(null)}>{arabic ? 'الكل' : 'All'}</button>
                         {options.map((option) => <button
                             key={option.id}
                             type="button"
@@ -3680,6 +3680,16 @@ type QuizItem = { q: string; options: string[]; answer: number; why: string; sec
 const ARABIC = /[\u0600-\u06FF]/;
 function bidiNode(text: string, keyPrefix: string): React.ReactNode {
     if (!text) return null;
+    /* A bracketed Latin group is one left-to-right unit here too: this renderer serves the term
+       cards, which kept splitting «(Middle nasal concha)» across two lines after the chapter body
+       had stopped. */
+    if (/\([^()]*[A-Za-z][^()]*\)/.test(text)) {
+        return <>{text.split(/(\([^()]*[A-Za-z][^()]*\):?)/g).map((piece, index) => (
+            /^\([^()]*[A-Za-z][^()]*\):?$/.test(piece)
+                ? <bdi key={`${keyPrefix}-bp${index}`} dir="ltr" className="dv-paren">{piece}</bdi>
+                : <React.Fragment key={`${keyPrefix}-bt${index}`}>{piece}</React.Fragment>
+        ))}</>;
+    }
     if (!ARABIC.test(text)) return <bdi dir="ltr" style={{ unicodeBidi: 'isolate' }}>{text}</bdi>;
     /* A Latin term in brackets is one LTR run including its brackets: split apart, the brackets are
        neutral characters and the Arabic paragraph mirrors them to the wrong side, so «(sagittal
@@ -3921,6 +3931,25 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
        itself starts where it should; on a phone it stays an open strip, because there is no room to
        spend on a toggle and the strip is the only index the reader has. */
     const [idxOpen, setIdxOpen] = useState(false);
+    /* An unbreakable group that is wider than its column would push the card out of the page, so
+       after every render each group that does not fit steps its own type down until it does. */
+    useEffect(() => {
+        const fit = () => {
+            document.querySelectorAll<HTMLElement>('.dv-paren').forEach((el) => {
+                const box = el.parentElement;
+                if (!box) return;
+                let size = parseFloat(getComputedStyle(el).fontSize) || 15;
+                el.style.fontSize = '';
+                while (el.getBoundingClientRect().width > box.clientWidth + 1 && size > 10) {
+                    size -= 0.5;
+                    el.style.fontSize = `${size}px`;
+                }
+            });
+        };
+        fit();
+        const id = window.setTimeout(fit, 400);
+        return () => window.clearTimeout(id);
+    });
     /* The English text arrives on demand; this flag re-renders the page once it is here. */
     const [enLoaded, setEnLoaded] = useState(false);
     /* the chapter's own subject, from the address it belongs to: `/anatomy/...` is anatomy */
