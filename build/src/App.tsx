@@ -3389,7 +3389,7 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 onClick={() => setZoomed(false)}
                 onKeyDown={(event) => { if (event.key === 'Escape') setZoomed(false); }}
             >
-                <div className="dv-figure-zoom-bar">
+                <div className="dv-figure-zoom-bar" onClick={(event) => event.stopPropagation()}>
                     <button type="button" className="dv-figure-zoom-btn" aria-label={englishView ? 'Zoom in' : 'تكبير'} onClick={() => setZoomActual(true)}>+</button>
                     <button type="button" className="dv-figure-zoom-btn" aria-label={englishView ? 'Fit to screen' : 'ملء الشاشة'} onClick={() => setZoomActual(false)}>−</button>
                     <button type="button" autoFocus className="dv-figure-zoom-close" aria-label={englishView ? 'Close' : 'إغلاق'} onClick={() => setZoomed(false)}>✕</button>
