@@ -3953,15 +3953,11 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 el.style.whiteSpace = 'nowrap';
                 const gr = el.getBoundingClientRect();
                 const cr = card.getBoundingClientRect();
-                if (gr.width > 0 && (gr.left < cr.left - 1 || gr.right > cr.right + 1)) {
-                    /* A group that cannot fit gets its own line rather than being threaded between
-                       the Arabic words around it: it breaks before and after, wraps at its own
-                       spaces, and the Arabic carries on below. */
-                    el.style.whiteSpace = 'normal';
-                    el.style.display = 'block';
-                } else {
-                    el.style.display = '';
-                }
+                /* A group that cannot fit wraps at its own spaces where it stands. Giving it its own
+                   line was tried and reverted: most too-wide groups sit in running paragraphs, and
+                   breaking the line before and after them would break paragraph flow in chapters
+                   that are otherwise clean. */
+                if (gr.width > 0 && (gr.left < cr.left - 1 || gr.right > cr.right + 1)) el.style.whiteSpace = 'normal';
             });
         };
         fit();
