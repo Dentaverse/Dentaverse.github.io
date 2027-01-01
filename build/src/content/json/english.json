@@ -3549,7 +3549,7 @@
        ],
        [
         "بيانات المحوِّل",
-        "اسمك وعنوانك وتليفونك وإيميلك ورقم مزاولة المهنة",
+        "اسمك وعنوانك وتليفونك وإيميلك، ورقم مزاولة المهنة: رقم Medicare في أستراليا، أو ما يعادله من رقم التسجيل في أي بلد تاني",
         "referrer demographic information"
        ],
        [
@@ -3569,7 +3569,7 @@
        ],
        [
         "المطلوب حسب معايير التحويل",
-        "المعلومات اللي معايير الخدمة بتطلبها للمشكلة دي — في تحويل جراحة الفم مثلًا الأشعة (OPG وCBCT) — ومعه تاريخ التحويل، وموافقة المريض على التحويل وعلى مشاركة بياناته، وتقييمك لدرجة الاستعجال",
+        "المعلومات اللي معايير الخدمة بتطلبها للمشكلة دي. في جراحة الفم مثلًا الأشعة جزء من المعايير: مركز Metro North لصحة الفم في كوينزلاند بينص إن أشعة البانوراما (OPG) حديثة — خلال 6 شهور — إلزامية في كل تحويل، وإن الأشعة الذروية (PA) والجناحية (BW) خلال 6 أسابيع إلزامية في تحويلات علاج الجذور. الأشعة المقطعية المخروطية (CBCT) مش بند إلزامي في كل تحويل؛ بتتدخل لما الحالة أو معايير الخدمة تطلبها. ومعه تاريخ التحويل، وموافقة المريض على التحويل وعلى مشاركة بياناته، وتقييمك لدرجة الاستعجال.",
         "required referral information specified by statewide or local referral criteria"
        ],
        [
@@ -3869,6 +3869,11 @@
     "title": "GPSA — Writing quality referrals (skills consultation guide)",
     "url": "https://gpsa.org.au/wp-content/uploads/2026/02/CSkills_Writing-quality-referrals_V7.pdf",
     "titleEn": "GPSA - Writing quality referrals (skills consultation guide)"
+   },
+   {
+    "title": "Metro North Oral Health Centre — Referrals to Specialist Dental Services (procedure 004648, 2026)",
+    "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2026/04/mnohs-004648.pdf",
+    "titleEn": "Metro North Oral Health Centre - Referrals to Specialist Dental Services (procedure 004648, 2026)"
    }
   ],
   "videos": [

@@ -2502,7 +2502,7 @@
        ],
        [
         "Referrer details",
-        "Your name, address, phone, email and registration or licence number",
+        "Your name, address, phone, email, and provider number: a Medicare provider number in Australia, or the equivalent registration number elsewhere",
         "referrer demographic information"
        ],
        [
@@ -2522,7 +2522,7 @@
        ],
        [
         "What the referral criteria require",
-        "The clinical information the service's criteria demand for this problem — in an oral surgery referral that is the imaging, the OPG and the CBCT — together with the date of referral, the patient's agreement to the referral and to sharing their information, and your assessment of urgency",
+        "The clinical information the service's criteria demand for this problem. In oral surgery the radiographs are part of those criteria: Metro North Oral Health Centre in Queensland states that a recent orthopantomogram (OPG), within 6 months, is mandatory for all referrals, and that a periapical radiograph (PA) and a bitewing (BW), within 6 weeks, are mandatory for endodontic referrals. A cone beam CT (CBCT) is not a mandatory item on every referral; it comes in when the case or the service's criteria call for it. This row also carries the date of referral, the patient's agreement to the referral and to sharing their information, and your assessment of urgency.",
         "required referral information specified by statewide or local referral criteria"
        ],
        [
@@ -2840,13 +2840,21 @@
         ]
        },
        {
-        "ar": "خريطة الوحدة",
-        "en": "Mind map of the unit",
+        "ar": "الأخطاء الشائعة",
+        "en": "Common mistakes in professional writing",
         "color": "#3f7a74",
         "items": [
          {
-          "ar": "اختار الزمن من المعنى، ورتّب الجسم بـ SBAR، واقفل بخطوة محددة.",
-          "en": "choose the tense from the meaning, organize the body with SBAR, and close with a clearly defined step."
+          "ar": "خلط الأزمنة في فقرة واحدة من غير سبب.",
+          "en": "Mixing tenses in one paragraph without a reason."
+         },
+         {
+          "ar": "جملة طويلة فيها أكتر من فكرة.",
+          "en": "A long sentence carrying more than one idea."
+         },
+         {
+          "ar": "خاتمة مفتوحة من غير خطوة محددة.",
+          "en": "An open closing with no named next step."
          }
         ]
        }
