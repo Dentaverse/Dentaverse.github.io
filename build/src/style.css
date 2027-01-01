@@ -5406,3 +5406,11 @@ html body .dv-figure-credit-link { position: relative; display: inline-block; }
 html body .dv-figure-credit-link::after {
     content: ''; position: absolute; left: -6px; right: -6px; top: -14px; bottom: -14px;
 }
+
+/* The credit's 44px target grows downwards only, so it can never sit over the caption above it. */
+html body .dv-figure-credit-link::after { top: -2px !important; bottom: -25px !important; }
+/* The longest bracket group in the library is 279px at 320 wide against a 271px card: below 340 the
+   group's own type steps down just enough to fit its card, rather than overhanging it. */
+@media (max-width: 340px) {
+    html body .dv-paren { font-size: 12.5px; }
+}
