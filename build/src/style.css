@@ -5447,3 +5447,9 @@ html body .dv-idea li > strong, html body .dv-idea li > span, html body .dv-idea
 html body .dv-reader li { width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
 html body .dv-points li { width: 100% !important; max-width: 100% !important; }
 html body .dv-reader li > strong, html body .dv-reader li > span, html body .dv-reader li > bdi { max-width: 100% !important; }
+
+/* The list items are grid items, so their automatic minimum size is their longest unbreakable run:
+   width:100% did nothing while that held them at 306px in a 243px column. min-width:0 lets them
+   take the column, and the text inside wraps. */
+html body .dv-reader li { min-width: 0 !important; width: auto !important; max-width: 100% !important; box-sizing: border-box !important; }
+html body .dv-points > li { min-width: 0 !important; }
