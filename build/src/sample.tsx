@@ -29,6 +29,22 @@ const LANG_KEY = 'dv-sample-lang';
 const KEY_KINDS = new Set(['sum', 'key_sentence']);
 const NOTE_KINDS = new Set(['more', 'note']);
 
+/* The chapter text carries the writer's **bold** marks, the way the library's own renderers expect.
+   Printing them raw put a row of asterisks in the middle of a sentence, so they become bold here. */
+const rich = (text: string) => {
+    const parts: (string | JSX.Element)[] = [];
+    const marks = /\*\*(.+?)\*\*/g;
+    let last = 0;
+    let match: RegExpExecArray | null;
+    while ((match = marks.exec(text)) !== null) {
+        if (match.index > last) parts.push(text.slice(last, match.index));
+        parts.push(<strong key={match.index}>{match[1]}</strong>);
+        last = match.index + match[0].length;
+    }
+    if (last < text.length) parts.push(text.slice(last));
+    return parts.length ? parts : text;
+};
+
 const SampleChapter = () => {
     const [ar, setAr] = useState<ArChapter | null>(null);
     const [en, setEn] = useState<EnChapter | null>(null);
@@ -184,7 +200,7 @@ const SampleChapter = () => {
                         <h2 className="smp-h">{heading}</h2>
                     </div>
                     <div className="smp-body">
-                        {lead && <p className="smp-lead">{lead.text}</p>}
+                        {lead && <p className="smp-lead">{rich(lead.text)}</p>}
                         {rest.map((block) => {
                             if (block.kind === 'table' && block.rows?.length) {
                                 const [head, ...rows] = block.rows;
@@ -197,13 +213,13 @@ const SampleChapter = () => {
                             }
                             if (KEY_KINDS.has(block.kind)) return <p className="smp-key" key={block.key}>
                                 <span className="smp-key-label">{arabic ? 'في سطر' : 'In one line'}</span>
-                                {block.text}
+                                {rich(block.text)}
                             </p>;
-                            if (NOTE_KINDS.has(block.kind)) return <p className="smp-note" key={block.key}>{block.text}</p>;
-                            if (block.kind === 'ul' || block.kind === 'bullet' || block.kind === 'li') return <p className="smp-point" key={block.key}>{block.text}</p>;
-                            if (block.kind === 'h') return <h3 className="smp-sub" key={block.key}>{block.text}</h3>;
+                            if (NOTE_KINDS.has(block.kind)) return <p className="smp-note" key={block.key}>{rich(block.text)}</p>;
+                            if (block.kind === 'ul' || block.kind === 'bullet' || block.kind === 'li') return <p className="smp-point" key={block.key}>{rich(block.text)}</p>;
+                            if (block.kind === 'h') return <h3 className="smp-sub" key={block.key}>{rich(block.text)}</h3>;
                             if (block.kind === 'mindmap') return null;
-                            return <p className="smp-p" key={block.key}>{block.text}</p>;
+                            return <p className="smp-p" key={block.key}>{rich(block.text)}</p>;
                         })}
                         {sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
                             <div className="smp-figure-media">
