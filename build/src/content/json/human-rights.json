@@ -1432,7 +1432,7 @@
      "50 مادة"
     ],
     "answer": 2,
-    "why": "ديباجة وثلاثون مادة.",
+    "why": "الإعلان العالمي فيه ديباجة و30 مادة؛ 40 و50 أرقام وثائق دولية أخرى (اتفاقية حقوق الطفل مثلًا 54 مادة).",
     "qEn": "The number of the articles of the Universal Declaration of Human Rights:",
     "optionsEn": [
      "40 articles",
@@ -1440,7 +1440,7 @@
      "30 articles",
      "50 articles"
     ],
-    "whyEn": "A preamble and thirty articles."
+    "whyEn": "The Universal Declaration has a preamble and 30 articles. Forty and fifty belong to other instruments, such as the Convention on the Rights of the Child with 54."
    },
    {
     "q": "القرار الذي اعتمد الإعلان العالمي:",
@@ -1451,7 +1451,7 @@
      "معاهدة جنيف"
     ],
     "answer": 0,
-    "why": "القرار 217 ألف (د-3).",
+    "why": "الإعلان اعتمد بالقرار 217 ألف (د-3) في الجمعية العامة في 10 ديسمبر 1948؛ 2200 (د-21) هو قرار العهدين.",
     "qEn": "The resolution that adopted the Universal Declaration:",
     "optionsEn": [
      "217 A (III)",
@@ -1459,7 +1459,7 @@
      "1948 (III)",
      "the Geneva Treaty"
     ],
-    "whyEn": "Resolution 217 A (III)."
+    "whyEn": "The Declaration was adopted by resolution 217 A (III) on 10 December 1948. Resolution 2200 A (XXI) is the one that adopted the two Covenants."
    },
    {
     "q": "العهد الدولي الخاص بالحقوق المدنية والسياسية اعتمد في:",
@@ -1470,7 +1470,7 @@
      "16 ديسمبر 1966"
     ],
     "answer": 3,
-    "why": "بالقرار 2200 ألف (د-21).",
+    "why": "العهد الدولي للحقوق المدنية والسياسية اعتمد في 16 ديسمبر 1966 بالقرار 2200 ألف (د-21)؛ 1948 هو تاريخ الإعلان.",
     "qEn": "The International Covenant on Civil and Political Rights was adopted on:",
     "optionsEn": [
      "10 December 1948",
@@ -1478,7 +1478,7 @@
      "14 January 1982",
      "16 December 1966"
     ],
-    "whyEn": "By resolution 2200 A (XXI)."
+    "whyEn": "The ICCPR was adopted on 16 December 1966 by resolution 2200 A (XXI). 1948 is the date of the Declaration, not the Covenant."
    },
    {
     "q": "دخل العهد الدولي للحقوق المدنية والسياسية حيز النفاذ في:",
@@ -1489,7 +1489,7 @@
      "23 مارس 1976"
     ],
     "answer": 3,
-    "why": "وفقًا للمادة 49.",
+    "why": "العهد دخل حيز النفاذ في 23 مارس 1976 بعد استيفاء عدد التصديقات المطلوب، وفقًا للمادة 49.",
     "qEn": "The International Covenant on Civil and Political Rights entered into force on:",
     "optionsEn": [
      "10 December 1948",
@@ -1497,7 +1497,7 @@
      "14 January 1982",
      "23 March 1976"
     ],
-    "whyEn": "According to article 49."
+    "whyEn": "The Covenant entered into force on 23 March 1976, once the required number of ratifications was reached, under its article 49."
    },
    {
     "q": "صادقت مصر على العهد الدولي للحقوق المدنية والسياسية في:",
@@ -1508,7 +1508,7 @@
      "23 مارس 1976"
     ],
     "answer": 1,
-    "why": "التوقيع كان 1967 والتصديق 1982.",
+    "why": "مصر وقعت على العهد في 1967 وصادقت في 14 يناير 1982؛ التوقيع تعبير عن النية والتصديق هو اللي بيلزم قانونًا.",
     "qEn": "Egypt ratified the International Covenant on Civil and Political Rights on:",
     "optionsEn": [
      "4 August 1967",
@@ -1516,7 +1516,7 @@
      "10 December 1948",
      "23 March 1976"
     ],
-    "whyEn": "The signature was in 1967 and the ratification in 1982."
+    "whyEn": "Egypt signed in 1967 and ratified on 14 January 1982. Signature states the intention; ratification is what binds legally."
    },
    {
     "q": "المادة التي تقرر أن الكرامة حق لكل إنسان في الدستور المصري:",
@@ -1527,7 +1527,7 @@
      "المادة 54"
     ],
     "answer": 0,
-    "why": "المادة 51 تنص على الكرامة.",
+    "why": "المادة 51 من الدستور المصري بتنص على الكرامة حقًا لكل إنسان؛ 52 للتعذيب و53 للمساواة و54 للحريات.",
     "qEn": "The article that provides that dignity is a right of every human being in the Egyptian Constitution:",
     "optionsEn": [
      "article 51",
@@ -1535,7 +1535,7 @@
      "article 52",
      "article 54"
     ],
-    "whyEn": "Article 51 provides for dignity."
+    "whyEn": "Article 51 of the Egyptian constitution makes dignity a right for every person. Article 52 covers torture, 53 equality and 54 freedoms."
    },
    {
     "q": "المادة التي تقرر المساواة وعدم التمييز:",
@@ -1546,7 +1546,7 @@
      "المادة 50"
     ],
     "answer": 2,
-    "why": "المادة 53.",
+    "why": "المادة 53 هي مادة المساواة وعدم التمييز؛ 51 كرامة و52 تعذيب و50 تكافؤ الفرص.",
     "qEn": "The article that provides equality and non-discrimination:",
     "optionsEn": [
      "article 51",
@@ -1554,7 +1554,7 @@
      "article 53",
      "article 50"
     ],
-    "whyEn": "Article 53."
+    "whyEn": "Article 53 is the equality and non-discrimination article. Article 51 is dignity, 52 torture and 50 equal opportunity."
    },
    {
     "q": "المصدر الوطني الأول لحقوق الإنسان:",
@@ -1565,7 +1565,7 @@
      "الإعلانات الدولية"
     ],
     "answer": 1,
-    "why": "الدستور ثم التشريعات.",
+    "why": "الدستور هو المصدر الوطني الأول لحقوق الإنسان والتشريعات بعده؛ الإعلانات الدولية والفقه مصادر مساعدة مش أولى.",
     "qEn": "The first national source of human rights:",
     "optionsEn": [
      "jurisprudence",
@@ -1573,7 +1573,7 @@
      "the judiciary",
      "the international declarations"
     ],
-    "whyEn": "The constitution, then the legislation."
+    "whyEn": "The constitution is the first national source, with legislation after it. International declarations and jurisprudence are supporting sources, not primary ones."
    },
    {
     "q": "المصادر الاحتياطية هي:",
@@ -1584,7 +1584,7 @@
      "الفقه والقضاء"
     ],
     "answer": 3,
-    "why": "تُستخدم عند غياب النص أو غموضه.",
+    "why": "المصادر الاحتياطية هي الفقه والقضاء، وبتُستخدم لما النص مايكونش موجود أو يكون غامضًا.",
     "qEn": "The auxiliary sources are:",
     "optionsEn": [
      "the constitution",
@@ -1592,7 +1592,7 @@
      "the historical declarations",
      "jurisprudence and the judiciary"
     ],
-    "whyEn": "They are used in the absence of the text or its ambiguity."
+    "whyEn": "Supporting sources are jurisprudence and case law, used when a text is absent or ambiguous."
    },
    {
     "q": "حق تقرير المصير يُصنف كحق:",
@@ -1603,7 +1603,7 @@
      "إجرائي"
     ],
     "answer": 0,
-    "why": "من حقوق الشعوب.",
+    "why": "حق تقرير المصير حق جماعي للشعوب، مش حق فردي مدني؛ عشان كده بيتصنف مع الحقوق الجماعية.",
     "qEn": "The right of self-determination is classified as a right:",
     "optionsEn": [
      "collective",
@@ -1611,7 +1611,7 @@
      "economic individual",
      "procedural"
     ],
-    "whyEn": "One of the rights of the peoples."
+    "whyEn": "Self-determination is a collective right of peoples, not an individual civil right, which is why it sits with collective rights."
    },
    {
     "q": "الإعلان العالمي مقارنة بالعهدين:",
@@ -1622,7 +1622,7 @@
      "قانون داخلي"
     ],
     "answer": 2,
-    "why": "قرار جمعية عامة.",
+    "why": "الإعلان العالمي قرار جمعية عامة، فهو غير تعاقدي ومش ملزم قانونًا زي العهدين اللي هما معاهدتان.",
     "qEn": "The Universal Declaration compared with the two covenants is:",
     "optionsEn": [
      "a binding treaty",
@@ -1630,7 +1630,7 @@
      "non-contractual",
      "internal law"
     ],
-    "whyEn": "A resolution of the General Assembly."
+    "whyEn": "The Universal Declaration is a General Assembly resolution: non-treaty, and not legally binding the way the two Covenants are."
    },
    {
     "q": "عصبة الأمم أُنشئت بعد:",
@@ -1641,7 +1641,7 @@
      "إعلان الاستقلال الأمريكي"
     ],
     "answer": 0,
-    "why": "مرتبطة بتسوية ما بعد 1919.",
+    "why": "عصبة الأمم أُنشئت بعد الحرب العالمية الأولى (1919) ضمن تسوية ما بعد الحرب؛ الأمم المتحدة أُنشئت بعد التانية.",
     "qEn": "The League of Nations was created after:",
     "optionsEn": [
      "the First World War",
@@ -1649,7 +1649,7 @@
      "the French Revolution",
      "the American Declaration of Independence"
     ],
-    "whyEn": "Linked to the settlement after 1919."
+    "whyEn": "The League of Nations was created after the First World War, in 1919, as part of the post-war settlement. The United Nations came after the Second."
    },
    {
     "q": "وثيقة 1215 في إنجلترا هي:",
@@ -1660,7 +1660,7 @@
      "هابياس كوربوس"
     ],
     "answer": 1,
-    "why": "الماجنا كارتا 1215.",
+    "why": "الماجنا كارتا 1215 في إنجلترا هي أول وثيقة تحد من سلطة الملك وتقر حقوقًا للأفراد أمامه.",
     "qEn": "The document of 1215 in England is:",
     "optionsEn": [
      "the Bill of Rights",
@@ -1668,7 +1668,7 @@
      "the Petition of Right",
      "habeas corpus"
     ],
-    "whyEn": "The Magna Carta 1215."
+    "whyEn": "Magna Carta of 1215 in England was the first document to limit the king's power and set rights for individuals against him."
    },
    {
     "q": "من خصائص حقوق الإنسان:",
@@ -1679,7 +1679,7 @@
      "عدم الإلزام"
     ],
     "answer": 2,
-    "why": "لا يجوز التنازل عنها تنازلًا صحيحًا.",
+    "why": "حقوق الإنسان غير قابلة للتصرف: مفيش تنازل صحيح عنها، وده اللي يفرقها عن الحقوق العادية القابلة للبيع أو التنازل.",
     "qEn": "Among the characteristics of human rights:",
     "optionsEn": [
      "the susceptibility to waiver",
@@ -1687,7 +1687,7 @@
      "the non-disposability",
      "the non-obligatoriness"
     ],
-    "whyEn": "They may not be waived by a valid waiver."
+    "whyEn": "Human rights cannot be given up: no valid waiver exists, which is what separates them from ordinary rights that can be sold or surrendered."
    },
    {
     "q": "حق التمتع بجنسية وعدم الحرمان منها تعسفًا نصت عليه المادة:",
@@ -3179,7 +3179,7 @@
      "إساءة استخدام السلطة المؤتمنة لمنفعة خاصة"
     ],
     "answer": 3,
-    "why": "تعريف منظمة الشفافية الدولية.",
+    "why": "أشهر تعريف للفساد هو إساءة استخدام السلطة المؤتمنة لمنفعة خاصة (تعريف منظمة الشفافية الدولية)، مش مجرد أخذ مال.",
     "qEn": "The most famous definition of corruption is:",
     "optionsEn": [
      "Taking money only from the citizen, with no other form of corruption",
@@ -3187,7 +3187,7 @@
      "Breaking the university's internal regulations on how work is organised",
      "the misuse of the entrusted authority for a private benefit"
     ],
-    "whyEn": "The definition of Transparency International."
+    "whyEn": "The best known definition is abuse of entrusted power for private gain, the Transparency International definition. It is wider than taking money."
    },
    {
     "q": "اتفاقية الأمم المتحدة لمكافحة الفساد اعتمدت في:",
@@ -3198,7 +3198,7 @@
      "23 مارس 1976"
     ],
     "answer": 2,
-    "why": "اعتمدت 2003 ودخلت النفاذ 2005.",
+    "why": "اتفاقية الأمم المتحدة لمكافحة الفساد اعتمدت في 31 أكتوبر 2003، ودخلت النفاذ في 14 ديسمبر 2005.",
     "qEn": "The United Nations Convention against Corruption was adopted in:",
     "optionsEn": [
      "14 December 2005",
@@ -3206,7 +3206,7 @@
      "31 October 2003",
      "23 March 1976"
     ],
-    "whyEn": "Adopted in 2003 and entered into force in 2005."
+    "whyEn": "The UN Convention against Corruption was adopted on 31 October 2003 and entered into force on 14 December 2005."
    },
    {
     "q": "دخلت اتفاقية الأمم المتحدة لمكافحة الفساد حيز النفاذ في:",
@@ -3217,7 +3217,7 @@
      "2017"
     ],
     "answer": 1,
-    "why": "14 ديسمبر 2005.",
+    "why": "دخلت حيز النفاذ في 14 ديسمبر 2005 بعد استيفاء عدد التصديقات؛ 2003 هو تاريخ الاعتماد مش النفاذ.",
     "qEn": "The United Nations Convention against Corruption entered into force in:",
     "optionsEn": [
      "31 October 2003",
@@ -3225,7 +3225,7 @@
      "1 January 2000",
      "2017"
     ],
-    "whyEn": "14 December 2005."
+    "whyEn": "It entered into force on 14 December 2005 once the ratifications were in. 2003 is the adoption date, not entry into force."
    },
    {
     "q": "المادة الدستورية المصرية التي تلزم الدولة بمكافحة الفساد:",
@@ -3236,7 +3236,7 @@
      "المادة 53"
     ],
     "answer": 0,
-    "why": "المادة 218.",
+    "why": "المادة 218 من الدستور بتلزم الدولة بمكافحة الفساد وتحدد الهيئات الرقابية المستقلة واختصاصاتها.",
     "qEn": "The Egyptian constitutional article that obliges the state to combat corruption:",
     "optionsEn": [
      "article 218",
@@ -3244,7 +3244,7 @@
      "article 215",
      "article 53"
     ],
-    "whyEn": "Article 218."
+    "whyEn": "Article 218 obliges the state to fight corruption and sets out the independent oversight bodies and their competences."
    },
    {
     "q": "أخذ موظف مالاً عامًا تحت يده بغير حق يسمى:",
@@ -3255,7 +3255,7 @@
      "غشًا"
     ],
     "answer": 2,
-    "why": "الاختلاس.",
+    "why": "أخذ المال العام اللي تحت يد الموظف بغير حق هو اختلاس؛ الرشوة مقابل فعل والاستغلال استخدام صلة والتزوير تغيير محرر.",
     "qEn": "An employee taking public money under his hand without right is called:",
     "optionsEn": [
      "bribery",
@@ -3263,7 +3263,7 @@
      "embezzlement",
      "fraud"
     ],
-    "whyEn": "Embezzlement."
+    "whyEn": "Taking public money held in the employee's charge is embezzlement. Bribery is a payment for an act, influence is using connections, and forgery is altering a document."
    },
    {
     "q": "استخدام صلة أو جاه للحصول على منفعة يسمى:",
@@ -3274,7 +3274,7 @@
      "إهمالاً"
     ],
     "answer": 1,
-    "why": "استغلال النفوذ.",
+    "why": "استغلال النفوذ هو استخدام صلة أو جاه للحصول على منفعة؛ الاختلاس مال تحت اليد والتزوير تغيير محرر.",
     "qEn": "Using a connection or a position to obtain a benefit is called:",
     "optionsEn": [
      "embezzlement",
@@ -3282,7 +3282,7 @@
      "forgery",
      "negligence"
     ],
-    "whyEn": "The exploitation of the influence."
+    "whyEn": "Abuse of influence is using a connection or position to obtain a benefit. Embezzlement is money under one's charge and forgery is altering a document."
    },
    {
     "q": "وجود مصلحة شخصية تتعارض مع الواجب الوظيفي يسمى:",
@@ -3293,7 +3293,7 @@
      "غشًا، لأن الموظف بيدي معلومة غلط عن وضعه"
     ],
     "answer": 0,
-    "why": "قائم حتى بلا منفعة متحققة.",
+    "why": "تضارب المصالح هو وجود مصلحة شخصية تتعارض مع الواجب، وهو قائم حتى لو مفيش منفعة اتحققت؛ الرشوة محتاجة مقابل فعل.",
     "qEn": "The existence of a personal interest that conflicts with the job duty is called:",
     "optionsEn": [
      "the conflict of interests",
@@ -3301,7 +3301,7 @@
      "Embezzlement, because the employee takes money from his own workplace",
      "Fraud, because the employee gives false information about his position"
     ],
-    "whyEn": "It exists even with no realised benefit."
+    "whyEn": "A conflict of interest is a personal interest that clashes with the duty, and it exists even if no benefit has yet been taken. Bribery needs a payment for an act."
    },
    {
     "q": "من صور الفساد المرتبطة بالمناقصات:",
@@ -3312,7 +3312,7 @@
      "كتابة مواصفات على مقاس مورد واحد"
     ],
     "answer": 3,
-    "why": "ده إخلال بالمنافسة.",
+    "why": "كتابة مواصفات على مقاس مورد واحد بتقفل المنافسة قبل ما تبدأ، وده إخلال بالمناقصة؛ نشر الكراسة والنتيجة في مواعيدها شفافية مش فساد.",
     "qEn": "Among the images of corruption linked to the tenders:",
     "optionsEn": [
      "Publishing the tender documents to all companies on the announced dates",
@@ -3320,7 +3320,7 @@
      "Comparing the technical and financial offers before awarding",
      "writing specifications to the measure of one supplier"
     ],
-    "whyEn": "This is a breach of the competition."
+    "whyEn": "Writing specifications to fit one supplier closes the competition before it starts, which is what corrupts the tender. Publishing the documents and results on time is transparency."
    },
    {
     "q": "من الأسباب المؤسسية للفساد:",
@@ -3331,7 +3331,7 @@
      "الرقابة الفعالة"
     ],
     "answer": 1,
-    "why": "ضعف المساءلة سبب مؤسسي.",
+    "why": "ضعف المساءلة سبب مؤسسي للفساد لأنه بيخلي المخالفة بلا تكلفة؛ الشفافية والرقابة الفعالة بيمنعوه.",
     "qEn": "Among the institutional causes of corruption:",
     "optionsEn": [
      "the rise of the awareness",
@@ -3339,7 +3339,7 @@
      "the transparency",
      "the effective control"
     ],
-    "whyEn": "The weakness of the accountability is an institutional cause."
+    "whyEn": "Weak accountability is an institutional cause of corruption because it leaves the violation costless. Transparency and effective oversight prevent it."
    },
    {
     "q": "من الآثار الصحية للفساد:",
@@ -3350,7 +3350,7 @@
      "انخفاض التكلفة"
     ],
     "answer": 0,
-    "why": "الضرر يقع على المريض.",
+    "why": "الفساد في الصحة بيوصل لأجهزة ومستلزمات أقل جودة، فالضرر يقع على المريض مش على الميزانية بس.",
     "qEn": "Among the health effects of corruption:",
     "optionsEn": [
      "devices and supplies of lower quality",
@@ -3358,7 +3358,7 @@
      "improving the service",
      "the drop of the cost"
     ],
-    "whyEn": "The harm falls on the patient."
+    "whyEn": "Corruption in health ends in lower quality equipment and supplies, so the harm lands on the patient, not only on the budget."
    },
    {
     "q": "الفساد الصغير يتمثل في:",
@@ -3369,7 +3369,7 @@
      "اختلاس موازنة وزارة"
     ],
     "answer": 2,
-    "why": "صورة يومية صغيرة الحجم.",
+    "why": "الفساد الصغير هو الإكرامية لتسريع معاملة: صغير الحجم ويومي، لكنه بيضرب المساواة؛ صفقة السلاح والتزوير جرائم كبيرة.",
     "qEn": "The petty corruption is represented in:",
     "optionsEn": [
      "a major arms deal",
@@ -3377,7 +3377,7 @@
      "a tip to speed up a transaction",
      "embezzling the budget of a ministry"
     ],
-    "whyEn": "A daily image of a small size."
+    "whyEn": "Petty corruption is the tip to speed a transaction: small and daily, but it breaks equality. Arms deals and forgery are grand corruption."
    },
    {
     "q": "الكسب غير المشروع يعني:",
@@ -3388,7 +3388,7 @@
      "مراجعة حسابات الجهة من الجهاز المركزي للمحاسبات"
     ],
     "answer": 1,
-    "why": "معيار التناسب مع الدخل.",
+    "why": "الكسب غير المشروع بيتقاس بالتناسب: زيادة ثروة لا تتناسب مع مصادر الدخل؛ الإفصاح المالي أداة للكشف مش كسبًا.",
     "qEn": "The illicit gain means:",
     "optionsEn": [
      "Refusing a gift a supplier offered the employee before the award",
@@ -3396,7 +3396,7 @@
      "A yearly financial disclosure of the employee's assets",
      "The Central Auditing Organisation reviewing the body's accounts"
     ],
-    "whyEn": "The criterion of the proportionality with the income."
+    "whyEn": "Illicit gain is measured by disproportion: wealth growing beyond the known sources of income. Financial disclosure is a detection tool, not a gain."
    },
    {
     "q": "من صور الفساد في المجال الأكاديمي:",
@@ -3407,7 +3407,7 @@
      "مراجعة امتحان الطالب بعد إعلان النتيجة"
     ],
     "answer": 0,
-    "why": "تزوير وغش.",
+    "why": "تحرير شهادة مرضية غير صحيحة فساد أكاديمي لأنه تزوير، ومش نشر بحث محكّم ولا مراجعة امتحان الطالب.",
     "qEn": "Among the images of corruption in the academic field:",
     "optionsEn": [
      "issuing an incorrect sick leave certificate",
@@ -3415,7 +3415,7 @@
      "Attending a compulsory lecture within the course",
      "Reviewing the student's exam paper after the result is announced"
     ],
-    "whyEn": "Forgery and fraud."
+    "whyEn": "Issuing a false sick note is academic corruption because it is forgery. Publishing a peer-reviewed paper and reviewing an exam are not."
    },
    {
     "q": "أثر الفساد على الثقة في المؤسسات:",
@@ -3426,7 +3426,7 @@
      "يحسن الصورة"
     ],
     "answer": 2,
-    "why": "الثقة أول ما يُفقد.",
+    "why": "الفساد بيهدد الثقة في المؤسسات ويضعفها، لأن الناس بتفقد الثقة أول ما تحس إن القواعد بتتطبق على ناس وتتخطى لناس.",
     "qEn": "The effect of corruption on the confidence in the institutions:",
     "optionsEn": [
      "strengthens it",
@@ -3434,7 +3434,7 @@
      "threatens it and weakens it",
      "improves the image"
     ],
-    "whyEn": "The confidence is the first thing lost."
+    "whyEn": "Corruption threatens and weakens trust in institutions, because people lose it as soon as the rules seem to bind some and pass over others."
    }
   ],
   "essays": [
@@ -5078,7 +5078,7 @@
      "التعاون الدولي"
     ],
     "answer": 2,
-    "why": "استرداد الأموال بصمتها.",
+    "why": "اتفاقية الأمم المتحدة تميزت بالتركيز على استرداد الأموال (asset recovery) كركيزة، وده اللي بيفرقها عن غيرها.",
     "qEn": "The pillar that distinguishes the United Nations Convention:",
     "optionsEn": [
      "prevention",
@@ -5086,7 +5086,7 @@
      "the recovery of the funds",
      "the international cooperation"
     ],
-    "whyEn": "The recovery of the funds is its fingerprint."
+    "whyEn": "The UN Convention is distinguished by asset recovery as one of its pillars, and that is what sets it apart from the others."
    },
    {
     "q": "الاتفاقية العربية لمكافحة الفساد وُقعت في:",
@@ -5097,7 +5097,7 @@
      "باريس في 1948"
     ],
     "answer": 1,
-    "why": "القاهرة 2010.",
+    "why": "الاتفاقية العربية لمكافحة الفساد وقعت في القاهرة في 21 ديسمبر 2010؛ مابوتو دي اتفاقية الاتحاد الأفريقي.",
     "qEn": "The Arab Convention against Corruption was signed in:",
     "optionsEn": [
      "Maputo in 2003",
@@ -5105,7 +5105,7 @@
      "New York in 2003",
      "Paris in 1948"
     ],
-    "whyEn": "Cairo 2010."
+    "whyEn": "The Arab Convention against Corruption was signed in Cairo on 21 December 2010. Maputo is the African Union convention."
    },
    {
     "q": "اتفاقية الاتحاد الأفريقي دخلت حيز النفاذ في:",
@@ -5116,7 +5116,7 @@
      "29 يونيو 2013"
     ],
     "answer": 0,
-    "why": "نفاذ 2006 بعد اعتماد 2003.",
+    "why": "اتفاقية الاتحاد الأفريقي اعتمدت 2003 ودخلت النفاذ في 5 أغسطس 2006 بعد استيفاء التصديقات.",
     "qEn": "The Convention of the African Union entered into force in:",
     "optionsEn": [
      "5 August 2006",
@@ -5124,7 +5124,7 @@
      "14 December 2005",
      "29 June 2013"
     ],
-    "whyEn": "Entry into force in 2006 after the adoption in 2003."
+    "whyEn": "The African Union convention was adopted in 2003 and entered into force on 5 August 2006 once the ratifications were in."
    },
    {
     "q": "قانون هيئة الرقابة الإدارية:",
@@ -5135,7 +5135,7 @@
      "157 لسنة 1998"
     ],
     "answer": 0,
-    "why": "54/1964 معدل 207/2017.",
+    "why": "قانون هيئة الرقابة الإدارية 54 لسنة 1964، المعدل بالقانون 207 لسنة 2017 اللي وسّع اختصاصاتها.",
     "qEn": "The law of the Administrative Control Authority:",
     "optionsEn": [
      "54 of 1964 amended by the law 207 of 2017",
@@ -5143,7 +5143,7 @@
      "117 of 1958",
      "157 of 1998"
     ],
-    "whyEn": "54 of 1964, amended by 207 of 2017."
+    "whyEn": "The Administrative Control Authority law is 54 of 1964, amended by law 207 of 2017, which widened its competences."
    },
    {
     "q": "قانون الجهاز المركزي للمحاسبات:",
@@ -5154,7 +5154,7 @@
      "207 لسنة 2017"
     ],
     "answer": 1,
-    "why": "144/1988.",
+    "why": "قانون الجهاز المركزي للمحاسبات 144 لسنة 1988، المعدل بالقانون 157 لسنة 1998.",
     "qEn": "The law of the Central Auditing Organisation:",
     "optionsEn": [
      "54 of 1964",
@@ -5162,7 +5162,7 @@
      "117 of 1958",
      "207 of 2017"
     ],
-    "whyEn": "144 of 1988."
+    "whyEn": "The Central Auditing Organization law is 144 of 1988, amended by law 157 of 1998."
    },
    {
     "q": "الجهة التي تحقق في المخالفات الإدارية والمالية للموظفين:",
@@ -5173,7 +5173,7 @@
      "النيابة الإدارية"
     ],
     "answer": 3,
-    "why": "النيابة الإدارية.",
+    "why": "النيابة الإدارية هي اللي بتحقق في المخالفات الإدارية والمالية للموظفين؛ الجهاز المركزي بيراجع الحسابات.",
     "qEn": "The body that investigates the administrative and financial violations of the employees:",
     "optionsEn": [
      "the Central Auditing Organisation",
@@ -5181,7 +5181,7 @@
      "the General Authority for the Financial Control",
      "the Administrative Prosecution"
     ],
-    "whyEn": "The Administrative Prosecution."
+    "whyEn": "The Administrative Prosecution investigates administrative and financial violations by employees. The Central Auditing Organization audits the accounts."
    },
    {
     "q": "الجهة التي توقّع الجزاء التأديبي وفقًا للمادة 197 من الدستور:",
@@ -5211,7 +5211,7 @@
      "54"
     ],
     "answer": 0,
-    "why": "المادة 215.",
+    "why": "المادة 215 هي اللي بتحدد الهيئات المستقلة والأجهزة الرقابية في الدستور المصري واختصاصاتها.",
     "qEn": "The article that defines the independent bodies and the oversight apparatuses:",
     "optionsEn": [
      "215",
@@ -5219,7 +5219,7 @@
      "52",
      "54"
     ],
-    "whyEn": "Article 215."
+    "whyEn": "Article 215 sets out the independent bodies and oversight agencies in the Egyptian constitution and their competences."
    },
    {
     "q": "من وسائل الوقاية من الفساد:",
@@ -5230,7 +5230,7 @@
      "تقليل الرقابة"
     ],
     "answer": 1,
-    "why": "الإفصاح أداة وقاية.",
+    "why": "إقرارات الذمة المالية أداة وقاية لأنها بتكشف التعارض والكسب غير المشروع؛ تعقيد الإجراءات وحجب المعلومات بيزيدوا الفساد.",
     "qEn": "Among the means of prevention of corruption:",
     "optionsEn": [
      "complicating the procedures",
@@ -5238,7 +5238,7 @@
      "withholding the information",
      "reducing the control"
     ],
-    "whyEn": "The disclosure is a tool of prevention."
+    "whyEn": "Financial disclosure prevents corruption by exposing conflicts and illicit gain. Complicated procedures and withheld information increase it."
    },
    {
     "q": "حماية المبلغين مهمة لأنها:",
@@ -5249,7 +5249,7 @@
      "تضمن استمرار كشف الفساد"
     ],
     "answer": 3,
-    "why": "الخوف يوقف الإبلاغ.",
+    "why": "حماية المبلغين مهمة لأن الخوف بيوقف الإبلاغ؛ من غير حماية حقيقية الكشف بيقف والفساد بيكمل.",
     "qEn": "Protecting the reporters is important because it:",
     "optionsEn": [
      "prevents the complaints",
@@ -5257,7 +5257,7 @@
      "exempts the accused",
      "guarantees the continuity of revealing the corruption"
     ],
-    "whyEn": "Fear stops the reporting."
+    "whyEn": "Protecting whistleblowers matters because fear stops reporting. Without real protection the detection stops and the corruption continues."
    },
    {
     "q": "الرقمنة تقلل الفساد لأنها:",
@@ -5268,7 +5268,7 @@
      "تمنع الشكاوى لأن المواطن مش هيعرف يشتكي"
     ],
     "answer": 2,
-    "why": "أقل لقاء، أقل فرص.",
+    "why": "الرقمنة بتقلل الفساد لأنها بتقلل اللقاء المباشر بين الموظف والمواطن، فبتقلل فرص المساومة والوساطة.",
     "qEn": "Digitisation reduces corruption because it:",
     "optionsEn": [
      "It increases the number of staff working on the request",
@@ -5276,7 +5276,7 @@
      "reduces the direct meeting between the employee and the citizen",
      "It prevents complaints because the citizen will not know how to complain"
     ],
-    "whyEn": "Less meeting, fewer opportunities."
+    "whyEn": "Digitisation cuts corruption because it reduces face-to-face contact between the employee and the citizen, and with it the chance to bargain."
    },
    {
     "q": "الجهاز المختص بتنظيم الوظيفة العامة والموارد البشرية:",
@@ -5287,7 +5287,7 @@
      "المحاكم التأديبية"
     ],
     "answer": 1,
-    "why": "التنظيم والإدارة.",
+    "why": "الجهاز المركزي للتنظيم والإدارة هو المختص بتنظيم الوظيفة العامة والموارد البشرية؛ النيابة الإدارية للتحقيق والمحاسبات للمراجعة.",
     "qEn": "The body competent for organising the public office and the human resources:",
     "optionsEn": [
      "the Administrative Prosecution",
@@ -5295,7 +5295,7 @@
      "the Central Auditing Organisation",
      "the disciplinary courts"
     ],
-    "whyEn": "Organisation and administration."
+    "whyEn": "The Central Agency for Organization and Administration handles the public service and human resources. The Administrative Prosecution investigates and the Auditing Organization audits."
    },
    {
     "q": "اللوائح الجامعية في مواجهة الغش تُعد:",
@@ -5306,7 +5306,7 @@
      "بديلاً عن القانون"
     ],
     "answer": 0,
-    "why": "أساس للجزاء التأديبي.",
+    "why": "اللوائح الجامعية بتنظم التأديب داخل الجامعة، فهي مصدر لتنظيم تأديبي ملزم مش إجراء شكلي ولا بديل عن القانون.",
     "qEn": "The university regulations in the face of cheating are considered:",
     "optionsEn": [
      "a source of disciplinary organisation",
@@ -5314,7 +5314,7 @@
      "a formal procedure",
      "a substitute for the law"
     ],
-    "whyEn": "A basis for the disciplinary penalty."
+    "whyEn": "University regulations organise discipline inside the university, so they are a binding source of disciplinary rules, not a formality or a substitute for law."
    },
    {
     "q": "قانون الكسب غير المشروع صدر سنة 1968 برقم 11 وعُدّل بالقانون:",
