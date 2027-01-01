@@ -3422,9 +3422,9 @@ function richText(text: string, terms: { ar: string; en: string }[], keyPrefix: 
        inside it. Split into pieces the brackets are neutral characters in an Arabic line: the group
        broke across lines, the opening bracket dangled at the end of one and the colon landed at the
        start of the next. Inside the group the words wrap only at their own spaces. */
-    text.split(/(\([^()]*[A-Za-z][^()]*\))/g).forEach((segment, segmentIndex) => {
+    text.split(/(\([^()]*[A-Za-z][^()]*\):?)/g).forEach((segment, segmentIndex) => {
         if (!segment) return;
-        if (/^\([^()]*[A-Za-z][^()]*\)$/.test(segment)) {
+        if (/^\([^()]*[A-Za-z][^()]*\):?$/.test(segment)) {
             nodes.push(<bdi key={`${keyPrefix}-g${segmentIndex}`} dir="ltr" className="dv-paren">{withTerms(segment, terms, `${keyPrefix}-g${segmentIndex}`)}</bdi>);
             return;
         }
