@@ -5297,3 +5297,15 @@ html body .dv-figure-zoom { justify-content: flex-start !important; }
     html body .dv-bookmark-btn { width: 44px !important; min-width: 44px !important; padding: 0 !important; justify-content: center !important; }
     html body .dv-bookmark-btn .dv-bookmark-label { display: none !important; }
 }
+
+/* The narrowest phones: the language chip says it in two letters instead of two words, so the row
+   fits at 320 and 360 as well as 390 without a control walking off the screen. */
+html body .dv-lang-short { display: none; }
+@media (max-width: 389px) {
+    html body .dv-lang-words { display: none !important; }
+    html body .dv-lang-short { display: inline !important; }
+    html body .dv-lang-chip { width: 44px !important; min-width: 44px !important; padding: 0 !important; justify-content: center !important; }
+    html.dv-reel-mode .dv-secbar { gap: 4px !important; padding: 4px 6px !important; margin: 0 !important; }
+    html body .dv-secbar-chip { padding-left: 8px !important; padding-right: 8px !important; }
+    html body .dv-back-btn { width: 44px !important; min-width: 44px !important; padding: 0 !important; justify-content: center !important; }
+}
