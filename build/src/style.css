@@ -5539,3 +5539,33 @@ html body .dv-points > li { min-width: 0 !important; }
     .smp-card { opacity: 1; transform: none; transition: none; }
     .smp-card.is-in { opacity: 1; transform: none; }
 }
+
+/* The site's own card sets every heading and paragraph inside it to inherit its dark ink, and that
+   rule is more specific than one class: the sample's white title came out near-black on near-black.
+   These are the sample's own colours, stated where nothing in the library can outrank them. */
+html body .smp-shell .smp-title { color: #f7fbff !important; }
+html body .smp-shell .smp-title-sub { color: #8fb3c9 !important; }
+html body .smp-shell .smp-kicker { color: #22d3ee !important; }
+html body .smp-shell .smp-h { color: #f4fbff !important; }
+html body .smp-shell .smp-sub { color: #22d3ee !important; }
+html body .smp-shell .smp-lead { color: #e6eef7 !important; }
+html body .smp-shell .smp-p, html body .smp-shell .smp-point { color: #c9dcea !important; }
+html body .smp-shell .smp-note { color: #b9d0e0 !important; }
+html body .smp-shell .smp-key { color: #eaf7ff !important; }
+html body .smp-shell .smp-key-label { color: #22d3ee !important; }
+html body .smp-shell .smp-meta b { color: #22d3ee !important; }
+html body .smp-shell .smp-meta span { color: #9db9cc !important; }
+html body .smp-shell .smp-n { color: #22d3ee !important; }
+html body .smp-shell .smp-table th { color: #22d3ee !important; }
+html body .smp-shell .smp-table td { color: #d3e5f2 !important; }
+html body .smp-shell .smp-figure-text p { color: #b9d0e0 !important; }
+html body .smp-shell .smp-credit { color: #7f9bb0 !important; }
+html body .smp-shell .smp-foot p { color: #7f9bb0 !important; }
+html body .smp-shell .smp-state { color: #9db9cc !important; }
+html body .smp-shell .smp-bar-title { color: #cfe3f2 !important; }
+html body .smp-shell .smp-contents-t { color: #cfe3f2 !important; }
+html body .smp-shell .smp-contents-n { color: #22d3ee !important; }
+html body .smp-shell .smp-lang-btn { color: #9db9cc !important; }
+html body .smp-shell .smp-lang-btn.is-on { color: #041018 !important; }
+html body .smp-shell .smp-btn-ghost { color: #d8e8f4 !important; }
+html body .smp-shell .smp-btn-cyan { color: #041018 !important; }
