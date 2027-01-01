@@ -5379,3 +5379,16 @@ html body .dv-paren .dv-term-hit-word { white-space: nowrap; }
     html.dv-reel-mode body button:not(.dv-term-hit-word),
     html.dv-reel-mode body summary { min-height: 44px; }
 }
+
+/* The opener's own contents toggle is the way in on a wide screen and a convenience on a phone,
+   but it was an 18px line of text. It is a full-width row now, with the chevron at the end, so the
+   whole row is the target rather than the words in it. */
+@media (max-width: 899px) {
+    html body .dv-toc > summary.dv-toc-h {
+        display: flex !important; align-items: center !important; justify-content: space-between !important;
+        width: 100% !important; min-height: 44px !important; padding: 0 4px !important;
+        box-sizing: border-box !important; border-bottom: 1px solid var(--dv-line);
+    }
+    html body .dv-toc > summary.dv-toc-h::after { content: '▾'; font-size: 13px; color: var(--dv-muted); }
+    html body .dv-toc[open] > summary.dv-toc-h::after { content: '▴'; }
+}
