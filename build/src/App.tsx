@@ -2714,7 +2714,12 @@ const englishTableRows = (rows: string[][]): string[][] => {
     return rows.map((row) => cols.map((col) => englishCell(String(row[col] ?? ''))));
 };
 
-const renderBold = (text: string) => text.split(/\*\*(.+?)\*\*/g).map((part, index) => (
+/* A Latin term in brackets, with the brackets, is one left-to-right unit: without the isolate the
+   brackets are neutral characters in an Arabic paragraph and get mirrored to the wrong side, so
+   «(sagittal plane):» was drawn as «( : sagittal plane )». Isolate characters are invisible and
+   survive the bold split, so the pair still brackets the term across the split. */
+const isolateParens = (text: string) => text.replace(/\(([^()]*[A-Za-z][^()]*)\)/g, '\u2066($1)\u2069');
+const renderBold = (text: string) => isolateParens(text).split(/\*\*(.+?)\*\*/g).map((part, index) => (
     index % 2 === 1 ? <b key={index}>{arNumbers(part)}</b> : <span key={index}>{arNumbers(part)}</span>
 ));
 
@@ -3413,6 +3418,7 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
     left-to-right inside an Arabic line (5–10 must not flip to 10–5). No HTML is ever injected. */
 function richText(text: string, terms: { ar: string; en: string }[], keyPrefix: string): React.ReactNode {
     const nodes: React.ReactNode[] = [];
+    text = isolateParens(text);
     text.split('**').forEach((chunk, chunkIndex) => {
         if (!chunk) return;
         const strong = chunkIndex % 2 === 1;
