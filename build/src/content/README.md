@@ -57,3 +57,19 @@ photograph and micrograph does. Both files are inlined in `figures-inline.ts`, t
 are written in plain English rather than translated from the colloquial Arabic, the Arabic keeps
 its own labels and its colloquial foot line, and the English caption for the figure goes into
 `figure-captions-en.json` in the same pass.
+
+## Where chapter text is edited, and where it is not
+
+`content/split/` is generated. `build.mjs` runs `scripts/split-content.mjs` before esbuild, and that
+script deletes `content/split` and rewrites it from the canonical files every build. An edit made in
+`content/split/anatomy/anatomy-ch18.json` is gone after the next build, with no error and no diff to
+show for it.
+
+The canonical files are:
+
+- **Arabic**: `content/json/<subject>.json`, a map of chapter id to chapter (`anatomy-ch18`, and so on).
+- **English mirror**: `content/en-<subject>.json`, the same ids, with `headingEn`, English `blocks`
+  and the `arabic` copy of the same section.
+
+A section added to a chapter goes into both, at the same index, so the two readings stay in step.
+If they disagree the English reader and the Arabic reader get different chapters.
