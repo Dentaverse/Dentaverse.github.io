@@ -5414,3 +5414,9 @@ html body .dv-figure-credit-link::after { top: -2px !important; bottom: -25px !i
 @media (max-width: 340px) {
     html body .dv-paren { font-size: 12.5px; }
 }
+
+/* The footer's link row is navigation too: 23px of type, a 44px tap target, nothing moved. */
+html body .dv-sitefoot-links a { position: relative; display: inline-block; }
+html body .dv-sitefoot-links a::after {
+    content: ''; position: absolute; left: -6px; right: -6px; top: -11px; bottom: -11px;
+}
