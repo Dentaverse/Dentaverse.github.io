@@ -5735,3 +5735,20 @@ html body .smp-shell .smp-row-pair dd { margin: 0; font-size: 14.5px; line-heigh
 @media (min-width: 760px) {
     html body .smp-shell .smp-rows { display: none !important; }
 }
+
+/* The mindmap board's branch cards are grid items, and a grid item's min-width defaults to auto:
+   a long English word set the card's minimum wider than its column, so every card clipped a few
+   pixels of its own text at 320. The cards get a zero minimum and are allowed to break words, and
+   at phone width the board runs one branch per row instead of two squeezed columns. */
+html body .dv-mm-grid > .dv-mm-card { min-width: 0; }
+html body .dv-mm-card,
+html body .dv-mm-card .dv-mm-tab,
+html body .dv-mm-card .dv-mm-tab-ar,
+html body .dv-mm-card .dv-mm-tab-en,
+html body .dv-mm-card .dv-mm-item-ar,
+html body .dv-mm-card .dv-mm-item-en { min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
+@media (max-width: 420px) {
+    html body .dv-mm-grid { grid-template-columns: 1fr; gap: 10px; }
+    html body .dv-mm-grid::before { display: none; }
+    html body .dv-mm-card::before { display: none; }
+}

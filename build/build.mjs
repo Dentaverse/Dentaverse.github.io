@@ -419,7 +419,7 @@ ${options.jsonLd ? `<script type="application/ld+json">${JSON.stringify(options.
 <link rel="stylesheet" href="/${stamp}/main.css">
 ${FONT_PRELOAD}</head>
 <body>
-<div id="root"></div>
+<div id="root"><div style="min-height:100vh;display:grid;place-items:center;background:#fdfcf8;color:#6b6b63;font:500 14px/1.7 system-ui,'Segoe UI',Tahoma,sans-serif;direction:rtl;text-align:center"><span style="opacity:.85">لحظة…</span></div></div>
 <script>
 /* A deep link arrives as /?dv=<path>; put the real path back before the app boots. */
 (function () {
