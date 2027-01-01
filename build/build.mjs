@@ -381,6 +381,27 @@ const TRACKING = `<script async src="https://www.googletagmanager.com/gtm.js?id=
    right-to-left as it always was; the page's own content sets its direction. */
 const EN_SUBJECT_ROOTS = new Set(['/anatomy', '/histology', '/physiology', '/biology', '/biochemistry', '/hospital-management', '/human-rights', '/quality-in-dentistry', '/english']);
 const langFor = (routePath) => (EN_SUBJECT_ROOTS.has(routePath) ? { lang: 'en' } : {});
+/* The first screen a reader sees is the library itself, in the served HTML, styled inline so it
+   needs no stylesheet and no script to draw. On a slow phone the bundle takes seconds; a loading
+   word for seven seconds loses the reader, a real header and title for one second does not.
+   React replaces this node as soon as it mounts. */
+const bootScreen = (options = {}) => {
+  const ar = (options.lang || 'ar') === 'ar';
+  const title = options.bootTitle || (ar ? 'مكتبة دنتافيرس' : 'Dentaverse Library');
+  const sub = options.bootSub || (ar ? 'كتب وملخصات لطلبة طب الأسنان' : 'Books and summaries for dental students');
+  const cta = ar ? 'ابدأ المذاكرة' : 'Start studying';
+  return `<div style="min-height:100vh;background:#fdfcf8;color:#14130f;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;direction:${ar ? 'rtl' : 'ltr'}">
+<div style="background:#0b3b57;color:#fff;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
+<span style="font-weight:700;font-size:15px">${esc(title)}</span>
+<span style="font-size:12px;opacity:.85">Dr. Abdullah El-Sebaey</span>
+</div>
+<div style="padding:28px 18px;max-width:640px;margin:0 auto">
+<h1 style="margin:0 0 10px;font-size:26px;line-height:1.35;font-weight:800">${esc(title)}</h1>
+<p style="margin:0 0 18px;font-size:15px;line-height:1.8;color:#4a5a66">${esc(sub)}</p>
+<span style="display:inline-block;background:#0b3b57;color:#fff;border-radius:10px;padding:12px 20px;font-weight:700;font-size:15px">${cta}</span>
+</div></div>`;
+};
+
 const page = (title, description, url, options = {}) => `<!doctype html>
 <html lang="${options.lang || 'ar'}" dir="${options.dir || 'rtl'}">
 <head>
@@ -416,10 +437,11 @@ ${options.jsonLd ? `<script type="application/ld+json">${JSON.stringify(options.
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/${stamp}/main.css">
+<link rel="preload" href="/${stamp}/main.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/${stamp}/main.css"></noscript>
 ${FONT_PRELOAD}</head>
 <body>
-<div id="root"><div style="min-height:100vh;display:grid;place-items:center;background:#fdfcf8;color:#6b6b63;font:500 14px/1.7 system-ui,'Segoe UI',Tahoma,sans-serif;direction:rtl;text-align:center"><span style="opacity:.85">لحظة…</span></div></div>
+<div id="root">${bootScreen({ ...options, bootTitle: title })}</div>
 <script>
 /* A deep link arrives as /?dv=<path>; put the real path back before the app boots. */
 (function () {
