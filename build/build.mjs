@@ -650,10 +650,28 @@ for (const route of routes) {
 /* A rename leaves every old address dead, so the new one has to be discoverable: a sitemap of
    every route the build wrote, and a robots file that points at it. */
 const buildDate = new Date().toISOString().slice(0, 10);
+/* A lastmod of the build date told a search engine that all 263 pages changed every time anything
+   shipped, which is not true and is the one thing a crawler penalises. Each page carries the date
+   its own source last changed: a subject's pages the day that subject's content file last changed,
+   the book shelf the day the book data changed, everything else the day the app last changed.
+   The dates come from build/src/content/sitemap-dates.json, written from git history (the CI
+   checkout is one commit deep, so it cannot read history itself) and refreshed when content moves. */
+const sitemapDates = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(src, 'src/content/sitemap-dates.json'), 'utf8')); }
+  catch { return null; }
+})();
+const lastmodFor = (routePath) => {
+  if (!sitemapDates) return buildDate;
+  const first = routePath.split('/').filter(Boolean)[0] || '';
+  if (first === 'books' || first === 'glossary') return sitemapDates.books || buildDate;
+  const subject = sitemapDates.subjects && sitemapDates.subjects[first];
+  if (subject) return subject;
+  return sitemapDates.app || buildDate;
+};
 const sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
   /* Print views and the «quality» alias stay out of the sitemap: each chapter has one address
      that a search engine should see, and the print view points at it. */
-  .concat(routes.filter((route) => !/^\/quality(\/|$)/.test(route.path) && !route.path.startsWith('/print/')).map((route) => `  <url><loc>${SITE}${route.path === '/' ? '/' : route.path + '/'}</loc><lastmod>${buildDate}</lastmod></url>`))
+  .concat(routes.filter((route) => !/^\/quality(\/|$)/.test(route.path) && !route.path.startsWith('/print/')).map((route) => `  <url><loc>${SITE}${route.path === '/' ? '/' : route.path + '/'}</loc><lastmod>${lastmodFor(route.path)}</lastmod></url>`))
   /* The public static pages are not routes, so they were missing from the sitemap even though
      the site links to them and none of them asks to stay out of the index. */
   .concat(['/dashboard/', '/apk/'].map((path) => `  <url><loc>${SITE}${path}</loc><lastmod>${buildDate}</lastmod></url>`))

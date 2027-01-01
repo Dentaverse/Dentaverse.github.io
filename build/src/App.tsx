@@ -754,13 +754,17 @@ function ChapterSearch() {
     const trimmed = query.trim();
     /* Search reads every subject, and subjects now arrive on demand: the first query asks for
        them and the box says it is looking rather than answering «nothing found» while it waits. */
-    useEffect(() => {
-        if (trimmed.length < 2 || loaded) return;
-        let live = true;
+    /* One character is a real query: «α» is a term. The index loads on the first keystroke of any
+       length, and on focus, so the box never answers «nothing found» while it is still loading. */
+    const startLoad = React.useCallback(() => {
+        if (loaded) return;
         Promise.all([loadAll(), glossariesLoaded() ? Promise.resolve() : loadGlossaries(), cueLoaded() ? Promise.resolve() : loadCueIndex()])
-            .then(() => { if (live) setLoaded(true); });
-        return () => { live = false; };
-    }, [trimmed, loaded]);
+            .then(() => setLoaded(true));
+    }, [loaded]);
+    useEffect(() => {
+        if (trimmed.length < 1 || loaded) return;
+        startLoad();
+    }, [trimmed, loaded, startLoad]);
     const hits = trimmed.length > 0 ? (loaded ? searchChapters(trimmed) : []) : [];
     /* The glossaries answer too: the Arabic headword, the Latin name, and every alternative name
        the entry carries, so «تحليل الوظيفة» finds «تحليل العمل» and lands on the entry itself. */
@@ -778,6 +782,7 @@ function ChapterSearch() {
                 type="search"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
+                onFocus={startLoad}
                 placeholder="ابحث عن شابتر أو مصطلح"
                 aria-label="ابحث في المكتبة"
                 autoComplete="off"
