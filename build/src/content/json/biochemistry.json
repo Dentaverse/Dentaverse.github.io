@@ -1422,7 +1422,7 @@
      "فركتوز وفركتوز"
     ],
     "answer": 1,
-    "why": "سكر المائدة.",
+    "why": "السكروز سكر المائدة، ومكوّن من جلوكوز وفركتوز مرتبطين برابطة ألفا 1-2؛ الجالاكتوز بيدخل في اللاكتوز، والجلوكوز مع نفسه بيدّي مالتوز.",
     "qEn": "Sucrose consists of:",
     "optionsEn": [
      "glucose and galactose",
@@ -1430,7 +1430,7 @@
      "glucose and glucose",
      "fructose and fructose"
     ],
-    "whyEn": "Table sugar."
+    "whyEn": "Sucrose is table sugar: one glucose and one fructose joined by an alpha 1-2 bond. Galactose goes into lactose, and glucose with itself gives maltose."
    },
    {
     "q": "السكر غير المختزل من الثنائيات:",
@@ -1441,7 +1441,7 @@
      "الجلوكوز"
     ],
     "answer": 0,
-    "why": "كربونه الأنومري مشغول.",
+    "why": "في السكروز الكربون الأنومري للجلوكوز وللفركتوز مشغولين في الرابطة، فمفيش مجموعة حرة تختزل؛ اللاكتوز والمالتوز عندهم كربون أنومري حر فيختزلوا.",
     "qEn": "The non-reducing sugar among the disaccharides:",
     "optionsEn": [
      "sucrose",
@@ -1449,7 +1449,7 @@
      "maltose",
      "glucose"
     ],
-    "whyEn": "Its anomeric carbon is occupied."
+    "whyEn": "In sucrose the anomeric carbon of both sugars is tied up in the bond, so no free group is left to reduce; lactose and maltose keep a free anomeric carbon and do reduce."
    },
    {
     "q": "الرابطة في السليلوز:",
@@ -1460,7 +1460,7 @@
      "إسترية"
     ],
     "answer": 2,
-    "why": "لا تُهضم عند الإنسان.",
+    "why": "السليلوز سلاسل جلوكوز برابطة بيتا 1-4، وإنزيمات الإنسان ألفا فمش بتكسرها؛ وده السبب إنه ما يتهضمش عندنا.",
     "qEn": "The bond in cellulose:",
     "optionsEn": [
      "alpha",
@@ -1468,7 +1468,7 @@
      "beta",
      "ester"
     ],
-    "whyEn": "It is not digested in the human."
+    "whyEn": "Cellulose is glucose chains in beta 1-4 bonds, and human enzymes only split alpha bonds, which is exactly why we cannot digest it."
    },
    {
     "q": "مخزن الكربوهيدرات في الإنسان:",
@@ -1479,7 +1479,7 @@
      "الزيليتول"
     ],
     "answer": 2,
-    "why": "كبد وعضلات.",
+    "why": "الإنسان بيخزن الكربوهيدرات في الكبد والعضلات في صورة جليكوجين؛ النشا مخزن النبات والسليلوز جدار خلاياه، ومش مخزن بشري.",
     "qEn": "The carbohydrate store in the human:",
     "optionsEn": [
      "starch",
@@ -1487,7 +1487,7 @@
      "glycogen",
      "xylitol"
     ],
-    "whyEn": "Liver and muscles."
+    "whyEn": "The human store is glycogen in liver and muscle. Starch is the plant store and cellulose is the plant wall, so neither is the human reserve."
    },
    {
     "q": "أنسب وصف لبدائل السكر الوقائية:",
@@ -1498,7 +1498,7 @@
      "سامة للفم بجرعات صغيرة"
     ],
     "answer": 0,
-    "why": "مثل الزيليتول.",
+    "why": "الزيليتول وأمثاله بيحلّوا لكن بكتيريا اللويحة مش بتخمرهم بسرعة، فإنتاج الحمض أقل؛ اللي بيضر هو السكر اللي بيتخمر بسرعة.",
     "qEn": "The most suitable description of the protective sugar substitutes:",
     "optionsEn": [
      "they are not easily fermented",
@@ -1506,7 +1506,7 @@
      "They do not sweeten at all, so they have no sugary taste",
      "They are toxic to the mouth at small doses"
     ],
-    "whyEn": "Such as xylitol."
+    "whyEn": "Xylitol and its relatives taste sweet but oral bacteria ferment them slowly, so little acid forms. The harm comes from sugars that ferment fast."
    },
    {
     "q": "أخطر نمط غذائي على الأسنان:",
@@ -1517,7 +1517,7 @@
      "البروتين"
     ],
     "answer": 1,
-    "why": "تكرار التعرض.",
+    "why": "الضرر مش من كمية السكر في مرة واحدة، لكن من عدد المرات اللي pH اللعاب ينزل فيها بعد كل وجبة؛ التكرار معناه تعرض أطول للمعدن.",
     "qEn": "The most dangerous dietary pattern for the teeth:",
     "optionsEn": [
      "one large sugary meal",
@@ -1525,7 +1525,7 @@
      "fibre",
      "protein"
     ],
-    "whyEn": "The frequency of exposure."
+    "whyEn": "The damage comes from how many times the plaque pH drops, not from one large dose: each drop is a period of mineral loss, and repeated drops add up."
    },
    {
     "q": "هرمون يخفض سكر الدم:",
@@ -1536,7 +1536,7 @@
      "الأنسولين"
     ],
     "answer": 3,
-    "why": "يسهل دخول الجلوكوز للخلايا.",
+    "why": "الأنسولين بيسهل دخول الجلوكوز للخلايا وبيقلل إنتاجه من الكبد؛ الجلوكاجون والأدرينالين والكورتيزول كلهم بيرفعوا السكر.",
     "qEn": "The hormone that lowers blood sugar:",
     "optionsEn": [
      "glucagon",
@@ -1544,7 +1544,7 @@
      "cortisol",
      "insulin"
     ],
-    "whyEn": "It eases the entry of glucose into the cells."
+    "whyEn": "Insulin moves glucose into cells and shuts down liver output. Glucagon, adrenaline and cortisol all push blood glucose up, so none of them lowers it."
    },
    {
     "q": "النشا يبدأ هضمه في:",
@@ -1555,7 +1555,7 @@
      "المريء"
     ],
     "answer": 0,
-    "why": "أميليز لعابي.",
+    "why": "أميليز اللعاب بيبدأ تكسير النشا لمالتوز في الفم؛ المعدة حمضية فبتوقف عمل الأميليز، والامتصاص نفسه مايحصلش غير في الأمعاء.",
     "qEn": "Starch begins its digestion in:",
     "optionsEn": [
      "the mouth",
@@ -1563,7 +1563,7 @@
      "the colon",
      "the oesophagus"
     ],
-    "whyEn": "Salivary amylase."
+    "whyEn": "Salivary amylase starts breaking starch into maltose in the mouth. The acid stomach stops the enzyme, and absorption happens later in the intestine."
    },
    {
     "q": "الألياف الغذائية:",
@@ -1574,7 +1574,7 @@
      "لا تُهضم لكنها مفيدة"
     ],
     "answer": 3,
-    "why": "تحفز اللعاب وتغذي بكتيريا القولون.",
+    "why": "الألياف مش بتتهضم بأنزيمات الإنسان، لكنها بتحفز اللعاب وبتمنح بكتيريا القولون وسطًا مفيد، ومش مصدر تسوس لأنها مش سكر متخمر.",
     "qEn": "Dietary fibre:",
     "optionsEn": [
      "is fully digested",
@@ -1582,7 +1582,7 @@
      "has no benefit",
      "is not digested but is useful"
     ],
-    "whyEn": "It stimulates saliva and feeds the colonic bacteria."
+    "whyEn": "Fibre is not digested by human enzymes, yet it stimulates saliva and feeds colonic bacteria. It is not a caries substrate because plaque cannot ferment it to acid."
    },
    {
     "q": "الجلوكوز سكر:",
@@ -1593,7 +1593,7 @@
      "ثنائي"
     ],
     "answer": 1,
-    "why": "الفركتوز هو الكيتوني.",
+    "why": "الجلوكوز هيكسوز فيه مجموعة ألدهيد حرة عند الكربون 1؛ الفركتوز هو اللي كيتوني عند الكربون 2، والفرق ده هو أساس تفاعلات الاختزال.",
     "qEn": "Glucose is a sugar that is:",
     "optionsEn": [
      "a six-carbon ketose",
@@ -1601,7 +1601,7 @@
      "five-carbon",
      "a disaccharide"
     ],
-    "whyEn": "Fructose is the ketose."
+    "whyEn": "Glucose is an aldohexose with a free aldehyde at carbon 1, while fructose is the ketohexose at carbon 2. That difference drives which sugar reduces and which does not."
    },
    {
     "q": "التعريف الكيميائي للكربوهيدرات في سلايد د. هبة باشا هو:",
@@ -2923,7 +2923,7 @@
      "لا يوجد في الغذاء"
     ],
     "answer": 1,
-    "why": "سلسلة مستقيمة.",
+    "why": "التشبع معناه إن كل كربون مشبع بالهيدروجين فمفيش روابط مزدوجة، فالسلسلة مستقيمة وبتتراص وتفضل صلبة في حرارة الغرفة.",
     "qEn": "The saturated fatty acid:",
     "optionsEn": [
      "contains one bond",
@@ -2931,7 +2931,7 @@
      "is always liquid",
      "is not found in food"
     ],
-    "whyEn": "A straight chain."
+    "whyEn": "Saturated means every carbon carries its full share of hydrogen, so there are no double bonds, the chain stays straight and packs tightly, which is why it is solid at room temperature."
    },
    {
     "q": "الفوسفوليبيدات تكوّن:",
@@ -2942,7 +2942,7 @@
      "الهرمونات الجنسية"
     ],
     "answer": 0,
-    "why": "رأس محب للماء وذيل كاره.",
+    "why": "الرأس المحب للماء والذيل الكاره ليه بيخلقوا طبقة ثنائية هي أساس الغشاء؛ تخزين الطاقة شغل الدهون الثلاثية مش الفوسفوليبيد.",
     "qEn": "The phospholipids form:",
     "optionsEn": [
      "the cell membranes",
@@ -2950,7 +2950,7 @@
      "the bile",
      "the sex hormones"
     ],
-    "whyEn": "A water-loving head and a water-hating tail."
+    "whyEn": "The water-loving head and water-fearing tail form the bilayer that every membrane is built on. Energy storage is the triglyceride's job, not the phospholipid's."
    },
    {
     "q": "الكوليسترول مقدمة لتصنيع:",
@@ -2961,7 +2961,7 @@
      "الحديد"
     ],
     "answer": 2,
-    "why": "وأيضًا الهرمونات الستيرويدية وD.",
+    "why": "الكبد بيحوّل الكوليسترول لأحماض صفراوية للاستحلاب، وكمان للهرمونات الستيرويدية وفيتامين D؛ مش مقدمة للجلوكوز ولا للأحماض الأمينية.",
     "qEn": "Cholesterol is a precursor for the manufacture of:",
     "optionsEn": [
      "glucose",
@@ -2969,7 +2969,7 @@
      "bile acids",
      "iron"
     ],
-    "whyEn": "And also the steroid hormones and vitamin D."
+    "whyEn": "The liver turns cholesterol into bile acids for emulsification, and also into steroid hormones and vitamin D. It is not a precursor of glucose or of amino acids."
    },
    {
     "q": "HDL وظيفته:",
@@ -2980,7 +2980,7 @@
      "تصنيع الدهون"
     ],
     "answer": 2,
-    "why": "عامل واقٍ نسبيًا.",
+    "why": "HDL بيجمع الكوليسترول من الأنسجة ويرجّعه للكبد (نقل عكسي)، فبيعتبر عامل واقٍ؛ LDL هو اللي بيوصّل الكوليسترول للأنسجة.",
     "qEn": "The function of HDL:",
     "optionsEn": [
      "delivering cholesterol to the tissues",
@@ -2988,7 +2988,7 @@
      "returning cholesterol to the liver",
      "manufacturing fat"
     ],
-    "whyEn": "A relatively protective factor."
+    "whyEn": "HDL collects cholesterol from tissues and carries it back to the liver, the reverse transport that makes it protective. LDL is the one delivering cholesterol to the tissues."
    },
    {
     "q": "الاستحلاب يحتاج:",
@@ -2999,7 +2999,7 @@
      "الهيموجلوبين"
     ],
     "answer": 0,
-    "why": "لتسهيل هضم الدهون.",
+    "why": "أملاح الصفراء بتكسر قطرات الدهن الكبيرة لقطرات أصغر، فبتزود مساحة السطح اللي الليباز يشتغل عليها؛ الأنسولين والهيموجلوبين مالهمش دور في الاستحلاب.",
     "qEn": "Emulsification needs:",
     "optionsEn": [
      "bile salts",
@@ -3007,7 +3007,7 @@
      "troponin",
      "haemoglobin"
     ],
-    "whyEn": "To ease the digestion of fat."
+    "whyEn": "Bile salts break large fat droplets into many small ones, which multiplies the surface lipase can work on. Insulin and haemoglobin play no part in emulsification."
    },
    {
     "q": "الفيتامينات المذابة في الدهن:",
@@ -3018,7 +3018,7 @@
      "B12 فقط"
     ],
     "answer": 1,
-    "why": "تحتاج امتصاصًا دهنيًا.",
+    "why": "A وD وE وK هي الذائبة في الدهون، وامتصاصها مربوط بالدهون والصفراء، وبتتخزن في الكبد والأنسجة الدهنية؛ B وC ذائبة في الماء وبتطلع في البول.",
     "qEn": "The fat-soluble vitamins:",
     "optionsEn": [
      "B and C",
@@ -3026,7 +3026,7 @@
      "C only",
      "B12 only"
     ],
-    "whyEn": "They need fat absorption."
+    "whyEn": "A, D, E and K are the fat-soluble four: absorbed with fat and bile, stored in liver and fat. The B vitamins and C dissolve in water and leave in the urine."
    },
    {
     "q": "زيادة الكيتونات تحدث عند:",
@@ -3037,7 +3037,7 @@
      "نقص الكربوهيدرات"
     ],
     "answer": 3,
-    "why": "وقود بديل في الصيام.",
+    "why": "لما الكربوهيدرات تقل (صيام أو نظام كيتوجينيك) الجسم يحرق الدهون وتطلع الأجسام الكيتونية كوقود بديل؛ زيادة الكربوهيدرات بتوقف إنتاجها.",
     "qEn": "A rise in ketones happens with:",
     "optionsEn": [
      "an increase in carbohydrates",
@@ -3045,7 +3045,7 @@
      "a fall in water",
      "a fall in carbohydrates"
     ],
-    "whyEn": "An alternative fuel in fasting."
+    "whyEn": "When carbohydrate falls, as in fasting or a ketogenic diet, fat is burned and ketone bodies appear as an alternative fuel. A high carbohydrate intake switches that off."
    },
    {
     "q": "الكيلوميكرون ينقل الدهون من:",
@@ -3056,7 +3056,7 @@
      "الكلى"
     ],
     "answer": 0,
-    "why": "دهون غذائية.",
+    "why": "الكيلوميكرون بيتكوّن في خلايا الأمعاء وينقل الدهون الغذائية عبر اللمف للدم؛ VLDL هو اللي بينقل دهون الكبد المصنّعة.",
     "qEn": "The chylomicron carries fat from:",
     "optionsEn": [
      "the intestine",
@@ -3064,7 +3064,7 @@
      "the muscles",
      "the kidney"
     ],
-    "whyEn": "Dietary fat."
+    "whyEn": "Chylomicrons are assembled in the intestinal cells and carry dietary fat through lymph into blood. VLDL is the particle that exports fat made in the liver."
    },
    {
     "q": "الأحماض الدهنية الأساسية:",
@@ -3075,7 +3075,7 @@
      "لا يصنعها الجسم"
     ],
     "answer": 3,
-    "why": "مثل اللينوليك.",
+    "why": "الأحماض الأساسية زي اللينوليك واللينولينيك مفيش إنزيم في جسم الإنسان يكوّنها، فلازم تيجي من الغذاء؛ مش سامة وموجودة في الزيوت النباتية.",
     "qEn": "The essential fatty acids:",
     "optionsEn": [
      "are made in the liver",
@@ -3083,7 +3083,7 @@
      "are toxic",
      "are not made by the body"
     ],
-    "whyEn": "Such as linoleic."
+    "whyEn": "Essential fatty acids such as linoleic and linolenic cannot be made by human enzymes, so they must come from food. They are not toxic and they are plentiful in plant oils."
    },
    {
     "q": "ارتفاع LDL يرتبط بـ:",
@@ -3094,7 +3094,7 @@
      "نقص الكوليسترول"
     ],
     "answer": 1,
-    "why": "عامل خطر.",
+    "why": "LDL الزايد بيترسب في جدار الشرايين ويبدأ اللويحة، فالارتفاع عامل خطر لتصلب الشرايين؛ HDL هو الجانب الواقي.",
     "qEn": "A raised LDL is linked to:",
     "optionsEn": [
      "protection of the heart",
@@ -3102,7 +3102,7 @@
      "a rise in HDL",
      "a fall in cholesterol"
     ],
-    "whyEn": "A risk factor."
+    "whyEn": "Excess LDL deposits in the artery wall and starts the plaque, so a high LDL is a risk factor for atherosclerosis. HDL is the protective side of the same balance."
    }
   ],
   "essays": [
@@ -4413,7 +4413,7 @@
      "السلسلة الجانبية"
     ],
     "answer": 3,
-    "why": "حمضي أو قاعدي أو محب للماء.",
+    "why": "السلسلة الجانبية (R) هي اللي بتحدد حمضية الأمينو أسيد أو قاعديته وحبه أو نفوره من الماء؛ مجموعة الأمين والكربوكسيل موجودة في كل الأحماض.",
     "qEn": "The properties of the amino acid are determined by:",
     "optionsEn": [
      "the amino group",
@@ -4421,7 +4421,7 @@
      "the total mass",
      "the side chain"
     ],
-    "whyEn": "Acidic or basic or water-loving."
+    "whyEn": "The side chain, the R group, decides whether an amino acid is acidic, basic, water-loving or water-fearing. The amino and carboxyl groups are common to all of them, so they cannot be the difference."
    },
    {
     "q": "الرابطة بين حمضين أمينيين:",
@@ -4432,7 +4432,7 @@
      "هيدروجينية"
     ],
     "answer": 0,
-    "why": "مع طرد جزيء ماء.",
+    "why": "الرابطة الببتيدية بتتكوّن بين كربوكسيل حمض أميني وأمين اللي بعده بطرد جزيء ماء؛ الجليكوسيدية للسكريات والإسترية للدهون.",
     "qEn": "The bond between two amino acids:",
     "optionsEn": [
      "peptide",
@@ -4440,7 +4440,7 @@
      "ester",
      "hydrogen"
     ],
-    "whyEn": "With the loss of a water molecule."
+    "whyEn": "A peptide bond forms between the carboxyl of one amino acid and the amino group of the next, with a water molecule leaving. Glycosidic bonds belong to sugars and ester bonds to fats."
    },
    {
     "q": "حلزون ألفا يمثل التركيب:",
@@ -4451,7 +4451,7 @@
      "الرابع"
     ],
     "answer": 1,
-    "why": "انثناء موضعي.",
+    "why": "حلزون ألفا وصفيحة بيتا هما التركيب الثانوي: انثناء موضعي في السلسلة بروابط هيدروجينية بين أجزاء الهيكل؛ الثالثي هو الشكل الكامل للسلسلة.",
     "qEn": "The alpha helix represents the structure:",
     "optionsEn": [
      "primary",
@@ -4459,7 +4459,7 @@
      "tertiary",
      "quaternary"
     ],
-    "whyEn": "A local folding."
+    "whyEn": "The alpha helix and the beta sheet are secondary structure: local folding held by hydrogen bonds along the backbone. Tertiary structure is the whole chain's final shape."
    },
    {
     "q": "التمسخ يعني:",
@@ -4470,7 +4470,7 @@
      "تكوين جسر جديد"
     ],
     "answer": 2,
-    "why": "السلسلة تبقى.",
+    "why": "التمسخ بيكسر الروابط اللي بتحفظ الشكل (هيدروجينية وأيونية) والسلسلة الببتيدية تفضل سليمة، فالبروتين بيفقد شكله ووظيفته مع بعض.",
     "qEn": "Denaturation means:",
     "optionsEn": [
      "breaking the peptide bond",
@@ -4478,7 +4478,7 @@
      "loss of shape and function",
      "forming a new bridge"
     ],
-    "whyEn": "The chain stays."
+    "whyEn": "Denaturation breaks the bonds that hold the shape, hydrogen and ionic, while the peptide chain itself stays intact. The protein loses its shape and with it its function."
    },
    {
     "q": "الكولاجين بروتين:",
@@ -4489,7 +4489,7 @@
      "ليفي"
     ],
     "answer": 3,
-    "why": "دعامة.",
+    "why": "الكولاجين ليفي، بيستحمل الشد وبيعمل دعامة للأنسجة؛ البروتينات الكروية زي الألبومين والإنزيمات شكلها مضغوط ووظيفتها حركية أو تفاعلية.",
     "qEn": "Collagen is a protein that is:",
     "optionsEn": [
      "globular",
@@ -4497,7 +4497,7 @@
      "hormonal",
      "fibrous"
     ],
-    "whyEn": "A support."
+    "whyEn": "Collagen is fibrous: it takes tension and gives tissue its support. Globular proteins such as albumin and the enzymes are compact and do moving or catalytic work."
    },
    {
     "q": "الهيموجلوبين مثال على التركيب:",
@@ -4508,7 +4508,7 @@
      "الثالث فقط"
     ],
     "answer": 1,
-    "why": "أربع سلاسل.",
+    "why": "الهيموجلوبين أربع سلاسل (سلسلتا ألفا وسلسلتا بيتا) حوالين الهيم، فده تركيب رابع؛ التركيب الثالثي بيتكلم عن سلسلة واحدة ملتفة.",
     "qEn": "Haemoglobin is an example of the structure:",
     "optionsEn": [
      "secondary",
@@ -4516,7 +4516,7 @@
      "primary",
      "tertiary only"
     ],
-    "whyEn": "Four chains."
+    "whyEn": "Haemoglobin is four chains, two alpha and two beta, arranged around haem, which is quaternary structure. Tertiary structure describes one folded chain on its own."
    },
    {
     "q": "البروتين الأكثر في البلازما:",
@@ -4527,7 +4527,7 @@
      "الهيموجلوبين"
     ],
     "answer": 0,
-    "why": "يحفظ الضغط الجرمي.",
+    "why": "الألبومين أكتر بروتين في البلازما وهو اللي بيحفظ الضغط الجرمي؛ الفيبرينوجين للتجلط والجلوبيولينات للنقل والمناعة، والهيموجلوبين جوه الكرات مش في البلازما.",
     "qEn": "The most abundant protein in the plasma:",
     "optionsEn": [
      "albumin",
@@ -4535,7 +4535,7 @@
      "globulin",
      "haemoglobin"
     ],
-    "whyEn": "It maintains the oncotic pressure."
+    "whyEn": "Albumin is the most abundant plasma protein and the one holding the oncotic pressure. Fibrinogen clots, globulins transport and defend, and haemoglobin sits inside red cells, not in plasma."
    },
    {
     "q": "نقص فيتامين C يؤثر على:",
@@ -4546,7 +4546,7 @@
      "انقباض العضلات"
     ],
     "answer": 2,
-    "why": "يظهر كنزف لثة.",
+    "why": "فيتامين C لازم لهيدروكسلة البرولين والليسين في الكولاجين، ونقصه بيوقف التصنيع فيظهر نزف لثة وبطء التئام — وده الإسقربوط.",
     "qEn": "Vitamin C deficiency affects:",
     "optionsEn": [
      "the manufacture of haemoglobin",
@@ -4554,7 +4554,7 @@
      "the manufacture of collagen",
      "muscle contraction"
     ],
-    "whyEn": "It appears as bleeding of the gums."
+    "whyEn": "Vitamin C is needed to hydroxylate proline and lysine in collagen. Without it collagen synthesis stalls, so gums bleed and wounds heal slowly: that is scurvy."
    },
    {
     "q": "البروتينات الكروية:",
@@ -4565,7 +4565,7 @@
      "لا وظيفة لها"
     ],
     "answer": 2,
-    "why": "مثل الألبومين.",
+    "why": "البروتينات الكروية شكلها مضغوط وسطحها فيه أحماض محبة للماء فبتذوب في الماء؛ الليفية زي الكولاجين أقل ذوبانًا وبتعمل دعامة.",
     "qEn": "The globular proteins:",
     "optionsEn": [
      "do not dissolve",
@@ -4573,7 +4573,7 @@
      "usually dissolve in water",
      "have no function"
     ],
-    "whyEn": "Such as albumin."
+    "whyEn": "Globular proteins are compact with water-loving groups on the surface, so they dissolve. Fibrous ones such as collagen dissolve poorly and work as support."
    },
    {
     "q": "أي مما يلي لا يكسر الرابطة الببتيدية:",
@@ -4584,7 +4584,7 @@
      "إنزيم الببتيداز"
     ],
     "answer": 0,
-    "why": "الحرارة تمسخ ولا تكسر الرابطة.",
+    "why": "الحرارة العالية بتكسر الروابط اللي بتحفظ الشكل يعني تمسخ، ومش بتكسر الرابطة الببتيدية نفسها؛ الحمض القوي والمذيب العضوي والببتيداز بيكسروها.",
     "qEn": "Which of the following does not break the peptide bond?",
     "optionsEn": [
      "high heat",
@@ -4592,7 +4592,7 @@
      "organic solvents",
      "the peptidase enzyme"
     ],
-    "whyEn": "Heat denatures and does not break the bond."
+    "whyEn": "High heat breaks the bonds holding the shape, so the protein denatures, but the peptide bond itself survives. Strong acid, organic solvents and peptidase are what actually cut it."
    },
    {
     "q": "عند نقطة التعادل الكهربي يكون البروتين:",
@@ -4603,7 +4603,7 @@
      "متكسرًا"
     ],
     "answer": 1,
-    "why": "لا يتحرك في المجال الكهربي.",
+    "why": "عند نقطة التعادل الشحنات الموجبة والسالبة متساوية، فالبروتين بلا شحنة صافية ومبيتحركش في المجال الكهربي — وده أساس الفصل عند نقطة التعادل.",
     "qEn": "At the isoelectric point the protein is:",
     "optionsEn": [
      "strongly positive",
@@ -4611,7 +4611,7 @@
      "strongly negative",
      "fragmented"
     ],
-    "whyEn": "It does not move in the electric field."
+    "whyEn": "At the isoelectric point the positive and negative charges cancel, so the protein has no net charge and does not move in an electric field. That is the basis of isoelectric focusing."
    },
    {
     "q": "الفصل الكهربي يفصل البروتينات حسب:",
@@ -4622,7 +4622,7 @@
      "الشحنة والحجم"
     ],
     "answer": 3,
-    "why": "حركة مختلفة في الهلام.",
+    "why": "الفصل الكهربي بيعتمد على الشحنة اللي بتحدد الاتجاه، والحجم اللي بيحدد السرعة في شبكة الهلام؛ اللون والطعم مالهمش علاقة.",
     "qEn": "Electrophoresis separates the proteins according to:",
     "optionsEn": [
      "colour",
@@ -4630,7 +4630,7 @@
      "density only",
      "charge and size"
     ],
-    "whyEn": "Different movement in the gel."
+    "whyEn": "Electrophoresis separates on charge, which sets the direction, and on size, which sets how fast the molecule moves through the gel. Colour and taste play no part."
    },
    {
     "q": "الفيبرينوجين وظيفته:",
@@ -4641,7 +4641,7 @@
      "الهضم"
     ],
     "answer": 0,
-    "why": "يتحول إلى فيبرين.",
+    "why": "الفيبرينوجين بيتحول لفيبرين بفعل الثرومبين وبيعمل شبكة الخثرة؛ نقل الأكسجين شغل الهيموجلوبين والضغط الجرمي شغل الألبومين.",
     "qEn": "The function of fibrinogen:",
     "optionsEn": [
      "clotting",
@@ -4649,7 +4649,7 @@
      "maintaining the oncotic pressure",
      "digestion"
     ],
-    "whyEn": "It turns into fibrin."
+    "whyEn": "Fibrinogen is converted to fibrin by thrombin and forms the clot mesh. Oxygen transport is haemoglobin's job and oncotic pressure is albumin's."
    },
    {
     "q": "أي مما يلي يجعل البروتين أقل ذوبانًا في الماء:",
@@ -4660,7 +4660,7 @@
      "زيادة السلاسل الكارهة للماء"
     ],
     "answer": 3,
-    "why": "الكاره للماء ينفر من الماء.",
+    "why": "الأحماض الكارهة للماء بتدفع الجزيء إنه يبعد عن الماء فبتقلل ذوبانيته؛ زيادة الشحنة أو السكريات على السطح بتزود الذوبان مش بتقلله.",
     "qEn": "Which of the following makes the protein less soluble in water?",
     "optionsEn": [
      "an increase in charge",
@@ -4668,7 +4668,7 @@
      "moderate heating",
      "an increase in the water-hating chains"
     ],
-    "whyEn": "The water-hating part repels water."
+    "whyEn": "Water-fearing side chains push the molecule away from water and lower its solubility. More charge or more sugar on the surface does the opposite and raises solubility."
    },
    {
     "q": "الخزعة تُوضع في مادة مثبتة لأن:",
@@ -4679,7 +4679,7 @@
      "تزيد الوزن"
     ],
     "answer": 1,
-    "why": "الحفظ قبل الفحص.",
+    "why": "المادة المثبتة بتمنع تحلل الأنسجة وتمسخ البروتين بعد القطع، فالنسيج يفضل قريب من حالته وقت السحب لحد ما يتفحص.",
     "qEn": "The biopsy is placed in a fixative because it:",
     "optionsEn": [
      "dissolves the fat",
@@ -4687,7 +4687,7 @@
      "kills the bacteria only",
      "increases the weight"
     ],
-    "whyEn": "Preservation before examination."
+    "whyEn": "The fixative stops tissue breakdown and prevents the proteins from denaturing after excision, so the specimen stays close to its state at the time it was taken."
    },
    {
     "q": "الفرق بين الببتيد والبروتين في محاضرة د. نورهان صباح هو:",
@@ -5928,7 +5928,7 @@
      "خفض طاقة التنشيط"
     ],
     "answer": 3,
-    "why": "دون أن يُستهلك.",
+    "why": "الإنزيم بيقلل طاقة التنشيط فيسير التفاعل أسرع، ومش بيستهلك في التفاعل ومش بيغير موضع التوازن ولا بيرفع درجة الحرارة.",
     "qEn": "The enzyme increases the speed of the reaction by:",
     "optionsEn": [
      "raising the temperature",
@@ -5936,7 +5936,7 @@
      "changing the position of equilibrium",
      "lowering the activation energy"
     ],
-    "whyEn": "Without being consumed."
+    "whyEn": "The enzyme lowers the activation energy so the reaction runs faster. It is not consumed, it does not shift the equilibrium, and it does not raise the temperature."
    },
    {
     "q": "الموقع الذي ترتبط به الركيزة:",
@@ -5947,7 +5947,7 @@
      "النواة"
     ],
     "answer": 0,
-    "why": "له شكل مناسب للركيزة.",
+    "why": "الموقع النشط شكله مكمل لشكل الركيزة، وده اللي بيخلي الإنزيم يختارها؛ الموقع التنظيمي بيستقبل منظمات مش ركائز.",
     "qEn": "The site the substrate binds to:",
     "optionsEn": [
      "the active site",
@@ -5955,7 +5955,7 @@
      "the membrane",
      "the nucleus"
     ],
-    "whyEn": "It has a shape suitable for the substrate."
+    "whyEn": "The active site's shape is complementary to the substrate, which is how the enzyme picks it out. The regulatory site takes modulators, not substrates."
    },
    {
     "q": "الجزء غير البروتيني اللازم لعمل الإنزيم:",
@@ -5966,7 +5966,7 @@
      "المثبط اللي بيقلل سرعة الإنزيم"
     ],
     "answer": 1,
-    "why": "قد يكون أيونًا أو جزيئًا عضويًا.",
+    "why": "العامل المساعد جزء غير بروتيني زي أيون معدني أو كوإنزيم عضوي، والإنزيم بيفقد نشاطه من غيره؛ الركيزة والناتج والمثبط مش أجزاء من الإنزيم.",
     "qEn": "The non-protein part needed for the enzyme to work:",
     "optionsEn": [
      "The substrate the enzyme acts on",
@@ -5974,7 +5974,7 @@
      "The product formed after the reaction",
      "The inhibitor that slows the enzyme down"
     ],
-    "whyEn": "It may be an ion or an organic molecule."
+    "whyEn": "A cofactor is the non-protein part, a metal ion or an organic coenzyme, and without it the enzyme loses activity. Substrate, product and inhibitor are not parts of the enzyme."
    },
    {
     "q": "الحرارة العالية تؤثر على الإنزيم بـ:",
@@ -5985,7 +5985,7 @@
      "لا تأثير"
     ],
     "answer": 2,
-    "why": "تغير الشكل.",
+    "why": "الحرارة العالية بتكسر الروابط اللي بتحفظ الشكل فيتمسخ الموقع النشط ويفقد الإنزيم نشاطه، والرابطة الببتيدية نفسها بتفضل سليمة.",
     "qEn": "High heat affects the enzyme by:",
     "optionsEn": [
      "increasing its activity always",
@@ -5993,7 +5993,7 @@
      "denaturation and loss of activity",
      "no effect"
     ],
-    "whyEn": "A change of shape."
+    "whyEn": "High heat breaks the bonds that hold the shape, the active site loses its fit and activity falls. The peptide bonds themselves are still intact, which is why it is denaturation, not digestion."
    },
    {
     "q": "الطليعة غير النشطة للإنزيم تسمى:",
@@ -6004,7 +6004,7 @@
      "مثبط"
     ],
     "answer": 0,
-    "why": "تُنشَّط عند الحاجة.",
+    "why": "الزيموجين طليعة غير نشطة زي الببسينوجين، بتتنشط لما توصل مكان عملها؛ ده بيحمي الأنسجة اللي بيفرزه من الإنزيم قبل وقته.",
     "qEn": "The inactive precursor of the enzyme is called:",
     "optionsEn": [
      "a zymogen",
@@ -6012,7 +6012,7 @@
      "a coenzyme",
      "an inhibitor"
     ],
-    "whyEn": "It is activated when needed."
+    "whyEn": "A zymogen is an inactive precursor such as pepsinogen, switched on only where it is needed. That protects the tissue making it from being digested before its time."
    },
    {
     "q": "إنزيمات اللعاب تعمل عند حموضة:",
@@ -6023,7 +6023,7 @@
      "لا تؤثر فيها الحموضة"
     ],
     "answer": 2,
-    "why": "بيئة الفم.",
+    "why": "أميليز اللعاب بيشتغل أحسن في pH قريب من التعادل (حوالي 6.8–7)، وده اللي يفسر إنه بيقف في المعدة الحمضية ويكمل تاني في الاثني عشر.",
     "qEn": "The salivary enzymes work at an acidity that is:",
     "optionsEn": [
      "strongly acidic",
@@ -6031,7 +6031,7 @@
      "close to neutral",
      "acidity has no effect on them"
     ],
-    "whyEn": "The environment of the mouth."
+    "whyEn": "Salivary amylase works best near neutral, around pH 6.8 to 7. That is why it stalls in the acid stomach and resumes in the duodenum once the acid is neutralised."
    },
    {
     "q": "بناء مصفوفة اللويحة يعتمد على إنزيمات بكتيرية تعمل على:",
@@ -6042,7 +6042,7 @@
      "الماء"
     ],
     "answer": 2,
-    "why": "تكوين سكريات معقدة لاصقة.",
+    "why": "بكتيريا اللويحة بتحوّل السكروز لجلوكان لاصق بإنزيم جليكوزيل ترانسفيريز، واللاصق ده هو اللي بيثبّت المصفوفة على السن.",
     "qEn": "Building the plaque matrix depends on bacterial enzymes acting on:",
     "optionsEn": [
      "protein",
@@ -6050,7 +6050,7 @@
      "sucrose",
      "water"
     ],
-    "whyEn": "Forming sticky complex sugars."
+    "whyEn": "Plaque bacteria turn sucrose into sticky glucan with glucosyltransferase, and that glucan is what glues the matrix to the tooth surface."
    },
    {
     "q": "فقدان دعامة اللثة في الالتهاب المزمن سببه:",
@@ -6061,7 +6061,7 @@
      "تغير لون اللثة"
     ],
     "answer": 0,
-    "why": "تحلل الكولاجين.",
+    "why": "في الالتهاب المزمن الخلايا الالتهابية بتفرز إنزيمات تحلل المصفوفة (MMPs) اللي بتكسر الكولاجين، وده اللي بيضيع دعامة اللثة.",
     "qEn": "The loss of the gingival support in chronic inflammation is caused by:",
     "optionsEn": [
      "enzymes that break down the tissue proteins",
@@ -6069,7 +6069,7 @@
      "a lack of saliva only",
      "a change in the colour of the gingiva"
     ],
-    "whyEn": "The breakdown of collagen."
+    "whyEn": "In chronic inflammation the inflammatory cells release matrix metalloproteinases that break collagen down, and that loss of collagen is the loss of periodontal support."
    },
    {
     "q": "الإنزيم لا يغير:",
@@ -6080,7 +6080,7 @@
      "موضع التوازن"
     ],
     "answer": 3,
-    "why": "يسرّع فقط.",
+    "why": "الإنزيم بيسرّع الوصول للتوازن بس، وموضع التوازن نفسه بيتحدد بالطاقة الحرة للتفاعل مش بالإنزيم.",
     "qEn": "The enzyme does not change:",
     "optionsEn": [
      "the speed of the reaction",
@@ -6088,7 +6088,7 @@
      "the time to reach equilibrium",
      "the position of equilibrium"
     ],
-    "whyEn": "It only speeds up."
+    "whyEn": "The enzyme only makes the reaction reach equilibrium sooner. Where that equilibrium sits is set by the free energy of the reaction, not by the catalyst."
    },
    {
     "q": "نوعية الإنزيم تعني:",
@@ -6099,7 +6099,7 @@
      "احتياجه للضوء"
     ],
     "answer": 0,
-    "why": "شكل الموقع النشط.",
+    "why": "النوعية معناها إن الإنزيم بيشتغل على ركيزة أو نوع رابطة معين، لأن شكل الموقع النشط مش بيقبل غير اللي يطابقه.",
     "qEn": "The specificity of the enzyme means:",
     "optionsEn": [
      "its acting on a specific substrate",
@@ -6107,7 +6107,7 @@
      "its withstanding heat",
      "its needing light"
     ],
-    "whyEn": "The shape of the active site."
+    "whyEn": "Specificity means the enzyme acts on one substrate or one bond type, because the active site accepts only what fits its shape."
    },
    {
     "q": "حفظ العينة في البرودة يحفظ الإنزيمات من:",
@@ -6118,7 +6118,7 @@
      "التمسخ"
     ],
     "answer": 3,
-    "why": "الحرارة تمسخ.",
+    "why": "التبريد بيقلل الحركة الحرارية اللي بتكسر الروابط الحافظة للشكل، فالإنزيم بيحفظ شكله ونشاطه؛ من غير كده بيتسمخ بسرعة.",
     "qEn": "Keeping the sample cold protects the enzymes from:",
     "optionsEn": [
      "evaporation",
@@ -6126,7 +6126,7 @@
      "contamination only",
      "denaturation"
     ],
-    "whyEn": "Heat denatures."
+    "whyEn": "Cooling slows the thermal motion that breaks the bonds holding the shape, so the enzyme keeps its structure and activity. Left warm, it denatures quickly."
    },
    {
     "q": "أي مما يلي ليس من العوامل المؤثرة في نشاط الإنزيم:",
@@ -6137,7 +6137,7 @@
      "تركيز الركيزة"
     ],
     "answer": 1,
-    "why": "اللون لا يؤثر.",
+    "why": "العوامل المؤثرة هي الحرارة والحموضة وتركيز الركيزة وتركيز الإنزيم والمثبطات والمنشطات؛ لون الوعاء ملوش أي علاقة بالتفاعل.",
     "qEn": "Which of the following is not one of the factors affecting enzyme activity?",
     "optionsEn": [
      "temperature",
@@ -6145,7 +6145,7 @@
      "acidity",
      "the substrate concentration"
     ],
-    "whyEn": "Colour has no effect."
+    "whyEn": "The factors are temperature, pH, substrate concentration, enzyme concentration, inhibitors and activators. The colour of the tube has nothing to do with the reaction."
    }
   ],
   "essays": [
@@ -7166,7 +7166,7 @@
      "الكبد والأنسجة الدهنية"
     ],
     "answer": 3,
-    "why": "لذلك قد تسبب تسممًا.",
+    "why": "الذائبة في الدهون بتتخزن في الكبد والنسيج الدهني، وده اللي يخلي الزيادة منها توصل لتسمم؛ الذائبة في الماء بتطلع في البول فمش بتتراكم.",
     "qEn": "The fat-soluble vitamins are stored mainly in:",
     "optionsEn": [
      "The plasma only, because it is the transport medium for vitamins",
@@ -7174,7 +7174,7 @@
      "The muscles only, because they are the largest mass in the body",
      "the liver and the adipose tissue"
     ],
-    "whyEn": "Which is why they may cause toxicity."
+    "whyEn": "The fat-soluble vitamins are stored in liver and fat, which is why an excess can reach toxic levels. Water-soluble ones leave in the urine instead of accumulating."
    },
    {
     "q": "فيتامين يساعد في امتصاص الكالسيوم:",
@@ -7185,7 +7185,7 @@
      "فيتامين B12"
     ],
     "answer": 0,
-    "why": "تنظيم امتصاص الكالسيوم والفوسفات.",
+    "why": "فيتامين D بيزود امتصاص الكالسيوم والفوسفات من الأمعاء؛ C بيساعد امتصاص الحديد وK بيدخل في التجلط.",
     "qEn": "The vitamin that helps the absorption of calcium:",
     "optionsEn": [
      "vitamin D",
@@ -7193,7 +7193,7 @@
      "vitamin K",
      "vitamin B12"
     ],
-    "whyEn": "Regulating the absorption of calcium and phosphate."
+    "whyEn": "Vitamin D increases calcium and phosphate absorption from the gut. C helps iron absorption and K is needed for clotting, so neither of them does this."
    },
    {
     "q": "نقص فيتامين C يسبب:",
@@ -7204,7 +7204,7 @@
      "فقر الدم الكبير الخلايا"
     ],
     "answer": 1,
-    "why": "نزف لثة وبطء التئام.",
+    "why": "نقص C بيوقف هيدروكسلة الكولاجين فيظهر نزف لثة وبطء التئام — وده الإسقربوط؛ لين العظام نقص D والعشى الليلي نقص A.",
     "qEn": "Vitamin C deficiency causes:",
     "optionsEn": [
      "osteomalacia",
@@ -7212,7 +7212,7 @@
      "night blindness",
      "macrocytic anaemia"
     ],
-    "whyEn": "Bleeding gums and slow healing."
+    "whyEn": "Without C, collagen hydroxylation stops, so gums bleed and wounds heal slowly: scurvy. Rickets is D deficiency and night blindness is A deficiency."
    },
    {
     "q": "فيتامين ضروري لتصنيع عوامل التجلط:",
@@ -7223,7 +7223,7 @@
      "فيتامين C"
     ],
     "answer": 2,
-    "why": "يُصنع في الكبد.",
+    "why": "فيتامين K لازم لتصنيع عوامل التجلط زي البروثرومبين في الكبد؛ A وE مالهمش دور في التجلط، وC شغله في الكولاجين.",
     "qEn": "The vitamin necessary for making the clotting factors:",
     "optionsEn": [
      "vitamin A",
@@ -7231,7 +7231,7 @@
      "vitamin K",
      "vitamin C"
     ],
-    "whyEn": "It is made in the liver."
+    "whyEn": "Vitamin K is required for making clotting factors such as prothrombin in the liver. A and E have no clotting role, and C works on collagen."
    },
    {
     "q": "نقص فيتامين A يظهر أولًا كـ:",
@@ -7242,7 +7242,7 @@
      "ضعف الرؤية الليلية"
     ],
     "answer": 3,
-    "why": "يدخل في الصبغة البصرية.",
+    "why": "فيتامين A بيدخل في تصنيع الرودوبسين في شبكية العين، فأول علامة نقص هي العشى الليلي، وده بيسبق أي تغير في القرنية.",
     "qEn": "Vitamin A deficiency appears first as:",
     "optionsEn": [
      "Bleeding of the gum with any touch",
@@ -7250,7 +7250,7 @@
      "Anaemia with pallor and fatigue",
      "poor night vision"
     ],
-    "whyEn": "It enters into the visual pigment."
+    "whyEn": "Vitamin A is part of rhodopsin in the retina, so the first sign of deficiency is poor night vision, and it comes before any corneal change."
    },
    {
     "q": "الفيتامين المهم قبل الحمل للوقاية من تشوهات الأنبوب العصبي:",
@@ -7261,7 +7261,7 @@
      "النياسين"
     ],
     "answer": 1,
-    "why": "توصية صحة عامة معتمدة.",
+    "why": "حمض الفوليك قبل الحمل بيقلل خطر عيوب الأنبوب العصبي، والتوصية إنه يبدأ قبل الحمل بشهور لأن الأنبوب بيتقفل في أول أسابيع.",
     "qEn": "The vitamin that matters before pregnancy to prevent neural tube defects:",
     "optionsEn": [
      "vitamin E",
@@ -7269,7 +7269,7 @@
      "vitamin K",
      "niacin"
     ],
-    "whyEn": "An established public health recommendation."
+    "whyEn": "Folic acid before conception lowers the risk of neural tube defects. It has to start months ahead because the tube closes in the first weeks, often before a pregnancy is confirmed."
    },
    {
     "q": "نقص B12 يسبب:",
@@ -7280,7 +7280,7 @@
      "لين العظام"
     ],
     "answer": 0,
-    "why": "يدخل في تصنيع الحمض النووي.",
+    "why": "B12 لازم لتصنيع DNA في نخاع العظم، فنقصه بيبطأ الانقسام وتطلع كرات دم كبيرة (فقر دم كبير الخلايا)؛ النزف المطول شغل K.",
     "qEn": "B12 deficiency causes:",
     "optionsEn": [
      "macrocytic anaemia",
@@ -7288,7 +7288,7 @@
      "dryness of the cornea",
      "osteomalacia"
     ],
-    "whyEn": "It enters into the making of nucleic acid."
+    "whyEn": "B12 is needed for DNA synthesis in the marrow, so deficiency slows division and produces large red cells: macrocytic anaemia. Prolonged bleeding points to K, not B12."
    },
    {
     "q": "حرقة اللسان المتكررة بلا سبب موضعي تُسأل عن:",
@@ -7299,7 +7299,7 @@
      "فيتامين D فقط"
     ],
     "answer": 2,
-    "why": "تغيرات الأغشية المخاطية.",
+    "why": "حرقة اللسان من غير سبب موضعي علامة على تغير الغشاء المخاطي في نقص B12 أو الفوليك، وبتتحسن بعد تعويض النقص.",
     "qEn": "Repeated burning of the tongue with no local cause calls for asking about:",
     "optionsEn": [
      "vitamin K only",
@@ -7307,7 +7307,7 @@
      "vitamin B12 and folate",
      "vitamin D only"
     ],
-    "whyEn": "Changes in the mucous membranes."
+    "whyEn": "A burning tongue with no local cause points to a mucosal change in B12 or folate deficiency, and it improves once the deficiency is corrected."
    },
    {
     "q": "فيتامين يعمل كمضاد أكسدة في الأغشية:",
@@ -7318,7 +7318,7 @@
      "فيتامين B3"
     ],
     "answer": 2,
-    "why": "يحمي الدهون من التلف التأكسدي.",
+    "why": "فيتامين E مضاد أكسدة ذائب في الدهون بيحمي أحماض الأغشية الدهنية من التلف التأكسدي؛ K للتجلط وB1 وB3 للطاقة.",
     "qEn": "The vitamin that acts as an antioxidant in the membranes:",
     "optionsEn": [
      "vitamin K",
@@ -7326,7 +7326,7 @@
      "vitamin E",
      "vitamin B3"
     ],
-    "whyEn": "It protects the fats from oxidative damage."
+    "whyEn": "Vitamin E is the fat-soluble antioxidant that protects membrane fatty acids from oxidative damage. K clots, and B1 and B3 work in energy metabolism."
    },
    {
     "q": "أي مما يلي لا يعطي طاقة:",
@@ -7337,7 +7337,7 @@
      "البروتينات"
     ],
     "answer": 0,
-    "why": "تدخل في تفاعلات الطاقة لا تعطيها.",
+    "why": "الفيتامينات مساعدات إنزيمية بتدخل تفاعلات الطاقة لكن مش بتتحرق لإنتاج ATP زي الكربوهيدرات والدهون والبروتين.",
     "qEn": "Which of the following gives no energy?",
     "optionsEn": [
      "the vitamins",
@@ -7345,7 +7345,7 @@
      "fats",
      "proteins"
     ],
-    "whyEn": "They enter into the energy reactions and do not give energy."
+    "whyEn": "Vitamins are coenzymes in energy reactions; they help release energy but are not burned to make ATP the way carbohydrate, fat and protein are."
    },
    {
     "q": "نقص فيتامين D عند الأطفال يسبب:",
@@ -7356,7 +7356,7 @@
      "نزف اللثة"
     ],
     "answer": 1,
-    "why": "خلل التمعدن.",
+    "why": "نقص D عند الأطفال بيمنع تمعدن العظام فيظهر الكساح (لين العظام)؛ الإسقربوط نقص C والعشى الليلي نقص A.",
     "qEn": "Vitamin D deficiency in children causes:",
     "optionsEn": [
      "scurvy",
@@ -7364,7 +7364,7 @@
      "night blindness",
      "bleeding gums"
     ],
-    "whyEn": "A defect in mineralisation."
+    "whyEn": "In children a lack of D blocks bone mineralisation, which gives rickets, the softening of bone. Scurvy is C deficiency and night blindness is A deficiency."
    },
    {
     "q": "التسمم الفيتاميني أكثر احتمالًا مع:",
@@ -7375,7 +7375,7 @@
      "الفيتامينات الذائبة في الدهون من المكملات"
     ],
     "answer": 3,
-    "why": "تخزين ولا تُخرج بسرعة.",
+    "why": "الذائبة في الدهون بتتخزن ومش بتطلع بسرعة في البول، فالجرعات الزايدة من المكملات هي اللي بتوصل للتسمم؛ الفواكه والخضروات مش بتعمل كده.",
     "qEn": "Vitamin toxicity is more likely with:",
     "optionsEn": [
      "Fresh fruit, which carries a lot of vitamins",
@@ -7383,7 +7383,7 @@
      "Water drunk in large amounts during the day",
      "the fat-soluble vitamins from supplements"
     ],
-    "whyEn": "They are stored and not excreted quickly."
+    "whyEn": "Fat-soluble vitamins are stored and not flushed out in urine, so it is large supplemental doses that reach toxic levels. Ordinary fruit and vegetables do not."
    },
    {
     "q": "فيتامين C يساعد في امتصاص:",
@@ -7394,7 +7394,7 @@
      "الفلورايد"
     ],
     "answer": 0,
-    "why": "وظيفة معروفة له.",
+    "why": "فيتامين C بيحوّل الحديد الثلاثي لثنائي في الأمعاء فيزود امتصاصه؛ الكالسيوم بيمتص بفيتامين D مش بفيتامين C.",
     "qEn": "Vitamin C helps the absorption of:",
     "optionsEn": [
      "iron",
@@ -7402,7 +7402,7 @@
      "sodium",
      "fluoride"
     ],
-    "whyEn": "A known function of it."
+    "whyEn": "Vitamin C reduces iron from the ferric to the ferrous form in the gut, which is how it raises absorption. Calcium absorption belongs to vitamin D."
    },
    {
     "q": "نزف اللثة المنتشر مع سهولة التكدم يستدعي سؤالًا عن:",
@@ -7413,7 +7413,7 @@
      "فيتامين C والتغذية"
     ],
     "answer": 3,
-    "why": "خلل الكولاجين.",
+    "why": "نزف اللثة المنتشر مع تكدم سهل معناه خلل في الكولاجين، وده نقص C والتغذية عمومًا؛ A وE والفلورايد مش بيعملوا الصورة دي.",
     "qEn": "Widespread bleeding of the gums with easy bruising calls for asking about:",
     "optionsEn": [
      "vitamin A only",
@@ -7421,7 +7421,7 @@
      "vitamin E",
      "vitamin C and the diet"
     ],
-    "whyEn": "A defect in collagen."
+    "whyEn": "Widespread gum bleeding with easy bruising means defective collagen, which points to vitamin C and general nutrition. A, E and fluoride do not produce that picture."
    },
    {
     "q": "الفيتامينات الذائبة في الماء:",
@@ -7432,7 +7432,7 @@
      "لا تخرج من الجسم"
     ],
     "answer": 1,
-    "why": "لذلك النقص يظهر أسرع.",
+    "why": "الذائبة في الماء بتطلع مع البول فمش بتتخزن، وده اللي يخلي نقصها يظهر أسرع من الذائبة في الدهون، ومش بتسبب تسممًا سريعًا.",
     "qEn": "The water-soluble vitamins:",
     "optionsEn": [
      "are stored in the liver",
@@ -7440,7 +7440,7 @@
      "cause toxicity quickly",
      "do not leave the body"
     ],
-    "whyEn": "Which is why the deficiency shows faster."
+    "whyEn": "Water-soluble vitamins leave with the urine instead of being stored, so deficiency appears sooner than with the fat-soluble ones, and rapid toxicity is not the risk."
    }
   ],
   "essays": [
@@ -8627,7 +8627,7 @@
      "الثايمين"
     ],
     "answer": 3,
-    "why": "برابطتين هيدروجينيتين.",
+    "why": "الأدينين بيقابل الثايمين في DNA برابطتين هيدروجينيتين؛ اليوراسيل بيقابل الأدينين في RNA، والجوانين بيقابل السيتوزين بتلات روابط.",
     "qEn": "The base complementary to adenine in DNA:",
     "optionsEn": [
      "guanine",
@@ -8635,7 +8635,7 @@
      "uracil",
      "thymine"
     ],
-    "whyEn": "With two hydrogen bonds."
+    "whyEn": "In DNA adenine pairs with thymine through two hydrogen bonds. Uracil pairs with adenine in RNA, and guanine pairs with cytosine through three."
    },
    {
     "q": "السكر في DNA هو:",
@@ -8646,7 +8646,7 @@
      "فركتوز، لأن الفركتوز بيدخل في تركيب الأحماض النووية"
     ],
     "answer": 0,
-    "why": "وهو مصدر الاسم.",
+    "why": "DNA فيه ديؤكسي ريبوز، ناقص ذرة أكسجين عند الكربون 2، وده أصل اسمه؛ الريبوز في RNA والجلوكوز سكر طاقة مش جزء من الحمض النووي.",
     "qEn": "The sugar in DNA is:",
     "optionsEn": [
      "deoxyribose",
@@ -8654,7 +8654,7 @@
      "Glucose, because glucose is the cell's main sugar",
      "Fructose, because fructose is part of nucleic acids"
     ],
-    "whyEn": "And it is the source of the name."
+    "whyEn": "DNA carries deoxyribose, which lacks the oxygen at carbon 2, and that is where the name comes from. Ribose belongs to RNA and glucose is a fuel, not a nucleic acid sugar."
    },
    {
     "q": "التضاعف يوصف بأنه:",
@@ -8665,7 +8665,7 @@
      "غير إنزيمي"
     ],
     "answer": 1,
-    "why": "شريط قديم وآخر جديد.",
+    "why": "كل شريط قديم بيفضل سليم وبيتبني قصاده شريط جديد، فكل جزيء جديد فيه شريط قديم وآخر جديد — وده معنى نصف محافظ.",
     "qEn": "Replication is described as:",
     "optionsEn": [
      "fully conservative",
@@ -8673,7 +8673,7 @@
      "random",
      "non-enzymatic"
     ],
-    "whyEn": "An old strand and a new one."
+    "whyEn": "Each old strand stays intact and a new strand is built against it, so every new molecule keeps one old strand and one new one. That is semiconservative replication."
    },
    {
     "q": "بناء RNA من قالب DNA يسمى:",
@@ -8684,7 +8684,7 @@
      "الفصل"
     ],
     "answer": 2,
-    "why": "بواسطة إنزيم النسخ.",
+    "why": "النسخ هو بناء RNA من قالب DNA بإنزيم RNA بوليميراز؛ الترجمة بتبني البروتين من الرسالة والتضاعف بيضاعف DNA.",
     "qEn": "Building RNA from a DNA template is called:",
     "optionsEn": [
      "translation",
@@ -8692,7 +8692,7 @@
      "transcription",
      "separation"
     ],
-    "whyEn": "By means of the transcription enzyme."
+    "whyEn": "Transcription is building RNA on a DNA template with RNA polymerase. Translation builds protein from that message, and replication copies DNA."
    },
    {
     "q": "وحدة الشفرة الوراثية:",
@@ -8703,7 +8703,7 @@
      "ثلاثية قواعد"
     ],
     "answer": 3,
-    "why": "كل ثلاثية تعني حمضًا أو توقفًا.",
+    "why": "كل ثلاث قواعد (كودون) بتشفّر حمض أميني واحد أو إشارة توقف، وده اللي بيخلي الشفرة قابلة للقراءة بالحروف الثلاثية.",
     "qEn": "The unit of the genetic code:",
     "optionsEn": [
      "one base",
@@ -8711,7 +8711,7 @@
      "an amino acid",
      "three bases"
     ],
-    "whyEn": "Every triplet means an amino acid or a stop."
+    "whyEn": "Each set of three bases is a codon coding one amino acid or a stop signal. Reading in threes is what makes the message unambiguous."
    },
    {
     "q": "الريبوسوم وظيفته:",
@@ -8722,7 +8722,7 @@
      "الإصلاح"
     ],
     "answer": 1,
-    "why": "يقرأ الرسالة ويبني البروتين.",
+    "why": "الريبوسوم بيقرأ الكودونات ويجمع الأحماض الأمينية في سلسلة بروتين؛ النسخ والتضاعف بيحصلوا في النواة بأنزيمات تانية.",
     "qEn": "The function of the ribosome:",
     "optionsEn": [
      "transcription",
@@ -8730,7 +8730,7 @@
      "replication",
      "repair"
     ],
-    "whyEn": "It reads the message and builds the protein."
+    "whyEn": "The ribosome reads codons and joins amino acids into a protein chain. Transcription and replication happen in the nucleus with different enzymes."
    },
    {
     "q": "الطفرة الصامتة:",
@@ -8741,7 +8741,7 @@
      "تضاعف الجين"
     ],
     "answer": 0,
-    "why": "تغير في القاعدة دون تغير الناتج.",
+    "why": "الطفرة الصامتة بتغير القاعدة لكن الكودون بيفضل بمعنى نفس الحمض الأميني، فالناتج البروتيني مايتغيرش.",
     "qEn": "The silent mutation:",
     "optionsEn": [
      "does not change the amino acid",
@@ -8749,7 +8749,7 @@
      "deletes a base",
      "duplicates the gene"
     ],
-    "whyEn": "A change in the base with no change in the product."
+    "whyEn": "A silent mutation changes a base but the codon still specifies the same amino acid, so the protein product does not change."
    },
    {
     "q": "الفصل الكهربي يفصل قطع DNA حسب:",
@@ -8760,7 +8760,7 @@
      "الكثافة الضوئية"
     ],
     "answer": 2,
-    "why": "حركة مختلفة في الهلام.",
+    "why": "الفصل الكهربي بيحرك قطع DNA في شبكة هلام، والقطع الأصغر بتمشي أسرع وبتوصل أبعد، فالفصل بالحجم.",
     "qEn": "Electrophoresis separates the DNA fragments according to:",
     "optionsEn": [
      "colour",
@@ -8768,7 +8768,7 @@
      "size",
      "optical density"
     ],
-    "whyEn": "Different movement in the gel."
+    "whyEn": "Electrophoresis drives DNA fragments through a gel: the smaller ones move faster and travel further, so the separation is by size."
    },
    {
     "q": "اليوراسيل يوجد في:",
@@ -8779,7 +8779,7 @@
      "الدهون"
     ],
     "answer": 0,
-    "why": "بدلًا من الثايمين.",
+    "why": "RNA فيه يوراسيل مكان الثايمين، وده الفرق الكيميائي اللي بيميزه عن DNA في القواعد.",
     "qEn": "Uracil is found in:",
     "optionsEn": [
      "RNA",
@@ -8787,7 +8787,7 @@
      "protein",
      "fat"
     ],
-    "whyEn": "Instead of thymine."
+    "whyEn": "RNA carries uracil where DNA carries thymine. That substitution is the base-level difference between the two nucleic acids."
    },
    {
     "q": "إنزيم يلحم القطع المتقطعة أثناء التضاعف:",
@@ -8798,7 +8798,7 @@
      "النسخ"
     ],
     "answer": 1,
-    "why": "إغلاق الفجوات.",
+    "why": "الليجاز بيلحم القطع المتقطعة ويقفل الفجوات بينها؛ الهيليكاز بيفك الحلزون والبلمرة بتبني الشريط الجديد.",
     "qEn": "The enzyme that joins the fragments during replication:",
     "optionsEn": [
      "helicase",
@@ -8806,7 +8806,7 @@
      "polymerase",
      "transcriptase"
     ],
-    "whyEn": "Closing the gaps."
+    "whyEn": "Ligase joins the fragments and seals the gaps between them. Helicase unwinds the helix and polymerase builds the new strand."
    },
    {
     "q": "وجود ميكروب بالتحليل الجزيئي:",
@@ -8817,7 +8817,7 @@
      "لا يعني وحده أنه سبب المرض"
     ],
     "answer": 3,
-    "why": "يُقرأ مع الفحص السريري.",
+    "why": "وجود DNA ميكروب معناه إن الميكروب موجود، لكن مش معناه إنه هو سبب الأعراض؛ النتيجة بتتقرأ مع الفحص السريري.",
     "qEn": "The presence of a microbe on molecular testing:",
     "optionsEn": [
      "always means disease",
@@ -8825,7 +8825,7 @@
      "prevents treatment",
      "does not by itself mean it is the cause of the disease"
     ],
-    "whyEn": "It is read with the clinical examination."
+    "whyEn": "Finding a microbe's DNA means the microbe is present, not that it is causing the symptoms. The result is read together with the clinical examination."
    },
    {
     "q": "مقاومة المضادات الحيوية قد تنتج عن:",
@@ -8836,7 +8836,7 @@
      "التقدم في العمر"
     ],
     "answer": 0,
-    "why": "تغير الهدف أو انتقال جين مقاومة.",
+    "why": "المقاومة بتيجي من طفرة تغير هدف المضاد أو من انتقال جين مقاومة بين البكتيريا؛ مالهاش علاقة بفيتامين أو جفاف الفم أو العمر.",
     "qEn": "Antibiotic resistance may result from:",
     "optionsEn": [
      "a mutation in a bacterial gene",
@@ -8844,7 +8844,7 @@
      "dryness of the mouth",
      "advancing age"
     ],
-    "whyEn": "A change in the target or the transfer of a resistance gene."
+    "whyEn": "Resistance comes from a mutation that alters the drug's target or from a resistance gene passing between bacteria. Vitamins, dry mouth and age have nothing to do with it."
    },
    {
     "q": "الحلزون المزدوج معناه:",
@@ -8855,7 +8855,7 @@
      "شريطان ملتفان متضادان"
     ],
     "answer": 3,
-    "why": "وصف بنيوي للـ DNA.",
+    "why": "الحلزون المزدوج شريطان متضادان في الاتجاه بيلتفوا حول بعض، والالتفاف ده هو اللي بيحفظ القواعد جوه ويحميها.",
     "qEn": "The double helix means:",
     "optionsEn": [
      "one strand",
@@ -8863,7 +8863,7 @@
      "a protein chain",
      "two antiparallel twisted strands"
     ],
-    "whyEn": "A structural description of DNA."
+    "whyEn": "The double helix is two strands running in opposite directions twisted around each other, and that twist keeps the bases inside and protected."
    },
    {
     "q": "الحذف أو الإضافة قد يسبب:",
@@ -8874,7 +8874,7 @@
      "زيادة فيتامين"
     ],
     "answer": 1,
-    "why": "إزاحة الإطار.",
+    "why": "الحذف أو الإضافة بيغيّر إطار القراءة بعد مكان الطفرة، فكل الكودونات اللي بعده بتتقرأ غلط وتتغير معاها الأحماض الأمينية.",
     "qEn": "A deletion or an insertion may cause:",
     "optionsEn": [
      "a silent mutation always",
@@ -8882,7 +8882,7 @@
      "no effect at all",
      "an increase in a vitamin"
     ],
-    "whyEn": "A frameshift."
+    "whyEn": "A deletion or insertion shifts the reading frame from that point on, so every codon after it is read wrongly and the amino acids change with it."
    }
   ],
   "essays": [
