@@ -1020,10 +1020,12 @@ function MenuCover({ subjectKey }: { subjectKey: string }) {
 }
 
 function SubjectRail({ subjects }: { subjects: { key: string; en: string; ready?: number }[] }) {
+    /* the rail's own label follows the reading language, like the page it sits beside */
+    const arabicRail = readLangPref();
     if (!subjects.length) return null;
     return <section className="dv-rail" aria-label="المواد">
         <div className="dv-rail-head">
-            <span className="dv-rail-title">المواد</span>
+            <span className="dv-rail-title">{arabicRail ? 'المواد' : 'Subjects'}</span>
             <span className="dv-rail-hint">{plural(subjects.length, 'مادة', 'مادتين', 'مواد', 'مادة')}</span>
         </div>
         <div className="dv-rail-list">
@@ -2023,7 +2025,7 @@ function Exam({ preset }: { preset?: string }) {
                     <span className="dv-exam-subject-t">امتحان شامل من كل مواد المكتبة</span>
                 </button>
                 <Link className="dv-exam-subject" to="/exam/papers">
-                    <span className="dv-exam-subject-h">أوراق امتحان جاهزة</span>
+                    <span className="dv-exam-subject-h">{arabic ? 'أوراق امتحان جاهزة' : 'Ready exam papers'}</span>
                     <span className="dv-exam-subject-t">ثمان أوراق: عشرين مقالي وعشرين اختيار في كل واحدة، بإجاباتها</span>
                 </Link>
             </div>
@@ -2060,8 +2062,8 @@ function Exam({ preset }: { preset?: string }) {
                     </div>
                 </section>
                 <section className="dv-sim-block">
-                    <h2 className="dv-sim-h">عدد الأسئلة</h2>
-                    <p className="dv-sim-t">{available > 0 ? `${plural(available, 'سؤال واحد متاح', 'سؤالين متاحين', 'أسئلة متاحة', 'سؤال متاح')} من اللي مختاره.` : 'مفيش أسئلة في اللي مختاره. اختار شابتر تاني.'}</p>
+                    <h2 className="dv-sim-h">{arabic ? 'عدد الأسئلة' : 'Questions'}</h2>
+                    <p className="dv-sim-t">{available > 0 ? (arabic ? `${plural(available, 'سؤال واحد متاح', 'سؤالين متاحين', 'أسئلة متاحة', 'سؤال متاح')} من اللي مختاره.` : `${dvNum(available)} ${available === 1 ? 'question' : 'questions'} available in what you picked.`) : (arabic ? 'مفيش أسئلة في اللي مختاره. اختار شابتر تاني.' : 'No questions in what you picked. Pick another chapter.')}</p>
                     <div className="dv-sim-chips">
                         {countChoices.map((value) => <button
                             key={String(value)}
@@ -2072,7 +2074,7 @@ function Exam({ preset }: { preset?: string }) {
                     </div>
                 </section>
                 <section className="dv-sim-block">
-                    <h2 className="dv-sim-h">الوقت</h2>
+                    <h2 className="dv-sim-h">{arabic ? 'الوقت' : 'Time'}</h2>
                     <div className="dv-sim-chips">
                         {EXAM_MINUTES.map((value) => <button
                             key={value}
@@ -2083,7 +2085,7 @@ function Exam({ preset }: { preset?: string }) {
                     </div>
                 </section>
                 <section className="dv-sim-block">
-                    <h2 className="dv-sim-h">نوع الأسئلة</h2>
+                    <h2 className="dv-sim-h">{arabic ? 'نوع الأسئلة' : 'Question type'}</h2>
                     <label className="dv-sim-check">
                         <input type="checkbox" checked={withFigures} onChange={(event) => setWithFigures(event.target.checked)} />
                         <span>ضيف أسئلة على صور الشابتر (نص الورقة صور، والباقي من البنك)</span>
