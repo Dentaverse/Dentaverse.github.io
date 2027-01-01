@@ -2714,12 +2714,11 @@ const englishTableRows = (rows: string[][]): string[][] => {
     return rows.map((row) => cols.map((col) => englishCell(String(row[col] ?? ''))));
 };
 
-/* A Latin term in brackets, with the brackets, is one left-to-right unit: without the isolate the
-   brackets are neutral characters in an Arabic paragraph and get mirrored to the wrong side, so
-   «(sagittal plane):» was drawn as «( : sagittal plane )». Isolate characters are invisible and
-   survive the bold split, so the pair still brackets the term across the split. */
-const isolateParens = (text: string) => text.replace(/\(([^()]*[A-Za-z][^()]*)\)/g, '\u2066($1)\u2069');
-const renderBold = (text: string) => isolateParens(text).split(/\*\*(.+?)\*\*/g).map((part, index) => (
+/* Latin punctuation written with a space in front of it reads as a gap in the Arabic line:
+   «transverse , horizontal» becomes «transverse, horizontal». Only a Latin letter, digit or closing
+   bracket before the space is touched, so Arabic punctuation keeps its own spacing. */
+const fixLatinPunct = (text: string) => text.replace(/([A-Za-z0-9)]) +([,;:.!?])(?=[\s\u0600-\u06FF]|$)/g, '$1$2');
+const renderBold = (text: string) => fixLatinPunct(text).split(/\*\*(.+?)\*\*/g).map((part, index) => (
     index % 2 === 1 ? <b key={index}>{arNumbers(part)}</b> : <span key={index}>{arNumbers(part)}</span>
 ));
 
@@ -3418,21 +3417,32 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
     left-to-right inside an Arabic line (5–10 must not flip to 10–5). No HTML is ever injected. */
 function richText(text: string, terms: { ar: string; en: string }[], keyPrefix: string): React.ReactNode {
     const nodes: React.ReactNode[] = [];
-    text = isolateParens(text);
-    text.split('**').forEach((chunk, chunkIndex) => {
-        if (!chunk) return;
-        const strong = chunkIndex % 2 === 1;
-        /* Numbers and Latin runs are isolated here too: this is the table and list renderer, and a
-           Latin word inside an Arabic cell broke the line exactly the way the translation panel did. */
-        chunk.split(/(\d+(?:[.,]\d+)?(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?\s*%?)|([A-Za-z][A-Za-z0-9]*(?:[ ,.'’&/+\-–][A-Za-z0-9]+)*)/g).forEach((piece, pieceIndex) => {
-            if (!piece) return;
-            const key = `${keyPrefix}-${chunkIndex}-${pieceIndex}`;
-            const body = /^\d/.test(piece)
-                ? <bdi dir="ltr" style={{ whiteSpace: 'nowrap' }}>{piece}</bdi>
-                : /^[A-Za-z]/.test(piece)
-                    ? <bdi dir="ltr" style={{ unicodeBidi: 'isolate' }}>{piece}</bdi>
-                    : withTerms(piece, terms, key);
-            nodes.push(strong ? <strong key={key}>{body}</strong> : <React.Fragment key={key}>{body}</React.Fragment>);
+    text = fixLatinPunct(text);
+    /* A bracketed Latin group is one left-to-right unit, brackets included, with the glossary chips
+       inside it. Split into pieces the brackets are neutral characters in an Arabic line: the group
+       broke across lines, the opening bracket dangled at the end of one and the colon landed at the
+       start of the next. Inside the group the words wrap only at their own spaces. */
+    text.split(/(\([^()]*[A-Za-z][^()]*\))/g).forEach((segment, segmentIndex) => {
+        if (!segment) return;
+        if (/^\([^()]*[A-Za-z][^()]*\)$/.test(segment)) {
+            nodes.push(<bdi key={`${keyPrefix}-g${segmentIndex}`} dir="ltr" className="dv-paren">{withTerms(segment, terms, `${keyPrefix}-g${segmentIndex}`)}</bdi>);
+            return;
+        }
+        segment.split('**').forEach((chunk, chunkIndex) => {
+            if (!chunk) return;
+            const strong = chunkIndex % 2 === 1;
+            /* Numbers and Latin runs are isolated here too: this is the table and list renderer, and a
+               Latin word inside an Arabic cell broke the line exactly the way the translation panel did. */
+            chunk.split(/(\d+(?:[.,]\d+)?(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?\s*%?)|([A-Za-z][A-Za-z0-9]*(?:[ ,.'’&/+\-–][A-Za-z0-9]+)*)/g).forEach((piece, pieceIndex) => {
+                if (!piece) return;
+                const key = `${keyPrefix}-${segmentIndex}-${chunkIndex}-${pieceIndex}`;
+                const body = /^\d/.test(piece)
+                    ? <bdi dir="ltr" style={{ whiteSpace: 'nowrap' }}>{piece}</bdi>
+                    : /^[A-Za-z]/.test(piece)
+                        ? <bdi dir="ltr" style={{ unicodeBidi: 'isolate' }}>{piece}</bdi>
+                        : withTerms(piece, terms, key);
+                nodes.push(strong ? <strong key={key}>{body}</strong> : <React.Fragment key={key}>{body}</React.Fragment>);
+            });
         });
     });
     return <>{nodes}</>;

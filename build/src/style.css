@@ -5365,3 +5365,8 @@ html body .dv-figure-zoom-btn {
     background: rgba(10,24,34,.9); color: #fff; font-size: 22px; line-height: 1;
     display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
 }
+
+/* A bracketed Latin group in an Arabic line is one left-to-right unit: it keeps its own direction,
+   wraps only at its own spaces, and a glossary chip inside it never breaks across lines. */
+html body .dv-paren { unicode-bidi: isolate; }
+html body .dv-paren .dv-term-hit-word { white-space: nowrap; }
