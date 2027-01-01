@@ -5370,3 +5370,12 @@ html body .dv-figure-zoom-btn {
    wraps only at its own spaces, and a glossary chip inside it never breaks across lines. */
 html body .dv-paren { unicode-bidi: isolate; }
 html body .dv-paren .dv-term-hit-word { white-space: nowrap; }
+
+/* Every control that is not a word inside a sentence gets the 44px height on a phone. min-height
+   has no effect on an inline link, so the words inside running text keep their line, and the term
+   chips are excluded explicitly because they are inline-block. */
+@media (max-width: 899px) {
+    html.dv-reel-mode body a:not(.dv-term-hit-word),
+    html.dv-reel-mode body button:not(.dv-term-hit-word),
+    html.dv-reel-mode body summary { min-height: 44px; }
+}
