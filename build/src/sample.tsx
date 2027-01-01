@@ -1,0 +1,218 @@
+/* A single sample chapter in a new visual direction, at its own address and touching nothing else.
+
+   The direction: black, dark navy and cyan; cards rather than columns of text; a figure beside the
+   paragraph that explains it; a comparison table as a table; light motion that stops for anyone who
+   asked their device to stop it. English is the default reading and the Arabic sits behind the same
+   kind of control the rest of the library uses.
+
+   It reads the chapter it is given through the same loaders the real chapter routes use, so the
+   sample cannot drift from the library's own text. Nothing here writes to a chapter, and no other
+   route imports this file. */
+
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { chapterTextLoaders, chapterEnLoaders } from './content/chapter-loaders';
+import { figureInline } from './content/figures-inline';
+
+type ArBlock = { t?: string; x?: string; rows?: string[][] };
+type ArSection = { ar: string; blocks: ArBlock[] };
+type ArChapter = { titleAr: string; titleEn?: string; sections: ArSection[]; figures?: ArFigure[]; sources?: { title: string; url: string }[] };
+type ArFigure = { url: string; urlEn?: string; caption: string; credit?: string; section?: number; labels?: { ar: string; en: string }[] };
+type EnBlock = { type?: string; text?: string };
+type EnSection = { headingEn: string; blocks: EnBlock[]; arabic?: ArSection };
+type EnChapter = { titleEn: string; sections: EnSection[] };
+
+const SUBJECT = 'anatomy';
+const CHAPTER = 'anatomy-ch05';
+const LANG_KEY = 'dv-sample-lang';
+
+/* The section kinds the sample draws differently. Everything else falls through to a paragraph. */
+const KEY_KINDS = new Set(['sum', 'key_sentence']);
+const NOTE_KINDS = new Set(['more', 'note']);
+
+const SampleChapter = () => {
+    const [ar, setAr] = useState<ArChapter | null>(null);
+    const [en, setEn] = useState<EnChapter | null>(null);
+    const [failed, setFailed] = useState(false);
+    const [lang, setLang] = useState<'en' | 'ar'>(() => {
+        try { return window.localStorage.getItem(LANG_KEY) === 'ar' ? 'ar' : 'en'; } catch { return 'en'; }
+    });
+    const [contentsOpen, setContentsOpen] = useState(false);
+    const rootRef = useRef<HTMLDivElement | null>(null);
+
+    useEffect(() => {
+        const loadAr = chapterTextLoaders[`${SUBJECT}/${CHAPTER}`];
+        const loadEn = chapterEnLoaders[`${SUBJECT}/${CHAPTER}`];
+        Promise.all([loadAr ? loadAr() : undefined, loadEn ? loadEn() : undefined])
+            .then(([a, e]) => {
+                const arData = ((a as { default?: unknown })?.default ?? a) as ArChapter;
+                const enData = ((e as { default?: unknown })?.default ?? e) as EnChapter;
+                setAr(arData);
+                setEn(enData);
+                if (!arData) setFailed(true);
+            })
+            .catch(() => setFailed(true));
+    }, []);
+
+    /* Light motion only, and only for a reader who did not ask the system to stop it. */
+    useEffect(() => {
+        const root = rootRef.current;
+        if (!root) return;
+        const cards = Array.from(root.querySelectorAll<HTMLElement>('.smp-card'));
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof IntersectionObserver === 'undefined') {
+            cards.forEach((card) => card.classList.add('is-in'));
+            return;
+        }
+        const seen = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-in');
+                    seen.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        cards.forEach((card) => seen.observe(card));
+        return () => seen.disconnect();
+    }, [ar, en, lang]);
+
+    const chooseLang = (next: 'en' | 'ar') => {
+        setLang(next);
+        try { window.localStorage.setItem(LANG_KEY, next); } catch { /* a device that refuses storage keeps the default */ }
+        setContentsOpen(false);
+    };
+
+    /* One list for both readings: the English section carries its own Arabic copy, so the two
+       readings can never show different sections. The Arabic chapter is the fallback for a
+       chapter with no English mirror. */
+    const sections = useMemo(() => {
+        if (en?.sections?.length) {
+            return en.sections.map((section, index) => ({
+                index,
+                headingEn: section.headingEn,
+                headingAr: section.arabic?.ar ?? ar?.sections?.[index]?.ar ?? '',
+                en: section.blocks ?? [],
+                arBlocks: (section.arabic?.blocks ?? ar?.sections?.[index]?.blocks ?? []) as ArBlock[],
+            }));
+        }
+        return (ar?.sections ?? []).map((section, index) => ({
+            index,
+            headingEn: section.ar,
+            headingAr: section.ar,
+            en: [] as EnBlock[],
+            arBlocks: section.blocks ?? [],
+        }));
+    }, [ar, en]);
+
+    const figures = ar?.figures ?? [];
+    const arabic = lang === 'ar';
+    const dir = arabic ? 'rtl' : 'ltr';
+    const title = arabic ? (ar?.titleAr ?? 'الشابتر') : (en?.titleEn ?? ar?.titleEn ?? 'Chapter');
+    const otherTitle = arabic ? (en?.titleEn ?? '') : (ar?.titleAr ?? '');
+    const figureCount = figures.length;
+    const tableCount = sections.reduce((n, s) => n + s.arBlocks.filter((b) => b.t === 'table').length, 0);
+
+    const jump = (index: number) => {
+        setContentsOpen(false);
+        const node = document.getElementById(`smp-s${index}`);
+        if (node) node.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
+    if (!ar && !en) return <div className="smp-shell"><p className="smp-state">Loading the chapter…</p></div>;
+
+    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}`} dir={dir} ref={rootRef}>
+        <header className="smp-hero">
+            <div className="smp-hero-glow" aria-hidden="true" />
+            <div className="smp-hero-inner">
+                <p className="smp-kicker">{arabic ? 'نموذج تصميم · شابتر واحد' : 'Design sample · one chapter'}</p>
+                <h1 className="smp-title">{title}</h1>
+                {otherTitle && <p className="smp-title-sub" dir={arabic ? 'ltr' : 'rtl'}>{otherTitle}</p>}
+                <ul className="smp-meta">
+                    <li><b>{sections.length}</b><span>{arabic ? 'قسم' : 'sections'}</span></li>
+                    <li><b>{figureCount}</b><span>{arabic ? 'شكل' : 'figures'}</span></li>
+                    <li><b>{tableCount}</b><span>{arabic ? 'مقارنة' : 'tables'}</span></li>
+                </ul>
+                <div className="smp-hero-actions">
+                    <button type="button" className="smp-btn smp-btn-ghost" onClick={() => setContentsOpen((open) => !open)} aria-expanded={contentsOpen}>
+                        {arabic ? 'المحتوى' : 'Contents'}
+                    </button>
+                    <button type="button" className="smp-btn smp-btn-cyan" onClick={() => jump(0)}>
+                        {arabic ? 'ابدأ القراءة' : 'Start reading'}
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <div className="smp-bar">
+            <button type="button" className="smp-bar-title" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+                {title}
+            </button>
+            <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
+                <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
+                <button type="button" className={`smp-lang-btn${arabic ? ' is-on' : ''}`} onClick={() => chooseLang('ar')} aria-pressed={arabic}>ع</button>
+            </div>
+        </div>
+
+        {contentsOpen && <nav className="smp-contents" aria-label={arabic ? 'محتوى الشابتر' : 'Chapter contents'}>
+            {sections.map((section) => <button key={section.index} type="button" className="smp-contents-row" onClick={() => jump(section.index)}>
+                <span className="smp-contents-n">{section.index + 1}</span>
+                <span className="smp-contents-t">{arabic ? section.headingAr : section.headingEn}</span>
+            </button>)}
+        </nav>}
+
+        <main className="smp-flow">
+            {sections.map((section) => {
+                const heading = arabic ? section.headingAr : section.headingEn;
+                const sectionFigures = figures.filter((figure) => figure.section === section.index);
+                const blocks = arabic
+                    ? section.arBlocks.map((block, i) => ({ key: `a${i}`, kind: block.t ?? 'p', text: block.x ?? '', rows: block.rows }))
+                    : section.en.map((block, i) => ({ key: `e${i}`, kind: block.type ?? 'paragraph', text: block.text ?? '', rows: undefined as string[][] | undefined }));
+                const lead = blocks.find((block) => block.kind === 'p' || block.kind === 'paragraph');
+                const rest = blocks.filter((block) => block !== lead);
+                return <section className="smp-card" id={`smp-s${section.index}`} key={section.index}>
+                    <div className="smp-card-head">
+                        <span className="smp-n">{String(section.index + 1).padStart(2, '0')}</span>
+                        <h2 className="smp-h">{heading}</h2>
+                    </div>
+                    <div className="smp-body">
+                        {lead && <p className="smp-lead">{lead.text}</p>}
+                        {rest.map((block) => {
+                            if (block.kind === 'table' && block.rows?.length) {
+                                const [head, ...rows] = block.rows;
+                                return <div className="smp-table-wrap" key={block.key}>
+                                    <table className="smp-table">
+                                        <thead><tr>{head.map((cell, i) => <th key={i}>{cell}</th>)}</tr></thead>
+                                        <tbody>{rows.map((row, r) => <tr key={r}>{row.map((cell, c) => <td key={c}>{cell}</td>)}</tr>)}</tbody>
+                                    </table>
+                                </div>;
+                            }
+                            if (KEY_KINDS.has(block.kind)) return <p className="smp-key" key={block.key}>
+                                <span className="smp-key-label">{arabic ? 'في سطر' : 'In one line'}</span>
+                                {block.text}
+                            </p>;
+                            if (NOTE_KINDS.has(block.kind)) return <p className="smp-note" key={block.key}>{block.text}</p>;
+                            if (block.kind === 'ul' || block.kind === 'bullet' || block.kind === 'li') return <p className="smp-point" key={block.key}>{block.text}</p>;
+                            if (block.kind === 'h') return <h3 className="smp-sub" key={block.key}>{block.text}</h3>;
+                            if (block.kind === 'mindmap') return null;
+                            return <p className="smp-p" key={block.key}>{block.text}</p>;
+                        })}
+                        {sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
+                            <div className="smp-figure-media">
+                                <img src={figureInline[figure.url] ?? ''} alt={figure.caption} loading="lazy" />
+                            </div>
+                            <figcaption className="smp-figure-text">
+                                <p>{figure.caption}</p>
+                                {figure.credit && <span className="smp-credit">{figure.credit}</span>}
+                            </figcaption>
+                        </figure>)}
+                    </div>
+                </section>;
+            })}
+        </main>
+
+        <footer className="smp-foot">
+            <p>{arabic ? 'نموذج تصميم لشابتر واحد، على مساره الخاص. باقي المكتبة زي ما هي.' : 'A design sample for one chapter, at its own address. The rest of the library is untouched.'}</p>
+        </footer>
+    </div>;
+};
+
+export default SampleChapter;

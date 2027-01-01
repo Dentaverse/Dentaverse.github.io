@@ -47,6 +47,9 @@ import { chapterVideos } from './videos';
 import type { ChapterQuestion } from './quiz';
 import type { RichChapter, RichBlock } from './content/histology';
 import { loadChapters, loadChapterText, loadAll, loadSubject, allLoaded, allChapterMaps, ensureFigureInline, ensureFiguresFor, loadSubjectFigures, attempt, type ChapterMap } from './content/lazy';
+/* The sample chapter lives at its own address and renders through its own file, so no other route
+   and no other chapter can be affected by it. */
+import SampleChapter from './sample';
 import { titleForPath } from './titles';
 import { recordAttempt } from './attempts';
 import { chapterEnLoaders } from './content/chapter-loaders';
@@ -7306,7 +7309,8 @@ export function App() {
     /* A link a colleague sends must open what it points at. A chapter, a book or a glossary that
        arrives from outside opens in preview with no form in the way; the form is asked for once the
        reader has opened more than three chapters in this visit, or when he saves progress. */
-    const deepLink = /^\/rescue(\/|$)/.test(baseRoute)
+    const deepLink = /^\/sample(\/|$)/.test(baseRoute)
+        || /^\/rescue(\/|$)/.test(baseRoute)
         || /^\/(books|print\/)/.test(baseRoute)
         || /^\/[a-z-]+\/(glossary|night|bank)/.test(baseRoute)
         || /^\/[a-z-]+\/[a-z0-9-]*ch\d+/.test(baseRoute);
@@ -7554,6 +7558,8 @@ export function App() {
             <Route path="/subject/physiology/*" element={<SubjectPage indexKey="physiology" />} />
             <Route path="/plan/*" element={<Plan />} />
             <Route path="/progress/*" element={<ProgressPage />} />
+            {/* One chapter in a new visual direction, at its own address, until the owner decides. */}
+            <Route path="/sample/*" element={<SampleChapter />} />
             <Route path="/homework/*" element={<WaitsForLibrary><HomeworkPage /></WaitsForLibrary>} />
         </RoutesAt>
         <SiteFooter />
