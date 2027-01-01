@@ -126,6 +126,32 @@ const SampleChapter = () => {
         setContentsOpen(false);
     };
 
+    /* A table that is wider than the card gets a fade at the edge it continues past, and one line
+       that says so. Both are shown only when the table really does overflow, and the fade goes once
+       the reader has scrolled to the end: a sliced column that looks deliberate, not broken. */
+    useEffect(() => {
+        const root = rootRef.current;
+        if (!root) return;
+        const wraps = Array.from(root.querySelectorAll<HTMLElement>('.smp-table-wrap'));
+        const update = () => wraps.forEach((wrap) => {
+            const block = wrap.closest('.smp-table-block');
+            if (!block) return;
+            const over = wrap.scrollWidth > wrap.clientWidth + 2;
+            const atEnd = Math.abs(wrap.scrollLeft) + wrap.clientWidth >= wrap.scrollWidth - 2;
+            block.classList.toggle('is-scrollable', over);
+            block.classList.toggle('is-at-end', over && atEnd);
+        });
+        update();
+        const id = window.setTimeout(update, 350);
+        wraps.forEach((wrap) => wrap.addEventListener('scroll', update, { passive: true }));
+        window.addEventListener('resize', update);
+        return () => {
+            window.clearTimeout(id);
+            wraps.forEach((wrap) => wrap.removeEventListener('scroll', update));
+            window.removeEventListener('resize', update);
+        };
+    }, [sections, lang, figuresReady]);
+
     /* One list for both readings: the English section carries its own Arabic copy, so the two
        readings can never show different sections. The Arabic chapter is the fallback for a
        chapter with no English mirror. */
@@ -241,12 +267,15 @@ const SampleChapter = () => {
                             if (block.kind === 'table' && block.rows?.length) {
                                 const [head, ...rows] = block.rows;
                                 return <div className="smp-table-block" key={block.key}>
-                                    {!arabic && <p className="smp-table-note">{arabic ? '' : 'Comparison table — the labels are Arabic, the terms are the Latin you are asked for.'}</p>}
+                                    {!arabic && <p className="smp-table-note">Comparison table — the labels are Arabic, the terms are the Latin you are asked for.</p>}
+                                    <p className="smp-table-hint">{arabic ? 'الجدول أوسع من الشاشة — اسحبه جانبيًا عشان تشوف باقي الأعمدة.' : 'This table is wider than the screen — swipe it sideways to see the rest of the columns.'}</p>
+                                    <div className="smp-table-frame">
                                     <div className="smp-table-wrap">
                                     <table className="smp-table">
                                         <thead><tr>{head.map((cell, i) => <th key={i}>{cell}</th>)}</tr></thead>
                                         <tbody>{rows.map((row, r) => <tr key={r}>{row.map((cell, c) => <td key={c}>{cell}</td>)}</tr>)}</tbody>
                                     </table>
+                                    </div>
                                     </div>
                                 </div>;
                             }
