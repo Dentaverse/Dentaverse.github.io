@@ -3648,7 +3648,10 @@ const ARABIC = /[\u0600-\u06FF]/;
 function bidiNode(text: string, keyPrefix: string): React.ReactNode {
     if (!text) return null;
     if (!ARABIC.test(text)) return <bdi dir="ltr" style={{ unicodeBidi: 'isolate' }}>{text}</bdi>;
-    const parts = text.split(/([A-Za-z0-9]+(?:[.,:+\u2013\u2014\/&'\u2019_%=-][A-Za-z0-9]+)*(?: [A-Za-z0-9]+(?:[.,:+\u2013\u2014\/&'\u2019_%=-][A-Za-z0-9]+)*)*)/g);
+    /* A Latin term in brackets is one LTR run including its brackets: split apart, the brackets are
+       neutral characters and the Arabic paragraph mirrors them to the wrong side, so «(sagittal
+       plane):» was drawn as «( : sagittal plane )». */
+    const parts = text.split(/(\(?[A-Za-z0-9]+(?:[.,:+\u2013\u2014\/&'\u2019_%=-][A-Za-z0-9]+)*(?: [A-Za-z0-9]+(?:[.,:+\u2013\u2014\/&'\u2019_%=-][A-Za-z0-9]+)*)*\)?)/g);
     /* A colon or full stop after a Latin word at the end of an Arabic line is drawn on the wrong
        side: the browser sets it between the Arabic and the Latin instead of at the end of the line.
        Emitting it in its own right-to-left isolate just before the Latin run puts it back where the
