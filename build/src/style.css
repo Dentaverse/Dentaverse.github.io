@@ -5434,3 +5434,9 @@ html body .dv-paren .dv-term-hit-word { white-space: nowrap; }
 /* The group never splits: the reader's own pass steps its type down if it cannot fit, which is how
    a long group stays on one line without pushing its card out of the page. */
 html body .dv-paren { white-space: nowrap; }
+
+/* The definition cards size each list item to its content, so a whole term line was held at its
+   longest width and spilled out of the card. The item fills the card now and its own text wraps;
+   the unbreakable box is the bracketed Latin group alone, which sits inside it. */
+html body .dv-idea li { width: 100% !important; max-width: 100% !important; box-sizing: border-box !important; }
+html body .dv-idea li > strong, html body .dv-idea li > span, html body .dv-idea li > bdi { max-width: 100% !important; }

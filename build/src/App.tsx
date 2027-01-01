@@ -3939,28 +3939,7 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
        itself starts where it should; on a phone it stays an open strip, because there is no room to
        spend on a toggle and the strip is the only index the reader has. */
     const [idxOpen, setIdxOpen] = useState(false);
-    /* An unbreakable group that is wider than its column would push the card out of the page, so
-       after every render each group that does not fit steps its own type down until it does. */
-    useEffect(() => {
-        const fit = () => {
-            document.querySelectorAll<HTMLElement>('.dv-paren').forEach((el) => {
-                const box = el.parentElement;
-                if (!box) return;
-                /* A group that fits stays on one line. A group that cannot fit wraps instead of
-                   shrinking: smaller type in a paragraph is worse than a wrapped group. */
-                /* Measure against the card the group lives in, not against its immediate parent:
-                   a parent that has already been propped open reports itself as wide, and the group
-                   then thinks it fits and holds the whole card out of the page. */
-                const card = el.closest('.dv-sheet, .dv-idea, .dv-gloss-card, td, .dv-reader') as HTMLElement | null;
-                const limit = Math.min(box.clientWidth, card ? card.clientWidth : box.clientWidth);
-                el.style.whiteSpace = 'nowrap';
-                if (el.getBoundingClientRect().width > limit + 1) el.style.whiteSpace = 'normal';
-            });
-        };
-        fit();
-        const id = window.setTimeout(fit, 400);
-        return () => window.clearTimeout(id);
-    });
+    /* The unbreakable box is the bracketed group alone, so no runtime fit test is needed. */
     /* The English text arrives on demand; this flag re-renders the page once it is here. */
     const [enLoaded, setEnLoaded] = useState(false);
     /* the chapter's own subject, from the address it belongs to: `/anatomy/...` is anatomy */
