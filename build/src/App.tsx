@@ -3948,8 +3948,13 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 if (!box) return;
                 /* A group that fits stays on one line. A group that cannot fit wraps instead of
                    shrinking: smaller type in a paragraph is worse than a wrapped group. */
+                /* Measure against the card the group lives in, not against its immediate parent:
+                   a parent that has already been propped open reports itself as wide, and the group
+                   then thinks it fits and holds the whole card out of the page. */
+                const card = el.closest('.dv-sheet, .dv-idea, .dv-gloss-card, td, .dv-reader') as HTMLElement | null;
+                const limit = Math.min(box.clientWidth, card ? card.clientWidth : box.clientWidth);
                 el.style.whiteSpace = 'nowrap';
-                if (el.getBoundingClientRect().width > box.clientWidth + 1) el.style.whiteSpace = 'normal';
+                if (el.getBoundingClientRect().width > limit + 1) el.style.whiteSpace = 'normal';
             });
         };
         fit();
