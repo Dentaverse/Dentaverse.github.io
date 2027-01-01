@@ -72,7 +72,11 @@ jobs:
           rsync -a --exclude '.git' --exclude 'vm[0-9a-z]*' /tmp/site2/ .
           rsync -a "/tmp/site2/$STAMP" .
           cp -f /tmp/site2/BUILD.txt BUILD.txt
-          for d in vm*; do [ "$d" = "$STAMP" ] || rm -rf "$d"; done
+          # keep the last ten published bundles: a reader with the page already open is pointing at
+          # the versioned bundle it loaded, and an old bundle is the only way to bisect a regression
+          for d in $(ls -d vm* 2>/dev/null | sort -V | head -n -10); do
+            [ "$d" = "$STAMP" ] || rm -rf "$d"
+          done
           ls -d vm*
           git add -A
           git commit -q -m "publish $STAMP (automatic build from build/)"

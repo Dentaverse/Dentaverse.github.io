@@ -5392,3 +5392,17 @@ html body .dv-paren .dv-term-hit-word { white-space: nowrap; }
     html body .dv-toc > summary.dv-toc-h::after { content: '▾'; font-size: 13px; color: var(--dv-muted); }
     html body .dv-toc[open] > summary.dv-toc-h::after { content: '▴'; }
 }
+
+/* A bracketed Latin group never splits across two lines: the opening bracket stranded at the edge of
+   one line and the closing one at the start of the next is what made the Arabic cards look broken.
+   If the group does not fit, it moves down whole. */
+html body .dv-paren { white-space: nowrap; }
+/* The opener's contents toggle spans the column, not just its own words. */
+html body .dv-toc { display: block !important; width: 100% !important; }
+html body .dv-toc > summary.dv-toc-h { width: 100% !important; }
+/* The credit link under a figure keeps its 17px type but its tap target is 44px, grown with a
+   pseudo-element that sits above and below the words without moving anything. */
+html body .dv-figure-credit-link { position: relative; display: inline-block; }
+html body .dv-figure-credit-link::after {
+    content: ''; position: absolute; left: -6px; right: -6px; top: -14px; bottom: -14px;
+}
