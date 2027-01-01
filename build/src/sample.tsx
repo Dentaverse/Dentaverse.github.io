@@ -12,7 +12,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { chapterTextLoaders, chapterEnLoaders } from './content/chapter-loaders';
 import { figureInline } from './content/figures-inline';
-import { ensureFigureInline } from './content/lazy';
+import { ensureFiguresFor } from './content/lazy';
 
 type ArBlock = { t?: string; x?: string; rows?: string[][] };
 type ArSection = { ar: string; blocks: ArBlock[] };
@@ -59,7 +59,9 @@ const SampleChapter = () => {
     const [figuresReady, setFiguresReady] = useState(false);
     useEffect(() => {
         let live = true;
-        ensureFigureInline().then(() => { if (live) setFiguresReady(true); }).catch(() => { if (live) setFiguresReady(true); });
+        /* A chapter's pictures ship with the chapter, in their own chunk: this fills the map the
+           <img> tags read from. Without it the map is empty and every figure is an empty box. */
+        ensureFiguresFor(SUBJECT, CHAPTER).then(() => { if (live) setFiguresReady(true); }).catch(() => { if (live) setFiguresReady(true); });
         return () => { live = false; };
     }, []);
     const rootRef = useRef<HTMLDivElement | null>(null);
