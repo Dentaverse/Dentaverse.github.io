@@ -3945,16 +3945,22 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
     useEffect(() => {
         const fit = () => {
             document.querySelectorAll<HTMLElement>('.dv-paren').forEach((el) => {
-                const card = el.closest('.dv-sheet, .dv-idea, .dv-gloss-card, td, .dv-reader') as HTMLElement | null;
-                const box = el.parentElement;
-                const limit = Math.min(box ? box.clientWidth : Infinity, card ? card.clientWidth : Infinity);
+                const card = (el.closest('.dv-sheet, .dv-idea, .dv-gloss-card, td, .dv-reader') as HTMLElement | null) || el.parentElement;
+                if (!card) return;
+                /* Unbreakable unless it actually sticks out of its card: a width comparison misfires
+                   when the card is measured before its own layout settles, and the group then stays
+                   wrapped for good. */
                 el.style.whiteSpace = 'nowrap';
-                if (el.getBoundingClientRect().width > limit + 1) el.style.whiteSpace = 'normal';
+                const gr = el.getBoundingClientRect();
+                const cr = card.getBoundingClientRect();
+                if (gr.width > 0 && (gr.left < cr.left - 1 || gr.right > cr.right + 1)) el.style.whiteSpace = 'normal';
             });
         };
         fit();
-        const id = window.setTimeout(fit, 400);
-        return () => window.clearTimeout(id);
+        /* re-run after the fonts and the page settle, and again once everything has loaded */
+        const ids = [window.setTimeout(fit, 400), window.setTimeout(fit, 1500)];
+        window.addEventListener('load', fit);
+        return () => { ids.forEach((id) => window.clearTimeout(id)); window.removeEventListener('load', fit); };
     });
     /* The English text arrives on demand; this flag re-renders the page once it is here. */
     const [enLoaded, setEnLoaded] = useState(false);
