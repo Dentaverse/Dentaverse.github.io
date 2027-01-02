@@ -5433,7 +5433,15 @@ function ChapterAudioBlock({ id, en = false }: { id: string; en?: boolean }) {
         if (!element) return;
         if (playing) { element.pause(); setPlaying(false); return; }
         setLoading(true);
-        void element.play().then(() => { setPlaying(true); setLoading(false); }).catch(() => { setLoading(false); setFailed(true); });
+        void element.play().then(() => { setPlaying(true); setLoading(false); }).catch((err: { name?: string }) => {
+            setLoading(false);
+            /* A browser that refuses to start without a trusted gesture, or that aborts because the
+               reader tapped twice, is not a broken file. Only a real media error marks it unavailable,
+               so a refused start leaves the button ready for another tap. */
+            const name = err && err.name ? err.name : '';
+            if (name === 'NotAllowedError' || name === 'AbortError') return;
+            setFailed(true);
+        });
     };
 
     return <div className="dv-audio">
