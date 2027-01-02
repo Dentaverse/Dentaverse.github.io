@@ -512,7 +512,12 @@ const SampleChapter = () => {
     }, [glossary]);
 
     if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
-    if (!ar && !en) return <div className="smp-shell"><p className="smp-state">Loading the chapter…</p></div>;
+    /* The wait inside the sample's own shell says the same thing as the wait before it arrives, in
+       the same words, so the reader reads one message across both rather than a change of subject. */
+    if (!ar && !en) return <div className="smp-shell"><div className="smp-wait">
+        <p className="smp-wait-name">Dentaverse Library · Dr. Abdullah El-Sebaey</p>
+        <p className="smp-wait-line">{arabic ? 'بنجهّز الشابتر…' : 'Getting the chapter ready…'}</p>
+    </div></div>;
 
     /* A quote is orphaned when the section it came from no longer contains its words. */
     const sectionText = (index: number) => {

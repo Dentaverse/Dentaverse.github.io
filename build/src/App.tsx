@@ -7568,7 +7568,7 @@ export function App() {
             <Route path="/plan/*" element={<Plan />} />
             <Route path="/progress/*" element={<ProgressPage />} />
             {/* One chapter in a new visual direction, at its own address, until the owner decides. */}
-            <Route path="/sample/*" element={<React.Suspense fallback={<div className="smp-boot" dir="rtl"><p>بنجهّز الشابتر…</p></div>}><SampleChapter /></React.Suspense>} />
+            <Route path="/sample/*" element={<React.Suspense fallback={<div className="smp-boot" dir="rtl"><div className="smp-boot-in"><p className="smp-boot-name">Dentaverse Library · Dr. Abdullah El-Sebaey</p><p className="smp-boot-line">بنجهّز الشابتر…</p></div></div>}><SampleChapter /></React.Suspense>} />
             <Route path="/homework/*" element={<WaitsForLibrary><HomeworkPage /></WaitsForLibrary>} />
         </RoutesAt>
         <SiteFooter />
