@@ -140,14 +140,14 @@ const LongBlock = ({ text, hi, className, kind }: { text: string; hi: (t: string
         const paragraphs: HTMLElement[] = [];
         for (const group of groups) {
             const paragraph = document.createElement('p');
-            paragraph.className = className;
+            paragraph.className = 'smp-part';
             paragraph.dataset.part = '1';
             for (const span of group) paragraph.appendChild(span);
             paragraphs.push(paragraph);
         }
         host.replaceChildren(...paragraphs);
     }, [text, className]);
-    return <div className="smp-split" data-kind={kind} ref={hostRef}>
+    return <div className={`smp-split ${className}`} data-kind={kind} ref={hostRef}>
         {sentences.map((sentence, i) => <span className="smp-sent" key={i}>{hi(sentence)} </span>)}
     </div>;
 };
