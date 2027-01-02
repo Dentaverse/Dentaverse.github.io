@@ -6053,7 +6053,7 @@ html body .smp-shell .smp-understood {
 html body .smp-shell .smp-caps { display: none; }
 @media (max-width: 759px) {
     html body .smp-shell .smp-table-block.is-caps .smp-rows,
-    html body .smp-shell .smp-table-block.is-caps .smp-table-frame { display: none; }
+    html body .smp-shell .smp-table-block.is-caps .smp-table-frame { display: none !important; }
     html body .smp-shell .smp-table-block.is-caps .smp-caps { display: grid; gap: 10px; }
 }
 html body .smp-shell .smp-cap-row { display: grid; gap: 6px; }
