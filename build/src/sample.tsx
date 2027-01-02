@@ -26,9 +26,9 @@ type EnChapter = { titleEn: string; sections: EnSection[] };
    (build/tools/quiz-section-map.py). A question with no clear match stays in the chapter's quiz. */
 import quizMap from './content/sample-quiz-map.json';
 type PlacedQuiz = { section: number; q: string; qEn: string; options: string[]; optionsEn: string[]; answer: number; why: string; whyEn: string };
-const PLACED: Record<number, PlacedQuiz> = {};
+const PLACED: Record<number, PlacedQuiz[]> = {};
 for (const item of Object.values((quizMap as { placed: Record<string, PlacedQuiz> }).placed || {})) {
-    if (!PLACED[item.section]) PLACED[item.section] = item;
+    (PLACED[item.section] = PLACED[item.section] || []).push(item);
 }
 
 const SUBJECT = 'anatomy';
@@ -501,12 +501,12 @@ const SampleChapter = () => {
                             </div>
                         </figure>)}
                     </div>
-                    {PLACED[section.index] && (() => {
-                        const item = PLACED[section.index];
+                    {(PLACED[section.index] || []).map((item, qi) => {
+                        const key = section.index * 10 + qi;
                         const options = arabic ? item.options : item.optionsEn;
-                        const chosen = picked[section.index];
+                        const chosen = picked[key];
                         const answered = typeof chosen === 'number';
-                        return <div className="smp-micro">
+                        return <div className="smp-micro" key={qi}>
                             <p className="smp-micro-tag">{arabic ? 'سؤال سريع' : 'Quick question'}</p>
                             <p className="smp-micro-q">{arabic ? item.q : item.qEn}</p>
                             <div className="smp-micro-opts">
@@ -515,12 +515,12 @@ const SampleChapter = () => {
                                     key={i}
                                     className={`smp-micro-opt${answered && i === item.answer ? ' is-right' : ''}${answered && i === chosen && i !== item.answer ? ' is-wrong' : ''}`}
                                     aria-pressed={chosen === i}
-                                    onClick={() => setPicked((p) => ({ ...p, [section.index]: i }))}
+                                    onClick={() => setPicked((p) => ({ ...p, [key]: i }))}
                                 >{option}</button>)}
                             </div>
                             {answered && <p className="smp-micro-why">{arabic ? item.why : (item.whyEn || item.why)}</p>}
                         </div>;
-                    })()}
+                    })}
                     {keyLine(section.index) && <div className="smp-check">
                         <details>
                             <summary>
