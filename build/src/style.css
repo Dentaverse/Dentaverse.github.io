@@ -5848,14 +5848,14 @@ html body .smp-shell.is-focus .smp-end { display: none !important; }
 /* ---- v4 item 4: the main point and the exam tip read as boxes with a side bar ---------------- */
 html body .smp-shell .smp-key {
     margin: 14px 12px; padding: 12px 14px 12px 16px; border-radius: 10px;
-    background: #0c1418; border: 1px solid rgba(24,192,248,.22);
-    border-inline-start: 3px solid #18c0f8;
+    background: #0c1418 !important; border: 1px solid rgba(24,192,248,.22) !important;
+    border-inline-start: 3px solid #18c0f8 !important;
     font-size: calc(14px * var(--smp-scale, 1)) !important; color: #eaf6fb !important;
 }
 html body .smp-shell .smp-note {
     margin: 12px 12px; padding: 12px 14px 12px 16px; border-radius: 10px;
-    background: #16100a; border: 1px solid rgba(240,168,72,.28);
-    border-inline-start: 3px solid #f0a848;
+    background: #16100a !important; border: 1px solid rgba(240,168,72,.28) !important;
+    border-inline-start: 3px solid #f0a848 !important;
     font-size: calc(13.5px * var(--smp-scale, 1)) !important; color: #f3ddc2 !important;
 }
 html body .smp-shell .smp-key-label {
