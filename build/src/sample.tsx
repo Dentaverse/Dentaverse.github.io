@@ -298,6 +298,24 @@ const SampleChapter = () => {
             })}
         </nav>}
 
+        {/* v4 item 18: the chapter's own four opening sections as a four-node map. Nothing is
+            invented here - the nodes are the headings the chapter already carries, and each one
+            jumps to its section. */}
+        {sections.length >= 4 && <section className="smp-map4" aria-label={arabic ? 'خريطة الشابتر' : 'Chapter map'}>
+            <div className="smp-map4-grid">
+                <span className="smp-map4-centre">{arabic ? 'الشابتر' : 'Chapter'}</span>
+                {sections.slice(0, 4).map((section, i) => <button
+                    type="button"
+                    key={section.index}
+                    className={`smp-map4-node n${i}`}
+                    onClick={() => jump(section.index)}
+                >
+                    <span className="smp-map4-n">{String(section.index + 1).padStart(2, '0')}</span>
+                    <span className="smp-map4-t">{arabic ? section.headingAr : section.headingEn}</span>
+                </button>)}
+            </div>
+        </section>}
+
         <main className="smp-flow">
             {sections.map((section) => {
                 const heading = arabic ? section.headingAr : section.headingEn;
