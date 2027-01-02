@@ -415,7 +415,7 @@ const page = (title, description, url, options = {}) => `<!doctype html>
 <meta name="description" content="${esc(description)}">
 <meta name="application-name" content="Dentaverse Library — Dr. Abdullah El-Sebaey">
 <link rel="canonical" href="${esc(url)}">
-${options.noindex ? '<meta name="robots" content="noindex,follow">\n' : ''}
+${options.robots ? `<meta name="robots" content="${options.robots}">\n` : (options.noindex ? '<meta name="robots" content="noindex,follow">\n' : '')}
 <meta property="og:title" content="${esc(withAuthor(title))}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(url)}">
@@ -657,12 +657,15 @@ for (const route of routes) {
     fs.writeFileSync(path.join(dir, 'index.html'), hopPage(target));
     continue;
   }
-  fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
+  /* The design sample is not approved yet, so it is noindex, nofollow until the owner accepts the
+     design: a search engine must not index an unapproved design under his name. */
+  const sampleRobots = route.path === '/sample' ? { robots: 'noindex, nofollow' } : {};
+  fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), ...sampleRobots, noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
   /* The print views are linked without a trailing slash, and a folder answered that address with a
      301 to the slashed one. A sibling document serves it as it was written, so the saved-PDF link
      answers 200 in one hop. */
   if (route.path.startsWith('/print/') || route.path === '/exam/papers') {
-    fs.writeFileSync(path.join(outRoot, route.path.replace(/^\//, '') + '.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
+    fs.writeFileSync(path.join(outRoot, route.path.replace(/^\//, '') + '.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), ...sampleRobots, noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
   }
 }
 
@@ -693,7 +696,7 @@ const lastmodFor = (routePath) => {
 const sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
   /* Print views and the «quality» alias stay out of the sitemap: each chapter has one address
      that a search engine should see, and the print view points at it. */
-  .concat(routes.filter((route) => !/^\/quality(\/|$)/.test(route.path) && !route.path.startsWith('/print/')).map((route) => `  <url><loc>${SITE}${route.path === '/' ? '/' : route.path + '/'}</loc><lastmod>${lastmodFor(route.path)}</lastmod></url>`))
+  .concat(routes.filter((route) => !/^\/quality(\/|$)/.test(route.path) && !route.path.startsWith('/print/') && !/^\/sample(\/|$)/.test(route.path)).map((route) => `  <url><loc>${SITE}${route.path === '/' ? '/' : route.path + '/'}</loc><lastmod>${lastmodFor(route.path)}</lastmod></url>`))
   /* The public static pages are not routes, so they were missing from the sitemap even though
      the site links to them and none of them asks to stay out of the index. */
   .concat(['/dashboard/', '/apk/'].map((path) => `  <url><loc>${SITE}${path}</loc><lastmod>${buildDate}</lastmod></url>`))

@@ -6086,8 +6086,13 @@ html body .smp-shell .smp-concept-term { margin: 0 0 2px; font: 700 calc(17px * 
 html body .smp-shell .smp-concept-alt { margin: 0 0 8px; font-size: 12.5px; color: #9fc4d6; }
 html body .smp-shell .smp-concept-def { margin: 0; font-size: calc(13px * var(--smp-scale, 1)); line-height: 1.7; color: #dcecf5; }
 html body .smp-shell .smp-concept-range { width: 100%; margin: 12px 0 6px; accent-color: #18c0f8; }
-html body .smp-shell .smp-concept-ends { display: flex; justify-content: space-between; font: 700 11.5px/1 var(--ds-font-display); color: #7f9dae; }
-html body .smp-shell .smp-concept-ends .is-on { color: #30d8f8; }
+html body .smp-shell .smp-concept-ends { display: flex; justify-content: space-between; gap: 8px; }
+html body .smp-shell .smp-concept-end {
+    flex: 1 1 0; min-height: 40px; border-radius: 999px; cursor: pointer;
+    background: #0b1216; border: 1px solid rgba(126,163,181,.3); color: #9fc4d6;
+    font: 700 12px/1 var(--ds-font-display);
+}
+html body .smp-shell .smp-concept-end.is-on { border-color: rgba(24,192,248,.65); background: rgba(24,192,248,.14); color: #30f8ff; }
 html body .smp-shell .smp-concept-note { margin: 10px 0 0; font-size: 11px; line-height: 1.6; color: #7f9dae; }
 
 /* ---- v4 item 19: glass tiles inside the existing palette ------------------------------------------ */

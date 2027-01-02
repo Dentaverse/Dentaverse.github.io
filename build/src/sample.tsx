@@ -729,9 +729,16 @@ const SampleChapter = () => {
                 aria-label={arabic ? 'اختر طرف المفهوم' : 'Choose the end of the concept'}
                 onChange={(event) => setConcept(Number(event.target.value))}
             />
+            {/* The two ends are buttons as well as a slider: a tap has to work even where dragging
+                the range does not, and a control that only looks interactive is worse than none. */}
             <div className="smp-concept-ends">
-                <span className={concept === 0 ? 'is-on' : ''}>{arabic ? conceptPair[0].ar : conceptPair[0].en}</span>
-                <span className={concept === 1 ? 'is-on' : ''}>{arabic ? conceptPair[1].ar : conceptPair[1].en}</span>
+                {[0, 1].map((side) => <button
+                    type="button"
+                    key={side}
+                    className={`smp-concept-end${concept === side ? ' is-on' : ''}`}
+                    aria-pressed={concept === side}
+                    onClick={() => setConcept(side)}
+                >{arabic ? conceptPair[side].ar : conceptPair[side].en}</button>)}
             </div>
             <p className="smp-concept-note">{arabic
                 ? 'المصطلحان من قاموس المادة (شابتر 1 و3) — الشابتر ده مالوش زوج متقابل في القاموس.'
