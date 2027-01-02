@@ -3422,7 +3422,15 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
        This sits after figureUrl on purpose: reading it above its declaration throws at render. */
     useEffect(() => {
         const el = figureRef.current;
-        setLoaded(!!(el && el.complete && el.naturalWidth > 0));
+        if (!el) { setLoaded(false); return; }
+        if (el.complete && el.naturalWidth > 0) { setLoaded(true); return; }
+        /* The element's own load event, not React's: a picture that finishes decoding between the
+           render and the effect would otherwise never report itself, and the placeholder would sit
+           on top of a picture that is already there. */
+        const done = () => setLoaded(true);
+        el.addEventListener('load', done);
+        const timer = window.setTimeout(() => { if (el.complete && el.naturalWidth > 0) setLoaded(true); }, 1200);
+        return () => { el.removeEventListener('load', done); window.clearTimeout(timer); };
     }, [figureUrl]);
     const reserved = dims && dims[0] > 0 && dims[1] > 0 ? `${dims[0]} / ${dims[1]}` : '4 / 3';
     /* a figure whose key came back as a slug instead of a list renders without numbers, never crashes */
