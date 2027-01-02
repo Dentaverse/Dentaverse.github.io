@@ -18,7 +18,7 @@ import { ensureFiguresFor } from './content/lazy';
 type ArBlock = { t?: string; x?: string; rows?: string[][] };
 type ArSection = { ar: string; blocks: ArBlock[] };
 type ArChapter = { titleAr: string; titleEn?: string; sections: ArSection[]; figures?: ArFigure[]; sources?: { title: string; url: string }[]; terms?: { ar: string; en: string }[] };
-type ArFigure = { url: string; urlEn?: string; caption: string; credit?: string; section?: number; labels?: { ar: string; en: string }[] };
+type ArFigure = { url: string; urlEn?: string; caption: string; credit?: string; section?: number; section_index?: number; labels?: { ar: string; en: string }[] };
 type EnBlock = { type?: string; text?: string };
 type EnSection = { headingEn: string; blocks: EnBlock[]; arabic?: ArSection };
 type EnChapter = { titleEn: string; sections: EnSection[] };
@@ -743,7 +743,10 @@ const SampleChapter = () => {
         <main className="smp-flow">
             {sections.map((section) => {
                 const heading = arabic ? section.headingAr : section.headingEn;
-                const sectionFigures = figures.filter((figure) => figure.section === section.index);
+                const sectionFigures = figures.filter((figure) => {
+                    const at = typeof figure.section === 'number' && figure.section >= 0 && figure.section < sections.length ? figure.section : 0;
+                    return at === section.index;
+                });
                 /* The seven comparison tables exist only in the Arabic chapter: the English mirror
                    carries their words as bullets. A table is worth keeping in both readings, so the
                    Arabic table is drawn in English too, under a line that says what it is. */
@@ -766,6 +769,24 @@ const SampleChapter = () => {
                     </div>
                     {!folded && <div className="smp-body">
                         {lead && <p className="smp-lead">{hi(lead.text)}</p>}
+                        {/* Inline annotated visuals: the lecture figure sits inside the concept card,
+                            right after the paragraph it explains - never grouped at the chapter end.
+                            Labels from the chapter data ride on the figure as numbered teal pins. */}
+                        {!summary && figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
+                            <div className="smp-figure-media">
+                                <img src={figureInline[figure.url] ?? ''} alt={arabic ? figure.caption : (enCaptions[figure.url] ?? '')} loading="lazy" />
+                                {(figure.labels || []).length > 0 && <ul className="smp-figure-labels" aria-label={arabic ? 'أجزاء الرسم' : 'Parts of the figure'}>
+                                    {(figure.labels || []).map((label, li) => <li key={li}>
+                                        <span className="smp-figure-pin" aria-hidden="true">{li + 1}</span>
+                                        <span>{arabic ? label.ar : label.en}</span>
+                                    </li>)}
+                                </ul>}
+                                <figcaption className="smp-figure-text">
+                                    <p>{arabic ? figure.caption : (enCaptions[figure.url] ?? '')}</p>
+                                    {figure.credit && <span className="smp-credit">{figure.credit}</span>}
+                                </figcaption>
+                            </div>
+                        </figure>)}
                         {summary && keyLine(section.index) && <p className="smp-sum-line">{hi(keyLine(section.index))}</p>}
                         {!summary && <>
                         {rest.map((block) => {
@@ -824,36 +845,6 @@ const SampleChapter = () => {
                             return <LongBlock key={block.key} text={block.text} hi={hi} className="smp-p" kind="p" />;
                         })}
                         </>}
-                        {!summary && figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
-                            <div className="smp-figure-media">
-                                <img src={figureInline[figure.url] ?? ''} alt={figure.caption} loading="lazy" />
-                                <figcaption className="smp-figure-text">
-                                    <p>{arabic ? figure.caption : (enCaptions[figure.url] ?? '')}</p>
-                                    {figure.credit && <span className="smp-credit">{figure.credit}</span>}
-                                </figcaption>
-                            </div>
-                        </figure>)}
-                    </div>}
-                    {!folded && (PLACED[section.index] || []).map((item, qi) => {
-                        const key = section.index * 10 + qi;
-                        const options = arabic ? item.options : item.optionsEn;
-                        const chosen = picked[key];
-                        const answered = typeof chosen === 'number';
-                        return <div className="smp-micro" key={qi}>
-                            <p className="smp-micro-tag">{arabic ? 'سؤال سريع' : 'Quick question'}</p>
-                            <p className="smp-micro-q">{hi(arabic ? item.q : item.qEn)}</p>
-                            <div className="smp-micro-opts">
-                                {options.map((option, i) => <button
-                                    type="button"
-                                    key={i}
-                                    className={`smp-micro-opt${answered && i === item.answer ? ' is-right' : ''}${answered && i === chosen && i !== item.answer ? ' is-wrong' : ''}`}
-                                    aria-pressed={chosen === i}
-                                    onClick={() => setPicked((p) => ({ ...p, [key]: i }))}
-                                 >{hi(option)}</button>)}
-                            </div>
-                            {answered && <p className="smp-micro-why">{hi(arabic ? item.why : (item.whyEn || ''))}</p>}
-                        </div>;
-                    })}
                     {!folded && keyLine(section.index) && <div className="smp-check">
                         <details>
                             <summary>
