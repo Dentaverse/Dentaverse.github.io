@@ -48,8 +48,9 @@ import type { ChapterQuestion } from './quiz';
 import type { RichChapter, RichBlock } from './content/histology';
 import { loadChapters, loadChapterText, loadAll, loadSubject, allLoaded, allChapterMaps, ensureFigureInline, ensureFiguresFor, loadSubjectFigures, attempt, type ChapterMap } from './content/lazy';
 /* The sample chapter lives at its own address and renders through its own file, so no other route
-   and no other chapter can be affected by it. */
-import SampleChapter from './sample';
+   and no other chapter can be affected by it. It loads on demand: the component plus the quiz map
+   only it reads were 73 KB of the bundle every chapter page downloaded and never used. */
+const SampleChapter = React.lazy(() => import('./sample'));
 import { titleForPath } from './titles';
 import { recordAttempt } from './attempts';
 import { chapterEnLoaders } from './content/chapter-loaders';
@@ -7567,7 +7568,7 @@ export function App() {
             <Route path="/plan/*" element={<Plan />} />
             <Route path="/progress/*" element={<ProgressPage />} />
             {/* One chapter in a new visual direction, at its own address, until the owner decides. */}
-            <Route path="/sample/*" element={<SampleChapter />} />
+            <Route path="/sample/*" element={<React.Suspense fallback={<div className="smp-boot" dir="rtl"><p>بنجهّز الشابتر…</p></div>}><SampleChapter /></React.Suspense>} />
             <Route path="/homework/*" element={<WaitsForLibrary><HomeworkPage /></WaitsForLibrary>} />
         </RoutesAt>
         <SiteFooter />
