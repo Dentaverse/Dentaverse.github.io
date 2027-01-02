@@ -659,9 +659,17 @@ const SampleChapter = () => {
         </section>
 
         {atlas && (() => {
+            /* The panel stays empty until the reader reaches a section that has a drawing: opening on a
+               drawing from section 27 while the reader is on section 1 reads as broken. */
             const withFigure = figures.filter((figure) => typeof figure.section === 'number' && figure.section <= current);
-            const figure = withFigure.length ? withFigure[withFigure.length - 1] : figures[0];
-            if (!figure) return null;
+            const figure = withFigure.length ? withFigure[withFigure.length - 1] : null;
+            if (!figure) return <aside className="smp-atlas is-empty" aria-label={arabic ? 'الأطلس المصغّر' : 'Mini atlas'}>
+                <div className="smp-atlas-head">
+                    <span className="smp-atlas-t">{arabic ? 'الأطلس المصغّر' : 'Mini atlas'}</span>
+                    <button type="button" className="smp-atlas-x" aria-label={arabic ? 'إغلاق' : 'Close'} onClick={() => setAtlas(false)}>×</button>
+                </div>
+                <p className="smp-atlas-note">{arabic ? 'الرسم بيظهر لما توصل للقسم اللي فيه رسم.' : 'The drawing appears when you reach the section that has one.'}</p>
+            </aside>;
             return <aside className="smp-atlas" aria-label={arabic ? 'الأطلس المصغّر' : 'Mini atlas'}>
                 <div className="smp-atlas-head">
                     <span className="smp-atlas-t">{arabic ? `رسم القسم ${(figure.section ?? 0) + 1}` : `Drawing for section ${(figure.section ?? 0) + 1}`}</span>
