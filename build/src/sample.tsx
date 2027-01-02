@@ -292,6 +292,12 @@ const SampleChapter = () => {
         return () => { live = false; };
     }, []);
     const rootRef = useRef<HTMLDivElement | null>(null);
+    /* Temporary trace for the loading sequence, only with ?smp-trace in the address. */
+    useEffect(() => {
+        const trace = (window as unknown as { __smpTrace?: [string, number][] }).__smpTrace;
+        if (trace) trace.push([ar || en ? 'chapter-data-in' : 'chapter-shell-wait', Math.round(performance.now())]);
+    }, [ar, en]);
+
     /* v3, the reading experience. Which section the reader is in comes from scroll position; which
        ones they marked done is kept on their device, so a return visit resumes rather than restarts.
        Minutes are reading time at 200 words a minute, computed from the section's own text. */

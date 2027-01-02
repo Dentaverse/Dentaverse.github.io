@@ -60,8 +60,15 @@ const SampleGate = () => {
     const [Route, setRoute] = React.useState<React.ComponentType | null>(null);
     React.useEffect(() => {
         let live = true;
-        import('./sample').then((mod) => { if (live) setRoute(() => mod.default); }).catch(() => { if (live) setRoute(null); });
-        return () => { live = false; };
+        /* A temporary trace, only when the page is opened with ?smp-trace, so the loading sequence can
+           be read from the page itself instead of guessed at from screenshots. */
+        const trace = (window as unknown as { __smpTrace?: [string, number][] }).__smpTrace;
+        if (trace) trace.push(['gate-mount', Math.round(performance.now())]);
+        import('./sample').then((mod) => {
+            if (trace) trace.push(['gate-chunk-ready', Math.round(performance.now())]);
+            if (live) setRoute(() => mod.default);
+        }).catch(() => { if (live) setRoute(null); });
+        return () => { if (trace) trace.push(['gate-unmount', Math.round(performance.now())]); live = false; };
     }, []);
     if (!Route) {
         return <div className="smp-boot" dir="rtl"><div className="smp-boot-in">
