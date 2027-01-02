@@ -129,6 +129,11 @@ const SampleChapter = () => {
     /* v4 item 7: blur mode hides the paragraphs behind a blur so the reader recalls before looking.
        One tap on a paragraph clears it; the toggle turns the mode off and everything is readable. */
     const [blur, setBlur] = useState(false);
+    /* v4 item 16: the split-view mini-atlas. The drawings in this chapter carry labelled terms but no
+       coordinates - nothing in the content says which part of the drawing a paragraph is about - so the
+       atlas shows the drawing and its labels and lights nothing. A cyan blob placed by eye would be
+       guessing at anatomy. */
+    const [atlas, setAtlas] = useState(false);
     /* one answer per section's inline question, kept for the visit */
     const [picked, setPicked] = useState<Record<number, number>>({});
     const [marks, setMarks] = useState<SavedMark[]>(() => (typeof window === 'undefined' ? [] : loadMarks()));
@@ -393,7 +398,7 @@ const SampleChapter = () => {
     };
     let touchX = 0;
 
-    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}${blur ? ' is-blur' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef} onClick={openTerm}>
+    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}${blur ? ' is-blur' : ''}${atlas ? ' is-split' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef} onClick={openTerm}>
         <header className="smp-hero">
             <div className="smp-hero-glow" aria-hidden="true" />
             <div className="smp-hero-inner">
@@ -425,6 +430,7 @@ const SampleChapter = () => {
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.max(0.9, +(v - 0.1).toFixed(2)))} title={arabic ? 'تصغير الخط' : 'Smaller text'} aria-label={arabic ? 'تصغير الخط' : 'Smaller text'}>A−</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.min(1.4, +(v + 0.1).toFixed(2)))} title={arabic ? 'تكبير الخط' : 'Larger text'} aria-label={arabic ? 'تكبير الخط' : 'Larger text'}>A+</button>
                 <button type="button" className={`smp-tool smp-tool-wide${summary ? ' is-on' : ''}`} aria-pressed={summary} onClick={() => setSummary((v) => !v)} title={arabic ? 'ملخص / شرح كامل' : 'Summary / full'} aria-label={arabic ? 'ملخص أو شرح كامل' : 'Summary or full explanation'}>{summary ? (arabic ? 'شرح كامل' : 'Full') : (arabic ? 'ملخص' : 'Summary')}</button>
+                <button type="button" className={`smp-tool smp-tool-wide${atlas ? ' is-on' : ''}`} aria-pressed={atlas} onClick={() => setAtlas((v) => !v)} title={arabic ? 'الأطلس المصغّر' : 'Mini atlas'} aria-label={arabic ? 'الأطلس المصغّر' : 'Mini atlas'}>{arabic ? 'أطلس' : 'Atlas'}</button>
                 <button type="button" className={`smp-tool smp-tool-wide${blur ? ' is-on' : ''}`} aria-pressed={blur} onClick={() => setBlur((v) => !v)} title={arabic ? 'وضع الطمس' : 'Blur mode'} aria-label={arabic ? 'وضع الطمس' : 'Blur mode'}>{arabic ? 'طمس' : 'Blur'}</button>
                 <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
                     <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
@@ -651,6 +657,24 @@ const SampleChapter = () => {
                 <span className="smp-next-a" aria-hidden="true">→</span>
             </a>
         </section>
+
+        {atlas && (() => {
+            const withFigure = figures.filter((figure) => typeof figure.section === 'number' && figure.section <= current);
+            const figure = withFigure.length ? withFigure[withFigure.length - 1] : figures[0];
+            if (!figure) return null;
+            return <aside className="smp-atlas" aria-label={arabic ? 'الأطلس المصغّر' : 'Mini atlas'}>
+                <div className="smp-atlas-head">
+                    <span className="smp-atlas-t">{arabic ? `رسم القسم ${(figure.section ?? 0) + 1}` : `Drawing for section ${(figure.section ?? 0) + 1}`}</span>
+                    <button type="button" className="smp-atlas-x" aria-label={arabic ? 'إغلاق' : 'Close'} onClick={() => setAtlas(false)}>×</button>
+                </div>
+                <div className="smp-atlas-media"><img src={figureInline[figure.url] ?? ''} alt={figure.caption} /></div>
+                <p className="smp-atlas-cap">{arabic ? figure.caption : (enCaptions[figure.url] ?? figure.caption)}</p>
+                {(figure.labels || []).length > 0 && <ul className="smp-atlas-labels">
+                    {(figure.labels || []).map((label, i) => <li key={i}>{arabic ? label.ar : label.en}</li>)}
+                </ul>}
+                <p className="smp-atlas-note">{arabic ? 'الرسم مش موشّر على جزء معيّن: مفيش في المحتوى ربط بين الفقرة وجزء من الرسم، فمفيش تظليل.' : 'Nothing on the drawing is lit: the content has no mapping from a paragraph to a part of the drawing, so there is nothing to light.'}</p>
+            </aside>;
+        })()}
 
         {draft && <button type="button" className="smp-save" style={{ left: draft.x, top: draft.y }} onClick={saveMark}>
             {arabic ? 'احفظ التحديد' : 'Save highlight'}
