@@ -301,15 +301,17 @@ const result = await esbuild.build({
 });
 
 
-/* The two fonts the first screen draws with are preloaded: without this the browser only
-   discovers them after the stylesheet and the bundle, which is what pushed the first paint back. */
+/* One font is preloaded, not two. The Arabic face (Cairo) is what the first screen draws with, and
+   preloading it keeps the title from swapping late. The Latin face (IBM Plex Sans Arabic) is 43 KB
+   and is fetched when the stylesheet asks for it; font-display: swap means the reader sees the
+   fallback briefly rather than nothing, and the first screen no longer pays for a font it does not
+   draw with. */
 {
   const assets = fs.readdirSync(path.join(out, 'assets'));
   const wanted = assets.filter((f) => /\.woff2?$/.test(f) && /^(cairo|plexar)/.test(f));
   const pick = [];
   for (const f of wanted) {
     if (f.startsWith('cairo') && !pick.some((x) => x.startsWith('cairo'))) pick.push(f);
-    if (f.startsWith('plexar-regular')) pick.push(f);
   }
   FONT_PRELOAD = pick.map((f) => `<link rel="preload" as="font" type="font/${f.endsWith('.woff2') ? 'woff2' : 'woff'}" href="/${stamp}/assets/${f}" crossorigin>`).join('\n');
   console.log('font preload', pick.join(' '));
