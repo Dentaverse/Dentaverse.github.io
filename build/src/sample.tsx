@@ -109,6 +109,9 @@ const SampleChapter = () => {
     /* v4 item 11: the short-summary reading shows each section's lead and its one line, and the full
        reading shows everything. Nothing is removed from the chapter - the toggle only changes what is drawn. */
     const [summary, setSummary] = useState(false);
+    /* v4 item 7: blur mode hides the paragraphs behind a blur so the reader recalls before looking.
+       One tap on a paragraph clears it; the toggle turns the mode off and everything is readable. */
+    const [blur, setBlur] = useState(false);
     const [card, setCard] = useState(0);
     const [flipped, setFlipped] = useState(false);
     useEffect(() => {
@@ -299,6 +302,8 @@ const SampleChapter = () => {
        2,300px past the heading he tapped. Close first, then measure once the panel is gone, and
        stop short of the sticky bar so the heading is not hidden under it. */
     const openTerm = (event: React.MouseEvent<HTMLDivElement>) => {
+        const para = (event.target as HTMLElement).closest('p.smp-p, p.smp-point, li, p.smp-sum-line') as HTMLElement | null;
+        if (blur && para && !(event.target as HTMLElement).closest('mark.smp-hl')) { para.classList.toggle('is-shown'); return; }
         const node = (event.target as HTMLElement).closest('mark.smp-hl') as HTMLElement | null;
         if (!node) { setTerm(null); return; }
         const word = (node.textContent || '').trim();
@@ -335,7 +340,7 @@ const SampleChapter = () => {
     };
     let touchX = 0;
 
-    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef} onClick={openTerm}>
+    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}${blur ? ' is-blur' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef} onClick={openTerm}>
         <header className="smp-hero">
             <div className="smp-hero-glow" aria-hidden="true" />
             <div className="smp-hero-inner">
@@ -367,6 +372,7 @@ const SampleChapter = () => {
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.max(0.9, +(v - 0.1).toFixed(2)))} title={arabic ? 'تصغير الخط' : 'Smaller text'} aria-label={arabic ? 'تصغير الخط' : 'Smaller text'}>A−</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.min(1.4, +(v + 0.1).toFixed(2)))} title={arabic ? 'تكبير الخط' : 'Larger text'} aria-label={arabic ? 'تكبير الخط' : 'Larger text'}>A+</button>
                 <button type="button" className={`smp-tool smp-tool-wide${summary ? ' is-on' : ''}`} aria-pressed={summary} onClick={() => setSummary((v) => !v)} title={arabic ? 'ملخص / شرح كامل' : 'Summary / full'} aria-label={arabic ? 'ملخص أو شرح كامل' : 'Summary or full explanation'}>{summary ? (arabic ? 'شرح كامل' : 'Full') : (arabic ? 'ملخص' : 'Summary')}</button>
+                <button type="button" className={`smp-tool smp-tool-wide${blur ? ' is-on' : ''}`} aria-pressed={blur} onClick={() => setBlur((v) => !v)} title={arabic ? 'وضع الطمس' : 'Blur mode'} aria-label={arabic ? 'وضع الطمس' : 'Blur mode'}>{arabic ? 'طمس' : 'Blur'}</button>
                 <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
                     <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
                     <button type="button" className={`smp-lang-btn${arabic ? ' is-on' : ''}`} onClick={() => chooseLang('ar')} aria-pressed={arabic}>ع</button>

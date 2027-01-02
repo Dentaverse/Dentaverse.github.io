@@ -5967,3 +5967,14 @@ html body .smp-shell .smp-sum-line {
     line-height: 1.7; color: #eaf6fb; background: #0c1418; border: 1px solid rgba(24,192,248,.22);
     border-inline-start: 3px solid #18c0f8;
 }
+
+/* ---- v4 item 7: blur mode ------------------------------------------------------------------------ */
+html body .smp-shell.is-blur .smp-body .smp-p,
+html body .smp-shell.is-blur .smp-body .smp-point,
+html body .smp-shell.is-blur .smp-body .smp-sum-line {
+    filter: blur(5px); transition: filter .18s ease; cursor: pointer;
+}
+html body .smp-shell.is-blur .smp-body .smp-p.is-shown,
+html body .smp-shell.is-blur .smp-body .smp-point.is-shown,
+html body .smp-shell.is-blur .smp-body .smp-sum-line.is-shown { filter: none; }
+html body .smp-shell.is-blur .smp-body mark.smp-hl { filter: blur(4px); }
