@@ -663,7 +663,7 @@ for (const route of routes) {
   }
   /* The design sample is not approved yet, so it is noindex, nofollow until the owner accepts the
      design: a search engine must not index an unapproved design under his name. */
-  const sampleRobots = route.path === '/sample' ? { robots: 'noindex, nofollow' }
+  const sampleRobots = /^\/sample(\/|$)/.test(route.path) ? { robots: 'noindex, nofollow' }
     : (APP_ONLY.test(route.path) ? { robots: 'noindex, follow' } : {});
   fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), ...sampleRobots, noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
   /* The print views are linked without a trailing slash, and a folder answered that address with a
