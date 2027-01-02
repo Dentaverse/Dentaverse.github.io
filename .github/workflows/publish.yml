@@ -72,18 +72,11 @@ jobs:
           rsync -a --exclude '.git' --exclude 'vm[0-9a-z]*' /tmp/site2/ .
           rsync -a "/tmp/site2/$STAMP" .
           cp -f /tmp/site2/BUILD.txt BUILD.txt
-          # Keep the new bundle, the one the site is serving now, and one older bundle to roll back
-          # to. Ten bundles of 149MB each pushed the published tree to 1.83GB, over the 1GB Pages
-          # limit, and Pages stopped building for six hours while the site silently stayed old.
-          # The live bundle is never pruned: a reader with the page open is pointing at it.
-          LIVE=$(head -1 BUILD.txt 2>/dev/null || true)
-          KEEP="$STAMP $LIVE"
-          for d in $(ls -d vm* 2>/dev/null | sort -V -r); do
-            [ "$d" = "$STAMP" ] && continue
-            [ "$d" = "$LIVE" ] && continue
-            KEEP="$KEEP $d"
-            break
-          done
+          # One bundle, flat. Ten bundles of 149MB each once pushed the published tree to 1.83GB,
+          # over the 1GB Pages limit, and Pages stopped building for six hours while the site
+          # silently stayed old. Keeping a second bundle for rollback costs 147MB of that cap
+          # forever; a rollback is now revert the commit and let it publish.
+          KEEP="$STAMP"
           for d in $(ls -d vm* 2>/dev/null | sort -V); do
             case " $KEEP " in *" $d "*) continue;; esac
             rm -rf "$d"
