@@ -7229,6 +7229,24 @@ const RoutesAt = Routes as unknown as React.ComponentType<{ children?: React.Rea
 
 export function App() {
     const canStore = storageAvailable();
+    /* The footer and the closing block sit below the page, so when the page's own content grows
+       after the first paint - a loading line replaced by a chapter, a lazy table arriving - they
+       move down with it. Measured on /anatomy/anatomy-ch01 that was 83 percent of the page's
+       layout shift. They are not rendered until the page has nothing left that says it is still
+       loading, so they appear once, at the bottom, where nothing moves them. The timer is the
+       fallback for a page whose loading line never goes away. */
+    const [settled, setSettled] = useState(false);
+    useEffect(() => {
+        let alive = true;
+        const started = Date.now();
+        const step = () => {
+            if (!alive) return;
+            if (!document.querySelector('.dv-loading-note') || Date.now() - started > 3000) { setSettled(true); return; }
+            window.requestAnimationFrame(step);
+        };
+        step();
+        return () => { alive = false; };
+    }, []);
     /* The address carries the record. The host keeps the app's route in the page's own address
        and hands it back on the next load, so the last segment of the route is a short code of
        what is marked done, and every page is matched against the route without that segment. */
@@ -7667,7 +7685,7 @@ export function App() {
             <Route path="/sample/*" element={<SampleGate />} />
             <Route path="/homework/*" element={<WaitsForLibrary><HomeworkPage /></WaitsForLibrary>} />
         </RoutesAt>
-        <SiteFooter />
-        <div className="dv-closing-wrap"><Closing>اسمك وتقدّمك محفوظين على جهازك بس. وبنسجّل الصفحات اللي بتتفتح مع معرّف جهاز عشوائي (من غير اسمك) عشان نطوّر المكتبة، وفي إحصائيات استخدام مجمّعة بـGoogle Tag Manager بس، من غير تسجيل جلسات. مفيش إعلانات ولا بيع بيانات.</Closing></div>
+        {settled && <SiteFooter />}
+        {settled && <div className="dv-closing-wrap"><Closing>اسمك وتقدّمك محفوظين على جهازك بس. وبنسجّل الصفحات اللي بتتفتح مع معرّف جهاز عشوائي (من غير اسمك) عشان نطوّر المكتبة، وفي إحصائيات استخدام مجمّعة بـGoogle Tag Manager بس، من غير تسجيل جلسات. مفيش إعلانات ولا بيع بيانات.</Closing></div>}
     </FileCard>;
 }
