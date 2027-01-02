@@ -477,8 +477,11 @@ const SampleChapter = () => {
                 <p className="smp-kicker">{arabic ? 'نموذج تصميم · شابتر واحد' : 'Design sample · one chapter'}</p>
                 <h1 className="smp-title">{title}</h1>
                 {otherTitle && <p className="smp-title-sub" dir={arabic ? 'ltr' : 'rtl'}>{otherTitle}</p>}
-                <ul className="smp-meta">
-                    <li><b>{sections.length}</b><span>{arabic ? 'قسم' : 'sections'}</span></li>
+                {/* v4 item 19: the chapter's own numbers as a bento of glass tiles - same palette,
+                    a frosted surface instead of a flat one, and one tile wider than the rest. */}
+                <ul className="smp-meta smp-bento">
+                    <li className="is-wide"><b>{sections.length}</b><span>{arabic ? 'قسم' : 'sections'}</span></li>
+                    <li><b>{totalMinutes}</b><span>{arabic ? 'دقيقة قراءة' : 'minutes'}</span></li>
                     <li><b>{figureCount}</b><span>{arabic ? 'شكل' : 'figures'}</span></li>
                     <li><b>{tableCount}</b><span>{arabic ? 'مقارنة' : 'tables'}</span></li>
                 </ul>
