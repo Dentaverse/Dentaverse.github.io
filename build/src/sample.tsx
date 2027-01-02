@@ -435,6 +435,16 @@ const SampleChapter = () => {
         }, 60);
     };
 
+    /* v4 item 20: a concept slider between the two ends of one idea. Chapter 5 has no contrasting
+       pair of its own in the glossary, so this uses the subject's Extension/Flexion pair, and the
+       card says which chapters they belong to rather than pretending they are this chapter's. */
+    const conceptPair = useMemo(() => {
+        const list = glossary || [];
+        const left = list.find((entry) => (entry.en || '').toLowerCase() === 'extension');
+        const right = list.find((entry) => (entry.en || '').toLowerCase() === 'flexion');
+        return left && right ? [left, right] : null;
+    }, [glossary]);
+
     if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
     if (!ar && !en) return <div className="smp-shell"><p className="smp-state">Loading the chapter…</p></div>;
 
@@ -452,15 +462,6 @@ const SampleChapter = () => {
         window.getSelection()?.removeAllRanges();
     };
 
-    /* v4 item 20: a concept slider between the two ends of one idea. Chapter 5 has no contrasting
-       pair of its own in the glossary, so this uses the subject's Extension/Flexion pair, and the
-       card says which chapters they belong to rather than pretending they are this chapter's. */
-    const conceptPair = useMemo(() => {
-        const list = glossary || [];
-        const left = list.find((entry) => (entry.en || '').toLowerCase() === 'extension');
-        const right = list.find((entry) => (entry.en || '').toLowerCase() === 'flexion');
-        return left && right ? [left, right] : null;
-    }, [glossary]);
     const chapterTerms = (glossary || []).filter((entry) => (entry.chapters || []).includes(CHAPTER_NO));
     const cardEntry = chapterTerms.length ? chapterTerms[Math.min(card, chapterTerms.length - 1)] : null;
     const stepCard = (by: number) => {
