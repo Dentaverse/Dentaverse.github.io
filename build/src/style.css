@@ -5869,3 +5869,16 @@ html body .smp-check summary::after {
     background: #18c0f8; transition: transform .2s ease;
 }
 html body .smp-check details[open] summary::after { transform: rotate(90deg); }
+
+/* ---- the section strip gives the language button its room instead of overflowing to the left -----
+   Every chip in the phone strip was `flex: 0 0 auto`, so when the language button grew to carry its
+   words the row simply got wider than the phone: in an RTL row the last chip («52 ▼») was pushed off
+   the left edge (measured −7px of 60 at 390, −37px of 50 at 320). Nothing may leave the viewport, so
+   the row may now shrink its words to fit and the count chip keeps its full width. */
+@media (max-width: 899px) {
+  html body .dv-secbar { display: flex !important; flex-wrap: nowrap !important; max-width: 100% !important; box-sizing: border-box !important; }
+  html body .dv-secbar > .dv-secbar-chip { flex: 0 1 auto !important; min-width: 0 !important; }
+  html body .dv-secbar > .dv-lang-chip { flex: 0 1 auto !important; min-width: 0 !important; padding-inline: 10px !important; }
+  html body .dv-secbar > .dv-lang-chip .dv-lang-words { display: inline-block !important; white-space: nowrap !important; }
+  html body .dv-secbar > .dv-idx-toggle { flex: 0 0 auto !important; }
+}
