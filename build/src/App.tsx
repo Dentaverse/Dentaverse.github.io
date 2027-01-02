@@ -3349,13 +3349,6 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
     const [zoomed, setZoomed] = useState(false);
     /* Whether the picture itself has arrived: the reserved box shows a placeholder until it does. */
     const [loaded, setLoaded] = useState(false);
-    const figureRef = useRef<HTMLImageElement | null>(null);
-    /* A data URI that is already decoded when React attaches its handler never fires onLoad, so the
-       box would keep its placeholder over a picture that is right there. Check the element itself. */
-    useEffect(() => {
-        const el = figureRef.current;
-        setLoaded(!!(el && el.complete && el.naturalWidth > 0));
-    }, [figureUrl]);
     /* Fit or the drawing's own size. A visible + and − step between them; the double tap stays as a
        shortcut for anyone who finds it, but it is never the only way to reach the detail. */
     const [zoomActual, setZoomActual] = useState(false);
@@ -3423,6 +3416,14 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
        inlined map had not arrived yet drew nothing at all, so the section collapsed and then pushed
        everything below it down when the image landed. */
     const dims = (figureDims as Record<string, number[]>)[figureUrl];
+    const figureRef = useRef<HTMLImageElement | null>(null);
+    /* A data URI that is already decoded when React attaches its handler never fires onLoad, so the
+       box would keep its placeholder over a picture that is right there. Check the element itself.
+       This sits after figureUrl on purpose: reading it above its declaration throws at render. */
+    useEffect(() => {
+        const el = figureRef.current;
+        setLoaded(!!(el && el.complete && el.naturalWidth > 0));
+    }, [figureUrl]);
     const reserved = dims && dims[0] > 0 && dims[1] > 0 ? `${dims[0]} / ${dims[1]}` : '4 / 3';
     /* a figure whose key came back as a slug instead of a list renders without numbers, never crashes */
     const keyRows = Array.isArray(figure.key) ? figure.key.filter((item) => item && typeof item === 'object' && 'n' in item) : [];
