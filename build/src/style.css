@@ -6218,14 +6218,18 @@ html body .smp-shell .smp-wait-line { margin: 0; font-size: 17px; font-weight: 7
    page can shift, and nothing generalises until the owner accepts live shots.
    60-30-10: calm background, white/slate cards, teal + amber + emerald sparingly.
    ========================================================================= */
-/* The owner's palette is black with the logo cyan, and it must not depend on the reader's
-   theme: a light-theme reader was getting white cards with dark text here because these
-   values were defined only in the light key and swapped under html[data-theme="dark"].
-   They are now fixed to the black/cyan palette whatever data-theme says. */
+/* Owner palette trial (2 Jan 2027, his exact values): soft contrast, never pure
+   black/white. Light is the default reading surface; dark follows the site theme. */
 html body .smp-shell {
-    --smp-bg: #000000; --smp-card: #0e0e0e; --smp-ink: #f2f5f7; --smp-muted: #8b949c;
-    --smp-teal: #18c0f8; --smp-hl: rgba(24, 192, 248, .12); --smp-amber: #f5a524; --smp-amber-bg: rgba(245, 165, 36, .14);
-    --smp-green: #10B981; --smp-line: rgba(255, 255, 255, .09);
+    --smp-bg: #F8FAFC; --smp-card: #FFFFFF; --smp-ink: #1E293B; --smp-muted: #64748B;
+    --smp-teal: #0D9488; --smp-hl: #CCFBF1; --smp-amber: #D97706; --smp-amber-bg: #FEF3C7;
+    --smp-green: #10B981; --smp-line: rgba(100, 116, 139, .25);
+    background: var(--smp-bg) !important; color: var(--smp-ink) !important;
+}
+html[data-theme="dark"] body .smp-shell {
+    --smp-bg: #0F172A; --smp-card: #1E293B; --smp-ink: #E2E8F0; --smp-muted: #94A3B8;
+    --smp-hl: rgba(13, 148, 136, .15); --smp-amber-bg: rgba(217, 119, 6, .16);
+    --smp-line: rgba(148, 163, 184, .25);
     background: var(--smp-bg) !important; color: var(--smp-ink) !important;
 }
 html body .smp-shell .smp-hero { background: var(--smp-bg) !important; border-bottom: 1px solid var(--smp-line) !important; }
@@ -6282,3 +6286,32 @@ html body .smp-shell .smp-figure-labels { display: flex; flex-wrap: wrap; gap: 6
 html body .smp-shell .smp-figure-labels li { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 3px 10px 3px 4px; border-radius: 999px; border: 1px solid rgba(13,148,136,.45); background: rgba(13,148,136,.14); color: var(--smp-ink); font-size: 13px; line-height: 1.4; }
 html body .smp-shell.is-ar .smp-figure-labels li { padding: 3px 4px 3px 10px; }
 html body .smp-shell .smp-figure-pin { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #0D9488; color: #ffffff; font-size: 12px; font-weight: 800; flex: 0 0 auto; }
+
+/* Palette trial, second pass: components that hard-coded the old black/cyan
+   values now read the same variables, so light and dark both stay on-palette. */
+html body .smp-shell .smp-btn-cyan, html body .smp-shell .smp-lang-btn.is-on { color: #FFFFFF !important; }
+html body .smp-shell .smp-bar { background: var(--smp-bg) !important; border-bottom: 1px solid var(--smp-line) !important; }
+html body .smp-shell .smp-lang, html body .smp-shell .smp-note, html body .smp-shell .smp-contents-row,
+html body .smp-shell .smp-done, html body .smp-shell .smp-end, html body .smp-shell .smp-next,
+html body .smp-shell .smp-mark, html body .smp-shell .smp-concept, html body .smp-shell .smp-check,
+html body .smp-shell .smp-card-face.is-flipped, html body .smp-shell .smp-more-btn {
+    background: var(--smp-card) !important; border-color: var(--smp-line) !important; color: var(--smp-ink) !important;
+}
+html body .smp-shell .smp-table th { background: var(--smp-hl) !important; color: var(--smp-teal) !important; }
+html body .smp-shell .smp-table tbody tr:nth-child(even) td, html body .smp-shell .smp-row:nth-child(even) { background: var(--smp-bg) !important; }
+html body .smp-shell .smp-tool.is-on, html body .smp-shell .smp-more-btn.is-on,
+html body .smp-shell .smp-done.is-on, html body .smp-shell .smp-concept-end.is-on {
+    background: var(--smp-hl) !important; border-color: var(--smp-teal) !important; color: var(--smp-teal) !important;
+}
+html body .smp-shell .smp-progress i { background: var(--smp-green) !important; }
+html body .smp-shell .smp-row-term, html body .smp-shell .smp-contents-m, html body .smp-shell .smp-check-tag,
+html body .smp-shell .smp-check-back, html body .smp-shell .smp-next-a, html body .smp-shell .smp-takeaways b,
+html body .smp-shell .smp-map4-n, html body .smp-shell .smp-term-t, html body .smp-shell .smp-cards-n,
+html body .smp-shell .smp-card-term, html body .smp-shell .smp-mark-jump, html body .smp-shell .smp-atlas-t,
+html body .smp-shell .smp-bar-pct, html body .smp-shell .smp-concept-term, html body .smp-shell .smp-bento > li b,
+html body .smp-shell .smp-path-n, html body .smp-shell .smp-table-hint { color: var(--smp-teal) !important; }
+html body .smp-shell .smp-takeaways li { border-inline-start-color: var(--smp-teal) !important; }
+html body .smp-shell .smp-concept-range { accent-color: var(--smp-teal) !important; }
+html body .smp-shell .smp-mark-note { background: var(--smp-bg) !important; border-color: var(--smp-line) !important; color: var(--smp-ink) !important; }
+html body .smp-shell .smp-atlas-media { background: var(--smp-card) !important; }
+html body .smp-shell .smp-micro-opt.is-right { border-color: var(--smp-green) !important; background: rgba(16, 185, 129, .12) !important; color: var(--smp-ink) !important; }
