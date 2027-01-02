@@ -511,7 +511,11 @@ const SampleChapter = () => {
                         {rest.map((block) => {
                             if (block.kind === 'table' && block.rows?.length) {
                                 const [head, ...rows] = block.rows;
-                                return <div className="smp-table-block" key={block.key}>
+                                /* v4 item 2: a three-column table is a straight comparison - one label and
+                                   two sides - so on a phone it reads as two capsules per row instead of a
+                                   squeezed table. The real table still returns from 760 up. */
+                                const caps = (block.rows?.[0]?.length ?? 0) === 3;
+                                return <div className={`smp-table-block${caps ? ' is-caps' : ''}`} key={block.key}>
                                     {!arabic && <p className="smp-table-note">Comparison table — the labels are Arabic, the terms are the Latin you are asked for.</p>}
                                     <p className="smp-table-hint">{arabic ? 'الجدول أوسع من الشاشة — اسحبه جانبيًا عشان تشوف باقي الأعمدة.' : 'This table is wider than the screen — swipe it sideways to see the rest of the columns.'}</p>
                                     <div className="smp-table-frame">
@@ -526,6 +530,17 @@ const SampleChapter = () => {
                                         slices Arabic words in half, which is unreadable rather than
                                         scrollable. Below 760 the same rows are stacked: the Latin term
                                         heads the block, its Arabic labels sit under it label over value. */}
+                                    {caps && <div className="smp-caps">
+                                        {rows.map((row, r) => <div className="smp-cap-row" key={r}>
+                                            <p className="smp-cap-label">{row[0]}</p>
+                                            <div className="smp-cap-pair">
+                                                {[1, 2].map((c) => <div className="smp-capsule" key={c}>
+                                                    <span className="smp-capsule-h">{head[c] ?? ''}</span>
+                                                    <span className="smp-capsule-v">{row[c] ?? ''}</span>
+                                                </div>)}
+                                            </div>
+                                        </div>)}
+                                    </div>}
                                     <div className="smp-rows">
                                         {rows.map((row, r) => <div className="smp-row" key={r}>
                                             <p className="smp-row-term" dir="ltr">{row[0]}</p>
