@@ -55,9 +55,25 @@ import { loadChapters, loadChapterText, loadAll, loadSubject, allLoaded, allChap
 (() => {
     try {
         if (!location.search.includes('smp-trace')) return;
-        const w = window as unknown as { __smpTrace?: [string, number][] };
+        const w = window as unknown as { __smpTrace?: [string, number, number?][] };
         w.__smpTrace = w.__smpTrace || [];
-        w.__smpTrace.push(['app-module', Math.round(performance.now())]);
+        const trace = w.__smpTrace;
+        trace.push(['app-module', Math.round(performance.now())]);
+        /* JS timestamps say when code ran, not when the reader saw anything. Long tasks and frames
+           are what show the gap between a commit and the frame that displayed it. */
+        try {
+            new PerformanceObserver((list) => {
+                for (const entry of list.getEntries()) trace.push(['longtask', Math.round(entry.startTime), Math.round(entry.duration)]);
+            }).observe({ entryTypes: ['longtask'] });
+        } catch { /* the browser has no longtask observer */ }
+        const frame = () => {
+            requestAnimationFrame((t) => {
+                trace.push(['frame', Math.round(t)]);
+                if (document.querySelector('.smp-card')) return;
+                frame();
+            });
+        };
+        frame();
     } catch { /* nothing to trace */ }
 })();
 const SampleChapter = React.lazy(() => import('./sample'));
