@@ -50,6 +50,16 @@ import { loadChapters, loadChapterText, loadAll, loadSubject, allLoaded, allChap
 /* The sample chapter lives at its own address and renders through its own file, so no other route
    and no other chapter can be affected by it. It loads on demand: the component plus the quiz map
    only it reads were 73 KB of the bundle every chapter page downloaded and never used. */
+/* The trace array exists only when the page is opened with ?smp-trace; it is created here so the
+   very first mount can write to it. */
+(() => {
+    try {
+        if (!location.search.includes('smp-trace')) return;
+        const w = window as unknown as { __smpTrace?: [string, number][] };
+        w.__smpTrace = w.__smpTrace || [];
+        w.__smpTrace.push(['app-module', Math.round(performance.now())]);
+    } catch { /* nothing to trace */ }
+})();
 const SampleChapter = React.lazy(() => import('./sample'));
 
 /* One state at a time, in one direction. Suspense showed the loading state for a tenth of a second
