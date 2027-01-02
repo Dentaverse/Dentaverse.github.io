@@ -72,11 +72,23 @@ jobs:
           rsync -a --exclude '.git' --exclude 'vm[0-9a-z]*' /tmp/site2/ .
           rsync -a "/tmp/site2/$STAMP" .
           cp -f /tmp/site2/BUILD.txt BUILD.txt
-          # keep the last ten published bundles: a reader with the page already open is pointing at
-          # the versioned bundle it loaded, and an old bundle is the only way to bisect a regression
-          for d in $(ls -d vm* 2>/dev/null | sort -V | head -n -10); do
-            [ "$d" = "$STAMP" ] || rm -rf "$d"
+          # Keep the new bundle, the one the site is serving now, and one older bundle to roll back
+          # to. Ten bundles of 149MB each pushed the published tree to 1.83GB, over the 1GB Pages
+          # limit, and Pages stopped building for six hours while the site silently stayed old.
+          # The live bundle is never pruned: a reader with the page open is pointing at it.
+          LIVE=$(head -1 BUILD.txt 2>/dev/null || true)
+          KEEP="$STAMP $LIVE"
+          for d in $(ls -d vm* 2>/dev/null | sort -V -r); do
+            [ "$d" = "$STAMP" ] && continue
+            [ "$d" = "$LIVE" ] && continue
+            KEEP="$KEEP $d"
+            break
           done
+          for d in $(ls -d vm* 2>/dev/null | sort -V); do
+            case " $KEEP " in *" $d "*) continue;; esac
+            rm -rf "$d"
+          done
+          echo "kept: $KEEP"
           ls -d vm*
           git add -A
           git commit -q -m "publish $STAMP (automatic build from build/)"
