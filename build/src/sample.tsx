@@ -220,6 +220,52 @@ const SampleSubject = () => {
     </div>;
 };
 
+
+/* Splitting the long blocks is done in two passes over the whole chapter: every measurement first,
+   then every change. Done per block it forced a layout for each of the 179 blocks on mount, which is
+   the kind of work that turns into seconds on a phone. */
+const splitLongBlocks = (root: HTMLElement) => {
+    const hosts = Array.from(root.querySelectorAll<HTMLElement>('.smp-split'));
+    const plans: { host: HTMLElement; groups: HTMLElement[][] }[] = [];
+    for (const host of hosts) {
+        const spans = Array.from(host.querySelectorAll<HTMLElement>('span.smp-sent'));
+        if (spans.length < 2) { host.dataset.single = '1'; continue; }
+        const style = getComputedStyle(host);
+        const computedLine = parseFloat(style.lineHeight);
+        const lineHeight = !isNaN(computedLine) ? computedLine : (parseFloat(style.fontSize) || 15) * 1.6;
+        const rects = spans.map((span) => span.getBoundingClientRect());
+        const groups: HTMLElement[][] = [];
+        let current: HTMLElement[] = [];
+        let startTop: number | null = null;
+        spans.forEach((span, i) => {
+            const box = rects[i];
+            const top = startTop ?? box.top;
+            const lines = Math.round((box.bottom - top) / lineHeight);
+            if (current.length && lines > 3) {
+                groups.push(current);
+                current = [span];
+                startTop = box.top;
+            } else {
+                if (!current.length) startTop = box.top;
+                current.push(span);
+            }
+        });
+        if (current.length) groups.push(current);
+        if (groups.length < 2) { host.dataset.single = '1'; continue; }
+        plans.push({ host, groups });
+    }
+    for (const plan of plans) {
+        plan.host.dataset.split = String(plan.groups.length);
+        plan.host.replaceChildren(...plan.groups.map((group) => {
+            const paragraph = document.createElement('p');
+            paragraph.className = 'smp-part';
+            paragraph.dataset.part = '1';
+            for (const span of group) paragraph.appendChild(span);
+            return paragraph;
+        }));
+    }
+};
+
 const SampleChapter = () => {
     const [ar, setAr] = useState<ArChapter | null>(null);
     const [en, setEn] = useState<EnChapter | null>(null);
@@ -494,6 +540,14 @@ const SampleChapter = () => {
         const x = Math.min(Math.max(box.left + box.width / 2, half + 12), window.innerWidth - half - 12);
         setTerm({ entry, x: Math.round(x), y: Math.round(box.bottom) });
     };
+
+    /* One pass, after the chapter is drawn: measure every block, then change every block. */
+    useEffect(() => {
+        const root = rootRef.current;
+        if (!root) return;
+        const id = window.setTimeout(() => splitLongBlocks(root), 0);
+        return () => window.clearTimeout(id);
+    }, [ar, en, summary, scale]);
 
     const jump = (index: number) => {
         setContentsOpen(false);
