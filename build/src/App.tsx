@@ -51,6 +51,26 @@ import { loadChapters, loadChapterText, loadAll, loadSubject, allLoaded, allChap
    and no other chapter can be affected by it. It loads on demand: the component plus the quiz map
    only it reads were 73 KB of the bundle every chapter page downloaded and never used. */
 const SampleChapter = React.lazy(() => import('./sample'));
+
+/* One state at a time, in one direction. Suspense showed the loading state for a tenth of a second
+   and then gave the screen back to the shell while the rest arrived, which reads as a page that
+   reloads itself. This holds the same light panel from the first paint until the module is in hand,
+   then hands over once, and never suspends again because the module is already loaded. */
+const SampleGate = () => {
+    const [Route, setRoute] = React.useState<React.ComponentType | null>(null);
+    React.useEffect(() => {
+        let live = true;
+        import('./sample').then((mod) => { if (live) setRoute(() => mod.default); }).catch(() => { if (live) setRoute(null); });
+        return () => { live = false; };
+    }, []);
+    if (!Route) {
+        return <div className="smp-boot" dir="rtl"><div className="smp-boot-in">
+            <p className="smp-boot-name">Dentaverse Library · Dr. Abdullah El-Sebaey</p>
+            <p className="smp-boot-line">بنجهّز الشابتر…</p>
+        </div></div>;
+    }
+    return <Route />;
+};
 import { titleForPath } from './titles';
 import { recordAttempt } from './attempts';
 import { chapterEnLoaders } from './content/chapter-loaders';
@@ -7568,7 +7588,7 @@ export function App() {
             <Route path="/plan/*" element={<Plan />} />
             <Route path="/progress/*" element={<ProgressPage />} />
             {/* One chapter in a new visual direction, at its own address, until the owner decides. */}
-            <Route path="/sample/*" element={<React.Suspense fallback={<div className="smp-boot" dir="rtl"><div className="smp-boot-in"><p className="smp-boot-name">Dentaverse Library · Dr. Abdullah El-Sebaey</p><p className="smp-boot-line">بنجهّز الشابتر…</p></div></div>}><SampleChapter /></React.Suspense>} />
+            <Route path="/sample/*" element={<SampleGate />} />
             <Route path="/homework/*" element={<WaitsForLibrary><HomeworkPage /></WaitsForLibrary>} />
         </RoutesAt>
         <SiteFooter />
