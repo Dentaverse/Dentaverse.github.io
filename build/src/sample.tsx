@@ -16,7 +16,7 @@ import { ensureFiguresFor } from './content/lazy';
 
 type ArBlock = { t?: string; x?: string; rows?: string[][] };
 type ArSection = { ar: string; blocks: ArBlock[] };
-type ArChapter = { titleAr: string; titleEn?: string; sections: ArSection[]; figures?: ArFigure[]; sources?: { title: string; url: string }[] };
+type ArChapter = { titleAr: string; titleEn?: string; sections: ArSection[]; figures?: ArFigure[]; sources?: { title: string; url: string }[]; terms?: { ar: string; en: string }[] };
 type ArFigure = { url: string; urlEn?: string; caption: string; credit?: string; section?: number; labels?: { ar: string; en: string }[] };
 type EnBlock = { type?: string; text?: string };
 type EnSection = { headingEn: string; blocks: EnBlock[]; arabic?: ArSection };
@@ -24,6 +24,8 @@ type EnChapter = { titleEn: string; sections: EnSection[] };
 
 const SUBJECT = 'anatomy';
 const CHAPTER = 'anatomy-ch05';
+const CHAPTER_NO = 5;
+type GlossaryEntry = { ar?: string; en?: string; definition?: string; definitionEn?: string; chapters?: number[] };
 const LANG_KEY = 'dv-sample-lang';
 
 /* The section kinds the sample draws differently. Everything else falls through to a paragraph. */
@@ -35,19 +37,49 @@ const NOTE_KINDS = new Set(['more', 'note']);
 /* Reading time for a section, from the words it actually carries. */
 const minutesOf = (text: string) => Math.max(1, Math.round((text || '').split(/\s+/).filter(Boolean).length / 200));
 
-const rich = (text: string) => {
+/* v4 item 3: the highlighter marks the chapter's own terms - the `terms` list the chapter record
+   carries - and nothing else. Bolding is the writer's habit; the term list is the content's own
+   definition of a key term, and it is the same list the term popover reads, so the two agree. */
+const escapeTerm = (term: string) => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const termRegex = (terms: string[] | undefined): RegExp | null => {
+    const clean = (terms || [])
+        .map((term) => (term || '').trim())
+        .filter((term) => term.length > 1)
+        .sort((a, b) => b.length - a.length);
+    if (!clean.length) return null;
+    const branches = clean.map((term) => {
+        const body = escapeTerm(term);
+        /* a Latin term matches as a word, so "os" cannot light up inside "osteoclast" */
+        return /^[A-Za-z][A-Za-z \-']*$/.test(term) ? `(?<![A-Za-z])${body}(?![A-Za-z])` : body;
+    });
+    try { return new RegExp(`(${branches.join('|')})`, 'g'); } catch { return null; }
+};
+
+const rich = (text: string, terms: RegExp | null) => {
     const parts: (string | JSX.Element)[] = [];
+    const pushPlain = (chunk: string) => {
+        if (!chunk) return;
+        if (!terms) { parts.push(chunk); return; }
+        terms.lastIndex = 0;
+        let at = 0;
+        let hit: RegExpExecArray | null;
+        while ((hit = terms.exec(chunk)) !== null) {
+            if (hit[0].length === 0) break;
+            if (hit.index > at) parts.push(chunk.slice(at, hit.index));
+            parts.push(<mark className="smp-hl" key={`m${parts.length}`}>{hit[1] ?? hit[0]}</mark>);
+            at = hit.index + hit[0].length;
+        }
+        if (at < chunk.length) parts.push(chunk.slice(at));
+    };
     const marks = /\*\*(.+?)\*\*/g;
     let last = 0;
     let match: RegExpExecArray | null;
     while ((match = marks.exec(text)) !== null) {
-        if (match.index > last) parts.push(text.slice(last, match.index));
-        /* v4 item 3: the chapter already marks its key terms with **bold**, so the highlighter rides on
-           those marks instead of guessing which words matter. */
-        parts.push(<strong className="smp-hl" key={match.index}>{match[1]}</strong>);
+        pushPlain(text.slice(last, match.index));
+        parts.push(<strong key={match.index}>{match[1]}</strong>);
         last = match.index + match[0].length;
     }
-    if (last < text.length) parts.push(text.slice(last));
+    pushPlain(text.slice(last));
     return parts.length ? parts : text;
 };
 
@@ -65,11 +97,21 @@ const SampleChapter = () => {
     /* The chapter's captions are written in Arabic; the library keeps an English caption for every
        figure beside them, so the English reading uses that instead of an Arabic line under the image. */
     const [enCaptions, setEnCaptions] = useState<Record<string, string>>({});
+    /* The glossary entries carry the chapters each term belongs to, which is what lets the sample
+       highlight this chapter's terms rather than every bold phrase on the page. */
+    const [glossary, setGlossary] = useState<GlossaryEntry[] | null>(null);
     useEffect(() => {
         let live = true;
         import('./content/figure-captions-en.json')
             .then((mod) => { if (live) setEnCaptions(((mod as { default?: unknown }).default ?? mod) as Record<string, string>); })
             .catch(() => { /* a chapter with no English captions keeps its own */ });
+        return () => { live = false; };
+    }, []);
+    useEffect(() => {
+        let live = true;
+        import('./content/anatomy-glossary.json')
+            .then((mod) => { if (live) setGlossary(((mod as { default?: unknown }).default ?? mod) as GlossaryEntry[]); })
+            .catch(() => { /* a chapter with no glossary simply carries no highlights */ });
         return () => { live = false; };
     }, []);
     useEffect(() => {
@@ -221,6 +263,20 @@ const SampleChapter = () => {
 
     const figures = ar?.figures ?? [];
     const arabic = lang === 'ar';
+    /* v4 item 3: the highlighter marks the subject glossary's entries for this chapter, and nothing
+       else. The glossary is the content's own definition of a key term, and it is the same list the
+       term popover reads, so the highlight and the popover cannot disagree. The Arabic reading also
+       prints the Latin term beside each Arabic one, so both forms are marked there. */
+    const termsRe = useMemo(() => {
+        const words: string[] = [];
+        for (const entry of glossary || []) {
+            if (!(entry.chapters || []).includes(CHAPTER_NO)) continue;
+            if (arabic) { if (entry.ar) words.push(entry.ar); if (entry.en) words.push(entry.en); }
+            else if (entry.en) words.push(entry.en);
+        }
+        return termRegex(words);
+    }, [glossary, arabic]);
+    const hi = (text: string) => rich(text, termsRe);
     const dir = arabic ? 'rtl' : 'ltr';
     const title = arabic ? (ar?.titleAr ?? 'الشابتر') : (en?.titleEn ?? ar?.titleEn ?? 'Chapter');
     const otherTitle = arabic ? (en?.titleEn ?? '') : (ar?.titleAr ?? '');
@@ -339,7 +395,7 @@ const SampleChapter = () => {
                         <h2 className="smp-h">{heading}</h2>
                     </div>
                     <div className="smp-body">
-                        {lead && <p className="smp-lead">{rich(lead.text)}</p>}
+                        {lead && <p className="smp-lead">{hi(lead.text)}</p>}
                         {rest.map((block) => {
                             if (block.kind === 'table' && block.rows?.length) {
                                 const [head, ...rows] = block.rows;
@@ -373,13 +429,13 @@ const SampleChapter = () => {
                             }
                             if (KEY_KINDS.has(block.kind)) return <p className="smp-key" key={block.key}>
                                 <span className="smp-key-label">{arabic ? 'في سطر' : 'In one line'}</span>
-                                {rich(block.text)}
+                                {hi(block.text)}
                             </p>;
-                            if (NOTE_KINDS.has(block.kind)) return <p className="smp-note" key={block.key}>{rich(block.text)}</p>;
-                            if (block.kind === 'ul' || block.kind === 'bullet' || block.kind === 'li') return <p className="smp-point" key={block.key}>{rich(block.text)}</p>;
-                            if (block.kind === 'h') return <h3 className="smp-sub" key={block.key}>{rich(block.text)}</h3>;
+                            if (NOTE_KINDS.has(block.kind)) return <p className="smp-note" key={block.key}>{hi(block.text)}</p>;
+                            if (block.kind === 'ul' || block.kind === 'bullet' || block.kind === 'li') return <p className="smp-point" key={block.key}>{hi(block.text)}</p>;
+                            if (block.kind === 'h') return <h3 className="smp-sub" key={block.key}>{hi(block.text)}</h3>;
                             if (block.kind === 'mindmap') return null;
-                            return <p className="smp-p" key={block.key}>{rich(block.text)}</p>;
+                            return <p className="smp-p" key={block.key}>{hi(block.text)}</p>;
                         })}
                         {figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
                             <div className="smp-figure-media">
@@ -397,7 +453,7 @@ const SampleChapter = () => {
                                 <span className="smp-check-tag">{arabic ? 'تذكّر سريع' : 'Quick recall'}</span>
                                 <span className="smp-check-q">{arabic ? 'قبل ما تفتح: إيه الفكرة اللي القسم ده بيوصلها؟' : 'Before you open it: what is the idea this section lands on?'}</span>
                             </summary>
-                            <p className="smp-check-a">{rich(keyLine(section.index))}</p>
+                            <p className="smp-check-a">{hi(keyLine(section.index))}</p>
                             <button type="button" className="smp-check-back" onClick={() => jump(section.index)}>{arabic ? 'ارجع للفقرة اللي فيها الإجابة' : 'Back to the paragraph that answers it'}</button>
                         </details>
                     </div>}
@@ -416,7 +472,7 @@ const SampleChapter = () => {
             <ul className="smp-takeaways">
                 {sections.slice(-3).map((section) => <li key={section.index}>
                     <b>{arabic ? section.headingAr : section.headingEn}</b>
-                    <span>{rich(keyLine(section.index) || (arabic ? '' : ''))}</span>
+                    <span>{hi(keyLine(section.index) || (arabic ? '' : ''))}</span>
                 </li>)}
             </ul>
             <button type="button" className="smp-btn smp-btn-cyan" onClick={() => setDone(Object.fromEntries(sections.map((x) => [x.index, true])))}>
