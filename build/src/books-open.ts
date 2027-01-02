@@ -210,18 +210,16 @@ export const openBooks: OpenBook[] = [
     },
     {
         subject: 'هيستولوجي',
-        title: 'Histology Atlas: Basic Mammalian Tissue Types (BIOL 105)',
-        author: 'Joshua Barnes, Daniel J. Yakubov, et al.',
-        publisher: 'CUNY Academic Works (Queens College)',
-        licence: 'CC BY-NC 4.0',
-        licenceUrl: 'https://creativecommons.org/licenses/by-nc/4.0/',
-        bookPageUrl: 'https://academicworks.cuny.edu/qc_oers/22/',
-        // the direct PDF link is aborted by the host even in a real browser, so the button
-        // goes to the record page, which loads and carries the download link itself
-        downloadUrl: 'https://academicworks.cuny.edu/qc_oers/22/',
-        downloadIsPage: true,
-        sizeMb: 8.66,
-        note: 'أطلس صور للأنسجة الأساسية، أسرع حاجة تراجع منها قبل الامتحان العملي.',
+        title: 'Atlas and Epitome of Human Histology and Microscopic Anatomy',
+        author: 'Johannes Sobotta · authorized translation by Gotthelf Carl Huber',
+        publisher: 'W. B. Saunders, 1903 — scan by Cornell University Library',
+        licence: 'Public domain',
+        licenceUrl: 'https://archive.org/details/cu31924001036429',
+        bookPageUrl: 'https://archive.org/details/cu31924001036429',
+        // the file itself, checked: 200, application/pdf, 15.4 MB, 476 pages
+        downloadUrl: 'https://archive.org/download/cu31924001036429/cu31924001036429.pdf',
+        sizeMb: 15.39,
+        note: 'أطلس أنسجة قديم (1903) بس لوحاته أصلية وواضحة، والـ PDF بينزل مباشرة من أرشيف الإنترنت. مش بديل حديث، بس الملف شغال ومفتوح.',
         primary: false,
     },
     {
