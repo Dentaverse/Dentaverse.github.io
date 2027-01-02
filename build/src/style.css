@@ -6339,3 +6339,33 @@ html body .smp-shell .smp-concept-range { accent-color: var(--smp-teal) !importa
 html body .smp-shell .smp-mark-note { background: var(--smp-bg) !important; border-color: var(--smp-line) !important; color: var(--smp-ink) !important; }
 html body .smp-shell .smp-atlas-media { background: var(--smp-card) !important; }
 html body .smp-shell .smp-micro-opt.is-right { border-color: var(--smp-green) !important; background: rgba(16, 185, 129, .12) !important; color: var(--smp-ink) !important; }
+
+/* Founder pass (2 Jan 2027), /sample only: الزتونة exam-tip box, visible night toggle,
+   lecture figures inside their concept card. Palette values are the owner's exact ones. */
+html body .smp-shell .smp-key {
+    background: var(--smp-amber-bg) !important;
+    border: 1px solid var(--smp-amber) !important;
+    border-inline-start: 5px solid var(--smp-amber) !important;
+    border-radius: 14px !important;
+    color: var(--smp-ink) !important;
+    padding: 14px 16px !important;
+}
+html body .smp-shell .smp-key-label {
+    color: var(--smp-amber) !important;
+    font-weight: 800 !important;
+    letter-spacing: .02em;
+}
+html body .smp-shell .smp-tool-theme { min-width: 52px; min-height: 44px; font-weight: 700; }
+html body .smp-shell .smp-lecture { margin: 14px 0 6px; }
+html body .smp-shell .smp-lecture img {
+    width: 100%; max-height: 520px; object-fit: contain;
+    background: #FFFFFF; border: 1px solid var(--smp-line); border-radius: 16px;
+}
+html body .smp-shell .smp-card {
+    background: var(--smp-card) !important;
+    border: 1px solid var(--smp-line) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, .06) !important;
+}
+html body .smp-shell .smp-lead { font-size: calc(16px * var(--smp-scale, 1)); line-height: 1.65; }
+html body .smp-shell .smp-p, html body .smp-shell .smp-point { font-size: calc(15.5px * var(--smp-scale, 1)); line-height: 1.65; }

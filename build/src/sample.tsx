@@ -14,6 +14,7 @@ import { chapterTextLoaders, chapterEnLoaders } from './content/chapter-loaders'
 import { figureInline } from './content/figures-inline';
 import routesData from './content/routes.json';
 import { ensureFiguresFor } from './content/lazy';
+import { longBone, boneFunctions } from './sample-lecture';
 
 type ArBlock = { t?: string; x?: string; rows?: string[][] };
 type ArSection = { ar: string; blocks: ArBlock[] };
@@ -49,6 +50,14 @@ const LANG_KEY = 'dv-sample-lang';
 /* The section kinds the sample draws differently. Everything else falls through to a paragraph. */
 const KEY_KINDS = new Set(['sum', 'key_sentence']);
 const NOTE_KINDS = new Set(['more', 'note']);
+
+/* Founder pass (2 Jan 2027): the owner's own lecture figures, inside the concept card they
+   explain - functions beside Functions (section 1), the long bone beside Structure (section 3).
+   Sample only; nothing here generalises to the other chapters. */
+const LECTURE_FIGURES: Record<number, { src: string; en: string; ar: string }> = {
+    1: { src: boneFunctions, en: 'From your lecture: what the skeleton does - protection, fat and mineral storage, blood-cell production, movement and support.', ar: 'من محاضرتك: وظائف الهيكل العظمي - حماية، تخزين دهون ومعادن، تكوين خلايا الدم، حركة ودعم.' },
+    3: { src: longBone, en: 'From your lecture: a long bone - epiphysis at each end, diaphysis (shaft) between, epiphyseal plate, marrow cavity, compact and cancellous bone.', ar: 'من محاضرتك: العظم الطويل - مشاشة في كل طرف، وجسم العظم في النص، وصفيحة النمو، وتجويف النخاع، والعظم المضغوط والإسفنجي.' },
+};
 
 /* The chapter text carries the writer's **bold** marks, the way the library's own renderers expect.
    Printing them raw put a row of asterisks in the middle of a sentence, so they become bold here. */
@@ -371,6 +380,12 @@ const SampleChapter = () => {
     /* The bar carries the title, the text size and the language. Everything else lives behind one
        control: six or seven buttons in one strip on a 320 screen is furniture, not a reading tool. */
     const [toolsOpen, setToolsOpen] = useState(false);
+    const [dark, setDark] = useState(() => { try { return document.documentElement.getAttribute('data-theme') === 'dark'; } catch { return false; } });
+    const toggleDark = () => setDark((on) => {
+        const next = !on;
+        try { document.documentElement.setAttribute('data-theme', next ? 'dark' : 'light'); window.localStorage.setItem('dv-theme', next ? 'dark' : 'light'); } catch { /* private mode */ }
+        return next;
+    });
     const [openSection, setOpenSection] = useState<number | null>(0);
     /* one answer per section's inline question, kept for the visit */
     const [picked, setPicked] = useState<Record<number, number>>({});
@@ -691,6 +706,7 @@ const SampleChapter = () => {
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.max(0.9, +(v - 0.1).toFixed(2)))} title={arabic ? 'تصغير الخط' : 'Smaller text'} aria-label={arabic ? 'تصغير الخط' : 'Smaller text'}>A−</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.min(1.4, +(v + 0.1).toFixed(2)))} title={arabic ? 'تكبير الخط' : 'Larger text'} aria-label={arabic ? 'تكبير الخط' : 'Larger text'}>A+</button>
                 <button type="button" className={`smp-tool smp-tool-more${toolsOpen ? ' is-on' : ''}`} aria-expanded={toolsOpen} aria-controls="smp-bar-more" onClick={() => setToolsOpen((open) => !open)} title={arabic ? 'أدوات القراءة' : 'Reading tools'} aria-label={arabic ? 'أدوات القراءة' : 'Reading tools'}>⋯</button>
+                <button type="button" className={`smp-tool smp-tool-theme${dark ? ' is-on' : ''}`} aria-pressed={dark} onClick={toggleDark} title={arabic ? 'الوضع الليلي' : 'Night mode'} aria-label={arabic ? 'الوضع الليلي' : 'Night mode'}>{dark ? (arabic ? 'نهاري' : 'Day') : (arabic ? 'ليلي' : 'Night')}</button>
                 <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
                     <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
                     <button type="button" className={`smp-lang-btn${arabic ? ' is-on' : ''}`} onClick={() => chooseLang('ar')} aria-pressed={arabic}>ع</button>
@@ -772,6 +788,12 @@ const SampleChapter = () => {
                         {/* Inline annotated visuals: the lecture figure sits inside the concept card,
                             right after the paragraph it explains - never grouped at the chapter end.
                             Labels from the chapter data ride on the figure as numbered teal pins. */}
+                        {!summary && LECTURE_FIGURES[section.index] && <figure className="smp-figure smp-lecture">
+                            <div className="smp-figure-media">
+                                <img src={LECTURE_FIGURES[section.index].src} alt={arabic ? LECTURE_FIGURES[section.index].ar : LECTURE_FIGURES[section.index].en} loading="lazy" />
+                                <figcaption className="smp-figure-text"><p>{arabic ? LECTURE_FIGURES[section.index].ar : LECTURE_FIGURES[section.index].en}</p></figcaption>
+                            </div>
+                        </figure>}
                         {!summary && figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
                             <div className="smp-figure-media">
                                 <img src={figureInline[figure.url] ?? ''} alt={arabic ? figure.caption : (enCaptions[figure.url] ?? '')} loading="lazy" />
@@ -835,7 +857,7 @@ const SampleChapter = () => {
                                 </div>;
                             }
                             if (KEY_KINDS.has(block.kind)) return <p className="smp-key" key={block.key}>
-                                <span className="smp-key-label">{arabic ? 'في سطر' : 'In one line'}</span>
+                                <span className="smp-key-label">{arabic ? 'الزتونة' : 'Exam Tip · الزتونة'}</span>
                                 {hi(block.text)}
                             </p>;
                             if (NOTE_KINDS.has(block.kind)) return <p className="smp-note" key={block.key}>{hi(block.text)}</p>;
