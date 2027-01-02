@@ -14,7 +14,6 @@ import { chapterTextLoaders, chapterEnLoaders } from './content/chapter-loaders'
 import { figureInline } from './content/figures-inline';
 import routesData from './content/routes.json';
 import { ensureFiguresFor } from './content/lazy';
-import { longBone, boneFunctions } from './sample-lecture';
 
 type ArBlock = { t?: string; x?: string; rows?: string[][] };
 type ArSection = { ar: string; blocks: ArBlock[] };
@@ -51,13 +50,6 @@ const LANG_KEY = 'dv-sample-lang';
 const KEY_KINDS = new Set(['sum', 'key_sentence']);
 const NOTE_KINDS = new Set(['more', 'note']);
 
-/* Founder pass (2 Jan 2027): the owner's own lecture figures, inside the concept card they
-   explain - functions beside Functions (section 1), the long bone beside Structure (section 3).
-   Sample only; nothing here generalises to the other chapters. */
-const LECTURE_FIGURES: Record<number, { src: string; en: string; ar: string }> = {
-    1: { src: boneFunctions, en: 'From your lecture: what the skeleton does - protection, fat and mineral storage, blood-cell production, movement and support.', ar: 'من محاضرتك: وظائف الهيكل العظمي - حماية، تخزين دهون ومعادن، تكوين خلايا الدم، حركة ودعم.' },
-    3: { src: longBone, en: 'From your lecture: a long bone - epiphysis at each end, diaphysis (shaft) between, epiphyseal plate, marrow cavity, compact and cancellous bone.', ar: 'من محاضرتك: العظم الطويل - مشاشة في كل طرف، وجسم العظم في النص، وصفيحة النمو، وتجويف النخاع، والعظم المضغوط والإسفنجي.' },
-};
 
 /* The chapter text carries the writer's **bold** marks, the way the library's own renderers expect.
    Printing them raw put a row of asterisks in the middle of a sentence, so they become bold here. */
@@ -785,15 +777,6 @@ const SampleChapter = () => {
                     </div>
                     {!folded && <div className="smp-body">
                         {lead && <p className="smp-lead">{hi(lead.text)}</p>}
-                        {/* Inline annotated visuals: the lecture figure sits inside the concept card,
-                            right after the paragraph it explains - never grouped at the chapter end.
-                            Labels from the chapter data ride on the figure as numbered teal pins. */}
-                        {!summary && LECTURE_FIGURES[section.index] && <figure className="smp-figure smp-lecture">
-                            <div className="smp-figure-media">
-                                <img src={LECTURE_FIGURES[section.index].src} alt={arabic ? LECTURE_FIGURES[section.index].ar : LECTURE_FIGURES[section.index].en} loading="lazy" />
-                                <figcaption className="smp-figure-text"><p>{arabic ? LECTURE_FIGURES[section.index].ar : LECTURE_FIGURES[section.index].en}</p></figcaption>
-                            </div>
-                        </figure>}
                         {!summary && figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
                             <div className="smp-figure-media">
                                 <img src={figureInline[figure.url] ?? ''} alt={arabic ? figure.caption : (enCaptions[figure.url] ?? '')} loading="lazy" />
