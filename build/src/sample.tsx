@@ -100,6 +100,58 @@ const rich = (text: string, terms: RegExp | null) => {
     return parts.length ? parts : text;
 };
 
+
+/* v4 item 1: a block that runs past three lines is split where the writer already ended a sentence.
+   Every word is kept, nothing is reworded, and no ellipsis appears: this is layout, not an edit.
+   A single sentence longer than three lines stays whole - splitting it would mean breaking it
+   somewhere the writer did not, which is worse than a long block - and it is counted separately. */
+const SENTENCE = /[^.!?؟؛\n]+[.!?؟؛]*\s*/g;
+const LongBlock = ({ text, hi, className, kind }: { text: string; hi: (t: string) => React.ReactNode; className: string; kind: string }) => {
+    const hostRef = useRef<HTMLDivElement | null>(null);
+    const sentences = (text.match(SENTENCE) || [text]).map((sentence) => sentence.trim()).filter(Boolean);
+    useEffect(() => {
+        const host = hostRef.current;
+        if (!host) return;
+        const spans = Array.from(host.querySelectorAll<HTMLElement>('span.smp-sent'));
+        if (spans.length < 2) { host.dataset.single = '1'; return; }
+        const firstBox = spans[0].getBoundingClientRect();
+        const lineHeight = firstBox.height > 4 ? firstBox.height : 22;
+        const groups: HTMLElement[][] = [];
+        let current: HTMLElement[] = [];
+        let startTop: number | null = null;
+        for (const span of spans) {
+            const box = span.getBoundingClientRect();
+            const top = startTop ?? box.top;
+            const lines = Math.round((box.bottom - top) / lineHeight);
+            /* the span that would push the group past three lines starts the next block, unless it is
+               the first span of the group - then it is one long sentence and it stays whole */
+            if (current.length && lines > 3) {
+                groups.push(current);
+                current = [span];
+                startTop = box.top;
+            } else {
+                if (!current.length) startTop = box.top;
+                current.push(span);
+            }
+        }
+        if (current.length) groups.push(current);
+        if (groups.length < 2) { host.dataset.single = '1'; return; }
+        host.dataset.split = String(groups.length);
+        const paragraphs: HTMLElement[] = [];
+        for (const group of groups) {
+            const paragraph = document.createElement('p');
+            paragraph.className = className;
+            paragraph.dataset.part = '1';
+            for (const span of group) paragraph.appendChild(span);
+            paragraphs.push(paragraph);
+        }
+        host.replaceChildren(...paragraphs);
+    }, [text, className]);
+    return <div className="smp-split" data-kind={kind} ref={hostRef}>
+        {sentences.map((sentence, i) => <span className="smp-sent" key={i}>{hi(sentence)} </span>)}
+    </div>;
+};
+
 const SampleChapter = () => {
     const [ar, setAr] = useState<ArChapter | null>(null);
     const [en, setEn] = useState<EnChapter | null>(null);
@@ -559,10 +611,10 @@ const SampleChapter = () => {
                                 {hi(block.text)}
                             </p>;
                             if (NOTE_KINDS.has(block.kind)) return <p className="smp-note" key={block.key}>{hi(block.text)}</p>;
-                            if (block.kind === 'ul' || block.kind === 'bullet' || block.kind === 'li') return <p className="smp-point" key={block.key}>{hi(block.text)}</p>;
+                            if (block.kind === 'ul' || block.kind === 'bullet' || block.kind === 'li') return <LongBlock key={block.key} text={block.text} hi={hi} className="smp-point" kind="point" />;
                             if (block.kind === 'h') return <h3 className="smp-sub" key={block.key}>{hi(block.text)}</h3>;
                             if (block.kind === 'mindmap') return null;
-                            return <p className="smp-p" key={block.key}>{hi(block.text)}</p>;
+                            return <LongBlock key={block.key} text={block.text} hi={hi} className="smp-p" kind="p" />;
                         })}
                         </>}
                         {!summary && figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>

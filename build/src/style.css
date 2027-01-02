@@ -6071,3 +6071,8 @@ html body .smp-shell .smp-capsule-v { font-size: calc(12.5px * var(--smp-scale, 
 @media (max-width: 359px) {
     html body .smp-shell .smp-cap-pair { grid-template-columns: 1fr; }
 }
+
+/* ---- v4 item 1: long blocks split at sentence boundaries ------------------------------------------ */
+html body .smp-shell .smp-split { display: contents; }
+html body .smp-shell .smp-split > p { margin: 0 0 .7em; }
+html body .smp-shell .smp-split > p:last-child { margin-bottom: 0; }
