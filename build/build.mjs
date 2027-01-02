@@ -619,6 +619,10 @@ const jsonLdFor = (route, url) => {
   return null;
 };
 fs.writeFileSync(path.join(outRoot, 'index.html'), page('Dentaverse Library — Dr. Abdullah El-Sebaey', routes[0].description, SITE + '/', { jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Dentaverse Library', alternateName: 'مكتبة دنتافيرس', url: SITE + '/', inLanguage: 'ar', author: { '@type': 'Person', name: AUTHOR } } }));
+/* Reader tools, not pages: a crawler that lands on one sees an empty shell, and an empty shell in an
+   index is worse than a page that is not there. They stay reachable and say what they are (noindex,
+   follow), but they are not advertised in the sitemap. */
+const APP_ONLY = /^\/(grades|progress|homework|today|cards|dashboard)(\/|$)/;
 for (const route of routes) {
   if (route.path === '/') continue;
   const dir = path.join(outRoot, route.path.replace(/^\//, ''));
@@ -659,7 +663,8 @@ for (const route of routes) {
   }
   /* The design sample is not approved yet, so it is noindex, nofollow until the owner accepts the
      design: a search engine must not index an unapproved design under his name. */
-  const sampleRobots = route.path === '/sample' ? { robots: 'noindex, nofollow' } : {};
+  const sampleRobots = route.path === '/sample' ? { robots: 'noindex, nofollow' }
+    : (APP_ONLY.test(route.path) ? { robots: 'noindex, follow' } : {});
   fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), ...sampleRobots, noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
   /* The print views are linked without a trailing slash, and a folder answered that address with a
      301 to the slashed one. A sibling document serves it as it was written, so the saved-PDF link
@@ -696,10 +701,10 @@ const lastmodFor = (routePath) => {
 const sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
   /* Print views and the «quality» alias stay out of the sitemap: each chapter has one address
      that a search engine should see, and the print view points at it. */
-  .concat(routes.filter((route) => !/^\/quality(\/|$)/.test(route.path) && !route.path.startsWith('/print/') && !/^\/sample(\/|$)/.test(route.path)).map((route) => `  <url><loc>${SITE}${route.path === '/' ? '/' : route.path + '/'}</loc><lastmod>${lastmodFor(route.path)}</lastmod></url>`))
+  .concat(routes.filter((route) => !/^\/quality(\/|$)/.test(route.path) && !route.path.startsWith('/print/') && !/^\/sample(\/|$)/.test(route.path) && !APP_ONLY.test(route.path)).map((route) => `  <url><loc>${SITE}${route.path === '/' ? '/' : route.path + '/'}</loc><lastmod>${lastmodFor(route.path)}</lastmod></url>`))
   /* The public static pages are not routes, so they were missing from the sitemap even though
      the site links to them and none of them asks to stay out of the index. */
-  .concat(['/dashboard/', '/apk/'].map((path) => `  <url><loc>${SITE}${path}</loc><lastmod>${buildDate}</lastmod></url>`))
+  .concat(['/apk/'].map((path) => `  <url><loc>${SITE}${path}</loc><lastmod>${buildDate}</lastmod></url>`))
   .concat(['</urlset>', ''])
   .join('\n');
 fs.writeFileSync(path.join(outRoot, 'sitemap.xml'), sitemap);
@@ -806,6 +811,16 @@ if (fs.existsSync(STATIC)) {
       if (after !== before) fs.writeFileSync(full, after);
     }
   };
+  /* /dashboard/ is written outside page(), so its robots line is put in here. */
+  {
+    const dashboardPage = path.join(outRoot, 'dashboard', 'index.html');
+    if (fs.existsSync(dashboardPage)) {
+      const before = fs.readFileSync(dashboardPage, 'utf8');
+      if (before.indexOf('name="robots"') === -1) {
+        fs.writeFileSync(dashboardPage, before.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="robots" content="noindex, follow">'));
+      }
+    }
+  }
   for (const dir of ['coming-soon', 'tools', 'dashboard', 'sponsors']) {
     if (fs.existsSync(path.join(outRoot, dir))) fixAssets(path.join(outRoot, dir));
   }

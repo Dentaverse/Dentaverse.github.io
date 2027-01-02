@@ -12,6 +12,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { chapterTextLoaders, chapterEnLoaders } from './content/chapter-loaders';
 import { figureInline } from './content/figures-inline';
+import routesData from './content/routes.json';
 import { ensureFiguresFor } from './content/lazy';
 
 type ArBlock = { t?: string; x?: string; rows?: string[][] };
@@ -154,6 +155,62 @@ const LongBlock = ({ text, hi, className, kind }: { text: string; hi: (t: string
     }, [text, className]);
     return <div className={`smp-split ${className}`} data-kind={kind} ref={hostRef}>
         {sentences.map((sentence, i) => <span className="smp-sent" key={i}>{hi(sentence)} </span>)}
+    </div>;
+};
+
+
+/* v3's subject page, on the sample route: the subject as a path - every chapter of it in order,
+   what the reader has marked done, and one place to continue from. Times and difficulty are not in
+   the content, so the page shows what it has and says what it does not. */
+const SampleSubject = () => {
+    const chapters = (routesData as { path: string; title: string }[])
+        .filter((route) => /^\/anatomy\/anatomy-ch\d+$/.test(route.path))
+        .sort((a, b) => a.path.localeCompare(b.path));
+    const progressFor = (path: string) => {
+        try {
+            const raw = window.localStorage.getItem(`dv-sample-done-${path.split('/').pop()}`);
+            const marks = raw ? (JSON.parse(raw) as Record<string, boolean>) : {};
+            return Object.values(marks).filter(Boolean).length;
+        } catch { return 0; }
+    };
+    const withProgress = chapters.map((chapter) => ({ ...chapter, done: progressFor(chapter.path) }));
+    const lastTouched = withProgress.filter((chapter) => chapter.done > 0).pop();
+    const next = lastTouched || withProgress[4] || withProgress[0];
+    return <div className="smp-shell is-ar" dir="rtl">
+        <header className="smp-hero">
+            <div className="smp-hero-glow" aria-hidden="true" />
+            <div className="smp-hero-inner">
+                <p className="smp-kicker">نموذج تصميم · صفحة المادة</p>
+                <h1 className="smp-title">التشريح</h1>
+                <p className="smp-title-sub" dir="ltr">Anatomy</p>
+                <ul className="smp-meta smp-bento">
+                    <li className="is-wide"><b>{chapters.length}</b><span>شابتر</span></li>
+                    <li><b>{withProgress.filter((chapter) => chapter.done > 0).length}</b><span>بدأتهم</span></li>
+                    <li><b>{withProgress.reduce((sum, chapter) => sum + chapter.done, 0)}</b><span>أقسام خلصتها</span></li>
+                </ul>
+                <div className="smp-hero-actions">
+                    <a className="smp-btn smp-btn-cyan" href={`${next.path}/`}>كمّل من {next.title.split(' — ')[0]}</a>
+                    <a className="smp-btn smp-btn-ghost" href="/sample/">الشابتر النموذجي</a>
+                </div>
+            </div>
+        </header>
+        <main className="smp-flow">
+            <section className="smp-card">
+                <div className="smp-card-head"><span className="smp-n">01</span><h2 className="smp-h">مسار الشابترات</h2></div>
+                <div className="smp-body">
+                    <ol className="smp-path">
+                        {withProgress.map((chapter, i) => <li key={chapter.path} className={`smp-path-row${chapter.done > 0 ? ' is-done' : ''}`}>
+                            <a href={`${chapter.path}/`}>
+                                <span className="smp-path-n">{String(i + 1).padStart(2, '0')}</span>
+                                <span className="smp-path-t">{chapter.title.split(' — ')[0]}</span>
+                                <span className="smp-path-s">{chapter.done > 0 ? `✓ ${chapter.done} قسم` : 'لسه'}</span>
+                            </a>
+                        </li>)}
+                    </ol>
+                    <p className="smp-path-note">الوقت المتوقع للشابتر ومستوى الصعوبة مش موجودين في المحتوى، فالصفحة مش بتعرضهم. اللي معروض هو اللي المحتوى بيقوله.</p>
+                </div>
+            </section>
+        </main>
     </div>;
 };
 
@@ -835,4 +892,9 @@ const SampleChapter = () => {
     </div>;
 };
 
-export default SampleChapter;
+const SampleRoute = () => {
+    const path = typeof window === 'undefined' ? '' : window.location.pathname.replace(/\/+$/, '');
+    return /\/sample\/subject$/.test(path) ? <SampleSubject /> : <SampleChapter />;
+};
+
+export default SampleRoute;
