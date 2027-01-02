@@ -3446,7 +3446,6 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 ...(loaded ? {} : { aspectRatio: reserved }),
             }}
         >
-            {(!source || !loaded) && <span className="dv-figure-ph" aria-hidden="true">{englishView ? 'Figure loading…' : 'الصورة بتحمّل…'}</span>}
             {source ? <img
                 className="dv-figure"
                 src={source}
