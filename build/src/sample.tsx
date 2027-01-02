@@ -104,6 +104,10 @@ const SampleChapter = () => {
        the same term in the other language, and the glossary's own definition. Nothing else is put
        in it, and nothing is written for it. */
     const [term, setTerm] = useState<{ entry: GlossaryEntry; x: number; y: number } | null>(null);
+    /* v4 item 8: flashcards come from the same glossary entries the highlighter and the term card
+       use, so a card cannot say something the chapter does not. */
+    const [card, setCard] = useState(0);
+    const [flipped, setFlipped] = useState(false);
     useEffect(() => {
         let live = true;
         import('./content/figure-captions-en.json')
@@ -319,6 +323,15 @@ const SampleChapter = () => {
     if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
     if (!ar && !en) return <div className="smp-shell"><p className="smp-state">Loading the chapter…</p></div>;
 
+    const chapterTerms = (glossary || []).filter((entry) => (entry.chapters || []).includes(CHAPTER_NO));
+    const cardEntry = chapterTerms.length ? chapterTerms[Math.min(card, chapterTerms.length - 1)] : null;
+    const stepCard = (by: number) => {
+        if (!chapterTerms.length) return;
+        setFlipped(false);
+        setCard((current) => (current + by + chapterTerms.length) % chapterTerms.length);
+    };
+    let touchX = 0;
+
     return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef} onClick={openTerm}>
         <header className="smp-hero">
             <div className="smp-hero-glow" aria-hidden="true" />
@@ -483,6 +496,35 @@ const SampleChapter = () => {
                 </section>;
             })}
         </main>
+
+        {cardEntry && <section className="smp-cards" aria-label={arabic ? 'كروت المراجعة' : 'Flashcards'}>
+            <div className="smp-cards-head">
+                <h2 className="smp-cards-h">{arabic ? 'كروت المراجعة' : 'Flashcards'}</h2>
+                <span className="smp-cards-n">{card + 1} / {chapterTerms.length}</span>
+            </div>
+            <div
+                className={`smp-card-face${flipped ? ' is-flipped' : ''}`}
+                role="button"
+                tabIndex={0}
+                onClick={() => setFlipped((f) => !f)}
+                onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setFlipped((f) => !f); } }}
+                onTouchStart={(event) => { touchX = event.touches[0]?.clientX ?? 0; }}
+                onTouchEnd={(event) => {
+                    const end = event.changedTouches[0]?.clientX ?? touchX;
+                    if (Math.abs(end - touchX) > 40) stepCard(end < touchX ? 1 : -1);
+                }}
+            >
+                <p className="smp-card-term" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? cardEntry.ar : cardEntry.en}</p>
+                {flipped
+                    ? <p className="smp-card-def" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? (cardEntry.definition || '') : (cardEntry.definitionEn || cardEntry.definition || '')}</p>
+                    : <p className="smp-card-tap">{arabic ? 'دوس على الكارت تشوف التعريف' : 'Tap the card to see the definition'}</p>}
+            </div>
+            <div className="smp-cards-foot">
+                <button type="button" className="smp-card-btn" onClick={() => stepCard(-1)} aria-label={arabic ? 'الكارت اللي قبله' : 'Previous card'}>‹</button>
+                <span className="smp-cards-hint">{arabic ? 'اسحب يمين أو شمال' : 'Swipe left or right'}</span>
+                <button type="button" className="smp-card-btn" onClick={() => stepCard(1)} aria-label={arabic ? 'الكارت اللي بعده' : 'Next card'}>›</button>
+            </div>
+        </section>}
 
         <section className="smp-end">
             <h2 className="smp-end-h">{arabic ? 'آخر الشابتر' : 'End of the chapter'}</h2>
