@@ -845,6 +845,7 @@ const SampleChapter = () => {
                             return <LongBlock key={block.key} text={block.text} hi={hi} className="smp-p" kind="p" />;
                         })}
                         </>}
+                    </div>}
                     {!folded && keyLine(section.index) && <div className="smp-check">
                         <details>
                             <summary>
