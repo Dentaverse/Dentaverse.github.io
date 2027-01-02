@@ -246,9 +246,28 @@
       bar.appendChild(btn("ابعت لزميلك واتساب", "https://wa.me/?text=" + encodeURIComponent(text)));
       bar.appendChild(btn("تيليجرام", "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(title + " — شرح وأسئلة مجانًا في مكتبة Dentaverse")));
       var copy = btn("انسخ اللينك", "#");
+      /* The label says what actually happened. It used to say «اتنسخ ✓» whether or not the
+         clipboard took the text, and inside the viewer frame the clipboard is refused - so it
+         told the reader their link was copied when it was not. */
       copy.addEventListener("click", function (e) {
         e.preventDefault();
-        try { navigator.clipboard.writeText(url); copy.textContent = "اتنسخ ✓"; } catch (err) {}
+        var done = function () { copy.textContent = "اتنسخ ✓"; };
+        var failed = function () {
+          copy.textContent = url;
+          copy.style.fontWeight = "400";
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(copy);
+            var sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+          } catch (err) {}
+        };
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(done, failed);
+          } else { failed(); }
+        } catch (err) { failed(); }
       });
       bar.appendChild(copy);
       document.body.appendChild(bar);
