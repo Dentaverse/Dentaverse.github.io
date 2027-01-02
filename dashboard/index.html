@@ -696,6 +696,26 @@ button,.btn,[class*=btn]{background:#00bfea!important;color:#04202e!important;bo
 input,select,textarea{background:#061826!important;color:#fff!important;border:1px solid #1d4356!important;border-radius:12px!important;min-height:52px!important}
 header,footer{background:transparent!important}
 img{max-width:100%!important}
+/* Mistakes: the questions this student answered wrong, joined to the static /mistakes files. */
+.mk-sum { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.mk-sum-t { font-size: 14px; font-weight: 700; color: #eef7fb; }
+.mk-sum-t b { color: #ff9b91; }
+.mk-start { font-size: 13px; font-weight: 700; color: #38d6f5 !important; text-decoration: none; border: 1px solid #1d4356; border-radius: 999px; padding: 0 14px; min-height: 44px; display: inline-flex; align-items: center; }
+.mk-ch { border-top: 1px solid #17394d; }
+.mk-ch:first-of-type { border-top: 0; }
+.mk-ch > summary { cursor: pointer; padding: 8px 2px; font-size: 14px; font-weight: 700; color: #eef7fb; display: flex; align-items: center; gap: 8px; min-height: 44px; list-style: none; }
+.mk-ch > summary::-webkit-details-marker { display: none; }
+.mk-badge { background: #3a1a18; color: #ff9b91; border-radius: 999px; padding: 2px 9px; font-size: 12px; font-weight: 700; }
+.mk-row { padding: 10px 2px 14px; border-top: 1px dashed #17394d; }
+.mk-q { font-size: 14px; font-weight: 700; color: #eef7fb; line-height: 1.55; margin-bottom: 6px; }
+.mk-line { font-size: 13px; color: #b9d4df; line-height: 1.6; }
+.mk-lbl { font-weight: 700; color: #8fb0bf; }
+.mk-bad { color: #ff9b91; font-weight: 600; }
+.mk-good { color: #6ee7b7; font-weight: 600; }
+.mk-why { margin-top: 2px; }
+.mk-link { display: inline-flex; align-items: center; margin-top: 6px; font-size: 13px; font-weight: 700; color: #38d6f5 !important; text-decoration: none; min-height: 44px; }
+.mk-empty { font-size: 13px; color: #b9d4df; line-height: 1.7; padding: 6px 2px; }
+@media (max-width: 420px) { .mk-q { font-size: 13px; } }
 </style>
 </head>
 <body>
@@ -775,6 +795,21 @@ img{max-width:100%!important}
     </div>
     <div class="card">
       <div class="weak-list" id="weakList"></div>
+    </div>
+  </section>
+
+  <!-- Your mistakes -->
+  <section aria-labelledby="mistakesHeading">
+    <div class="sec-head">
+      <h2 id="mistakesHeading">غلطاتك</h2>
+      <span id="mistakesSub">الأسئلة اللي حليتها غلط، من أحدث شابتر</span>
+    </div>
+    <div class="card">
+      <div class="mk-sum" id="mkSum" hidden>
+        <span class="mk-sum-t" id="mkSumText"></span>
+        <a class="mk-start" id="mkStart" href="/">ابدأ المراجعة</a>
+      </div>
+      <div id="mistakesList"><div class="mk-empty">مفيش غلطات محفوظة لسه. حل أسئلة الشابتر وهتلاقي غلطاتك هنا.</div></div>
     </div>
   </section>
 
@@ -935,10 +970,22 @@ img{max-width:100%!important}
         dst.runs.push(r);
       });
     }
+    var ans = src.answers || src.a;
+    if (ans && typeof ans === "object") {
+      Object.keys(ans).forEach(function (cid) {
+        var rec = ans[cid];
+        if (!rec || typeof rec !== "object") return;
+        var bag = dst.answers[cid] || (dst.answers[cid] = {});
+        Object.keys(rec).forEach(function (qid) {
+          var value = Number(rec[qid]);
+          if (qid && Number.isFinite(value) && value >= 0) bag[qid] = Math.round(value);
+        });
+      });
+    }
   }
 
   function readRealProgress(userName) {
-    var out = { chapters: {}, daysSet: {}, last: "", exams: {}, runs: [], seenRuns: {} };
+    var out = { chapters: {}, daysSet: {}, last: "", exams: {}, runs: [], seenRuns: {}, answers: {} };
     var keys = [
       "dv-store.dentaverse-progress.core.v1",
       "dv-store.dentaverse-progress.answers.v1",
@@ -1237,10 +1284,110 @@ img{max-width:100%!important}
     el.innerHTML = html;
   }
 
+  /* Your mistakes: the answers this device actually holds, joined to the static question files
+     the build emits under /mistakes/<subject>.json. Nothing about an answer leaves the device. */
+  var MISTAKES_FILES = {};
+
+  function loadMistakes(subject) {
+    if (!MISTAKES_FILES[subject]) {
+      MISTAKES_FILES[subject] = fetch("/mistakes/" + subject + ".json")
+        .then(function (res) { return res.ok ? res.json() : []; })
+        .catch(function () { return []; });
+    }
+    return MISTAKES_FILES[subject];
+  }
+
+  function subjectOfChapter(cid) {
+    return String(cid || "").replace(/-ch\d+$/, "");
+  }
+
+  function renderMistakes(progress) {
+    var listEl = document.getElementById("mistakesList");
+    var sumEl = document.getElementById("mkSum");
+    var sumText = document.getElementById("mkSumText");
+    var startEl = document.getElementById("mkStart");
+    if (!listEl) return;
+    var answers = progress.answers || {};
+    var chapters = Object.keys(answers).filter(function (cid) {
+      return answers[cid] && Object.keys(answers[cid]).length > 0;
+    });
+    if (!chapters.length) {
+      listEl.innerHTML = '<div class="mk-empty">مفيش غلطات محفوظة لسه. حل أسئلة الشابتر وهتلاقي غلطاتك هنا.</div>';
+      if (sumEl) sumEl.hidden = true;
+      return;
+    }
+    var subjects = {};
+    chapters.forEach(function (cid) { subjects[subjectOfChapter(cid)] = true; });
+    Promise.all(Object.keys(subjects).map(loadMistakes)).then(function (lists) {
+      var byId = {};
+      lists.forEach(function (rows) {
+        (rows || []).forEach(function (row) { if (row && row.id) byId[row.id] = row; });
+      });
+      var groups = {};
+      var total = 0;
+      chapters.forEach(function (cid) {
+        var rows = [];
+        Object.keys(answers[cid]).forEach(function (qid) {
+          var row = byId[qid];
+          if (!row || row.ch !== cid) return;
+          var pick = Number(answers[cid][qid]);
+          if (!Number.isFinite(pick) || pick === row.answer) return;
+          rows.push({ row: row, pick: pick });
+        });
+        if (rows.length) { groups[cid] = rows; total += rows.length; }
+      });
+      if (!total) {
+        listEl.innerHTML = '<div class="mk-empty">مفيش غلطات محفوظة لسه. حل أسئلة الشابتر وهتلاقي غلطاتك هنا.</div>';
+        if (sumEl) sumEl.hidden = true;
+        return;
+      }
+      var at = function (cid) {
+        var rec = progress.chapters && progress.chapters[cid];
+        return rec && rec.at ? rec.at : "";
+      };
+      var order = Object.keys(groups).sort(function (a, b) { return String(at(b)).localeCompare(String(at(a))); });
+      var html = "";
+      var shown = 0;
+      order.forEach(function (cid, index) {
+        if (shown >= 100) return;
+        var rows = groups[cid];
+        var first = rows[0].row;
+        var subject = subjectOfChapter(cid);
+        var title = first.chAr || cid;
+        html += '<details class="mk-ch"' + (index === 0 ? " open" : "") + ">";
+        html += "<summary>" + esc(title) + '<span class="mk-badge">' + rows.length + "</span></summary>";
+        rows.forEach(function (entry) {
+          if (shown >= 100) return;
+          shown += 1;
+          var row = entry.row;
+          var options = row.options || [];
+          var optionsEn = row.optionsEn || [];
+          var mine = options[entry.pick] || optionsEn[entry.pick] || "—";
+          var right = options[row.answer] || optionsEn[row.answer] || "—";
+          html += '<div class="mk-row">';
+          html += '<div class="mk-q">' + esc(row.q || row.qEn || "") + "</div>";
+          html += '<div class="mk-line"><span class="mk-lbl">إجابتك: </span><span class="mk-bad">' + esc(mine) + "</span></div>";
+          html += '<div class="mk-line"><span class="mk-lbl">الصح: </span><span class="mk-good">' + esc(right) + "</span></div>";
+          if (row.why) html += '<div class="mk-line mk-why"><span class="mk-lbl">ليه: </span>' + esc(row.why) + "</div>";
+          html += '<a class="mk-link" href="/' + esc(subject) + "/" + esc(cid) + '/">افتح الشابتر</a>';
+          html += "</div>";
+        });
+        html += "</details>";
+      });
+      listEl.innerHTML = html;
+      if (sumEl && sumText) {
+        sumEl.hidden = false;
+        sumText.innerHTML = "<b>" + total + "</b> سؤال غلط في <b>" + order.length + "</b> شابتر";
+        if (startEl) startEl.href = "/" + subjectOfChapter(order[0]) + "/" + order[0] + "/";
+      }
+    });
+  }
+
   function render() {
     var name = readStudentName();
     var progress = state.demo ? buildDemoProgress() : readRealProgress(name);
     var stats = computeStats(progress, state.year);
+    renderMistakes(progress);
 
     // Demo banner
     document.getElementById("demoBanner").classList.toggle("show", state.demo);
