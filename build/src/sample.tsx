@@ -42,7 +42,9 @@ const rich = (text: string) => {
     let match: RegExpExecArray | null;
     while ((match = marks.exec(text)) !== null) {
         if (match.index > last) parts.push(text.slice(last, match.index));
-        parts.push(<strong key={match.index}>{match[1]}</strong>);
+        /* v4 item 3: the chapter already marks its key terms with **bold**, so the highlighter rides on
+           those marks instead of guessing which words matter. */
+        parts.push(<strong className="smp-hl" key={match.index}>{match[1]}</strong>);
         last = match.index + match[0].length;
     }
     if (last < text.length) parts.push(text.slice(last));

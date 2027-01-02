@@ -5913,3 +5913,11 @@ html body .smp-shell .smp-map4-t {
     html body .smp-shell .smp-map4-grid { gap: 6px; }
     html body .smp-shell .smp-map4-t { font-size: 11px; }
 }
+
+/* ---- v4 item 3: a light highlighter on the key terms the chapter already bolds -------------------- */
+html body .smp-shell .smp-hl {
+    background: linear-gradient(180deg, transparent 58%, rgba(24,192,248,.28) 58%);
+    color: #f2fbff; font-weight: 700; padding: 0 1px; border-radius: 2px;
+    box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+html body .smp-shell.is-night .smp-hl, html body .smp-shell .smp-hl { text-decoration: none; }
