@@ -1374,6 +1374,10 @@ img{max-width:100%!important}
         });
         html += "</details>";
       });
+      if (total > shown) {
+        /* A silent cut looks like the rest were never recorded, so the page says what it is doing. */
+        html += '<div class="mk-empty">بيظهر هنا أحدث ' + shown + ' سؤال. باقي غلطاتك محفوظة وبتفضل في تقدّمك.</div>';
+      }
       listEl.innerHTML = html;
       if (sumEl && sumText) {
         sumEl.hidden = false;
