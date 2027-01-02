@@ -405,7 +405,7 @@ const bootScreen = (options = {}) => {
 };
 
 const page = (title, description, url, options = {}) => `<!doctype html>
-<html lang="${options.lang || 'ar'}" dir="${options.dir || 'rtl'}">
+<html lang="${options.lang || 'ar'}" dir="${options.dir || 'rtl'}"${options.htmlClass ? ` class="${options.htmlClass}"` : ''}>
 <head>
 <meta charset="utf-8">${TRACKING}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -667,7 +667,12 @@ for (const route of routes) {
      design: a search engine must not index an unapproved design under his name. */
   const sampleRobots = /^\/sample(\/|$)/.test(route.path) ? { robots: 'noindex, nofollow' }
     : (APP_ONLY.test(route.path) ? { robots: 'noindex, follow' } : {});
-  fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), ...sampleRobots, noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl) }));
+  /* A chapter's reader mode is a class on <html> that changes the layout - the nav goes, the sheet's
+     padding goes, the section bar sticks. The app added it on mount, which moved everything on the
+     page after the reader was already looking at it (the single largest layout shift measured on
+     /anatomy/anatomy-ch01: value 1.0). Written here, it is there before the first paint. */
+  const chapterHtmlClass = !isPrint && /-[a-z-]*ch\d+$/.test(route.path) ? 'dv-reel-mode' : '';
+  fs.writeFileSync(path.join(dir, 'index.html'), page(route.title, route.description, canonicalUrl, { ...langFor(route.path), ...sampleRobots, noindex: isPrint, jsonLd: jsonLdFor(route, canonicalUrl), htmlClass: chapterHtmlClass }));
   /* The print views are linked without a trailing slash, and a folder answered that address with a
      301 to the slashed one. A sibling document serves it as it was written, so the saved-PDF link
      answers 200 in one hop. */
