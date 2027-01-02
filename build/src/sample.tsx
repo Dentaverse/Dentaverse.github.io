@@ -298,7 +298,10 @@ const SampleChapter = () => {
         const entry = (glossary || []).find((item) => (item.ar || '').trim() === word || (item.en || '').trim() === word);
         if (!entry) { setTerm(null); return; }
         const box = node.getBoundingClientRect();
-        setTerm({ entry, x: Math.round(box.left + box.width / 2), y: Math.round(box.bottom) });
+        /* the card is centred on the word, so a word near an edge would push it off the screen */
+        const half = Math.min(160, (window.innerWidth - 24) / 2);
+        const x = Math.min(Math.max(box.left + box.width / 2, half + 12), window.innerWidth - half - 12);
+        setTerm({ entry, x: Math.round(x), y: Math.round(box.bottom) });
     };
 
     const jump = (index: number) => {

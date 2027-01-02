@@ -5925,7 +5925,8 @@ html body .smp-shell.is-night .smp-hl, html body .smp-shell .smp-hl { text-decor
 /* ---- v4 item 6: one tap on a highlighted term shows the glossary's own words ---------------------- */
 html body .smp-shell mark.smp-hl { cursor: pointer; }
 html body .smp-term {
-    position: fixed; z-index: 80; transform: translate(-50%, 10px); max-width: min(320px, calc(100vw - 24px));
+    position: fixed; z-index: 80; transform: translate(-50%, 10px);
+    width: min(320px, calc(100vw - 24px)); box-sizing: border-box;
     background: #0e0e0e; border: 1px solid rgba(24,192,248,.45); border-radius: 12px;
     padding: 12px 14px; box-shadow: 0 18px 40px rgba(0,0,0,.55); color: #eaf6fb;
 }
