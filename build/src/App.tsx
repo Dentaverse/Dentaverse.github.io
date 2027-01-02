@@ -4376,9 +4376,19 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 {(data.sources?.length ?? 0) > 0 && <div className="dv-sources">
                     <h3 className="dv-videos-h">{practiceLayer ? 'Sources' : 'المصادر'}</h3>
                     <ul className="dv-video-links">
-                        {(data.sources ?? []).map((source) => <li key={source.url}>
-                            <a className="dv-video-link" href={source.url} target="_blank" rel="noopener noreferrer">{practiceLayer ? ((source as { titleEn?: string }).titleEn || source.title) : source.title}</a>
-                        </li>)}
+                        {(data.sources ?? []).map((source, index) => {
+                            /* A source can be a book or a lecture handout that has no address: 22 of them
+                               across the library. Those were rendered as a link with an empty href, so
+                               clicking one reloaded the page, and every one of them shared the empty
+                               string as a React key. A source without an address is now plain text. */
+                            const url = (source.url ?? '').trim();
+                            const label = practiceLayer ? ((source as { titleEn?: string }).titleEn || source.title) : source.title;
+                            return <li key={url || `s${index}`}>
+                                {url
+                                    ? <a className="dv-video-link" href={url} target="_blank" rel="noopener noreferrer">{label}</a>
+                                    : <span className="dv-video-link is-plain">{label}</span>}
+                            </li>;
+                        })}
                     </ul>
                 </div>}
                 <ChapterDone id={id} nextChapter={nextChapter} prevChapter={prevChapter} base={backTo} questions={data.quiz} lang={practiceLayer ? 'en' : 'ar'} />
