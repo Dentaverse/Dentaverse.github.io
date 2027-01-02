@@ -106,6 +106,9 @@ const SampleChapter = () => {
     const [term, setTerm] = useState<{ entry: GlossaryEntry; x: number; y: number } | null>(null);
     /* v4 item 8: flashcards come from the same glossary entries the highlighter and the term card
        use, so a card cannot say something the chapter does not. */
+    /* v4 item 11: the short-summary reading shows each section's lead and its one line, and the full
+       reading shows everything. Nothing is removed from the chapter - the toggle only changes what is drawn. */
+    const [summary, setSummary] = useState(false);
     const [card, setCard] = useState(0);
     const [flipped, setFlipped] = useState(false);
     useEffect(() => {
@@ -363,6 +366,7 @@ const SampleChapter = () => {
                 <button type="button" className={`smp-tool${focus ? ' is-on' : ''}`} onClick={() => setFocus((on) => !on)} aria-pressed={focus} title={arabic ? 'وضع التركيز' : 'Focus mode'}>{arabic ? 'تركيز' : 'Focus'}</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.max(0.9, +(v - 0.1).toFixed(2)))} title={arabic ? 'تصغير الخط' : 'Smaller text'} aria-label={arabic ? 'تصغير الخط' : 'Smaller text'}>A−</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.min(1.4, +(v + 0.1).toFixed(2)))} title={arabic ? 'تكبير الخط' : 'Larger text'} aria-label={arabic ? 'تكبير الخط' : 'Larger text'}>A+</button>
+                <button type="button" className={`smp-tool smp-tool-wide${summary ? ' is-on' : ''}`} aria-pressed={summary} onClick={() => setSummary((v) => !v)} title={arabic ? 'ملخص / شرح كامل' : 'Summary / full'} aria-label={arabic ? 'ملخص أو شرح كامل' : 'Summary or full explanation'}>{summary ? (arabic ? 'شرح كامل' : 'Full') : (arabic ? 'ملخص' : 'Summary')}</button>
                 <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
                     <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
                     <button type="button" className={`smp-lang-btn${arabic ? ' is-on' : ''}`} onClick={() => chooseLang('ar')} aria-pressed={arabic}>ع</button>
@@ -426,6 +430,8 @@ const SampleChapter = () => {
                     </div>
                     <div className="smp-body">
                         {lead && <p className="smp-lead">{hi(lead.text)}</p>}
+                        {summary && keyLine(section.index) && <p className="smp-sum-line">{hi(keyLine(section.index))}</p>}
+                        {!summary && <>
                         {rest.map((block) => {
                             if (block.kind === 'table' && block.rows?.length) {
                                 const [head, ...rows] = block.rows;
@@ -467,7 +473,8 @@ const SampleChapter = () => {
                             if (block.kind === 'mindmap') return null;
                             return <p className="smp-p" key={block.key}>{hi(block.text)}</p>;
                         })}
-                        {figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
+                        </>}
+                        {!summary && figuresReady && sectionFigures.map((figure, i) => <figure className="smp-figure" key={`f${i}`}>
                             <div className="smp-figure-media">
                                 <img src={figureInline[figure.url] ?? ''} alt={figure.caption} loading="lazy" />
                                 <figcaption className="smp-figure-text">
