@@ -495,9 +495,16 @@ const SampleChapter = () => {
     });
     const totalMinutes = sectionMinutes.reduce((sum, m) => sum + m, 0);
     const keyLine = (index: number) => {
-        const blocks = sections[index]?.arBlocks ?? [];
-        const key = blocks.find((b) => b.t === 'sum' || b.t === 'key_sentence' || b.t === 'more' || b.t === 'note');
-        return key?.x ?? '';
+        /* The summary line follows the reading language: an Arabic key line in the English
+           reading is the leak the owner flagged, so English reads its own blocks only. */
+        if (lang === 'ar') {
+            const blocks = sections[index]?.arBlocks ?? [];
+            const key = blocks.find((b) => b.t === 'sum' || b.t === 'key_sentence' || b.t === 'more' || b.t === 'note');
+            return key?.x ?? '';
+        }
+        const blocks = sections[index]?.en ?? [];
+        const key = blocks.find((b) => b.type === 'sum' || b.type === 'key_sentence' || b.type === 'more' || b.type === 'note');
+        return key?.text ?? '';
     };
 
     const figures = ar?.figures ?? [];
@@ -518,7 +525,7 @@ const SampleChapter = () => {
     const hi = (text: string) => rich(text, termsRe);
     const dir = arabic ? 'rtl' : 'ltr';
     const title = arabic ? (ar?.titleAr ?? 'الشابتر') : (en?.titleEn ?? ar?.titleEn ?? 'Chapter');
-    const otherTitle = arabic ? (en?.titleEn ?? '') : (ar?.titleAr ?? '');
+    const otherTitle = arabic ? (en?.titleEn ?? '') : '';
     const figureCount = figures.length;
     const tableCount = sections.reduce((n, s) => n + s.arBlocks.filter((b) => b.t === 'table').length, 0);
 
@@ -692,12 +699,12 @@ const SampleChapter = () => {
                 /* The seven comparison tables exist only in the Arabic chapter: the English mirror
                    carries their words as bullets. A table is worth keeping in both readings, so the
                    Arabic table is drawn in English too, under a line that says what it is. */
-                const englishTables = section.arBlocks
-                    .filter((block) => block.t === 'table' && block.rows?.length)
-                    .map((block, i) => ({ key: `t${i}`, kind: 'table', text: '', rows: block.rows }));
+                /* The comparison tables exist only in the Arabic chapter and the English mirror
+                   carries their words as bullets, so the Arabic table itself stays behind the
+                   translation control instead of leaking into the English reading. */
                 const blocks = arabic
                     ? section.arBlocks.map((block, i) => ({ key: `a${i}`, kind: block.t ?? 'p', text: block.x ?? '', rows: block.rows }))
-                    : [...section.en.map((block, i) => ({ key: `e${i}`, kind: block.type ?? 'paragraph', text: block.text ?? '', rows: undefined as string[][] | undefined })), ...englishTables];
+                    : section.en.map((block, i) => ({ key: `e${i}`, kind: block.type ?? 'paragraph', text: block.text ?? '', rows: undefined as string[][] | undefined }));
                 const lead = blocks.find((block) => block.kind === 'p' || block.kind === 'paragraph');
                 const rest = blocks.filter((block) => block !== lead);
                 const folded = accordion && openSection !== section.index;
@@ -721,13 +728,12 @@ const SampleChapter = () => {
                                    squeezed table. The real table still returns from 760 up. */
                                 const caps = (block.rows?.[0]?.length ?? 0) === 3;
                                 return <div className={`smp-table-block${caps ? ' is-caps' : ''}`} key={block.key}>
-                                    {!arabic && <p className="smp-table-note">Comparison table — the labels are Arabic, the terms are the Latin you are asked for.</p>}
                                     <p className="smp-table-hint">{arabic ? 'الجدول أوسع من الشاشة — اسحبه جانبيًا عشان تشوف باقي الأعمدة.' : 'This table is wider than the screen — swipe it sideways to see the rest of the columns.'}</p>
                                     <div className="smp-table-frame">
                                     <div className="smp-table-wrap">
                                     <table className="smp-table">
-                                        <thead><tr>{head.map((cell, i) => <th key={i}>{cell}</th>)}</tr></thead>
-                                        <tbody>{rows.map((row, r) => <tr key={r}>{row.map((cell, c) => <td key={c}>{cell}</td>)}</tr>)}</tbody>
+                                        <thead><tr>{head.map((cell, i) => <th key={i}>{hi(cell)}</th>)}</tr></thead>
+                                        <tbody>{rows.map((row, r) => <tr key={r}>{row.map((cell, c) => <td key={c}>{hi(cell)}</td>)}</tr>)}</tbody>
                                     </table>
                                     </div>
                                     </div>
@@ -737,22 +743,22 @@ const SampleChapter = () => {
                                         heads the block, its Arabic labels sit under it label over value. */}
                                     {caps && <div className="smp-caps">
                                         {rows.map((row, r) => <div className="smp-cap-row" key={r}>
-                                            <p className="smp-cap-label">{row[0]}</p>
+                                            <p className="smp-cap-label">{hi(row[0])}</p>
                                             <div className="smp-cap-pair">
                                                 {[1, 2].map((c) => <div className="smp-capsule" key={c}>
-                                                    <span className="smp-capsule-h">{head[c] ?? ''}</span>
-                                                    <span className="smp-capsule-v">{row[c] ?? ''}</span>
+                                                    <span className="smp-capsule-h">{hi(head[c] ?? '')}</span>
+                                                    <span className="smp-capsule-v">{hi(row[c] ?? '')}</span>
                                                 </div>)}
                                             </div>
                                         </div>)}
                                     </div>}
                                     <div className="smp-rows">
                                         {rows.map((row, r) => <div className="smp-row" key={r}>
-                                            <p className="smp-row-term" dir="ltr">{row[0]}</p>
+                                            <p className="smp-row-term" dir="ltr">{hi(row[0])}</p>
                                             <dl className="smp-row-pairs">
                                                 {row.slice(1).map((cell, c) => <div className="smp-row-pair" key={c}>
-                                                    <dt>{head[c + 1] ?? ''}</dt>
-                                                    <dd>{cell}</dd>
+                                                    <dt>{hi(head[c + 1] ?? '')}</dt>
+                                                    <dd>{hi(cell)}</dd>
                                                 </div>)}
                                             </dl>
                                         </div>)}
@@ -774,7 +780,7 @@ const SampleChapter = () => {
                             <div className="smp-figure-media">
                                 <img src={figureInline[figure.url] ?? ''} alt={figure.caption} loading="lazy" />
                                 <figcaption className="smp-figure-text">
-                                    <p>{arabic ? figure.caption : (enCaptions[figure.url] ?? figure.caption)}</p>
+                                    <p>{arabic ? figure.caption : (enCaptions[figure.url] ?? '')}</p>
                                     {figure.credit && <span className="smp-credit">{figure.credit}</span>}
                                 </figcaption>
                             </div>
@@ -787,7 +793,7 @@ const SampleChapter = () => {
                         const answered = typeof chosen === 'number';
                         return <div className="smp-micro" key={qi}>
                             <p className="smp-micro-tag">{arabic ? 'سؤال سريع' : 'Quick question'}</p>
-                            <p className="smp-micro-q">{arabic ? item.q : item.qEn}</p>
+                            <p className="smp-micro-q">{hi(arabic ? item.q : item.qEn)}</p>
                             <div className="smp-micro-opts">
                                 {options.map((option, i) => <button
                                     type="button"
@@ -795,9 +801,9 @@ const SampleChapter = () => {
                                     className={`smp-micro-opt${answered && i === item.answer ? ' is-right' : ''}${answered && i === chosen && i !== item.answer ? ' is-wrong' : ''}`}
                                     aria-pressed={chosen === i}
                                     onClick={() => setPicked((p) => ({ ...p, [key]: i }))}
-                                >{option}</button>)}
+                                 >{hi(option)}</button>)}
                             </div>
-                            {answered && <p className="smp-micro-why">{arabic ? item.why : (item.whyEn || item.why)}</p>}
+                            {answered && <p className="smp-micro-why">{hi(arabic ? item.why : (item.whyEn || ''))}</p>}
                         </div>;
                     })}
                     {!folded && keyLine(section.index) && <div className="smp-check">
@@ -850,8 +856,8 @@ const SampleChapter = () => {
             <h2 className="smp-concept-h">{arabic ? 'شريط المفهوم: حركة المفصل' : 'Concept slider: movement at a joint'}</h2>
             <div className="smp-concept-body">
                 <p className="smp-concept-term" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? conceptPair[concept].ar : conceptPair[concept].en}</p>
-                <p className="smp-concept-alt" dir={arabic ? 'ltr' : 'rtl'}>{arabic ? conceptPair[concept].en : conceptPair[concept].ar}</p>
-                <p className="smp-concept-def">{arabic ? (conceptPair[concept].definition || '') : (conceptPair[concept].definitionEn || conceptPair[concept].definition || '')}</p>
+                {arabic && <p className="smp-concept-alt" dir="ltr">{conceptPair[concept].en}</p>}
+                <p className="smp-concept-def">{hi(arabic ? (conceptPair[concept].definition || '') : (conceptPair[concept].definitionEn || ''))}</p>
             </div>
             <input
                 className="smp-concept-range"
@@ -898,7 +904,7 @@ const SampleChapter = () => {
             >
                 <p className="smp-card-term" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? cardEntry.ar : cardEntry.en}</p>
                 {flipped
-                    ? <p className="smp-card-def" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? (cardEntry.definition || '') : (cardEntry.definitionEn || cardEntry.definition || '')}</p>
+                    ? <p className="smp-card-def" dir={arabic ? 'rtl' : 'ltr'}>{hi(arabic ? (cardEntry.definition || '') : (cardEntry.definitionEn || ''))}</p>
                     : <p className="smp-card-tap">{arabic ? 'دوس على الكارت تشوف التعريف' : 'Tap the card to see the definition'}</p>}
             </div>
             <div className="smp-cards-foot">
@@ -944,7 +950,7 @@ const SampleChapter = () => {
                     <button type="button" className="smp-atlas-x" aria-label={arabic ? 'إغلاق' : 'Close'} onClick={() => setAtlas(false)}>×</button>
                 </div>
                 <div className="smp-atlas-media"><img src={figureInline[figure.url] ?? ''} alt={figure.caption} /></div>
-                <p className="smp-atlas-cap">{arabic ? figure.caption : (enCaptions[figure.url] ?? figure.caption)}</p>
+                <p className="smp-atlas-cap">{arabic ? figure.caption : (enCaptions[figure.url] ?? '')}</p>
                 {(figure.labels || []).length > 0 && <ul className="smp-atlas-labels">
                     {(figure.labels || []).map((label, i) => <li key={i}>{arabic ? label.ar : label.en}</li>)}
                 </ul>}
@@ -959,8 +965,8 @@ const SampleChapter = () => {
         {term && <div className="smp-term" style={{ left: term.x, top: term.y }} role="dialog" aria-label={arabic ? 'تعريف المصطلح' : 'Term definition'}>
             <button type="button" className="smp-term-x" aria-label={arabic ? 'إغلاق' : 'Close'} onClick={() => setTerm(null)}>×</button>
             <p className="smp-term-t" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? term.entry.ar : term.entry.en}</p>
-            <p className="smp-term-alt" dir={arabic ? 'ltr' : 'rtl'}>{arabic ? term.entry.en : term.entry.ar}</p>
-            <p className="smp-term-d">{arabic ? (term.entry.definition || '') : (term.entry.definitionEn || term.entry.definition || '')}</p>
+            {arabic && <p className="smp-term-alt" dir="ltr">{term.entry.en}</p>}
+            <p className="smp-term-d">{hi(arabic ? (term.entry.definition || '') : (term.entry.definitionEn || ''))}</p>
         </div>}
 
         <footer className="smp-foot">

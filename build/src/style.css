@@ -6174,3 +6174,67 @@ html body .smp-shell .smp-wait {
 }
 html body .smp-shell .smp-wait-name { margin: 0; font-size: 12.5px; letter-spacing: .02em; color: #9fc4d6; }
 html body .smp-shell .smp-wait-line { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.6; color: #eaf6fb; }
+
+/* ============================================================================
+   Sample palette trial (owner, 2 Jan 2027): soft-contrast medical palette on
+   the /sample route only. Every rule is scoped under .smp-shell, so no other
+   page can shift, and nothing generalises until the owner accepts live shots.
+   60-30-10: calm background, white/slate cards, teal + amber + emerald sparingly.
+   ========================================================================= */
+.smp-shell {
+    --smp-bg: #F8FAFC; --smp-card: #FFFFFF; --smp-ink: #1E293B; --smp-muted: #64748B;
+    --smp-teal: #0D9488; --smp-hl: #CCFBF1; --smp-amber: #D97706; --smp-amber-bg: #FEF3C7;
+    --smp-green: #10B981; --smp-line: rgba(100, 116, 139, .22);
+    background: var(--smp-bg) !important; color: var(--smp-ink) !important;
+}
+html[data-theme="dark"] .smp-shell {
+    --smp-bg: #0F172A; --smp-card: #1E293B; --smp-ink: #E2E8F0; --smp-muted: #94A3B8;
+    --smp-hl: rgba(13, 148, 136, .15); --smp-amber-bg: rgba(217, 119, 6, .16);
+    --smp-line: rgba(148, 163, 184, .28);
+}
+html body .smp-shell .smp-hero { background: var(--smp-bg) !important; border-bottom: 1px solid var(--smp-line) !important; }
+html body .smp-shell .smp-hero-glow { background: radial-gradient(circle at 40% 40%, var(--smp-hl), transparent 68%) !important; }
+html body .smp-shell .smp-title, html body .smp-shell .smp-h { color: var(--smp-ink) !important; }
+html body .smp-shell .smp-title-sub, html body .smp-shell .smp-meta span,
+html body .smp-shell .smp-credit, html body .smp-shell .smp-foot p,
+html body .smp-shell .smp-card-min, html body .smp-shell .smp-contents-m { color: var(--smp-muted) !important; }
+html body .smp-shell .smp-kicker, html body .smp-shell .smp-n, html body .smp-shell .smp-sub,
+html body .smp-shell .smp-meta b, html body .smp-shell .smp-contents-n,
+html body .smp-shell .smp-key-label { color: var(--smp-teal) !important; }
+html body .smp-shell .smp-meta li { border-color: var(--smp-line) !important; background: var(--smp-card) !important; }
+html body .smp-shell .smp-btn-cyan { background: var(--smp-teal) !important; border-color: var(--smp-teal) !important; color: #FFFFFF !important; }
+html body .smp-shell .smp-btn-ghost { background: var(--smp-card) !important; color: var(--smp-ink) !important; border-color: var(--smp-line) !important; }
+html body .smp-shell .smp-bar { background: var(--smp-bg) !important; border-bottom: 1px solid var(--smp-line) !important; }
+html body .smp-shell .smp-bar-title, html body .smp-shell .smp-contents-row { color: var(--smp-ink) !important; }
+html body .smp-shell .smp-lang { background: var(--smp-card) !important; border: 1px solid var(--smp-line); }
+html body .smp-shell .smp-lang-btn { color: var(--smp-muted) !important; }
+html body .smp-shell .smp-lang-btn.is-on { background: var(--smp-teal) !important; color: #FFFFFF !important; }
+html body .smp-shell .smp-card, html body .smp-shell .smp-concept, html body .smp-shell .smp-cards,
+html body .smp-shell .smp-end, html body .smp-shell .smp-marks, html body .smp-shell .smp-map4 {
+    background: var(--smp-card) !important; border: 1px solid var(--smp-line) !important; color: var(--smp-ink) !important;
+}
+html body .smp-shell .smp-lead, html body .smp-shell .smp-p, html body .smp-shell .smp-point,
+html body .smp-shell .smp-note, html body .smp-shell .smp-sum-line,
+html body .smp-shell .smp-figure-text p, html body .smp-shell .smp-table td { color: var(--smp-ink) !important; }
+html body .smp-shell .smp-point::before { background: var(--smp-teal) !important; }
+html body .smp-shell .smp-hl { background: var(--smp-hl) !important; color: inherit !important; border-radius: 4px; padding: 0 2px; }
+html body .smp-shell .smp-key, html body .smp-shell .smp-check, html body .smp-shell .smp-micro {
+    background: var(--smp-amber-bg) !important; border: 1px solid var(--smp-amber) !important; color: var(--smp-ink) !important;
+}
+html body .smp-shell .smp-key-label, html body .smp-shell .smp-check-tag,
+html body .smp-shell .smp-micro-tag { color: var(--smp-amber) !important; }
+html body .smp-shell .smp-note { background: var(--smp-card) !important; border: 1px solid var(--smp-line) !important; }
+html body .smp-shell .smp-table-wrap, html body .smp-shell .smp-figure-media { border-color: var(--smp-line) !important; background: var(--smp-card) !important; }
+html body .smp-shell .smp-table th { background: var(--smp-hl) !important; color: var(--smp-teal) !important; }
+html body .smp-shell .smp-capsule, html body .smp-shell .smp-row, html body .smp-shell .smp-card-face,
+html body .smp-shell .smp-term, html body .smp-shell .smp-atlas {
+    background: var(--smp-card) !important; border: 1px solid var(--smp-line) !important; color: var(--smp-ink) !important;
+}
+html body .smp-shell .smp-capsule-h, html body .smp-shell .smp-row-pair dt { color: var(--smp-teal) !important; }
+html body .smp-shell .smp-progress { background: var(--smp-line) !important; }
+html body .smp-shell .smp-progress > * { background: var(--smp-green) !important; }
+html body .smp-shell .smp-micro-opt.is-right { border-color: var(--smp-green) !important; color: var(--smp-green) !important; }
+html body .smp-shell .smp-done.is-on, html body .smp-shell .smp-understood { color: var(--smp-green) !important; border-color: var(--smp-green) !important; }
+html body .smp-shell .smp-wait { background: var(--smp-bg) !important; }
+html body .smp-shell .smp-wait-line { color: var(--smp-ink) !important; }
+html body .smp-shell .smp-wait-name { color: var(--smp-muted) !important; }
