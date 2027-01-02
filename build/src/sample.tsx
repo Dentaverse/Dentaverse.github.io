@@ -134,6 +134,11 @@ const SampleChapter = () => {
        atlas shows the drawing and its labels and lights nothing. A cyan blob placed by eye would be
        guessing at anatomy. */
     const [atlas, setAtlas] = useState(false);
+    /* v4 item 13: accordion reading. Sections fold to their heading; «فهمت» marks one understood and
+       opens the next; the bar carries the share understood. Off by default, so the chapter still reads
+       straight through for anyone who does not want it. */
+    const [accordion, setAccordion] = useState(false);
+    const [openSection, setOpenSection] = useState<number | null>(0);
     /* one answer per section's inline question, kept for the visit */
     const [picked, setPicked] = useState<Record<number, number>>({});
     const [marks, setMarks] = useState<SavedMark[]>(() => (typeof window === 'undefined' ? [] : loadMarks()));
@@ -430,6 +435,7 @@ const SampleChapter = () => {
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.max(0.9, +(v - 0.1).toFixed(2)))} title={arabic ? 'تصغير الخط' : 'Smaller text'} aria-label={arabic ? 'تصغير الخط' : 'Smaller text'}>A−</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.min(1.4, +(v + 0.1).toFixed(2)))} title={arabic ? 'تكبير الخط' : 'Larger text'} aria-label={arabic ? 'تكبير الخط' : 'Larger text'}>A+</button>
                 <button type="button" className={`smp-tool smp-tool-wide${summary ? ' is-on' : ''}`} aria-pressed={summary} onClick={() => setSummary((v) => !v)} title={arabic ? 'ملخص / شرح كامل' : 'Summary / full'} aria-label={arabic ? 'ملخص أو شرح كامل' : 'Summary or full explanation'}>{summary ? (arabic ? 'شرح كامل' : 'Full') : (arabic ? 'ملخص' : 'Summary')}</button>
+                <button type="button" className={`smp-tool smp-tool-wide${accordion ? ' is-on' : ''}`} aria-pressed={accordion} onClick={() => setAccordion((v) => !v)} title={arabic ? 'قراءة أكورديون' : 'Accordion reading'} aria-label={arabic ? 'قراءة أكورديون' : 'Accordion reading'}>{arabic ? 'أكورديون' : 'Fold'}</button>
                 <button type="button" className={`smp-tool smp-tool-wide${atlas ? ' is-on' : ''}`} aria-pressed={atlas} onClick={() => setAtlas((v) => !v)} title={arabic ? 'الأطلس المصغّر' : 'Mini atlas'} aria-label={arabic ? 'الأطلس المصغّر' : 'Mini atlas'}>{arabic ? 'أطلس' : 'Atlas'}</button>
                 <button type="button" className={`smp-tool smp-tool-wide${blur ? ' is-on' : ''}`} aria-pressed={blur} onClick={() => setBlur((v) => !v)} title={arabic ? 'وضع الطمس' : 'Blur mode'} aria-label={arabic ? 'وضع الطمس' : 'Blur mode'}>{arabic ? 'طمس' : 'Blur'}</button>
                 <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
@@ -438,6 +444,7 @@ const SampleChapter = () => {
                 </div>
             </div>
             <span className="smp-progress" aria-hidden="true"><i style={{ width: `${Math.round((Object.keys(done).length / Math.max(1, sections.length)) * 100)}%` }} /></span>
+            <span className="smp-bar-pct">{Math.round((Object.keys(done).length / Math.max(1, sections.length)) * 100)}%</span>
         </div>
 
         {contentsOpen && <nav className="smp-contents" aria-label={arabic ? 'خريطة الشابتر' : 'Section map'}>
@@ -488,12 +495,16 @@ const SampleChapter = () => {
                     : [...section.en.map((block, i) => ({ key: `e${i}`, kind: block.type ?? 'paragraph', text: block.text ?? '', rows: undefined as string[][] | undefined })), ...englishTables];
                 const lead = blocks.find((block) => block.kind === 'p' || block.kind === 'paragraph');
                 const rest = blocks.filter((block) => block !== lead);
-                return <section className="smp-card" id={`smp-s${section.index}`} data-i={section.index} key={section.index}>
+                const folded = accordion && openSection !== section.index;
+                return <section className={`smp-card${folded ? ' is-folded' : ''}`} id={`smp-s${section.index}`} data-i={section.index} key={section.index}>
                     <div className="smp-card-head">
                         <span className="smp-n">{String(section.index + 1).padStart(2, '0')}</span>
                         <h2 className="smp-h">{heading}</h2>
+                        {accordion && <button type="button" className="smp-fold" aria-expanded={!folded} onClick={() => setOpenSection(folded ? section.index : null)}>
+                            {folded ? (arabic ? 'افتح' : 'Open') : (arabic ? 'اقفل' : 'Close')}
+                        </button>}
                     </div>
-                    <div className="smp-body">
+                    {!folded && <div className="smp-body">
                         {lead && <p className="smp-lead">{hi(lead.text)}</p>}
                         {summary && keyLine(section.index) && <p className="smp-sum-line">{hi(keyLine(section.index))}</p>}
                         {!summary && <>
@@ -548,8 +559,8 @@ const SampleChapter = () => {
                                 </figcaption>
                             </div>
                         </figure>)}
-                    </div>
-                    {(PLACED[section.index] || []).map((item, qi) => {
+                    </div>}
+                    {!folded && (PLACED[section.index] || []).map((item, qi) => {
                         const key = section.index * 10 + qi;
                         const options = arabic ? item.options : item.optionsEn;
                         const chosen = picked[key];
@@ -569,7 +580,7 @@ const SampleChapter = () => {
                             {answered && <p className="smp-micro-why">{arabic ? item.why : (item.whyEn || item.why)}</p>}
                         </div>;
                     })}
-                    {keyLine(section.index) && <div className="smp-check">
+                    {!folded && keyLine(section.index) && <div className="smp-check">
                         <details>
                             <summary>
                                 <span className="smp-check-tag">{arabic ? 'تذكّر سريع' : 'Quick recall'}</span>
@@ -581,6 +592,10 @@ const SampleChapter = () => {
                     </div>}
                     <div className="smp-card-foot">
                         <span className="smp-card-min">{sectionMinutes[section.index]}′ {arabic ? 'قراءة' : 'read'}</span>
+                        {accordion && <button type="button" className="smp-understood" onClick={() => {
+                            setDone((d) => ({ ...d, [section.index]: true }));
+                            setOpenSection(section.index + 1 < sections.length ? section.index + 1 : null);
+                        }}>{arabic ? 'فهمت، اللي بعده' : 'Understood, next'}</button>}
                         <button type="button" className={`smp-done${done[section.index] ? ' is-on' : ''}`} aria-pressed={!!done[section.index]} onClick={() => setDone((d) => ({ ...d, [section.index]: !d[section.index] }))}>
                             {done[section.index] ? (arabic ? '✓ خلصته' : '✓ Done') : (arabic ? 'علّمه كخلاص' : 'Mark done')}
                         </button>

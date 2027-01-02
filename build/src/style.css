@@ -6034,3 +6034,17 @@ html body .smp-shell .smp-atlas-note { margin: 0; font-size: 11px; line-height: 
 @media (min-width: 900px) {
     html body .smp-shell.is-split .smp-flow, html body .smp-shell.is-split .smp-end, html body .smp-shell.is-split .smp-cards, html body .smp-shell.is-split .smp-marks { margin-inline-end: 372px; }
 }
+
+/* ---- v4 item 13: accordion reading ---------------------------------------------------------------- */
+html body .smp-shell .smp-fold {
+    margin-inline-start: auto; padding: 7px 12px; border-radius: 999px; cursor: pointer;
+    background: rgba(24,192,248,.10); border: 1px solid rgba(24,192,248,.4); color: #30d8f8;
+    font: 700 11.5px/1 var(--ds-font-display);
+}
+html body .smp-shell .smp-card.is-folded .smp-card-head { padding-bottom: 4px; }
+html body .smp-shell .smp-bar-pct { font: 700 11px/1 var(--ds-font-display); color: #30d8f8; letter-spacing: .04em; }
+html body .smp-shell .smp-understood {
+    padding: 8px 12px; border-radius: 999px; cursor: pointer;
+    background: rgba(24,192,248,.14); border: 1px solid rgba(24,192,248,.45); color: #d8f4ff;
+    font: 700 11.5px/1 var(--ds-font-display);
+}
