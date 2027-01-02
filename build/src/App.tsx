@@ -3833,7 +3833,14 @@ function QuizSet({ items, id, lang = 'ar' }: { items: QuizItem[]; id: string; la
        sheet is never empty. */
     const en = lang === 'en';
     const [picked, setPicked] = useState<Record<number, number>>(() => answersOf(id));
+    /* Only the mistakes the student can still do something about: a question answered wrong is
+       the one worth a second look, and it is also the only one he is allowed to answer again. */
+    const [onlyWrong, setOnlyWrong] = useState(false);
     const answered = Object.keys(picked).length;
+    const wrongPositions = items.reduce<number[]>((list, item, position) => {
+        if (picked[position] !== undefined && picked[position] !== item.answer) list.push(position);
+        return list;
+    }, []);
     const right = items.reduce((total, item, position) => total + (picked[position] === item.answer ? 1 : 0), 0);
     /* This bank and the stepper at the end of the chapter are the same quiz, so a set that is
        answered all the way through records its score here too. Without this the answers were
@@ -3854,10 +3861,23 @@ function QuizSet({ items, id, lang = 'ar' }: { items: QuizItem[]; id: string; la
                 : <span>أجبت صح <strong>{dvNum(right)}</strong> من <strong>{dvNum(items.length)}</strong></span>}
             {answered < items.length && <span className="dv-mcq-score-rest">{en ? ` · ${dvNum(items.length - answered)} left` : ` · فاضل ${dvNum(items.length - answered)}`}</span>}
         </p>}
+        {wrongPositions.length > 0 && <div className="dv-mcq-filter">
+            <button
+                type="button"
+                className={`dv-mcq-filter-btn${onlyWrong ? ' is-on' : ''}`}
+                aria-pressed={onlyWrong}
+                onClick={() => setOnlyWrong((value) => !value)}
+            >{en
+                ? <>Review my mistakes ({dvNum(wrongPositions.length)})</>
+                : <>راجع الغلط ({dvNum(wrongPositions.length)})</>}</button>
+        </div>}
         {items.map((item, questionIndex) => {
             const chosen = picked[questionIndex];
+            const wasWrong = chosen !== undefined && chosen !== item.answer;
+            if (onlyWrong && !wasWrong) return null;
             return <div className="dv-mcq-item" key={questionIndex}>
                 <p className="dv-mcq-q" dir={en ? 'ltr' : undefined}><span className="dv-mcq-n">{dvNum(questionIndex + 1)}</span>{bidiNode(en ? (item.qEn ?? item.q) : item.q, `q${questionIndex}`)}</p>
+                {wasWrong && <p className="dv-mcq-flag" dir={en ? 'ltr' : undefined}>{en ? 'You got this one wrong before' : 'غلطت في دي قبل كده'}</p>}
                 <div className="dv-mcq-opts">
                     {item.options.map((option, optionIndex) => {
                         const state = chosen === undefined ? '' : optionIndex === item.answer ? ' is-right' : optionIndex === chosen ? ' is-wrong' : '';
@@ -3867,7 +3887,9 @@ function QuizSet({ items, id, lang = 'ar' }: { items: QuizItem[]; id: string; la
                             dir={en ? 'ltr' : undefined}
                             className={`dv-mcq-opt${state}`}
                             onClick={() => {
-                                if (chosen !== undefined) return;
+                                /* A right answer is settled; a wrong one can be tried again, which is
+                                   the only way the marker and the dashboard row can ever clear. */
+                                if (chosen !== undefined && chosen === item.answer) return;
                                 recordAnswer(id, questionIndex, optionIndex);
                                 recordAttempt(`${id}#${questionIndex}`, optionIndex);
                                 setPicked((value) => ({ ...value, [questionIndex]: optionIndex }));
