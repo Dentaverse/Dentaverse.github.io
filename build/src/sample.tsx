@@ -439,7 +439,15 @@ const SampleChapter = () => {
 
     useEffect(() => {
         document.body.classList.add('smp-route');
-        return () => document.body.classList.remove('smp-route');
+        /* Same pin as the subject page: the design is black and cyan, so the library's light theme
+           must not repaint its cards white for a reader whose stored theme is light. */
+        const html = document.documentElement;
+        const previous = html.getAttribute('data-theme');
+        html.setAttribute('data-theme', 'dark');
+        return () => {
+            document.body.classList.remove('smp-route');
+            if (previous) html.setAttribute('data-theme', previous); else html.removeAttribute('data-theme');
+        };
     }, []);
 
     /* Light motion only, and only for a reader who did not ask the system to stop it. */
