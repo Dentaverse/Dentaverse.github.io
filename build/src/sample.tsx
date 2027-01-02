@@ -163,6 +163,12 @@ const LongBlock = ({ text, hi, className, kind }: { text: string; hi: (t: string
    what the reader has marked done, and one place to continue from. Times and difficulty are not in
    the content, so the page shows what it has and says what it does not. */
 const SampleSubject = () => {
+    /* Same rule as the chapter: the library's own light header, progress pill and tab bar are hidden
+       while this route is mounted, so the sample is not framed by a white strip. */
+    useEffect(() => {
+        document.body.classList.add('smp-route');
+        return () => document.body.classList.remove('smp-route');
+    }, []);
     const chapters = (routesData as { path: string; title: string }[])
         .filter((route) => /^\/anatomy\/anatomy-ch\d+$/.test(route.path))
         .sort((a, b) => a.path.localeCompare(b.path));
