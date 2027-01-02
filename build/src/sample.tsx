@@ -259,6 +259,9 @@ const SampleChapter = () => {
        straight through for anyone who does not want it. */
     const [accordion, setAccordion] = useState(false);
     const [concept, setConcept] = useState(0);
+    /* The bar carries the title, the text size and the language. Everything else lives behind one
+       control: six or seven buttons in one strip on a 320 screen is furniture, not a reading tool. */
+    const [toolsOpen, setToolsOpen] = useState(false);
     const [openSection, setOpenSection] = useState<number | null>(0);
     /* one answer per section's inline question, kept for the visit */
     const [picked, setPicked] = useState<Record<number, number>>({});
@@ -565,18 +568,21 @@ const SampleChapter = () => {
                 {title}
             </button>
             <div className="smp-bar-tools">
-                <button type="button" className={`smp-tool${focus ? ' is-on' : ''}`} onClick={() => setFocus((on) => !on)} aria-pressed={focus} title={arabic ? 'وضع التركيز' : 'Focus mode'}>{arabic ? 'تركيز' : 'Focus'}</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.max(0.9, +(v - 0.1).toFixed(2)))} title={arabic ? 'تصغير الخط' : 'Smaller text'} aria-label={arabic ? 'تصغير الخط' : 'Smaller text'}>A−</button>
                 <button type="button" className="smp-tool" onClick={() => setScale((v) => Math.min(1.4, +(v + 0.1).toFixed(2)))} title={arabic ? 'تكبير الخط' : 'Larger text'} aria-label={arabic ? 'تكبير الخط' : 'Larger text'}>A+</button>
-                <button type="button" className={`smp-tool smp-tool-wide${summary ? ' is-on' : ''}`} aria-pressed={summary} onClick={() => setSummary((v) => !v)} title={arabic ? 'ملخص / شرح كامل' : 'Summary / full'} aria-label={arabic ? 'ملخص أو شرح كامل' : 'Summary or full explanation'}>{summary ? (arabic ? 'شرح كامل' : 'Full') : (arabic ? 'ملخص' : 'Summary')}</button>
-                <button type="button" className={`smp-tool smp-tool-wide${accordion ? ' is-on' : ''}`} aria-pressed={accordion} onClick={() => setAccordion((v) => !v)} title={arabic ? 'قراءة أكورديون' : 'Accordion reading'} aria-label={arabic ? 'قراءة أكورديون' : 'Accordion reading'}>{arabic ? 'أكورديون' : 'Fold'}</button>
-                <button type="button" className={`smp-tool smp-tool-wide${atlas ? ' is-on' : ''}`} aria-pressed={atlas} onClick={() => setAtlas((v) => !v)} title={arabic ? 'الأطلس المصغّر' : 'Mini atlas'} aria-label={arabic ? 'الأطلس المصغّر' : 'Mini atlas'}>{arabic ? 'أطلس' : 'Atlas'}</button>
-                <button type="button" className={`smp-tool smp-tool-wide${blur ? ' is-on' : ''}`} aria-pressed={blur} onClick={() => setBlur((v) => !v)} title={arabic ? 'وضع الطمس' : 'Blur mode'} aria-label={arabic ? 'وضع الطمس' : 'Blur mode'}>{arabic ? 'طمس' : 'Blur'}</button>
+                <button type="button" className={`smp-tool smp-tool-more${toolsOpen ? ' is-on' : ''}`} aria-expanded={toolsOpen} aria-controls="smp-bar-more" onClick={() => setToolsOpen((open) => !open)} title={arabic ? 'أدوات القراءة' : 'Reading tools'} aria-label={arabic ? 'أدوات القراءة' : 'Reading tools'}>⋯</button>
                 <div className="smp-lang" role="group" aria-label={arabic ? 'لغة القراءة' : 'Reading language'}>
                     <button type="button" className={`smp-lang-btn${arabic ? '' : ' is-on'}`} onClick={() => chooseLang('en')} aria-pressed={!arabic}>EN</button>
                     <button type="button" className={`smp-lang-btn${arabic ? ' is-on' : ''}`} onClick={() => chooseLang('ar')} aria-pressed={arabic}>ع</button>
                 </div>
             </div>
+            {toolsOpen && <div className="smp-bar-more" id="smp-bar-more">
+                <button type="button" className={`smp-more-btn${focus ? ' is-on' : ''}`} aria-pressed={focus} onClick={() => setFocus((on) => !on)}>{arabic ? 'تركيز' : 'Focus'}</button>
+                <button type="button" className={`smp-more-btn${summary ? ' is-on' : ''}`} aria-pressed={summary} onClick={() => setSummary((v) => !v)}>{summary ? (arabic ? 'شرح كامل' : 'Full') : (arabic ? 'ملخص' : 'Summary')}</button>
+                <button type="button" className={`smp-more-btn${accordion ? ' is-on' : ''}`} aria-pressed={accordion} onClick={() => setAccordion((v) => !v)}>{arabic ? 'أكورديون' : 'Fold'}</button>
+                <button type="button" className={`smp-more-btn${atlas ? ' is-on' : ''}`} aria-pressed={atlas} onClick={() => setAtlas((v) => !v)}>{arabic ? 'أطلس' : 'Atlas'}</button>
+                <button type="button" className={`smp-more-btn${blur ? ' is-on' : ''}`} aria-pressed={blur} onClick={() => setBlur((v) => !v)}>{arabic ? 'طمس' : 'Blur'}</button>
+            </div>}
             <span className="smp-progress" aria-hidden="true"><i style={{ width: `${Math.round((Object.keys(done).length / Math.max(1, sections.length)) * 100)}%` }} /></span>
             <span className="smp-bar-pct">{Math.round((Object.keys(done).length / Math.max(1, sections.length)) * 100)}%</span>
         </div>

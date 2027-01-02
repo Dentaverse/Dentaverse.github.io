@@ -6125,3 +6125,23 @@ html body .smp-shell .smp-path-n { font: 700 11px/1 var(--ds-font-display); colo
 html body .smp-shell .smp-path-t { font-size: 13px; line-height: 1.4; }
 html body .smp-shell .smp-path-s { font-size: 11px; color: #7f9dae; }
 html body .smp-shell .smp-path-note { margin: 12px 0 0; font-size: 11.5px; line-height: 1.6; color: #7f9dae; }
+
+/* ---- the reading bar: the title always has room, the rest lives behind one control ---------------- */
+html body .smp-shell .smp-bar { flex-wrap: wrap; row-gap: 0; }
+html body .smp-shell .smp-bar-title {
+    flex: 1 1 auto; min-width: 0; max-width: none; overflow: hidden;
+    text-overflow: ellipsis; white-space: nowrap; text-align: start;
+}
+html body .smp-shell .smp-bar-tools { flex: 0 0 auto; display: flex; align-items: center; gap: 6px; }
+html body .smp-shell .smp-tool { flex: 0 0 auto; }
+html body .smp-shell .smp-tool-more { font-size: 15px !important; letter-spacing: .06em; }
+html body .smp-shell .smp-bar-more {
+    flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 2px 10px;
+    border-top: 1px solid rgba(126,163,181,.22); margin-top: 6px;
+}
+html body .smp-shell .smp-more-btn {
+    flex: 1 1 auto; min-height: 40px; padding: 8px 12px; border-radius: 10px; cursor: pointer;
+    background: #0b1216; border: 1px solid rgba(126,163,181,.3); color: #cfe4ef;
+    font: 700 12px/1 var(--ds-font-display);
+}
+html body .smp-shell .smp-more-btn.is-on { border-color: rgba(24,192,248,.6); background: rgba(24,192,248,.14); color: #30d8f8; }
