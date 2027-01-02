@@ -106,10 +106,33 @@ const rich = (text: string, terms: RegExp | null) => {
    Every word is kept, nothing is reworded, and no ellipsis appears: this is layout, not an edit.
    A single sentence longer than three lines stays whole - splitting it would mean breaking it
    somewhere the writer did not, which is worse than a long block - and it is counted separately. */
-const SENTENCE = /[^.!?؟؛\n]+[.!?؟؛]*\s*/g;
+/* Sentences are found outside the writer's **bold** spans, never inside them: cutting a bold run in
+   half left an opening ** on one line and a closing ** on the next, and both rendered as literal
+   asterisks in the reader's face. */
+const splitSentences = (text: string): string[] => {
+    const out: string[] = [];
+    let start = 0;
+    let bold = false;
+    for (let i = 0; i < text.length; i += 1) {
+        if (text.startsWith('**', i)) { bold = !bold; i += 1; continue; }
+        if (bold) continue;
+        const ch = text[i];
+        if (ch === '.' || ch === '!' || ch === '?' || ch === '؟' || ch === '؛' || ch === '\n') {
+            let end = i + 1;
+            while (end < text.length && /\s/.test(text[end])) end += 1;
+            const piece = text.slice(start, end).trim();
+            if (piece) out.push(piece);
+            start = end;
+            i = end - 1;
+        }
+    }
+    const tail = text.slice(start).trim();
+    if (tail) out.push(tail);
+    return out.length ? out : [text];
+};
 const LongBlock = ({ text, hi, className, kind }: { text: string; hi: (t: string) => React.ReactNode; className: string; kind: string }) => {
     const hostRef = useRef<HTMLDivElement | null>(null);
-    const sentences = (text.match(SENTENCE) || [text]).map((sentence) => sentence.trim()).filter(Boolean);
+    const sentences = splitSentences(text);
     useEffect(() => {
         const host = hostRef.current;
         if (!host) return;
