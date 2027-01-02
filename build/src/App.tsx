@@ -3349,6 +3349,13 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
     const [zoomed, setZoomed] = useState(false);
     /* Whether the picture itself has arrived: the reserved box shows a placeholder until it does. */
     const [loaded, setLoaded] = useState(false);
+    const figureRef = useRef<HTMLImageElement | null>(null);
+    /* A data URI that is already decoded when React attaches its handler never fires onLoad, so the
+       box would keep its placeholder over a picture that is right there. Check the element itself. */
+    useEffect(() => {
+        const el = figureRef.current;
+        setLoaded(!!(el && el.complete && el.naturalWidth > 0));
+    }, [figureUrl]);
     /* Fit or the drawing's own size. A visible + and − step between them; the double tap stays as a
        shortcut for anyone who finds it, but it is never the only way to reach the detail. */
     const [zoomActual, setZoomActual] = useState(false);
@@ -3436,6 +3443,7 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
                 src={source}
                 width={dims ? dims[0] : undefined}
                 height={dims ? dims[1] : undefined}
+                ref={figureRef}
                 onLoad={() => setLoaded(true)}
                 /* The alt text speaks the language of the caption on the page: an English reader
                    was getting an Arabic alt, which screen readers and search both read. */
