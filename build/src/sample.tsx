@@ -100,6 +100,10 @@ const SampleChapter = () => {
     /* The glossary entries carry the chapters each term belongs to, which is what lets the sample
        highlight this chapter's terms rather than every bold phrase on the page. */
     const [glossary, setGlossary] = useState<GlossaryEntry[] | null>(null);
+    /* v4 item 6: one tap on a highlighted term opens what the glossary says about it - the term,
+       the same term in the other language, and the glossary's own definition. Nothing else is put
+       in it, and nothing is written for it. */
+    const [term, setTerm] = useState<{ entry: GlossaryEntry; x: number; y: number } | null>(null);
     useEffect(() => {
         let live = true;
         import('./content/figure-captions-en.json')
@@ -287,6 +291,16 @@ const SampleChapter = () => {
        to where the section used to be: the page shrank under the jump and the reader landed about
        2,300px past the heading he tapped. Close first, then measure once the panel is gone, and
        stop short of the sticky bar so the heading is not hidden under it. */
+    const openTerm = (event: React.MouseEvent<HTMLDivElement>) => {
+        const node = (event.target as HTMLElement).closest('mark.smp-hl') as HTMLElement | null;
+        if (!node) { setTerm(null); return; }
+        const word = (node.textContent || '').trim();
+        const entry = (glossary || []).find((item) => (item.ar || '').trim() === word || (item.en || '').trim() === word);
+        if (!entry) { setTerm(null); return; }
+        const box = node.getBoundingClientRect();
+        setTerm({ entry, x: Math.round(box.left + box.width / 2), y: Math.round(box.bottom) });
+    };
+
     const jump = (index: number) => {
         setContentsOpen(false);
         window.setTimeout(() => {
@@ -302,7 +316,7 @@ const SampleChapter = () => {
     if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
     if (!ar && !en) return <div className="smp-shell"><p className="smp-state">Loading the chapter…</p></div>;
 
-    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef}>
+    return <div className={`smp-shell ${arabic ? 'is-ar' : 'is-en'}${focus ? ' is-focus' : ''}`} style={{ ['--smp-scale' as string]: String(scale) } as React.CSSProperties} dir={dir} ref={rootRef} onClick={openTerm}>
         <header className="smp-hero">
             <div className="smp-hero-glow" aria-hidden="true" />
             <div className="smp-hero-inner">
@@ -484,6 +498,13 @@ const SampleChapter = () => {
                 <span className="smp-next-a" aria-hidden="true">→</span>
             </a>
         </section>
+
+        {term && <div className="smp-term" style={{ left: term.x, top: term.y }} role="dialog" aria-label={arabic ? 'تعريف المصطلح' : 'Term definition'}>
+            <button type="button" className="smp-term-x" aria-label={arabic ? 'إغلاق' : 'Close'} onClick={() => setTerm(null)}>×</button>
+            <p className="smp-term-t" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? term.entry.ar : term.entry.en}</p>
+            <p className="smp-term-alt" dir={arabic ? 'ltr' : 'rtl'}>{arabic ? term.entry.en : term.entry.ar}</p>
+            <p className="smp-term-d">{arabic ? (term.entry.definition || '') : (term.entry.definitionEn || term.entry.definition || '')}</p>
+        </div>}
 
         <footer className="smp-foot">
             <p>{arabic ? 'نموذج تصميم لشابتر واحد، على مساره الخاص. باقي المكتبة زي ما هي.' : 'A design sample for one chapter, at its own address. The rest of the library is untouched.'}</p>
