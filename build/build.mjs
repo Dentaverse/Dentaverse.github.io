@@ -279,6 +279,38 @@ console.log('cue search', search.terms, 'terms in', search.chapters, 'chapters,'
     JSON.stringify(routeList.map((route) => [route.path, route.title])));
 }
 
+/* The dashboard lists a student's mistakes, but it must not carry 1458 questions. One static file
+   per subject holds only what a row shows, keyed by the question id the answers are stored under. */
+{
+  const questionIds = JSON.parse(fs.readFileSync(path.join(src, 'src/content/quiz-ids.json'), 'utf8'));
+  const contentDir = path.join(src, 'src/content/json');
+  const mistakesDir = path.join(outRoot, 'mistakes');
+  fs.mkdirSync(mistakesDir, { recursive: true });
+  let rows = 0;
+  for (const file of fs.readdirSync(contentDir).filter((name) => name.endsWith('.json'))) {
+    const subject = file.replace(/\.json$/, '');
+    const chapters = JSON.parse(fs.readFileSync(path.join(contentDir, file), 'utf8'));
+    const out = [];
+    for (const [chapterId, chapter] of Object.entries(chapters)) {
+      const ids = questionIds[chapterId] || [];
+      (chapter.quiz || []).forEach((item, position) => {
+        const id = ids[position];
+        if (!id) return;
+        out.push({
+          id, pos: position, ch: chapterId,
+          chAr: chapter.titleAr || chapterId, chEn: chapter.titleEn || chapter.titleAr || chapterId,
+          section: typeof item.section === 'number' ? item.section : null,
+          q: item.q, qEn: item.qEn || '', options: item.options, optionsEn: item.optionsEn || [],
+          answer: item.answer, why: item.why || '', whyEn: item.whyEn || '',
+        });
+      });
+    }
+    fs.writeFileSync(path.join(mistakesDir, subject + '.json'), JSON.stringify(out));
+    rows += out.length;
+  }
+  console.log('mistakes rows', rows);
+}
+
 const result = await esbuild.build({
   entryPoints: [path.join(src, 'src/main.tsx')],
   bundle: true,
