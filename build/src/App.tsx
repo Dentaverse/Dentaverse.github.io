@@ -181,6 +181,9 @@ import { buildPaper, chapterPool, examPool, type ExamQuestion } from './exam';
 import { allCards, boxOf, deckOf, decksNow, loadDecks, dueOf, TODAY, isDue, nextCard, type Card, type Grade } from './cards';
 import { CARD_COUNT } from './content/card-count';
 import { figureInline } from './content/figures-inline';
+/* The intrinsic size of every inlined figure, written by tools/figure-dims.py at build time: the box
+   reserves it before the image decodes, so a figure never leaves a hole the text reflows around. */
+import figureDims from './content/figure-dims.json';
 import { sendRegistration, REGISTRATION_OPEN } from './register';
 import { CHAPTER_AUDIO } from './audio';
 
@@ -3344,6 +3347,8 @@ function useLazyTable<T>(key: string, load: () => Promise<T>, empty: T): T {
 /** A figure that opens bigger on tap, with its numbered key wired to the numbers. */
 function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, englishView = false }: { figure: { url: string; urlEn?: string; caption: string; credit?: string; license?: string; source_url?: string; narrow?: boolean; maxWidth?: number; key?: { n: number; ar: string; en: string }[]; labels?: { ar: string; en: string }[]; marks?: { n: number; x: number; y: number }[] }; idPrefix: string; preferEn?: boolean; englishView?: boolean }) {
     const [zoomed, setZoomed] = useState(false);
+    /* Whether the picture itself has arrived: the reserved box shows a placeholder until it does. */
+    const [loaded, setLoaded] = useState(false);
     /* Fit or the drawing's own size. A visible + and − step between them; the double tap stays as a
        shortcut for anyone who finds it, but it is never the only way to reach the detail. */
     const [zoomActual, setZoomActual] = useState(false);
@@ -3407,6 +3412,11 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
        relative path that 404s on every page, and the browser printed the alt text where the
        picture should be; the caption and credit still stand on their own. */
     const source = figureInline[figureUrl] ?? '';
+    /* The box reserves the picture's own shape from the first paint. Before this, a figure whose
+       inlined map had not arrived yet drew nothing at all, so the section collapsed and then pushed
+       everything below it down when the image landed. */
+    const dims = (figureDims as Record<string, number[]>)[figureUrl];
+    const reserved = dims && dims[0] > 0 && dims[1] > 0 ? `${dims[0]} / ${dims[1]}` : '4 / 3';
     /* a figure whose key came back as a slug instead of a list renders without numbers, never crashes */
     const keyRows = Array.isArray(figure.key) ? figure.key.filter((item) => item && typeof item === 'object' && 'n' in item) : [];
     /* A drawing whose own labels are English only: the Arabic sits under it as a plain
@@ -3415,11 +3425,18 @@ function FigureBlock({ figure, idPrefix, showArabic = true, preferEn = false, en
     return <figure className="dv-unit-figure">
         <div
             className="dv-zoom"
-            style={figure.maxWidth ? { maxWidth: `${figure.maxWidth}px`, margin: '0 auto' } : figure.narrow ? { maxWidth: '68%', margin: '0 auto' } : undefined}
+            style={{
+                ...(figure.maxWidth ? { maxWidth: `${figure.maxWidth}px`, margin: '0 auto' } : figure.narrow ? { maxWidth: '68%', margin: '0 auto' } : {}),
+                ...(loaded ? {} : { aspectRatio: reserved }),
+            }}
         >
+            {(!source || !loaded) && <span className="dv-figure-ph" aria-hidden="true">{englishView ? 'Figure loading…' : 'الصورة بتحمّل…'}</span>}
             {source ? <img
                 className="dv-figure"
                 src={source}
+                width={dims ? dims[0] : undefined}
+                height={dims ? dims[1] : undefined}
+                onLoad={() => setLoaded(true)}
                 /* The alt text speaks the language of the caption on the page: an English reader
                    was getting an Arabic alt, which screen readers and search both read. */
                 alt={englishView && enCaption ? enCaption : captionText}
