@@ -7467,7 +7467,18 @@ export function App() {
     /* A visitor reads three chapters whole. The fourth asks for the form, on that chapter and on
        the chapters after it; nothing else on the site is closed to him. */
     const FREE_CHAPTERS = 3;
-    if (!entry && !preview && !gateAck && chapterRoute && visits > FREE_CHAPTERS) return <FileCard lang="ar" dir="rtl">
+    /* The form used to replace the chapter once a visitor had read three: a reader in the middle of
+       a section got 219 characters of "إنت مين؟" instead of the page. The owner's instruction is
+       that nothing is required to read, so it is a line at the top of the chapter that can be
+       dismissed for the session, and the chapter below it is never touched. */
+    const lineOff = (() => {
+        try { return window.sessionStorage.getItem('dv-gate-line-off') === '1'; }
+        catch { return false; }
+    })();
+    const showSignupLine = !entry && !preview && !gateAck && chapterRoute && visits > FREE_CHAPTERS && !lineOff;
+    /* The form is still there, but only when the reader asks for it: the line links here. */
+    const gateWanted = (() => { try { return /[?&]signup=1/.test(window.location.search); } catch { return false; } })();
+    if (gateWanted && !entry) return <FileCard lang="ar" dir="rtl">
         <ProgressBridge />
         <div className="dv-signup-gate" id="dv-signup">
             <LoginScreen compact reason={chapterRoute ? 'قرأت ٣ شباتر كاملة كزائر. سجّل بياناتك عشان تكمّل باقي المكتبة، وتقدّمك يتحفظ على جهازك.' : undefined} onPreview={() => {
@@ -7522,6 +7533,15 @@ export function App() {
         <ChunkGuard />
         <RefreshButton />
         <PageH1 route={baseRoute} />
+        {showSignupLine && <div className="dv-signup-line">
+            <span>قرأت ٣ شباتر كاملة كزائر. بياناتك بتخلّي تقدّمك يتحفظ على الجهاز.</span>
+            <a href="?signup=1">سجّل بياناتك</a>
+            <button type="button" onClick={(event) => {
+                try { window.sessionStorage.setItem('dv-gate-line-off', '1'); } catch { /* a frame that refuses storage keeps the line */ }
+                const box = event.currentTarget.parentElement as HTMLElement | null;
+                if (box) box.style.display = 'none';
+            }}>مش دلوقتي</button>
+        </div>}
         {!entry && (preview || deepLink) && <div className="dv-preview-bar">
             <span>معاينة من غير تسجيل — تقدّمك مش هيتحفظ.</span>
             <button type="button" onClick={() => {
