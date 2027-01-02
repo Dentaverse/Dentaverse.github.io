@@ -5495,7 +5495,11 @@ html body .dv-points > li { min-width: 0 !important; }
 .smp-contents-t { flex: 1 1 auto; }
 
 .smp-flow { max-width: 900px; margin: 0 auto; padding: 18px 14px 40px; display: flex; flex-direction: column; gap: 14px; }
-.smp-card { padding: 18px 16px; border-radius: 18px; border: 1px solid rgba(34, 211, 238, .13); background: linear-gradient(180deg, rgba(11, 29, 56, .72), rgba(7, 17, 32, .72)); opacity: 0; transform: translateY(10px); transition: opacity .28s ease, transform .28s ease; }
+.smp-card { padding: 18px 16px; border-radius: 18px; border: 1px solid rgba(34, 211, 238, .13); background: linear-gradient(180deg, rgba(11, 29, 56, .72), rgba(7, 17, 32, .72)); transition: opacity .28s ease, transform .28s ease; }
+/* The hidden state exists only once the script has claimed the reveal. A card that is never
+   observed - a route whose reveal never ran - stays visible instead of staying at opacity 0,
+   which is what happened on /sample/subject: the cards were invisible below the hero. */
+.smp-shell.is-reveal .smp-card:not(.is-in) { opacity: 0; transform: translateY(10px); }
 .smp-card.is-in { opacity: 1; transform: none; }
 .smp-card-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
 .smp-n { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: #22d3ee; font-variant-numeric: tabular-nums; }
@@ -5641,6 +5645,11 @@ html body .smp-shell .smp-lang-btn.is-on:hover { background: #3fd0ff !important;
 html body .smp-shell .smp-card-btn:hover { background: rgba(24, 192, 248, .22) !important; border-color: rgba(24, 192, 248, .65) !important; }
 html body .smp-shell .smp-card-face:hover { border-color: rgba(24, 192, 248, .55) !important; }
 html body .smp-shell .smp-contents-row:hover { background: rgba(24, 192, 248, .08) !important; }
+html body .smp-shell .smp-tool:hover { background: rgba(24, 192, 248, .16) !important; border-color: rgba(24, 192, 248, .55) !important; }
+html body .smp-shell .smp-done:hover { border-color: rgba(24, 192, 248, .55) !important; color: #f2f5f7 !important; }
+html body .smp-shell .smp-card:hover { border-color: rgba(24, 192, 248, .45) !important; }
+html body .smp-shell .smp-card-tap:hover, html body .smp-shell .smp-card-min:hover { color: #30d8f8 !important; }
+html body .smp-shell .smp-micro-opt:hover { background: rgba(24, 192, 248, .14) !important; border-color: rgba(24, 192, 248, .5) !important; }
 
 html body .smp-shell { background: #000 !important; color: #f2f5f7 !important; }
 

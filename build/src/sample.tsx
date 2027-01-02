@@ -182,10 +182,50 @@ const LongBlock = ({ text, hi, className, kind }: { text: string; hi: (t: string
 };
 
 
+/* One reveal for every route that shows cards. The hidden state is claimed here, with is-reveal on
+   the shell, and released by the observer; anything already on screen is released on a short timer
+   too. /sample/subject had no reveal at all, so its cards kept the stylesheet's opacity 0 and the
+   page was empty below the hero for every reader - a state that cannot happen again, because
+   without this claim the cards are simply visible. */
+const useCardReveal = (rootRef: React.RefObject<HTMLElement | null>, deps: React.DependencyList) => {
+    useEffect(() => {
+        const root = rootRef.current;
+        if (!root) return;
+        const cards = Array.from(root.querySelectorAll<HTMLElement>('.smp-card'));
+        if (!cards.length) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof IntersectionObserver === 'undefined') return;
+        root.classList.add('is-reveal');
+        const seen = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-in');
+                    seen.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        cards.forEach((card) => seen.observe(card));
+        const timer = window.setTimeout(() => {
+            const h = window.innerHeight;
+            cards.forEach((card) => {
+                const r = card.getBoundingClientRect();
+                if (r.top < h * 0.95 && r.bottom > 0) card.classList.add('is-in');
+            });
+        }, 700);
+        return () => {
+            window.clearTimeout(timer);
+            seen.disconnect();
+            root.classList.remove('is-reveal');
+            cards.forEach((card) => card.classList.remove('is-in'));
+        };
+    }, deps);
+};
+
 /* v3's subject page, on the sample route: the subject as a path - every chapter of it in order,
    what the reader has marked done, and one place to continue from. Times and difficulty are not in
    the content, so the page shows what it has and says what it does not. */
 const SampleSubject = () => {
+    const subjectRef = useRef<HTMLDivElement | null>(null);
+    useCardReveal(subjectRef, []);
     /* Same rule as the chapter: the library's own light header, progress pill and tab bar are hidden
        while this route is mounted, so the sample is not framed by a white strip. */
     useEffect(() => {
@@ -205,7 +245,7 @@ const SampleSubject = () => {
     const withProgress = chapters.map((chapter) => ({ ...chapter, done: progressFor(chapter.path) }));
     const lastTouched = withProgress.filter((chapter) => chapter.done > 0).pop();
     const next = lastTouched || withProgress[4] || withProgress[0];
-    return <div className="smp-shell is-ar" dir="rtl">
+    return <div className="smp-shell is-ar" dir="rtl" ref={subjectRef}>
         <header className="smp-hero">
             <div className="smp-hero-glow" aria-hidden="true" />
             <div className="smp-hero-inner">
@@ -437,25 +477,7 @@ const SampleChapter = () => {
     }, []);
 
     /* Light motion only, and only for a reader who did not ask the system to stop it. */
-    useEffect(() => {
-        const root = rootRef.current;
-        if (!root) return;
-        const cards = Array.from(root.querySelectorAll<HTMLElement>('.smp-card'));
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof IntersectionObserver === 'undefined') {
-            cards.forEach((card) => card.classList.add('is-in'));
-            return;
-        }
-        const seen = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-in');
-                    seen.unobserve(entry.target);
-                }
-            });
-        }, { rootMargin: '0px 0px -8% 0px' });
-        cards.forEach((card) => seen.observe(card));
-        return () => seen.disconnect();
-    }, [ar, en, lang]);
+    useCardReveal(rootRef, [ar, en, lang]);
 
     const chooseLang = (next: 'en' | 'ar') => {
         setLang(next);
