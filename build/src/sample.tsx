@@ -114,15 +114,20 @@ const LongBlock = ({ text, hi, className, kind }: { text: string; hi: (t: string
         if (!host) return;
         const spans = Array.from(host.querySelectorAll<HTMLElement>('span.smp-sent'));
         if (spans.length < 2) { host.dataset.single = '1'; return; }
-        const firstBox = spans[0].getBoundingClientRect();
-        const lineHeight = firstBox.height > 4 ? firstBox.height : 22;
+        /* an inline span that wraps has a union rect as tall as all its lines, so the line height has
+           to come from the paragraph's own computed style, never from a span's box */
+        const style = getComputedStyle(host);
+        const computedLine = parseFloat(style.lineHeight);
+        const lineHeight = !isNaN(computedLine) ? computedLine : (parseFloat(style.fontSize) || 15) * 1.6;
         const groups: HTMLElement[][] = [];
         let current: HTMLElement[] = [];
         let startTop: number | null = null;
         for (const span of spans) {
-            const box = span.getBoundingClientRect();
+            const rects = span.getClientRects();
+            const box = rects.length ? rects[0] : span.getBoundingClientRect();
+            const bottom = span.getBoundingClientRect().bottom;
             const top = startTop ?? box.top;
-            const lines = Math.round((box.bottom - top) / lineHeight);
+            const lines = Math.round((bottom - top) / lineHeight);
             /* the span that would push the group past three lines starts the next block, unless it is
                the first span of the group - then it is one long sentence and it stays whole */
             if (current.length && lines > 3) {
