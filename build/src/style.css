@@ -5897,6 +5897,7 @@ html body .smp-shell .smp-map4-centre {
 }
 html body .smp-shell .smp-map4-node {
     display: flex; flex-direction: column; gap: 3px; text-align: start; cursor: pointer;
+    min-height: 64px; height: auto;
     border-radius: 10px; border: 1px solid rgba(24,192,248,.22); background: #0e0e0e;
     color: #eaf6fb; padding: 8px 9px; font: inherit;
 }
@@ -5905,9 +5906,13 @@ html body .smp-shell .smp-map4-node.n1 { grid-column: 1; grid-row: 2; }
 html body .smp-shell .smp-map4-node.n2 { grid-column: 3; grid-row: 2; }
 html body .smp-shell .smp-map4-node.n3 { grid-column: 2; grid-row: 3; }
 html body .smp-shell .smp-map4-n { font: 700 10px/1 var(--ds-font-display); color: #18c0f8; letter-spacing: .08em; }
+/* A node grows to its text. The clamp hid the end of the chapter's own heading in the English
+   reading («The number of bones and the division of the…»), and shortening the heading is not an
+   option: the map's job is to show the chapter's real structure. The four nodes stay balanced by a
+   shared minimum height rather than a shared maximum. */
 html body .smp-shell .smp-map4-t {
     font-size: calc(11.5px * var(--smp-scale, 1)); line-height: 1.35; color: #dcecf5;
-    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+    overflow: visible; display: block;
 }
 @media (max-width: 359px) {
     html body .smp-shell .smp-map4-grid { gap: 6px; }
