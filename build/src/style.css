@@ -6253,13 +6253,7 @@ html body .smp-shell .smp-lead, html body .smp-shell .smp-p, html body .smp-shel
 html body .smp-shell .smp-note, html body .smp-shell .smp-sum-line,
 html body .smp-shell .smp-figure-text p, html body .smp-shell .smp-table td { color: var(--smp-ink) !important; }
 html body .smp-shell .smp-point::before { background: var(--smp-teal) !important; }
-/* A marker under the words, not a chip around them: the flat tint with a radius read as a block
-   cutting through the line in Arabic, where the glyphs are tall and the line is tight. The palette
-   cyan is unchanged; only the shape is. */
-html body .smp-shell .smp-hl {
-    background: linear-gradient(180deg, transparent 58%, rgba(24, 192, 248, .28) 58%) !important;
-    color: inherit !important; border-radius: 0; padding: 0;
-}
+html body .smp-shell .smp-hl { background: var(--smp-hl) !important; color: inherit !important; border-radius: 4px; padding: 0 2px; }
 html body .smp-shell .smp-key, html body .smp-shell .smp-check, html body .smp-shell .smp-micro {
     background: var(--smp-amber-bg) !important; border: 1px solid var(--smp-amber) !important; color: var(--smp-ink) !important;
 }
