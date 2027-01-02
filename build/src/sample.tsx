@@ -846,6 +846,26 @@ const SampleChapter = () => {
                         })}
                         </>}
                     </div>}
+                    {!folded && (PLACED[section.index] || []).map((item, qi) => {
+                        const key = section.index * 10 + qi;
+                        const options = arabic ? item.options : item.optionsEn;
+                        const chosen = picked[key];
+                        const answered = typeof chosen === 'number';
+                        return <div className="smp-micro" key={qi}>
+                            <p className="smp-micro-tag">{arabic ? 'سؤال سريع' : 'Quick question'}</p>
+                            <p className="smp-micro-q">{hi(arabic ? item.q : item.qEn)}</p>
+                            <div className="smp-micro-opts">
+                                {options.map((option, i) => <button
+                                    type="button"
+                                    key={i}
+                                    className={`smp-micro-opt${answered && i === item.answer ? ' is-right' : ''}${answered && i === chosen && i !== item.answer ? ' is-wrong' : ''}`}
+                                    aria-pressed={chosen === i}
+                                    onClick={() => setPicked((p) => ({ ...p, [key]: i }))}
+                                 >{hi(option)}</button>)}
+                            </div>
+                            {answered && <p className="smp-micro-why">{hi(arabic ? item.why : (item.whyEn || ''))}</p>}
+                        </div>;
+                    })}
                     {!folded && keyLine(section.index) && <div className="smp-check">
                         <details>
                             <summary>
