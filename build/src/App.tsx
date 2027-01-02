@@ -4082,7 +4082,10 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
     if ((data.essays?.length ?? 0) > 0) everyPage.push({ kind: 'essays' });
     everyPage.push({ kind: 'terms' });
     everyPage.push({ kind: 'end' });
-    const practiceLayer = hasEnglish && !arabicChapter;
+    /* The practice layer is only claimed once the English sheet is actually in hand: before that the
+       page showed Arabic body text under English chrome, which is how three English buttons turned up
+       at the end of an Arabic chapter. */
+    const practiceLayer = hasEnglish && !arabicChapter && enLoaded;
     useDocLang(practiceLayer);
     /* The practice sheet is the index of the chapter's five blocks (terms, sources, videos, the
        question bank and the essays). It used to be dropped in the Arabic view, which left the
@@ -4426,11 +4429,11 @@ function RichChapterReader({ id, data, subject = 'Histology', backTo = '/histolo
                 </div>}
                 <ChapterDone id={id} nextChapter={nextChapter} prevChapter={prevChapter} base={backTo} questions={data.quiz} lang={practiceLayer ? 'en' : 'ar'} />
                 <div className="dv-actions-row">
-                    <Link className="file-button is-compact" data-variant="secondary" to={backTo}>{practiceLayer ? 'Back to chapters' : 'ارجع للفصول'}</Link>
+                    <Link className="file-button is-compact" data-variant="secondary" to={backTo}>{arabicChapter ? 'ارجع للفصول' : 'Back to chapters'}</Link>
                     {/* the print control also sits at the end of the chapter, so a reader who
                         reopened mid-way never has to scroll back to the top to find it */}
-                    {(rescueIds as string[]).includes(id) && <Link className="file-button is-compact" to={`/rescue/${subjectKey}/${id}`}>{practiceLayer ? 'Save me before the section' : 'أنقذني قبل السكشن'}</Link>}
-                    <Link className="file-button is-compact" data-variant="primary" to={`/print/${backTo.replace(/^\//, '')}/${id}`}>{practiceLayer ? 'Print chapter / save PDF' : arNumbers('طباعة الشابتر / حفظ PDF')}</Link>
+                    {(rescueIds as string[]).includes(id) && <Link className="file-button is-compact" to={`/rescue/${subjectKey}/${id}`}>{arabicChapter ? 'أنقذني قبل السكشن' : 'Save me before the section'}</Link>}
+                    <Link className="file-button is-compact" data-variant="primary" to={`/print/${backTo.replace(/^\//, '')}/${id}`}>{arabicChapter ? arNumbers('طباعة الشابتر / حفظ PDF') : 'Print chapter / save PDF'}</Link>
                 </div>
             </article>}
         </React.Fragment>)}
