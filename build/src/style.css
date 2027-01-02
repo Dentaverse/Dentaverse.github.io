@@ -5616,6 +5616,32 @@ html body.smp-route .file-card,
 html body.smp-route .dv-sitefoot,
 html body.smp-route .dv-closing-wrap { background: #000 !important; }
 
+/* The library's own furniture around the sample still paints its light-theme ink, which on the
+   black route background measured 1.07-1.13:1 - near-black on black: the page h1, the file-card
+   nav, the closing footer and the whole site footer. Recoloured for the sample route only, so no
+   library page changes; nothing is hidden, so every link stays where it was. */
+html body.smp-route .dv-page-h1,
+html body.smp-route .dv-sitefoot,
+html body.smp-route .dv-sitefoot p,
+html body.smp-route .dv-sitefoot span,
+html body.smp-route .dv-sitefoot b,
+html body.smp-route .dv-sitefoot bdi,
+html body.smp-route .dv-sitefoot a,
+html body.smp-route .file-card > nav a,
+html body.smp-route .file-closing,
+html body.smp-route .file-closing * { color: #c9dcea !important; }
+html body.smp-route .dv-sitefoot { border-top: 1px solid rgba(255, 255, 255, .09) !important; }
+
+/* Hover feedback on the sample's controls: on a desktop pointer they changed nothing at all, only
+   the cursor. The cyan stays the logo cyan - it is lightened a step on hover, never darkened. */
+html body .smp-shell .smp-btn-cyan:hover { background: #3fd0ff !important; border-color: #3fd0ff !important; }
+html body .smp-shell .smp-btn-ghost:hover { background: rgba(24, 192, 248, .12) !important; border-color: rgba(24, 192, 248, .55) !important; }
+html body .smp-shell .smp-lang-btn:hover { color: #f2f5f7 !important; }
+html body .smp-shell .smp-lang-btn.is-on:hover { background: #3fd0ff !important; }
+html body .smp-shell .smp-card-btn:hover { background: rgba(24, 192, 248, .22) !important; border-color: rgba(24, 192, 248, .65) !important; }
+html body .smp-shell .smp-card-face:hover { border-color: rgba(24, 192, 248, .55) !important; }
+html body .smp-shell .smp-contents-row:hover { background: rgba(24, 192, 248, .08) !important; }
+
 html body .smp-shell { background: #000 !important; color: #f2f5f7 !important; }
 
 /* the hero: black, with the icon's own cyan as a single soft light and a hairline of the gradient */
@@ -6201,13 +6227,13 @@ html body .smp-shell .smp-kicker, html body .smp-shell .smp-n, html body .smp-sh
 html body .smp-shell .smp-meta b, html body .smp-shell .smp-contents-n,
 html body .smp-shell .smp-key-label { color: var(--smp-teal) !important; }
 html body .smp-shell .smp-meta li { border-color: var(--smp-line) !important; background: var(--smp-card) !important; }
-html body .smp-shell .smp-btn-cyan { background: var(--smp-teal) !important; border-color: var(--smp-teal) !important; color: #FFFFFF !important; }
+html body .smp-shell .smp-btn-cyan { background: var(--smp-teal) !important; border-color: var(--smp-teal) !important; color: #041018 !important; }
 html body .smp-shell .smp-btn-ghost { background: var(--smp-card) !important; color: var(--smp-ink) !important; border-color: var(--smp-line) !important; }
 html body .smp-shell .smp-bar { background: var(--smp-bg) !important; border-bottom: 1px solid var(--smp-line) !important; }
 html body .smp-shell .smp-bar-title, html body .smp-shell .smp-contents-row { color: var(--smp-ink) !important; }
 html body .smp-shell .smp-lang { background: var(--smp-card) !important; border: 1px solid var(--smp-line); }
 html body .smp-shell .smp-lang-btn { color: var(--smp-muted) !important; }
-html body .smp-shell .smp-lang-btn.is-on { background: var(--smp-teal) !important; color: #FFFFFF !important; }
+html body .smp-shell .smp-lang-btn.is-on { background: var(--smp-teal) !important; color: #041018 !important; }
 html body .smp-shell .smp-card, html body .smp-shell .smp-concept, html body .smp-shell .smp-cards,
 html body .smp-shell .smp-end, html body .smp-shell .smp-marks, html body .smp-shell .smp-map4 {
     background: var(--smp-card) !important; border: 1px solid var(--smp-line) !important; color: var(--smp-ink) !important;
