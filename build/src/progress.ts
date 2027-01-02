@@ -5,6 +5,7 @@
    address that changes with every publish. That is why the code exists: it is the one copy
    that outlives a new publish. Nothing here claims the browser will keep it forever. */
 import { useEffect, useState } from 'react';
+import quizIds from './content/quiz-ids.json';
 import { CHAPTER_IDS, CHAPTER_IDS_KEY } from './chapterIds';
 
 /** 0 لم يبدأ · 1 بدأت · 2 خلصت · 3 خلصت واختبرت */
@@ -378,15 +379,51 @@ export function recordQuiz(id: string, ok: number, total: number) {
     save();
 }
 
+/* A stored answer keyed by position points at a different question the moment a question is
+   inserted or removed, which would show a student a mistake he never made. Every quiz item
+   carries the sha1 of its Arabic text, eight hex digits, in the order the questions appear, so
+   the answers are keyed by that id and the positions only translate between the two. */
+const QUESTION_IDS = quizIds as Record<string, string[]>;
+const idAt = (chapter: string, position: number): string | undefined => QUESTION_IDS[chapter]?.[position];
+const isPosition = (key: string): boolean => /^\d+$/.test(key);
+
 /** The options the student already picked in this chapter, keyed by question position. */
 export const answersOf = (id: string): Record<number, number> => {
     load();
     const record = store.answers?.[id];
     if (!record) return {};
+    const ids = QUESTION_IDS[id] ?? [];
+    /* A chapter with no ids keeps the old position-keyed reading rather than losing its answers. */
+    if (ids.length === 0) {
+        const plain: Record<number, number> = {};
+        Object.entries(record).forEach(([position, choice]) => {
+            const index = Number(position);
+            if (Number.isFinite(index) && index >= 0) plain[index] = choice;
+        });
+        return plain;
+    }
+    /* Answers stored before the ids existed are keyed by position. Translate them once against the
+       questions as they stand now, and drop any position the chapter no longer has rather than
+       guess which question it used to mean. */
+    const byId: Record<string, number> = {};
+    let migrated = false;
+    Object.entries(record).forEach(([key, choice]) => {
+        if (isPosition(key)) {
+            migrated = true;
+            const questionId = idAt(id, Number(key));
+            if (questionId && Number.isFinite(choice)) byId[questionId] = choice;
+        } else if (Number.isFinite(choice)) {
+            byId[key] = choice;
+        }
+    });
+    if (migrated) {
+        store.answers = { ...(store.answers ?? {}), [id]: byId };
+        save();
+    }
     const out: Record<number, number> = {};
-    Object.entries(record).forEach(([position, choice]) => {
-        const index = Number(position);
-        if (Number.isFinite(index) && index >= 0) out[index] = choice;
+    ids.forEach((questionId, position) => {
+        const choice = byId[questionId];
+        if (Number.isFinite(choice)) out[position] = choice;
     });
     return out;
 };
@@ -396,8 +433,9 @@ export function recordAnswer(id: string, position: number, choice: number) {
     load();
     if (!id || !Number.isFinite(position) || position < 0 || !Number.isFinite(choice) || choice < 0) return;
     const record = { ...(store.answers?.[id] ?? {}) };
-    if (record[String(position)] === Math.round(choice)) return;
-    record[String(position)] = Math.round(choice);
+    const key = idAt(id, position) ?? String(position);
+    if (record[key] === Math.round(choice)) return;
+    record[key] = Math.round(choice);
     store.answers = { ...(store.answers ?? {}), [id]: record };
     store.last = id;
     const today = dayKey();
