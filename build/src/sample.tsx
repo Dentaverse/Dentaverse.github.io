@@ -35,6 +35,14 @@ const SUBJECT = 'anatomy';
 const CHAPTER = 'anatomy-ch05';
 const CHAPTER_NO = 5;
 type GlossaryEntry = { ar?: string; en?: string; definition?: string; definitionEn?: string; chapters?: number[] };
+/* v4 item 9: a saved highlight is anchored to the section plus the words themselves, never to a
+   character offset. When the chapter is corrected the quote may stop existing; the note is kept and
+   marked orphaned rather than dropped or moved onto different words. */
+type SavedMark = { id: string; section: number; quote: string; note: string; at: number };
+const MARKS_KEY = `dv-sample-marks-${CHAPTER}`;
+const loadMarks = (): SavedMark[] => {
+    try { const raw = window.localStorage.getItem(MARKS_KEY); return raw ? (JSON.parse(raw) as SavedMark[]) : []; } catch { return []; }
+};
 const LANG_KEY = 'dv-sample-lang';
 
 /* The section kinds the sample draws differently. Everything else falls through to a paragraph. */
@@ -123,6 +131,9 @@ const SampleChapter = () => {
     const [blur, setBlur] = useState(false);
     /* one answer per section's inline question, kept for the visit */
     const [picked, setPicked] = useState<Record<number, number>>({});
+    const [marks, setMarks] = useState<SavedMark[]>(() => (typeof window === 'undefined' ? [] : loadMarks()));
+    const [draft, setDraft] = useState<{ section: number; quote: string; x: number; y: number } | null>(null);
+    useEffect(() => { try { window.localStorage.setItem(MARKS_KEY, JSON.stringify(marks)); } catch { /* private mode */ } }, [marks]);
     const [card, setCard] = useState(0);
     const [flipped, setFlipped] = useState(false);
     useEffect(() => {
@@ -191,6 +202,23 @@ const SampleChapter = () => {
        a review of a dark design should not be framed by a white strip. The class is put on the body
        only while this route is mounted and removed when it unmounts, so no other page is affected.
        The footer, with the privacy line in it, is left exactly where it is. */
+    /* Selecting words inside a section offers to save them. The section comes from the card the
+       selection started in, the quote from what was actually selected. */
+    useEffect(() => {
+        const onSelect = () => {
+            const selection = window.getSelection();
+            const text = (selection?.toString() || '').trim();
+            if (!selection || text.length < 4 || !selection.rangeCount) { setDraft(null); return; }
+            const node = selection.getRangeAt(0).startContainer.parentElement;
+            const card = node?.closest('.smp-card') as HTMLElement | null;
+            if (!card) { setDraft(null); return; }
+            const box = selection.getRangeAt(0).getBoundingClientRect();
+            setDraft({ section: Number(card.dataset.i ?? 0), quote: text.slice(0, 400), x: Math.round(box.left + box.width / 2), y: Math.round(box.bottom) });
+        };
+        document.addEventListener('selectionchange', onSelect);
+        return () => document.removeEventListener('selectionchange', onSelect);
+    }, []);
+
     useEffect(() => {
         document.body.classList.add('smp-route');
         return () => document.body.classList.remove('smp-route');
@@ -341,6 +369,20 @@ const SampleChapter = () => {
 
     if (failed) return <div className="smp-shell" dir="rtl"><p className="smp-state">الشابتر مش موجود.</p></div>;
     if (!ar && !en) return <div className="smp-shell"><p className="smp-state">Loading the chapter…</p></div>;
+
+    /* A quote is orphaned when the section it came from no longer contains its words. */
+    const sectionText = (index: number) => {
+        const section = sections[index];
+        if (!section) return '';
+        return [section.headingAr, ...section.arBlocks.map((b) => b.x ?? ''), ...section.en.map((b) => (b as { text?: string }).text ?? '')].join(' ').replace(/\s+/g, ' ');
+    };
+    const orphaned = (mark: SavedMark) => !sectionText(mark.section).includes(mark.quote.replace(/\s+/g, ' ').trim());
+    const saveMark = () => {
+        if (!draft) return;
+        setMarks((list) => [...list, { id: `m${Date.now()}`, section: draft.section, quote: draft.quote, note: '', at: Date.now() }]);
+        setDraft(null);
+        window.getSelection()?.removeAllRanges();
+    };
 
     const chapterTerms = (glossary || []).filter((entry) => (entry.chapters || []).includes(CHAPTER_NO));
     const cardEntry = chapterTerms.length ? chapterTerms[Math.min(card, chapterTerms.length - 1)] : null;
@@ -541,6 +583,28 @@ const SampleChapter = () => {
             })}
         </main>
 
+        {marks.length > 0 && <section className="smp-marks" aria-label={arabic ? 'تحديداتك وملاحظاتك' : 'Your highlights and notes'}>
+            <h2 className="smp-marks-h">{arabic ? 'تحديداتك وملاحظاتك' : 'Your highlights and notes'}</h2>
+            <ul className="smp-marks-list">
+                {marks.map((mark) => <li key={mark.id} className={`smp-mark${orphaned(mark) ? ' is-orphan' : ''}`}>
+                    <button type="button" className="smp-mark-jump" onClick={() => jump(mark.section)}>
+                        {arabic ? `قسم ${mark.section + 1}` : `Section ${mark.section + 1}`}
+                    </button>
+                    <p className="smp-mark-quote">«{mark.quote}»</p>
+                    {orphaned(mark) && <p className="smp-mark-orphan">{arabic ? 'النص ده اتغيّر في الشابتر، والتحديد بقى مش لاقي مكانه. الملاحظة محفوظة زي ما هي.' : 'This passage has changed in the chapter, so the highlight no longer finds its place. The note is kept as it was.'}</p>}
+                    <textarea
+                        className="smp-mark-note"
+                        placeholder={arabic ? 'اكتب ملاحظتك' : 'Add a note'}
+                        value={mark.note}
+                        onChange={(event) => setMarks((list) => list.map((item) => item.id === mark.id ? { ...item, note: event.target.value } : item))}
+                    />
+                    <button type="button" className="smp-mark-del" onClick={() => setMarks((list) => list.filter((item) => item.id !== mark.id))}>
+                        {arabic ? 'امسح' : 'Delete'}
+                    </button>
+                </li>)}
+            </ul>
+        </section>}
+
         {cardEntry && <section className="smp-cards" aria-label={arabic ? 'كروت المراجعة' : 'Flashcards'}>
             <div className="smp-cards-head">
                 <h2 className="smp-cards-h">{arabic ? 'كروت المراجعة' : 'Flashcards'}</h2>
@@ -587,6 +651,10 @@ const SampleChapter = () => {
                 <span className="smp-next-a" aria-hidden="true">→</span>
             </a>
         </section>
+
+        {draft && <button type="button" className="smp-save" style={{ left: draft.x, top: draft.y }} onClick={saveMark}>
+            {arabic ? 'احفظ التحديد' : 'Save highlight'}
+        </button>}
 
         {term && <div className="smp-term" style={{ left: term.x, top: term.y }} role="dialog" aria-label={arabic ? 'تعريف المصطلح' : 'Term definition'}>
             <button type="button" className="smp-term-x" aria-label={arabic ? 'إغلاق' : 'Close'} onClick={() => setTerm(null)}>×</button>
