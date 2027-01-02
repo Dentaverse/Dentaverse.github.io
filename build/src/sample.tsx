@@ -22,6 +22,15 @@ type EnBlock = { type?: string; text?: string };
 type EnSection = { headingEn: string; blocks: EnBlock[]; arabic?: ArSection };
 type EnChapter = { titleEn: string; sections: EnSection[] };
 
+/* v4 item 14: which quiz items belong beside which section, decided by the words alone
+   (build/tools/quiz-section-map.py). A question with no clear match stays in the chapter's quiz. */
+import quizMap from './content/sample-quiz-map.json';
+type PlacedQuiz = { section: number; q: string; qEn: string; options: string[]; optionsEn: string[]; answer: number; why: string; whyEn: string };
+const PLACED: Record<number, PlacedQuiz> = {};
+for (const item of Object.values((quizMap as { placed: Record<string, PlacedQuiz> }).placed || {})) {
+    if (!PLACED[item.section]) PLACED[item.section] = item;
+}
+
 const SUBJECT = 'anatomy';
 const CHAPTER = 'anatomy-ch05';
 const CHAPTER_NO = 5;
@@ -112,6 +121,8 @@ const SampleChapter = () => {
     /* v4 item 7: blur mode hides the paragraphs behind a blur so the reader recalls before looking.
        One tap on a paragraph clears it; the toggle turns the mode off and everything is readable. */
     const [blur, setBlur] = useState(false);
+    /* one answer per section's inline question, kept for the visit */
+    const [picked, setPicked] = useState<Record<number, number>>({});
     const [card, setCard] = useState(0);
     const [flipped, setFlipped] = useState(false);
     useEffect(() => {
@@ -490,6 +501,26 @@ const SampleChapter = () => {
                             </div>
                         </figure>)}
                     </div>
+                    {PLACED[section.index] && (() => {
+                        const item = PLACED[section.index];
+                        const options = arabic ? item.options : item.optionsEn;
+                        const chosen = picked[section.index];
+                        const answered = typeof chosen === 'number';
+                        return <div className="smp-micro">
+                            <p className="smp-micro-tag">{arabic ? 'سؤال سريع' : 'Quick question'}</p>
+                            <p className="smp-micro-q">{arabic ? item.q : item.qEn}</p>
+                            <div className="smp-micro-opts">
+                                {options.map((option, i) => <button
+                                    type="button"
+                                    key={i}
+                                    className={`smp-micro-opt${answered && i === item.answer ? ' is-right' : ''}${answered && i === chosen && i !== item.answer ? ' is-wrong' : ''}`}
+                                    aria-pressed={chosen === i}
+                                    onClick={() => setPicked((p) => ({ ...p, [section.index]: i }))}
+                                >{option}</button>)}
+                            </div>
+                            {answered && <p className="smp-micro-why">{arabic ? item.why : (item.whyEn || item.why)}</p>}
+                        </div>;
+                    })()}
                     {keyLine(section.index) && <div className="smp-check">
                         <details>
                             <summary>

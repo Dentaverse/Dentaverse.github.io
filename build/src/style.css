@@ -5978,3 +5978,23 @@ html body .smp-shell.is-blur .smp-body .smp-p.is-shown,
 html body .smp-shell.is-blur .smp-body .smp-point.is-shown,
 html body .smp-shell.is-blur .smp-body .smp-sum-line.is-shown { filter: none; }
 html body .smp-shell.is-blur .smp-body mark.smp-hl { filter: blur(4px); }
+
+/* ---- v4 item 14: the inline micro-quiz ----------------------------------------------------------- */
+html body .smp-shell .smp-micro {
+    margin: 14px 12px 4px; padding: 12px 14px 14px; border-radius: 12px;
+    background: #0b1216; border: 1px solid rgba(24,192,248,.24);
+}
+html body .smp-shell .smp-micro-tag {
+    margin: 0 0 6px; font: 700 10px/1 var(--ds-font-display); letter-spacing: .08em;
+    text-transform: uppercase; color: #18c0f8;
+}
+html body .smp-shell .smp-micro-q { margin: 0 0 10px; font-size: calc(13.5px * var(--smp-scale, 1)); line-height: 1.6; color: #eaf6fb; font-weight: 700; }
+html body .smp-shell .smp-micro-opts { display: grid; gap: 6px; }
+html body .smp-shell .smp-micro-opt {
+    text-align: start; padding: 9px 11px; border-radius: 9px; cursor: pointer;
+    background: #0e0e0e; border: 1px solid rgba(126,163,181,.3); color: #dcecf5;
+    font: inherit; font-size: calc(12.5px * var(--smp-scale, 1)); line-height: 1.45;
+}
+html body .smp-shell .smp-micro-opt.is-right { border-color: rgba(24,192,248,.7); background: rgba(24,192,248,.12); color: #f2fbff; }
+html body .smp-shell .smp-micro-opt.is-wrong { border-color: rgba(240,120,72,.7); background: rgba(240,120,72,.10); color: #ffd9c8; }
+html body .smp-shell .smp-micro-why { margin: 10px 0 0; font-size: calc(12.5px * var(--smp-scale, 1)); line-height: 1.7; color: #a6c9d9; }

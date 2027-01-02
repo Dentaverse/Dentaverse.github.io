@@ -1,0 +1,533 @@
+{
+ "chapter": "anatomy-ch05",
+ "rule": {
+  "coverage": 0.34,
+  "hits": 3,
+  "margin": 0.08
+ },
+ "quiz_items": 25,
+ "placed": {
+  "0": {
+   "section": 2,
+   "coverage": 0.835,
+   "hits": 6,
+   "q": "عدد عظام الهيكل البشري:",
+   "qEn": "The number of bones in the human skeleton:",
+   "options": [
+    "206 عظمة",
+    "106 عظمة",
+    "306 عظمة",
+    "405 عظمة"
+   ],
+   "optionsEn": [
+    "206 bones",
+    "106 bones",
+    "306 bones",
+    "405 bones"
+   ],
+   "answer": 0,
+   "why": "الهيكل البشري بيتكون من «206 عظمة»، والتقسيم اللي بيجمع صح هو 80 عظمة محوري و126 طرفي.",
+   "whyEn": "The human skeleton consists of 206 bones, and the classification that adds up correctly is 80 axial and 126 appendicular bones."
+  },
+  "1": {
+   "section": 2,
+   "coverage": 0.666,
+   "hits": 12,
+   "q": "الهيكل المحوري (axial skeleton) يشمل:",
+   "qEn": "The axial skeleton includes:",
+   "options": [
+    "الجمجمة والفك السفلي والعظم اللامي والعمود الفقري والضلوع والقص",
+    "عظام الطرفين العلويين والسفليين وحزاميهما مع بعض",
+    "حزام الكتف فقط من غير عظام الطرفين",
+    "عظام اليد والقدم فقط من غير الحزام"
+   ],
+   "optionsEn": [
+    "The skull, the mandible, the hyoid bone, the vertebral column, the ribs and the sternum",
+    "The bones of both limbs and their girdles together",
+    "The shoulder girdle only, without the limb bones",
+    "The bones of the hand and foot only, without the girdle"
+   ],
+   "answer": 0,
+   "why": "المحوري هو كل حاجة في خط منتصف الجسم: الجمجمة والفك السفلي والعظم اللامي والعمود الفقري و12 زوج ضلوع والقص. الطرفي هو الطرفين وحزاميهم.",
+   "whyEn": "The axial part is everything in the midline of the body: the skull, the mandible, the hyoid bone, the vertebral column, 12 pairs of ribs and the sternum. The appendicular part is the limbs and their girdles."
+  },
+  "2": {
+   "section": 2,
+   "coverage": 0.74,
+   "hits": 9,
+   "q": "الحزام الصدري (shoulder girdle) يتكون من:",
+   "qEn": "The shoulder girdle consists of:",
+   "options": [
+    "القص والضلوع",
+    "عظم الورك أمامًا والعجز خلفًا",
+    "الترقوة أمامًا والكتف خلفًا",
+    "العضد والكعبرة"
+   ],
+   "optionsEn": [
+    "The sternum and the ribs",
+    "The hip bone in front and the sacrum behind",
+    "The clavicle in front and the scapula behind",
+    "The humerus and the radius"
+   ],
+   "answer": 2,
+   "why": "الحزام الصدري يتكون من «الترقوة أمامًا والكتف خلفًا»، وبيه بيثبت الطرف العلوي في الهيكل المحوري.",
+   "whyEn": "The shoulder girdle consists of the clavicle in front and the scapula behind, and it fixes the upper limb to the axial skeleton."
+  },
+  "3": {
+   "section": 2,
+   "coverage": 0.682,
+   "hits": 7,
+   "q": "عدد الفقرات العنقية في العمود الفقري:",
+   "qEn": "The number of cervical vertebrae in the vertebral column:",
+   "options": [
+    "8 فقرات",
+    "12 فقرة",
+    "5 فقرات",
+    "7 فقرات"
+   ],
+   "optionsEn": [
+    "8 vertebrae",
+    "12 vertebrae",
+    "5 vertebrae",
+    "7 vertebrae"
+   ],
+   "answer": 3,
+   "why": "الفقرات العنقية «7 فقرات»، ثم 12 صدرية و5 قطنية و5 عجزية و3 إلى 5 عصعصية (غالبًا 4).",
+   "whyEn": "The cervical vertebrae are 7, then 12 thoracic, 5 lumbar, 5 sacral and 3 to 5 coccygeal, usually 4."
+  },
+  "4": {
+   "section": 1,
+   "coverage": 0.723,
+   "hits": 9,
+   "q": "من وظائف العظام:",
+   "qEn": "Among the functions of bone:",
+   "options": [
+    "إفراز الأنسولين في الدم",
+    "تكوين خلايا الدم في نخاع العظم",
+    "هضم الطعام في الأمعاء",
+    "نقل الأكسجين في الدم"
+   ],
+   "optionsEn": [
+    "Secreting insulin into the blood",
+    "Formation of blood cells in the bone marrow",
+    "Digesting food in the intestine",
+    "Carrying oxygen in the blood"
+   ],
+   "answer": 1,
+   "why": "من وظائف العظام «تكوين خلايا الدم في نخاع العظم»، ومعها الإطار والحماية والمرتكز وتخزين الكالسيوم والفوسفات.",
+   "whyEn": "The functions of bone include formation of blood cells in the bone marrow, along with the frame, protection, attachment, and storage of calcium and phosphate."
+  },
+  "5": {
+   "section": 4,
+   "coverage": 0.536,
+   "hits": 7,
+   "q": "العظام الهوائية (pneumatic bones) سميت بذلك لأنها:",
+   "qEn": "Pneumatic bones are so called because they:",
+   "options": [
+    "تحتوي أوعية ليمفاوية كثيرة",
+    "تحتوي نخاعًا غنيًا",
+    "تحتوي تجاويف مملوءة بالهواء",
+    "تحتوي خلايا عظمية كثيرة"
+   ],
+   "optionsEn": [
+    "Contain many lymphatic vessels",
+    "Contain rich marrow",
+    "Contain cavities filled with air",
+    "Contain many bone cells"
+   ],
+   "answer": 2,
+   "why": "العظام الهوائية هي التي «تحتوي تجاويف مملوءة بالهواء» بين طبقات من العظم الكثيف، ومثالها الفك العلوي.",
+   "whyEn": "Pneumatic bones contain cavities filled with air between layers of compact bone, an example being the maxilla."
+  },
+  "6": {
+   "section": 4,
+   "coverage": 0.844,
+   "hits": 11,
+   "q": "من وظائف الجيوب الأنفية:",
+   "qEn": "Among the functions of the paranasal sinuses:",
+   "options": [
+    "تثبيت الأسنان",
+    "زيادة وزن الجمجمة",
+    "تكوين خلايا الدم",
+    "تخفيف وزن الجمجمة"
+   ],
+   "optionsEn": [
+    "Fixing the teeth",
+    "Increasing the weight of the skull",
+    "Forming blood cells",
+    "Lightening the weight of the skull"
+   ],
+   "answer": 3,
+   "why": "من وظائف الجيوب «تخفيف وزن الجمجمة»، ومعها رنين الصوت وترطيب الهواء المستنشق وتحسين نوعية الصوت أثناء الكلام.",
+   "whyEn": "The functions of the sinuses include lightening the weight of the skull, along with resonance of the voice, moistening the inspired air and improving voice quality during speech."
+  },
+  "7": {
+   "section": 4,
+   "coverage": 0.528,
+   "hits": 5,
+   "q": "العظام السمسمية (sesamoid bones) توجد:",
+   "qEn": "Sesamoid bones are found:",
+   "options": [
+    "داخل المفاصل فقط",
+    "داخل أوتار العضلات",
+    "في الجمجمة فقط",
+    "في العمود الفقري"
+   ],
+   "optionsEn": [
+    "Inside joints only",
+    "Inside muscle tendons",
+    "In the skull only",
+    "In the vertebral column"
+   ],
+   "answer": 1,
+   "why": "العظام السمسمية توجد «داخل أوتار العضلات»، ومثالها الرضفة، ووظيفتها منع احتكاك الوتر وتسهيل الحركة.",
+   "whyEn": "Sesamoid bones are found inside muscle tendons, an example being the patella, and their function is to prevent friction of the tendon and to ease movement."
+  },
+  "8": {
+   "section": 3,
+   "coverage": 0.679,
+   "hits": 9,
+   "q": "العظم القشري (compact bone) يتميز بأن:",
+   "qEn": "Compact bone is characterised by:",
+   "options": [
+    "لا يحتوي أملاحًا غير عضوية",
+    "فيه فراغات كبيرة وشكل شبكي",
+    "مادته البينية مصمتة وفيها فراغات صغيرة جدًا",
+    "يوجد في نهايات العظام فقط"
+   ],
+   "optionsEn": [
+    "Containing no inorganic salts",
+    "Large spaces and a reticular appearance",
+    "A solid intercellular matrix with very small spaces",
+    "Being found only at the ends of bones"
+   ],
+   "answer": 2,
+   "why": "العظم القشري مادته البينية مصمتة وفيها فراغات صغيرة جدًا، أما العظم الإسفنجي فمظهره شبكي بفراغات واسعة.",
+   "whyEn": "Compact bone has a solid matrix with very small spaces, whereas spongy bone has a reticular appearance with wide spaces."
+  },
+  "9": {
+   "section": 3,
+   "coverage": 0.679,
+   "hits": 9,
+   "q": "السطح المفصلي في نهاية العظم الطويل مغطى بـ:",
+   "qEn": "The articular surface at the end of a long bone is covered by:",
+   "options": [
+    "سمحاق عظمي",
+    "غضروف مرن",
+    "غضروف ليفي",
+    "غضروف زجاجي"
+   ],
+   "optionsEn": [
+    "Periosteum",
+    "Elastic cartilage",
+    "Fibrocartilage",
+    "Hyaline cartilage"
+   ],
+   "answer": 3,
+   "why": "السطح المفصلي مغطى بـ«غضروف زجاجي» يمنع الاحتكاك ويسهل حركة المفصل.",
+   "whyEn": "The articular surface is covered by hyaline cartilage, which prevents friction and eases movement of the joint."
+  },
+  "10": {
+   "section": 5,
+   "coverage": 0.581,
+   "hits": 7,
+   "q": "الصفيحة المشاشية من الغضروف الزجاجي وظيفتها:",
+   "qEn": "The epiphyseal plate of hyaline cartilage functions to:",
+   "options": [
+    "منع حركة المفصل تمامًا",
+    "السماح بنمو العظم طولًا حتى التحام الصفيحة المشاشية",
+    "تكوين نخاع العظم",
+    "تغذية العظم بالدم"
+   ],
+   "optionsEn": [
+    "Preventing joint movement completely",
+    "Allow the bone to grow in length until the plate fuses",
+    "Forming the bone marrow",
+    "Supplying the bone with blood"
+   ],
+   "answer": 1,
+   "why": "الصفيحة المشاشية من الغضروف الزجاجي وظيفتها «السماح بنمو العظم طولًا حتى التحام الصفيحة المشاشية»، وبعد الالتحام بتختفي.",
+   "whyEn": "The epiphyseal plate of hyaline cartilage allows the bone to grow in length until it fuses, and after fusion it disappears."
+  },
+  "11": {
+   "section": 5,
+   "coverage": 0.8,
+   "hits": 10,
+   "q": "الغضروف الليفي (fibrocartilage) يوجد في:",
+   "qEn": "Fibrocartilage is found in:",
+   "options": [
+    "الأسطح المفصلية لكل المفاصل الزلالية",
+    "صيوان الأذن ولسان المزمار",
+    "الغضروف الهلالي لمفصل الركبة والقرص المفصلي للفك",
+    "الصفائح المشاشية"
+   ],
+   "optionsEn": [
+    "The articular surfaces of all synovial joints",
+    "The auricle of the ear and the epiglottis",
+    "The meniscus of the knee joint and the articular disc of the jaw",
+    "The epiphyseal plates"
+   ],
+   "answer": 2,
+   "why": "الغضروف الليفي يوجد في أقراص المفاصل مثل «الغضروف الهلالي لمفصل الركبة والقرص المفصلي للفك» والقرص المفصلي للرسغ.",
+   "whyEn": "Fibrocartilage is found in articular discs such as the meniscus of the knee joint and the articular disc of the jaw, and the articular disc of the wrist."
+  },
+  "12": {
+   "section": 5,
+   "coverage": 0.772,
+   "hits": 5,
+   "q": "الغضروف الزجاجي عند إصابته:",
+   "qEn": "When hyaline cartilage is injured:",
+   "options": [
+    "ينمو طولًا مرة أخرى بعد الإصابة",
+    "يصلح بسرعة ويستعيد شكله كامل",
+    "يتحول إلى عظم جديد في نفس المكان",
+    "لا يقدر على الإصلاح ويستبدل بنسيج ليفي"
+   ],
+   "optionsEn": [
+    "It grows in length again after injury",
+    "It heals quickly and gets its shape back fully",
+    "It turns into new bone in the same place",
+    "It cannot repair and is replaced by fibrous tissue"
+   ],
+   "answer": 3,
+   "why": "الغضروف الزجاجي «لا يقدر على الإصلاح ويستبدل بنسيج ليفي» إذا أُصيب أو كُسر.",
+   "whyEn": "Hyaline cartilage cannot repair and is replaced by fibrous tissue if it is injured or fractured."
+  },
+  "13": {
+   "section": 39,
+   "coverage": 0.789,
+   "hits": 10,
+   "q": "الفقرات العنقية تتميز بوجود:",
+   "qEn": "Cervical vertebrae are characterised by the presence of:",
+   "options": [
+    "ثقب مستعرض في الناتئ المستعرض",
+    "جسم كبير",
+    "ناتئ شوكي طويل غير مشقوق في كل الفقرات",
+    "ثقب فقري صغير ومستدير"
+   ],
+   "optionsEn": [
+    "A transverse foramen in the transverse process",
+    "A large body",
+    "A long non-bifid spine in all vertebrae",
+    "A small rounded vertebral foramen"
+   ],
+   "answer": 0,
+   "why": "الفقرات العنقية تتميز بوجود «ثقب مستعرض في الناتئ المستعرض» يمر فيه الشريان الفقري، وبثقب فقري كبير مثلث.",
+   "whyEn": "Cervical vertebrae are characterised by a transverse foramen in the transverse process through which the vertebral artery passes, and by a large triangular vertebral foramen."
+  },
+  "14": {
+   "section": 39,
+   "coverage": 0.729,
+   "hits": 9,
+   "q": "الفقرة التي تسمى الفقرة البارزة (vertebra prominens) هي:",
+   "qEn": "The vertebra called the vertebra prominens is:",
+   "options": [
+    "الفقرة العنقية السابعة C7",
+    "الفقرة العنقية الأولى C1",
+    "الفقرة العنقية الثانية C2",
+    "الفقرة الصدرية الأولى T1"
+   ],
+   "optionsEn": [
+    "The seventh cervical vertebra C7",
+    "The first cervical vertebra C1",
+    "The second cervical vertebra C2",
+    "The first thoracic vertebra T1"
+   ],
+   "answer": 0,
+   "why": "الفقرة البارزة هي «الفقرة العنقية السابعة C7»، وناتئها الشوكي طويل وغير مشقوق ويُتحس تحت الجلد.",
+   "whyEn": "The vertebra prominens is the seventh cervical vertebra C7; its spine is long and non-bifid and can be felt under the skin."
+  },
+  "15": {
+   "section": 32,
+   "coverage": 0.651,
+   "hits": 8,
+   "q": "الصفيحة الصلبة في العظم السنخي هي:",
+   "qEn": "The lamina dura of the alveolar bone is:",
+   "options": [
+    "الجزء المحيط بالسن مباشرة ويظهر في الأشعة كخط أبيض",
+    "الحاجز العظمي بين الجذور",
+    "الرباط حول السني",
+    "قناة الفك السفلي"
+   ],
+   "optionsEn": [
+    "The part surrounding the tooth directly, appearing on radiographs as a white line",
+    "The bony septum between the roots",
+    "The periodontal ligament",
+    "The mandibular canal"
+   ],
+   "answer": 0,
+   "why": "الصفيحة الصلبة هي الحد الفاصل بين السن والعظم السنخي، وتغيرها من أول علامات الالتهاب.",
+   "whyEn": "The lamina dura is the boundary between the tooth and the alveolar bone, and its change is one of the first signs of inflammation."
+  },
+  "16": {
+   "section": 33,
+   "coverage": 0.528,
+   "hits": 6,
+   "q": "عند تطبيق قوة على سن في اتجاه واحد:",
+   "qEn": "When a force is applied to a tooth in one direction:",
+   "options": [
+    "العظم بيتحلل في جهة الضغط ويتبنى في جهة الشد",
+    "العظم بيتبنى في الجهتين",
+    "السن بيثبت مكانه",
+    "العظم بيتحلل في الجهتين"
+   ],
+   "optionsEn": [
+    "Bone resorbs on the pressure side and is built on the tension side",
+    "Bone is built on both sides",
+    "The tooth stays where it is",
+    "Bone resorbs on both sides"
+   ],
+   "answer": 0,
+   "why": "جهة الضغط بتتحلل وجهة الشد بتتبنى، ودي أساس حركة التقويم.",
+   "whyEn": "The pressure side resorbs and the tension side is built, and this is the basis of orthodontic movement."
+  },
+  "17": {
+   "section": 39,
+   "coverage": 0.606,
+   "hits": 5,
+   "q": "الضلعان اللي مالهمش سطح مفصلي على الناتئ المستعرض هما:",
+   "qEn": "The two ribs that have no articular surface on the transverse process are:",
+   "options": [
+    "T11 و T12",
+    "T1 و T2",
+    "T9 و T10",
+    "كل الفقرات الصدرية"
+   ],
+   "optionsEn": [
+    "T11 and T12",
+    "T1 and T2",
+    "T9 and T10",
+    "All the thoracic vertebrae"
+   ],
+   "answer": 0,
+   "why": "من T11 لتحت مفيش سطح مفصلي على الناتئ المستعرض.",
+   "whyEn": "From T11 downwards there is no articular surface on the transverse process."
+  },
+  "19": {
+   "section": 39,
+   "coverage": 0.903,
+   "hits": 10,
+   "q": "الفقرة اللي مالهاش جسم ولا ناتئ شوكي هي:",
+   "qEn": "The vertebra that has no body and no spine is:",
+   "options": [
+    "الأطلس C1",
+    "المحور C2",
+    "الفقرة C7",
+    "الفقرة T1"
+   ],
+   "optionsEn": [
+    "The atlas C1",
+    "The axis, C2",
+    "The vertebra C7",
+    "The vertebra T1"
+   ],
+   "answer": 0,
+   "why": "الأطلس قوس أمامي وقوس خلفي وكتلتان جانبيتان، ومفيش جسم ولا ناتئ شوكي.",
+   "whyEn": "The atlas has an anterior arch, a posterior arch and two lateral masses, with no body and no spine."
+  },
+  "20": {
+   "section": 1,
+   "coverage": 0.4,
+   "hits": 8,
+   "q": "أي مما يلي ليس من وظائف الجهاز الهيكلي:",
+   "qEn": "Which of the following is not a function of the skeletal system?",
+   "options": [
+    "إفراز الهرمونات",
+    "تكوين خلايا الدم",
+    "تخزين الفوسفات",
+    "حماية الأعضاء"
+   ],
+   "optionsEn": [
+    "Secretion of hormones",
+    "Formation of blood cells",
+    "Storage of phosphate",
+    "Protection of organs"
+   ],
+   "answer": 0,
+   "why": "الوظائف التمانية محددة: إطار وشكل ومرتكز وحركة ومحور وحماية وتكوين دم وتخزين معادن، والهرمونات مش منها. وخد بالك: العظم فعليًا بيفرز هرمونات زي الأوستيوكالسين، فالإجابة هنا على قائمة المحاضرة مش على علم وظائف الأعضاء.",
+   "whyEn": "The eight functions listed are: frame and shape, attachment, movement, axis, protection, blood formation and mineral storage; hormones are not among them. Note that bone does in fact secrete hormones such as osteocalcin, so the answer here follows the lecture's list, not physiology."
+  },
+  "21": {
+   "section": 17,
+   "coverage": 0.589,
+   "hits": 7,
+   "q": "ليه العظم السنخي بيدوب بعد الخلع:",
+   "qEn": "Why does the alveolar bone resorb after extraction?",
+   "options": [
+    "لأنه فقد الوظيفة اللي بيقوم بها",
+    "لأنه بيكبر",
+    "لأنه بيبقى إسفنجي أكثر",
+    "لأن اللعاب بيحلله"
+   ],
+   "optionsEn": [
+    "Because it has lost the function it performs",
+    "Because it grows",
+    "Because it becomes more spongy",
+    "Because saliva dissolves it"
+   ],
+   "answer": 0,
+   "why": "العظم بيتشكل حسب الوظيفة والحمل، وفقد الحمل معناه فقد العظم.",
+   "whyEn": "Bone is formed according to function and load, and loss of load means loss of bone."
+  },
+  "22": {
+   "section": 5,
+   "coverage": 0.446,
+   "hits": 7,
+   "q": "الغضروف الزجاجي لما يتأذى:",
+   "qEn": "When hyaline cartilage is damaged:",
+   "options": [
+    "بيستبدل بنسيج ليفي ومش بيرجع غضروف",
+    "بيصلح كامل ويرجع غضروف تاني",
+    "بيتحول لعظم في نفس المكان بعد الإصابة",
+    "بيكبر تاني ويعوض اللي اتأذى"
+   ],
+   "optionsEn": [
+    "It is replaced by fibrous tissue and does not return to cartilage",
+    "It heals fully and becomes cartilage again",
+    "It turns to bone in the same place after injury",
+    "It grows again and makes up for the damaged part"
+   ],
+   "answer": 0,
+   "why": "الغضروف الزجاجي مالوش قدرة إصلاح، فالأذى في سطحه المفصلي بيستبدل بنسيج ليفي. ومفصل الفك حالته مختلفة: سطحه المفصلي ليفي/غضروف ليفي مش زجاجي، فمينفعش نفسر مشاكله بأن الغضروف الزجاجي ما بيلحمش.",
+   "whyEn": "Hyaline cartilage has no capacity for repair, so damage to its articular surface is replaced by fibrous tissue. The jaw joint is different: its articular surface is fibrous or fibrocartilaginous, not hyaline, so its problems cannot be explained by hyaline cartilage failing to heal."
+  },
+  "24": {
+   "section": 25,
+   "coverage": 0.879,
+   "hits": 18,
+   "q": "الوحدة الأسطوانية في العظم القشري (الأوستيون) بتتكون من:",
+   "qEn": "The cylindrical unit in compact bone, the osteon, consists of:",
+   "options": [
+    "قناة مركزية حواليها صفائح متراكزة وخلايا في تجاويف متصلة بقنيات",
+    "ترابيق بدون قناة مركزية",
+    "صفائح محيطية فقط",
+    "قنوات فولكمان فقط"
+   ],
+   "optionsEn": [
+    "A central canal surrounded by concentric lamellae and cells in connected cavities with canaliculi",
+    "Trabeculae with no central canal",
+    "Circumferential lamellae only",
+    "Volkmann's canals only"
+   ],
+   "answer": 0,
+   "why": "الأوستيون وحدة أسطوانية فيها قناة هافرس للأوعية، حواليها صفائح متراكزة، وبينها خلايا عظمية في تجاويف متصلة بقنيات.",
+   "whyEn": "The osteon is a cylindrical unit with a haversian canal for vessels, surrounded by concentric lamellae, with osteocytes between them in cavities connected by canaliculi."
+  }
+ },
+ "left_in_bank": [
+  {
+   "quiz": 18,
+   "best_section": 16,
+   "coverage": 0.449,
+   "second_coverage": 0.438,
+   "question": "الناتئ الشوكي في الفقرات القطنية:"
+  },
+  {
+   "quiz": 23,
+   "best_section": 3,
+   "coverage": 0.576,
+   "second_coverage": 0.501,
+   "question": "العظم القشري والإسفنجي في المقارنة: أي العبارات صح:"
+  }
+ ]
+}
