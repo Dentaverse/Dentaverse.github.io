@@ -190,16 +190,7 @@ const SampleSubject = () => {
        while this route is mounted, so the sample is not framed by a white strip. */
     useEffect(() => {
         document.body.classList.add('smp-route');
-        /* The sample's palette is black and cyan by design, but the library's light theme was winning
-           on a reader whose stored theme is light: the cards came out white with dark text. The
-           attribute is pinned for as long as this route is mounted and put back on the way out. */
-        const html = document.documentElement;
-        const previous = html.getAttribute('data-theme');
-        html.setAttribute('data-theme', 'dark');
-        return () => {
-            document.body.classList.remove('smp-route');
-            if (previous) html.setAttribute('data-theme', previous); else html.removeAttribute('data-theme');
-        };
+        return () => document.body.classList.remove('smp-route');
     }, []);
     const chapters = (routesData as { path: string; title: string }[])
         .filter((route) => /^\/anatomy\/anatomy-ch\d+$/.test(route.path))
@@ -439,15 +430,10 @@ const SampleChapter = () => {
 
     useEffect(() => {
         document.body.classList.add('smp-route');
-        /* Same pin as the subject page: the design is black and cyan, so the library's light theme
-           must not repaint its cards white for a reader whose stored theme is light. */
-        const html = document.documentElement;
-        const previous = html.getAttribute('data-theme');
-        html.setAttribute('data-theme', 'dark');
-        return () => {
-            document.body.classList.remove('smp-route');
-            if (previous) html.setAttribute('data-theme', previous); else html.removeAttribute('data-theme');
-        };
+        /* The black/cyan palette is fixed on .smp-shell in the stylesheet, so nothing here depends
+           on the reader's theme: an attribute pinned from this effect lost to the app's own theme
+           effect, which runs after it, and the cards came out white anyway. */
+        return () => document.body.classList.remove('smp-route');
     }, []);
 
     /* Light motion only, and only for a reader who did not ask the system to stop it. */
