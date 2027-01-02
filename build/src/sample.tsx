@@ -195,6 +195,7 @@ const SampleChapter = () => {
        opens the next; the bar carries the share understood. Off by default, so the chapter still reads
        straight through for anyone who does not want it. */
     const [accordion, setAccordion] = useState(false);
+    const [concept, setConcept] = useState(0);
     const [openSection, setOpenSection] = useState<number | null>(0);
     /* one answer per section's inline question, kept for the visit */
     const [picked, setPicked] = useState<Record<number, number>>({});
@@ -451,6 +452,15 @@ const SampleChapter = () => {
         window.getSelection()?.removeAllRanges();
     };
 
+    /* v4 item 20: a concept slider between the two ends of one idea. Chapter 5 has no contrasting
+       pair of its own in the glossary, so this uses the subject's Extension/Flexion pair, and the
+       card says which chapters they belong to rather than pretending they are this chapter's. */
+    const conceptPair = useMemo(() => {
+        const list = glossary || [];
+        const left = list.find((entry) => (entry.en || '').toLowerCase() === 'extension');
+        const right = list.find((entry) => (entry.en || '').toLowerCase() === 'flexion');
+        return left && right ? [left, right] : null;
+    }, [glossary]);
     const chapterTerms = (glossary || []).filter((entry) => (entry.chapters || []).includes(CHAPTER_NO));
     const cardEntry = chapterTerms.length ? chapterTerms[Math.min(card, chapterTerms.length - 1)] : null;
     const stepCard = (by: number) => {
@@ -696,6 +706,32 @@ const SampleChapter = () => {
                     </button>
                 </li>)}
             </ul>
+        </section>}
+
+        {conceptPair && <section className="smp-concept" aria-label={arabic ? 'شريط المفهوم' : 'Concept slider'}>
+            <h2 className="smp-concept-h">{arabic ? 'شريط المفهوم: حركة المفصل' : 'Concept slider: movement at a joint'}</h2>
+            <div className="smp-concept-body">
+                <p className="smp-concept-term" dir={arabic ? 'rtl' : 'ltr'}>{arabic ? conceptPair[concept].ar : conceptPair[concept].en}</p>
+                <p className="smp-concept-alt" dir={arabic ? 'ltr' : 'rtl'}>{arabic ? conceptPair[concept].en : conceptPair[concept].ar}</p>
+                <p className="smp-concept-def">{arabic ? (conceptPair[concept].definition || '') : (conceptPair[concept].definitionEn || conceptPair[concept].definition || '')}</p>
+            </div>
+            <input
+                className="smp-concept-range"
+                type="range"
+                min={0}
+                max={1}
+                step={1}
+                value={concept}
+                aria-label={arabic ? 'اختر طرف المفهوم' : 'Choose the end of the concept'}
+                onChange={(event) => setConcept(Number(event.target.value))}
+            />
+            <div className="smp-concept-ends">
+                <span className={concept === 0 ? 'is-on' : ''}>{arabic ? conceptPair[0].ar : conceptPair[0].en}</span>
+                <span className={concept === 1 ? 'is-on' : ''}>{arabic ? conceptPair[1].ar : conceptPair[1].en}</span>
+            </div>
+            <p className="smp-concept-note">{arabic
+                ? 'المصطلحان من قاموس المادة (شابتر 1 و3) — الشابتر ده مالوش زوج متقابل في القاموس.'
+                : 'Both terms come from the subject glossary (chapters 1 and 3). This chapter has no contrasting pair of its own in it.'}</p>
         </section>}
 
         {cardEntry && <section className="smp-cards" aria-label={arabic ? 'كروت المراجعة' : 'Flashcards'}>
